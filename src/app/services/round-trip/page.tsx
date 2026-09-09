@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
@@ -14,7 +14,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Round Trip Cab Kolkata | Driver Stays With You | Darjeeling, Puri & More | ${BUSINESS.name}`,
+  title: `Round Trip Cab Kolkata | Driver Stays With You | Darjeeling, Puri & More`,
   description: `Multi-day round trip cab from Kolkata. Driver stays throughout your tour. Sedan ₹12/km, Innova ₹18/km. Darjeeling 4–5 days, Puri 3–4 days, Varanasi 5–6 days. Call ${BUSINESS.phone}.`.slice(0, 160),
     // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
   alternates: { canonical: `${BUSINESS.domain}/services/round-trip/` },

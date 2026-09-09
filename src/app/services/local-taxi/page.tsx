@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Kolkata Local Taxi ₹1,800/4hr | Hourly Cab Rental 24/7 | ${BUSINESS.name}`,
+  title: `Kolkata Local Taxi ₹1,800/4hr | Hourly Cab Rental 24/7`,
   description: `Hourly cab rental in Kolkata from ₹1,800 (4hr/40km Sedan). 8hr/80km ₹2,800, SUV ₹2,500. Hospital runs, airport pickups, sightseeing and shopping. Covers Salt Lake, New Town, Howrah, Behala. Call ${BUSINESS.phone}.`.slice(0, 160),
     // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
   alternates: { canonical: `${BUSINESS.domain}/services/local-taxi/` },

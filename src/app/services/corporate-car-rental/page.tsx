@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Corporate Car Rental Kolkata | GST Invoice | Employee Transport | ₹25,000/month | ${BUSINESS.name}`,
+  title: `Corporate Car Rental Kolkata | GST Invoice | Employee Transport | ₹25,000/month`,
   description: `B2B corporate cab service in Kolkata. GST invoice for ITC claims. Employee transport from Salt Lake Sector V, New Town IT Park. Monthly contracts from ₹25,000. Call ${BUSINESS.phone}.`.slice(0, 160),
     // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
   alternates: { canonical: `${BUSINESS.domain}/services/corporate-car-rental/` },
