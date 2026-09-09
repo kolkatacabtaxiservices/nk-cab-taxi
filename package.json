@@ -8,6 +8,8 @@
     "postbuild": "node scripts/cleanup-out.js",
     "start": "next start",
     "lint": "eslint",
+    "build:cf": "node scripts/split-routes-by-city.js && node scripts/generate-static-sitemaps.js && node scripts/generate-static-files.js && next build && node scripts/cleanup-out.js",
+    "deploy:cf": "npm run build:cf && npx wrangler pages deploy out --project-name=nk-cab-taxi --branch=main --commit-dirty=true",
     "build:netlify": "node scripts/split-routes-by-city.js && node scripts/generate-static-sitemaps.js && node scripts/generate-static-files.js && next build && node scripts/cleanup-out.js",
     "deploy:netlify": "netlify deploy --prod --dir=out",
     "build:cf-legacy": "node scripts/split-routes-by-city.js && node scripts/generate-static-sitemaps.js && node scripts/generate-static-files.js && next build && node scripts/cleanup-out.js"

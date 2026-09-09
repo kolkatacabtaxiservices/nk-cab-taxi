@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // ── Static Export for Netlify ───────────────────────────────────────────────────
+  // ── Static Export for Cloudflare Pages ─────────────────────────────────────
   // Generates ./out/ directory with pure static HTML — served directly by
-  // Netlify's CDN with zero server overhead.
+  // Cloudflare's global CDN with zero server overhead.
   output: "export",
 
   // Fixed deployment ID — keeps the buildId stable across rebuilds.
@@ -39,8 +39,8 @@ const nextConfig: NextConfig = {
   },
 
   // NOTE: Headers and redirects below are for local `next dev` development only.
-  // In production (Netlify), these are handled by public/_headers
-  // and public/_redirects files which are processed by Netlify's CDN layer.
+  // In production (Cloudflare Pages), these are handled by public/_headers
+  // and public/_redirects files which are processed by Cloudflare's CDN layer.
   // Keep them here so local development works correctly.
   async headers() {
     return [
@@ -125,8 +125,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // NOTE: These redirects are for local `next dev` only.
-      // In production (Netlify), redirects live in public/_redirects
-      // which are processed by Netlify's CDN layer at the edge.
+      // In production (Cloudflare Pages), redirects live in public/_redirects
+      // which are processed by Cloudflare's CDN layer at the edge.
       // Redirect /route/xxx to /routes/xxx (common typo)
       {
         source: "/route/:path*",

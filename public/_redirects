@@ -1,20 +1,21 @@
-# Netlify _redirects file
-# Processed by Netlify CDN — 301/302 redirects for legacy URLs only.
-# Docs: https://docs.netlify.com/routing/redirects/
+# Cloudflare Pages _redirects file
+# Processed by Cloudflare CDN — 301/302 redirects for legacy URLs only.
+# Docs: https://developers.cloudflare.com/pages/configuration/redirects/
 #
-# ══════════════════════════════════════════════════════════════════════════════
-# ⚠️  IMPORTANT: APEX DOMAIN REDIRECT — SET IN NETLIFY DOMAIN SETTINGS
-# ══════════════════════════════════════════════════════════════════════════════
-# Netlify _redirects CANNOT handle hostname-level redirects (apex → www).
-# The apex→www redirect (nkcabtaxi.com → www.nkcabtaxi.com) is set automatically
-# when you configure the primary domain in:
+# ════════════════════════════════════════════════════════════════════════════
+# ⚠️  IMPORTANT: APEX DOMAIN REDIRECT — SET IN CLOUDFLARE DASHBOARD
+# ════════════════════════════════════════════════════════════════════════════
+# Cloudflare Pages _redirects CANNOT handle hostname-level redirects (apex → www).
+# The apex→www redirect (nkcabtaxi.com → www.nkcabtaxi.com) must be set via:
 #
-#   Netlify Dashboard → Site configuration → Domain management
-#     → Add domain alias: nkcabtaxi.com
-#     → Set www.nkcabtaxi.com as primary domain
+#   Cloudflare Dashboard → nkcabtaxi.com zone → Rules → Bulk Redirects
+#     Source URL: http://nkcabtaxi.com/* (and https://nkcabtaxi.com/*)
+#     Target URL: https://www.nkcabtaxi.com/
+#     Status: 301, Preserve path: ON
 #
-# Netlify automatically handles the 301 redirect for the apex domain.
-# ══════════════════════════════════════════════════════════════════════════════
+# OR via: Pages project settings → Custom domains → Add nkcabtaxi.com as alias
+# Cloudflare automatically adds the www redirect when you set www as primary.
+# ════════════════════════════════════════════════════════════════════════════
 
 # ── Fix: Legacy singular path typos → canonical plural paths ──────────────────
 /route/* /routes/:splat 301
