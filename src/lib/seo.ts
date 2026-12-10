@@ -1149,6 +1149,7 @@ export function generateLocalBusinessSchema() {
       box: '20.5 85.0 27.5 89.0',
     },
     currenciesAccepted: 'INR',
+    priceRange: '₹₹',
     paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Bank Transfer',
     openingHours: 'Mo-Su 00:00-24:00',
     openingHoursSpecification: {
@@ -1568,14 +1569,14 @@ export function generateContactPageSchema() {
 
 export function generateFleetSchema(vehicles: { name: string; models: string[]; capacity: string | number; image: string }[]) {
   const serviceList = {
-    '@type': 'ItemList',
+    '@type': 'OfferCatalog',
     name: `${BUSINESS.name} — Vehicle Fleet`,
     url: `${DOMAIN}/fleet`,
     numberOfItems: vehicles.length,
     itemListElement: vehicles.map((v, i) => ({
-      '@type': 'ListItem',
+      '@type': 'Offer',
       position: i + 1,
-      item: {
+      itemOffered: {
         '@type': 'Service',
         serviceType: 'Taxi Service',
         name: v.name,
@@ -1774,18 +1775,17 @@ export function generateCitySubServiceSchema(
 export function generateToursItemListSchema(tours: { name: string; slug: string; duration: string; destination: string }[]) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'ItemList',
+    '@type': 'OfferCatalog',
     name: `Tour Packages — ${BUSINESS.name}`,
-    url: `${DOMAIN}/tours`,
+    url: `${DOMAIN}/tours/`,
     numberOfItems: tours.length,
     itemListElement: tours.map((tour, i) => ({
-      '@type': 'ListItem',
+      '@type': 'Offer',
       position: i + 1,
-      name: tour.name,
-      url: `${DOMAIN}/tours/${tour.slug}`,
-      item: {
+      itemOffered: {
         '@type': 'TouristTrip',
         name: tour.name,
+        url: `${DOMAIN}/tours/${tour.slug}/`,
         description: `${tour.name} — ${tour.duration}. AC cab included. Share your dates for a personalised quotation.`,
         touristType: 'Leisure',
       },
@@ -1798,15 +1798,18 @@ export function generateToursItemListSchema(tours: { name: string; slug: string;
 export function generatePopularRoutesItemListSchema(routes: { fromName: string; toName: string; slug: string; distance: number }[]) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'ItemList',
+    '@type': 'OfferCatalog',
     name: `Popular Cab Routes — ${BUSINESS.name}`,
-    url: `${DOMAIN}/`,
+    url: `${DOMAIN}/routes/`,
     numberOfItems: routes.length,
     itemListElement: routes.map((r, i) => ({
-      '@type': 'ListItem',
+      '@type': 'Offer',
       position: i + 1,
-      name: `${r.fromName} to ${r.toName} Cab`,
-      url: `${DOMAIN}/routes/${r.slug}/`,
+      itemOffered: {
+        '@type': 'Service',
+        name: `${r.fromName} to ${r.toName} Cab (${r.distance} km)`,
+        url: `${DOMAIN}/routes/${r.slug}/`,
+      },
     })),
   };
 }
@@ -1967,6 +1970,7 @@ export function generateServiceAreaSchema() {
     '@id': BUSINESS_ENTITY_ID,
     name: BUSINESS.name,
     telephone: BUSINESS.phone,
+    priceRange: '₹₹',
     image: OG_IMAGE_URL,
     address: {
       '@type': 'PostalAddress',
@@ -2361,6 +2365,7 @@ export function generateCityGeoCircleSchema(cityName: string, stateName: string,
     description: `Reliable cab & taxi service in ${cityName}, ${stateName}. Local taxi, outstation, airport transfer, one-way, wedding car rental. Sedan, SUV and Innova options. 24/7 availability.`,
     url: DOMAIN,
     telephone: BUSINESS.phone,
+    priceRange: '₹₹',
     image: OG_IMAGE_URL,
     provider: { '@type': 'LocalBusiness', '@id': BUSINESS_ENTITY_ID, name: BUSINESS.name },
     ...(alternateNames && alternateNames.length > 0 ? { alternateName: alternateNames } : {}),
@@ -2677,13 +2682,14 @@ export function generateOperationsDatasetSchema() {
     url: `${DOMAIN}/facts.json`,
     mainEntityOfPage: `${DOMAIN}/about/#editorial-standards`,
     version: '2026.12',
+    license: 'https://creativecommons.org/licenses/by/4.0/',
     temporalCoverage: '2019/2026',
     isAccessibleForFree: true,
     inLanguage: 'en-IN',
     creator: { '@id': ORG_ENTITY_ID },
     publisher: { '@id': ORG_ENTITY_ID },
     spatialCoverage: Object.entries(WIKIDATA_STATES).map(([name, wikidata]) => ({
-      '@type': 'AdministrativeArea',
+      '@type': 'Place',
       name: name.replace(/\b\w/g, c => c.toUpperCase()),
       sameAs: wikidata,
     })),

@@ -18,30 +18,6 @@
     "from": "mayapur",
     "fromName": "Mayapur",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 409,
-    "duration": "8-10",
-    "slug": "mayapur-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "mayapur",
-    "fromName": "Mayapur",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 568,
-    "duration": "11-13",
-    "slug": "mayapur-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "mayapur",
-    "fromName": "Mayapur",
-    "fromState": "west-bengal",
     "to": "nabadwip",
     "toName": "Nabadwip",
     "toState": "west-bengal",
@@ -920,6 +896,30 @@
     "from": "mayapur",
     "fromName": "Mayapur",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 409,
+    "duration": "8-10",
+    "slug": "mayapur-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "mayapur",
+    "fromName": "Mayapur",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 568,
+    "duration": "11-13",
+    "slug": "mayapur-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "mayapur",
+    "fromName": "Mayapur",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1659,6 +1659,20 @@
     "via": [
       "Asansol",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "mayapur",
+    "fromName": "Mayapur",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "mayapur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

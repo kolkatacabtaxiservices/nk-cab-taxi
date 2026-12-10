@@ -503,6 +503,415 @@
     "from": "kolkata",
     "fromName": "Kolkata",
     "fromState": "west-bengal",
+    "to": "satragachhi",
+    "toName": "Satragachhi",
+    "toState": "west-bengal",
+    "distance": 8,
+    "duration": "1-2",
+    "slug": "kolkata-to-satragachhi",
+    "via": []
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "uluberia",
+    "toName": "Uluberia",
+    "toState": "west-bengal",
+    "distance": 55,
+    "duration": "1-2",
+    "slug": "kolkata-to-uluberia",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "serampore",
+    "toName": "Serampore",
+    "toState": "west-bengal",
+    "distance": 25,
+    "duration": "1-2",
+    "slug": "kolkata-to-serampore",
+    "via": [
+      "GT Road"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "chandannagar",
+    "toName": "Chandannagar",
+    "toState": "west-bengal",
+    "distance": 42,
+    "duration": "1-2",
+    "slug": "kolkata-to-chandannagar",
+    "via": [
+      "GT Road"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "tarkeshwar",
+    "toName": "Tarkeshwar",
+    "toState": "west-bengal",
+    "distance": 57,
+    "duration": "1-2",
+    "slug": "kolkata-to-tarkeshwar",
+    "via": [
+      "GT Road",
+      "Serampore"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "kolaghat",
+    "toName": "Kolaghat",
+    "toState": "west-bengal",
+    "distance": 72,
+    "duration": "1-2",
+    "slug": "kolkata-to-kolaghat",
+    "via": [
+      "NH 116"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "bagnan",
+    "toName": "Bagnan",
+    "toState": "west-bengal",
+    "distance": 70,
+    "duration": "1-2",
+    "slug": "kolkata-to-bagnan",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "arambagh",
+    "toName": "Arambagh",
+    "toState": "west-bengal",
+    "distance": 90,
+    "duration": "2-3",
+    "slug": "kolkata-to-arambagh",
+    "via": [
+      "Hooghly",
+      "Tarkeshwar"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "barasat",
+    "toName": "Barasat",
+    "toState": "west-bengal",
+    "distance": 25,
+    "duration": "0.5-1",
+    "slug": "kolkata-to-barasat",
+    "via": [
+      "NH 12"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "kalyani",
+    "toName": "Kalyani",
+    "toState": "west-bengal",
+    "distance": 65,
+    "duration": "1.5-2",
+    "slug": "kolkata-to-kalyani",
+    "via": [
+      "NH 12",
+      "Barasat"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "bongaon",
+    "toName": "Bongaon",
+    "toState": "west-bengal",
+    "distance": 80,
+    "duration": "1.5-2",
+    "slug": "kolkata-to-bongaon",
+    "via": [
+      "NH 12",
+      "Barasat"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "ranaghat",
+    "toName": "Ranaghat",
+    "toState": "west-bengal",
+    "distance": 96,
+    "duration": "1.5-2",
+    "slug": "kolkata-to-ranaghat",
+    "via": [
+      "NH 12",
+      "Barasat"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "basirhat",
+    "toName": "Basirhat",
+    "toState": "west-bengal",
+    "distance": 80,
+    "duration": "1.5-2",
+    "slug": "kolkata-to-basirhat",
+    "via": [
+      "Barasat"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "barrackpore",
+    "toName": "Barrackpore",
+    "toState": "west-bengal",
+    "distance": 28,
+    "duration": "0.5-1",
+    "slug": "kolkata-to-barrackpore",
+    "via": [
+      "Dunlop"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "dum-dum",
+    "toName": "Dum Dum",
+    "toState": "west-bengal",
+    "distance": 12,
+    "duration": "0.5-1",
+    "slug": "kolkata-to-dum-dum",
+    "via": [
+      "VIP Road"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "habra",
+    "toName": "Habra",
+    "toState": "west-bengal",
+    "distance": 50,
+    "duration": "1-1.5",
+    "slug": "kolkata-to-habra",
+    "via": [
+      "Barasat",
+      "NH 12"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "naihati",
+    "toName": "Naihati",
+    "toState": "west-bengal",
+    "distance": 42,
+    "duration": "1-1.5",
+    "slug": "kolkata-to-naihati",
+    "via": [
+      "Dunlop",
+      "Barrackpore"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "kakdwip",
+    "toName": "Kakdwip",
+    "toState": "west-bengal",
+    "distance": 104,
+    "duration": "2-3",
+    "slug": "kolkata-to-kakdwip",
+    "via": [
+      "Diamond Harbour Road",
+      "Namkhana"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "jhargram",
+    "toName": "Jhargram",
+    "toState": "west-bengal",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "kolkata-to-jhargram",
+    "via": [
+      "NH 6",
+      "Kharagpur"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "raniganj",
+    "toName": "Raniganj",
+    "toState": "west-bengal",
+    "distance": 196,
+    "duration": "3-4",
+    "slug": "kolkata-to-raniganj",
+    "via": [
+      "NH 19",
+      "Durgapur"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "kalna",
+    "toName": "Kalna",
+    "toState": "west-bengal",
+    "distance": 83,
+    "duration": "1.5-2",
+    "slug": "kolkata-to-kalna",
+    "via": [
+      "NH 2",
+      "Hooghly"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "katwa",
+    "toName": "Katwa",
+    "toState": "west-bengal",
+    "distance": 155,
+    "duration": "2.5-3.5",
+    "slug": "kolkata-to-katwa",
+    "via": [
+      "NH 19",
+      "Bardhaman"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "chakdah",
+    "toName": "Chakdah",
+    "toState": "west-bengal",
+    "distance": 64,
+    "duration": "1.5-2",
+    "slug": "kolkata-to-chakdah",
+    "via": [
+      "NH 12",
+      "Ranaghat"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "islampur",
+    "toName": "Islampur",
+    "toState": "west-bengal",
+    "distance": 340,
+    "duration": "6-7",
+    "slug": "kolkata-to-islampur",
+    "via": [
+      "NH 31",
+      "Siliguri Road"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "dalkhola",
+    "toName": "Dalkhola",
+    "toState": "west-bengal",
+    "distance": 395,
+    "duration": "7-8",
+    "slug": "kolkata-to-dalkhola",
+    "via": [
+      "NH 31",
+      "Malda",
+      "Islampur"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "lalbagh",
+    "toName": "Lalbagh",
+    "toState": "west-bengal",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "kolkata-to-lalbagh",
+    "via": [
+      "NH 12",
+      "Krishnanagar"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "beldanga",
+    "toName": "Beldanga",
+    "toState": "west-bengal",
+    "distance": 200,
+    "duration": "3-4",
+    "slug": "kolkata-to-beldanga",
+    "via": [
+      "NH 12",
+      "Baharampur"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "karimpur",
+    "toName": "Karimpur",
+    "toState": "west-bengal",
+    "distance": 140,
+    "duration": "2.5-3.5",
+    "slug": "kolkata-to-karimpur",
+    "via": [
+      "NH 12",
+      "Krishnanagar"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -943,118 +1352,6 @@
     "from": "kolkata",
     "fromName": "Kolkata",
     "fromState": "west-bengal",
-    "to": "satragachhi",
-    "toName": "Satragachhi",
-    "toState": "west-bengal",
-    "distance": 8,
-    "duration": "1-2",
-    "slug": "kolkata-to-satragachhi",
-    "via": []
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "uluberia",
-    "toName": "Uluberia",
-    "toState": "west-bengal",
-    "distance": 55,
-    "duration": "1-2",
-    "slug": "kolkata-to-uluberia",
-    "via": [
-      "NH 16"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "serampore",
-    "toName": "Serampore",
-    "toState": "west-bengal",
-    "distance": 25,
-    "duration": "1-2",
-    "slug": "kolkata-to-serampore",
-    "via": [
-      "GT Road"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "chandannagar",
-    "toName": "Chandannagar",
-    "toState": "west-bengal",
-    "distance": 42,
-    "duration": "1-2",
-    "slug": "kolkata-to-chandannagar",
-    "via": [
-      "GT Road"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "tarkeshwar",
-    "toName": "Tarkeshwar",
-    "toState": "west-bengal",
-    "distance": 57,
-    "duration": "1-2",
-    "slug": "kolkata-to-tarkeshwar",
-    "via": [
-      "GT Road",
-      "Serampore"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "kolaghat",
-    "toName": "Kolaghat",
-    "toState": "west-bengal",
-    "distance": 72,
-    "duration": "1-2",
-    "slug": "kolkata-to-kolaghat",
-    "via": [
-      "NH 116"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "bagnan",
-    "toName": "Bagnan",
-    "toState": "west-bengal",
-    "distance": 70,
-    "duration": "1-2",
-    "slug": "kolkata-to-bagnan",
-    "via": [
-      "NH 16"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "arambagh",
-    "toName": "Arambagh",
-    "toState": "west-bengal",
-    "distance": 90,
-    "duration": "2-3",
-    "slug": "kolkata-to-arambagh",
-    "via": [
-      "Hooghly",
-      "Tarkeshwar"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1175,303 +1472,6 @@
     "via": [
       "NH 19",
       "Varanasi"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "barasat",
-    "toName": "Barasat",
-    "toState": "west-bengal",
-    "distance": 25,
-    "duration": "0.5-1",
-    "slug": "kolkata-to-barasat",
-    "via": [
-      "NH 12"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "kalyani",
-    "toName": "Kalyani",
-    "toState": "west-bengal",
-    "distance": 65,
-    "duration": "1.5-2",
-    "slug": "kolkata-to-kalyani",
-    "via": [
-      "NH 12",
-      "Barasat"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "bongaon",
-    "toName": "Bongaon",
-    "toState": "west-bengal",
-    "distance": 80,
-    "duration": "1.5-2",
-    "slug": "kolkata-to-bongaon",
-    "via": [
-      "NH 12",
-      "Barasat"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "ranaghat",
-    "toName": "Ranaghat",
-    "toState": "west-bengal",
-    "distance": 96,
-    "duration": "1.5-2",
-    "slug": "kolkata-to-ranaghat",
-    "via": [
-      "NH 12",
-      "Barasat"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "basirhat",
-    "toName": "Basirhat",
-    "toState": "west-bengal",
-    "distance": 80,
-    "duration": "1.5-2",
-    "slug": "kolkata-to-basirhat",
-    "via": [
-      "Barasat"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "barrackpore",
-    "toName": "Barrackpore",
-    "toState": "west-bengal",
-    "distance": 28,
-    "duration": "0.5-1",
-    "slug": "kolkata-to-barrackpore",
-    "via": [
-      "Dunlop"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "dum-dum",
-    "toName": "Dum Dum",
-    "toState": "west-bengal",
-    "distance": 12,
-    "duration": "0.5-1",
-    "slug": "kolkata-to-dum-dum",
-    "via": [
-      "VIP Road"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "habra",
-    "toName": "Habra",
-    "toState": "west-bengal",
-    "distance": 50,
-    "duration": "1-1.5",
-    "slug": "kolkata-to-habra",
-    "via": [
-      "Barasat",
-      "NH 12"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "naihati",
-    "toName": "Naihati",
-    "toState": "west-bengal",
-    "distance": 42,
-    "duration": "1-1.5",
-    "slug": "kolkata-to-naihati",
-    "via": [
-      "Dunlop",
-      "Barrackpore"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "kakdwip",
-    "toName": "Kakdwip",
-    "toState": "west-bengal",
-    "distance": 104,
-    "duration": "2-3",
-    "slug": "kolkata-to-kakdwip",
-    "via": [
-      "Diamond Harbour Road",
-      "Namkhana"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "jhargram",
-    "toName": "Jhargram",
-    "toState": "west-bengal",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "kolkata-to-jhargram",
-    "via": [
-      "NH 6",
-      "Kharagpur"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "raniganj",
-    "toName": "Raniganj",
-    "toState": "west-bengal",
-    "distance": 196,
-    "duration": "3-4",
-    "slug": "kolkata-to-raniganj",
-    "via": [
-      "NH 19",
-      "Durgapur"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "kalna",
-    "toName": "Kalna",
-    "toState": "west-bengal",
-    "distance": 83,
-    "duration": "1.5-2",
-    "slug": "kolkata-to-kalna",
-    "via": [
-      "NH 2",
-      "Hooghly"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "katwa",
-    "toName": "Katwa",
-    "toState": "west-bengal",
-    "distance": 155,
-    "duration": "2.5-3.5",
-    "slug": "kolkata-to-katwa",
-    "via": [
-      "NH 19",
-      "Bardhaman"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "chakdah",
-    "toName": "Chakdah",
-    "toState": "west-bengal",
-    "distance": 64,
-    "duration": "1.5-2",
-    "slug": "kolkata-to-chakdah",
-    "via": [
-      "NH 12",
-      "Ranaghat"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "islampur",
-    "toName": "Islampur",
-    "toState": "west-bengal",
-    "distance": 340,
-    "duration": "6-7",
-    "slug": "kolkata-to-islampur",
-    "via": [
-      "NH 31",
-      "Siliguri Road"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "dalkhola",
-    "toName": "Dalkhola",
-    "toState": "west-bengal",
-    "distance": 395,
-    "duration": "7-8",
-    "slug": "kolkata-to-dalkhola",
-    "via": [
-      "NH 31",
-      "Malda",
-      "Islampur"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "lalbagh",
-    "toName": "Lalbagh",
-    "toState": "west-bengal",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "kolkata-to-lalbagh",
-    "via": [
-      "NH 12",
-      "Krishnanagar"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "beldanga",
-    "toName": "Beldanga",
-    "toState": "west-bengal",
-    "distance": 200,
-    "duration": "3-4",
-    "slug": "kolkata-to-beldanga",
-    "via": [
-      "NH 12",
-      "Baharampur"
-    ]
-  },
-  {
-    "from": "kolkata",
-    "fromName": "Kolkata",
-    "fromState": "west-bengal",
-    "to": "karimpur",
-    "toName": "Karimpur",
-    "toState": "west-bengal",
-    "distance": 140,
-    "duration": "2.5-3.5",
-    "slug": "kolkata-to-karimpur",
-    "via": [
-      "NH 12",
-      "Krishnanagar"
     ]
   },
   {
@@ -1608,6 +1608,20 @@
     "via": [
       "NH 6",
       "Jamshedpur"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 302,
+    "duration": "6-6.5",
+    "slug": "kolkata-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

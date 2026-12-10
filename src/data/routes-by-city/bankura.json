@@ -15,30 +15,6 @@
     "from": "bankura",
     "fromName": "Bankura",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 234,
-    "duration": "4-6",
-    "slug": "bankura-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "bankura",
-    "fromName": "Bankura",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 456,
-    "duration": "9-11",
-    "slug": "bankura-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "bankura",
-    "fromName": "Bankura",
-    "fromState": "west-bengal",
     "to": "bishnupur",
     "toName": "Bishnupur",
     "toState": "west-bengal",
@@ -974,6 +950,30 @@
     "from": "bankura",
     "fromName": "Bankura",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 234,
+    "duration": "4-6",
+    "slug": "bankura-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "bankura",
+    "fromName": "Bankura",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 456,
+    "duration": "9-11",
+    "slug": "bankura-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "bankura",
+    "fromName": "Bankura",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1705,6 +1705,20 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
+    ]
+  },
+  {
+    "from": "bankura",
+    "fromName": "Bankura",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 310,
+    "duration": "6-6.5",
+    "slug": "bankura-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

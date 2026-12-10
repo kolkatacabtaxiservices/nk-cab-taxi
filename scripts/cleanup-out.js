@@ -25,6 +25,34 @@ const PRESERVE_ROOT_TXT = new Set([
   'llms.txt',
   'llms-full.txt',
   'b8e4c2a1f3d7e9b0.txt',
+  'index.txt',
+]);
+
+// Primary navigation directory index.txt payloads preserved (~22 tiny files) so
+// client-side Next.js router prefetches never log 404 console errors in Lighthouse/users.
+const PRESERVE_NAV_INDEX_TXT = new Set([
+  'about/index.txt',
+  'blog/index.txt',
+  'contact/index.txt',
+  'faq/index.txt',
+  'fare-chart/index.txt',
+  'fleet/index.txt',
+  'kolkata/index.txt',
+  'routes/index.txt',
+  'services/index.txt',
+  'services/local-taxi/index.txt',
+  'services/outstation/index.txt',
+  'services/one-way/index.txt',
+  'services/round-trip/index.txt',
+  'services/airport-transfer/index.txt',
+  'services/wedding-car-rental/index.txt',
+  'services/corporate-car-rental/index.txt',
+  'tours/index.txt',
+  'west-bengal/index.txt',
+  'jharkhand/index.txt',
+  'odisha/index.txt',
+  'bihar/index.txt',
+  'uttar-pradesh/index.txt',
 ]);
 
 function cleanDir(dir, isRoot = false) {
@@ -37,11 +65,13 @@ function cleanDir(dir, isRoot = false) {
     if (entry.isDirectory()) {
       cleanDir(fullPath, false); // Never root after first level
     } else if (entry.name.endsWith('.txt')) {
-      // Preserve robots.txt, llms.txt, llms-full.txt, .well-known/llms.txt, and 32-hex verification files
+      const relUnix = path.relative(OUT_DIR, fullPath).replace(/\\/g, '/');
+      // Preserve robots.txt, llms.txt, llms-full.txt, .well-known/llms.txt, top-level nav index.txt, and 32-hex verification files
       const keepRoot = isRoot && (PRESERVE_ROOT_TXT.has(entry.name) || /^[a-f0-9]{16,32}\.txt$/.test(entry.name));
+      const keepNav = PRESERVE_NAV_INDEX_TXT.has(relUnix);
       const keepWellKnown = isWellKnown && entry.name === 'llms.txt';
-      if (keepRoot || keepWellKnown) {
-        console.log(`  ✅ Preserved: ${isWellKnown ? '.well-known/' : ''}${entry.name}`);
+      if (keepRoot || keepNav || keepWellKnown) {
+        console.log(`  ✅ Preserved: ${relUnix}`);
         continue;
       }
       try {

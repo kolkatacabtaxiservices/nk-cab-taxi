@@ -3,18 +3,6 @@
     "from": "dumka",
     "fromName": "Dumka",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 286,
-    "duration": "5-7",
-    "slug": "dumka-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -25,18 +13,6 @@
       "Deoghar",
       "Giridih"
     ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 605,
-    "duration": "12-14",
-    "slug": "dumka-to-bhubaneswar",
-    "via": []
   },
   {
     "from": "dumka",
@@ -89,6 +65,335 @@
     "via": [
       "Deoghar Road"
     ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "dumka-to-dhanbad",
+    "via": [
+      "Asansol"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "dumka-to-bokaro",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "dumka-to-hazaribagh",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "dumka-to-ramgarh",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 420,
+    "duration": "8-9",
+    "slug": "dumka-to-palamu",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 405,
+    "duration": "7-9",
+    "slug": "dumka-to-netarhat",
+    "via": [
+      "Dhanbad",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 410,
+    "duration": "7-9",
+    "slug": "dumka-to-betla",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "dumka-to-chaibasa",
+    "via": [
+      "Asansol",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 90,
+    "duration": "1-3",
+    "slug": "dumka-to-godda",
+    "via": []
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 365,
+    "duration": "7-8",
+    "slug": "dumka-to-latehar",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "dumka-to-tatanagar",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "dumka-to-adityapur",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "dumka-to-khunti",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 395,
+    "duration": "7-9",
+    "slug": "dumka-to-gumla",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "dumka-to-simdega",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "dumka-to-chatra",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "dumka-to-lohardaga",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "dumka-to-pakur",
+    "via": []
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 90,
+    "duration": "1-3",
+    "slug": "dumka-to-jamtara",
+    "via": []
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "dumka-to-koderma",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "dumka-to-seraikela",
+    "via": [
+      "Jamshedpur",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 286,
+    "duration": "5-7",
+    "slug": "dumka-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 605,
+    "duration": "12-14",
+    "slug": "dumka-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "dumka",
@@ -1274,311 +1579,6 @@
     "from": "dumka",
     "fromName": "Dumka",
     "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "dumka-to-dhanbad",
-    "via": [
-      "Asansol"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "dumka-to-bokaro",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "dumka-to-hazaribagh",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "dumka-to-ramgarh",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 420,
-    "duration": "8-9",
-    "slug": "dumka-to-palamu",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 405,
-    "duration": "7-9",
-    "slug": "dumka-to-netarhat",
-    "via": [
-      "Dhanbad",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 410,
-    "duration": "7-9",
-    "slug": "dumka-to-betla",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "dumka-to-chaibasa",
-    "via": [
-      "Asansol",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 90,
-    "duration": "1-3",
-    "slug": "dumka-to-godda",
-    "via": []
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 365,
-    "duration": "7-8",
-    "slug": "dumka-to-latehar",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "dumka-to-tatanagar",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "dumka-to-adityapur",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "dumka-to-khunti",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 395,
-    "duration": "7-9",
-    "slug": "dumka-to-gumla",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "dumka-to-simdega",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "dumka-to-chatra",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "dumka-to-lohardaga",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "dumka-to-pakur",
-    "via": []
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 90,
-    "duration": "1-3",
-    "slug": "dumka-to-jamtara",
-    "via": []
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "dumka-to-koderma",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "dumka-to-seraikela",
-    "via": [
-      "Jamshedpur",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "dumka",
-    "fromName": "Dumka",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1691,6 +1691,20 @@
     "via": [
       "Gaya",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "dumka",
+    "fromName": "Dumka",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 450,
+    "duration": "9-9.5",
+    "slug": "dumka-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

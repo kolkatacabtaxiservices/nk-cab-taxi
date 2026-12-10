@@ -275,8 +275,8 @@
     100% { transform: translateX(-50%); }
   }
   @keyframes nkPulse {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(159, 18, 57, 0.45); }
-    50% { box-shadow: 0 0 0 14px rgba(159, 18, 57, 0); }
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
   }
   @keyframes dash {
     to { background-position: 200% 0, -200% 0, 0 0, 0 0; }

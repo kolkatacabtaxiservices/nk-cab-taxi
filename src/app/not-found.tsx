@@ -4,7 +4,7 @@ import { Home, Phone, Route, Car, ArrowRight } from 'lucide-react';
 import { BUSINESS } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: `Page Not Found | ${BUSINESS.name}`,
+  title: 'Page Not Found',
   description: `The page you wanted is not available right now. Explore our cab services and popular routes, or get in touch with us at ${BUSINESS.phone} for help.`,
   robots: { index: false, follow: true },
 };

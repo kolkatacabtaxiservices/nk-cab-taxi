@@ -1679,5 +1679,19 @@
       "Bokaro",
       "Hazaribagh"
     ]
+  },
+  {
+    "from": "tarkeshwar",
+    "fromName": "Tarkeshwar",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 305,
+    "duration": "6-6.5",
+    "slug": "tarkeshwar-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

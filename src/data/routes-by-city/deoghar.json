@@ -3,21 +3,6 @@
     "from": "deoghar",
     "fromName": "Deoghar",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 370,
-    "duration": "6-7",
-    "slug": "deoghar-to-kolkata",
-    "via": [
-      "Dhanbad",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -27,18 +12,6 @@
     "via": [
       "Giridih"
     ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 616,
-    "duration": "12-14",
-    "slug": "deoghar-to-bhubaneswar",
-    "via": []
   },
   {
     "from": "deoghar",
@@ -133,6 +106,293 @@
     "via": [
       "Sahebganj Road"
     ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "deoghar-to-bokaro",
+    "via": [
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "deoghar-to-hazaribagh",
+    "via": []
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "deoghar-to-ramgarh",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "deoghar-to-palamu",
+    "via": [
+      "Hazaribagh",
+      "Gaya"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 345,
+    "duration": "6-8",
+    "slug": "deoghar-to-netarhat",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 345,
+    "duration": "6-8",
+    "slug": "deoghar-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Gaya"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "deoghar-to-chaibasa",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "deoghar-to-sahebganj",
+    "via": []
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "deoghar-to-latehar",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "deoghar-to-tatanagar",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "deoghar-to-adityapur",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "deoghar-to-khunti",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 350,
+    "duration": "6-8",
+    "slug": "deoghar-to-gumla",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "deoghar-to-simdega",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "deoghar-to-chatra",
+    "via": [
+      "Hazaribagh",
+      "Gaya"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "deoghar-to-lohardaga",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2-4",
+    "slug": "deoghar-to-koderma",
+    "via": []
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "deoghar-to-seraikela",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 370,
+    "duration": "6-7",
+    "slug": "deoghar-to-kolkata",
+    "via": [
+      "Dhanbad",
+      "NH 19"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 616,
+    "duration": "12-14",
+    "slug": "deoghar-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "deoghar",
@@ -1323,266 +1583,6 @@
     "from": "deoghar",
     "fromName": "Deoghar",
     "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "deoghar-to-bokaro",
-    "via": [
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "deoghar-to-hazaribagh",
-    "via": []
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "deoghar-to-ramgarh",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "deoghar-to-palamu",
-    "via": [
-      "Hazaribagh",
-      "Gaya"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 345,
-    "duration": "6-8",
-    "slug": "deoghar-to-netarhat",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 345,
-    "duration": "6-8",
-    "slug": "deoghar-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Gaya"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "deoghar-to-chaibasa",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "deoghar-to-sahebganj",
-    "via": []
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "deoghar-to-latehar",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "deoghar-to-tatanagar",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "deoghar-to-adityapur",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "deoghar-to-khunti",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 350,
-    "duration": "6-8",
-    "slug": "deoghar-to-gumla",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "deoghar-to-simdega",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "deoghar-to-chatra",
-    "via": [
-      "Hazaribagh",
-      "Gaya"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "deoghar-to-lohardaga",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2-4",
-    "slug": "deoghar-to-koderma",
-    "via": []
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "deoghar-to-seraikela",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "deoghar",
-    "fromName": "Deoghar",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1681,6 +1681,20 @@
     "via": [
       "Gaya",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "deoghar",
+    "fromName": "Deoghar",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 480,
+    "duration": "9-10",
+    "slug": "deoghar-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -17,30 +17,6 @@
     "from": "durgapur",
     "fromName": "Durgapur",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 267,
-    "duration": "5-7",
-    "slug": "durgapur-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "durgapur",
-    "fromName": "Durgapur",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 507,
-    "duration": "10-12",
-    "slug": "durgapur-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "durgapur",
-    "fromName": "Durgapur",
-    "fromState": "west-bengal",
     "to": "asansol",
     "toName": "Asansol",
     "toState": "west-bengal",
@@ -962,6 +938,30 @@
     "from": "durgapur",
     "fromName": "Durgapur",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 267,
+    "duration": "5-7",
+    "slug": "durgapur-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 507,
+    "duration": "10-12",
+    "slug": "durgapur-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1694,6 +1694,20 @@
     "via": [
       "Asansol",
       "Dhanbad"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 355,
+    "duration": "7-7.5",
+    "slug": "durgapur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

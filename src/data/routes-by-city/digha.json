@@ -18,30 +18,6 @@
     "from": "digha",
     "fromName": "Digha",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 387,
-    "duration": "7-9",
-    "slug": "digha-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "digha",
-    "fromName": "Digha",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 301,
-    "duration": "6-8",
-    "slug": "digha-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "digha",
-    "fromName": "Digha",
-    "fromState": "west-bengal",
     "to": "mandarmani",
     "toName": "Mandarmani",
     "toState": "west-bengal",
@@ -75,18 +51,6 @@
     "via": [
       "NH 116B"
     ]
-  },
-  {
-    "from": "digha",
-    "fromName": "Digha",
-    "fromState": "west-bengal",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 95,
-    "duration": "2-3",
-    "slug": "digha-to-balasore",
-    "via": []
   },
   {
     "from": "digha",
@@ -969,6 +933,42 @@
     "from": "digha",
     "fromName": "Digha",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 387,
+    "duration": "7-9",
+    "slug": "digha-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "digha",
+    "fromName": "Digha",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 301,
+    "duration": "6-8",
+    "slug": "digha-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "digha",
+    "fromName": "Digha",
+    "fromState": "west-bengal",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 95,
+    "duration": "2-3",
+    "slug": "digha-to-balasore",
+    "via": []
+  },
+  {
+    "from": "digha",
+    "fromName": "Digha",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1694,6 +1694,20 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
+    ]
+  },
+  {
+    "from": "digha",
+    "fromName": "Digha",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 150,
+    "duration": "3-3.5",
+    "slug": "digha-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

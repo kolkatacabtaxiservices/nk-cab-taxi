@@ -15,30 +15,6 @@
     "from": "murshidabad",
     "fromName": "Murshidabad",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 410,
-    "duration": "8-10",
-    "slug": "murshidabad-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "murshidabad",
-    "fromName": "Murshidabad",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 650,
-    "duration": "13-14",
-    "slug": "murshidabad-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "murshidabad",
-    "fromName": "Murshidabad",
-    "fromState": "west-bengal",
     "to": "malda",
     "toName": "Malda",
     "toState": "west-bengal",
@@ -959,6 +935,30 @@
     "from": "murshidabad",
     "fromName": "Murshidabad",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 410,
+    "duration": "8-10",
+    "slug": "murshidabad-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "murshidabad",
+    "fromName": "Murshidabad",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 650,
+    "duration": "13-14",
+    "slug": "murshidabad-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "murshidabad",
+    "fromName": "Murshidabad",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1690,6 +1690,20 @@
     "via": [
       "Deoghar",
       "Gaya"
+    ]
+  },
+  {
+    "from": "murshidabad",
+    "fromName": "Murshidabad",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "murshidabad-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

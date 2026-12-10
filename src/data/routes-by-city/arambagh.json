@@ -1681,5 +1681,19 @@
       "Hazaribagh",
       "Bokaro"
     ]
+  },
+  {
+    "from": "arambagh",
+    "fromName": "Arambagh",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 290,
+    "duration": "5-6",
+    "slug": "arambagh-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

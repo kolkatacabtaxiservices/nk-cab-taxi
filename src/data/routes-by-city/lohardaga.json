@@ -3,21 +3,6 @@
     "from": "lohardaga",
     "fromName": "Lohardaga",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "lohardaga-to-kolkata",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -40,6 +25,350 @@
     "slug": "lohardaga-to-chatra",
     "via": [
       "Ranchi Road"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "lohardaga-to-jamshedpur",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "lohardaga-to-dhanbad",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "lohardaga-to-bokaro",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "lohardaga-to-hazaribagh",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "lohardaga-to-deoghar",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "lohardaga-to-giridih",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 125,
+    "duration": "2-3",
+    "slug": "lohardaga-to-ramgarh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 110,
+    "duration": "2-3",
+    "slug": "lohardaga-to-palamu",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 65,
+    "duration": "1-2",
+    "slug": "lohardaga-to-netarhat",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 115,
+    "duration": "2-3",
+    "slug": "lohardaga-to-betla",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "lohardaga-to-dumka",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "lohardaga-to-chaibasa",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 460,
+    "duration": "8-10",
+    "slug": "lohardaga-to-sahebganj",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 385,
+    "duration": "7-8",
+    "slug": "lohardaga-to-godda",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 60,
+    "duration": "1-2",
+    "slug": "lohardaga-to-latehar",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "lohardaga-to-tatanagar",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "lohardaga-to-adityapur",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "lohardaga-to-khunti",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 70,
+    "duration": "1-2",
+    "slug": "lohardaga-to-gumla",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "lohardaga-to-simdega",
+    "via": []
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 445,
+    "duration": "8-10",
+    "slug": "lohardaga-to-pakur",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "lohardaga-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "lohardaga-to-koderma",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "lohardaga-to-seraikela",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "lohardaga-to-kolkata",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
     ]
   },
   {
@@ -1263,335 +1592,6 @@
     "from": "lohardaga",
     "fromName": "Lohardaga",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "lohardaga-to-jamshedpur",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "lohardaga-to-dhanbad",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "lohardaga-to-bokaro",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "lohardaga-to-hazaribagh",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "lohardaga-to-deoghar",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "lohardaga-to-giridih",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 125,
-    "duration": "2-3",
-    "slug": "lohardaga-to-ramgarh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 110,
-    "duration": "2-3",
-    "slug": "lohardaga-to-palamu",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 65,
-    "duration": "1-2",
-    "slug": "lohardaga-to-netarhat",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 115,
-    "duration": "2-3",
-    "slug": "lohardaga-to-betla",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "lohardaga-to-dumka",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "lohardaga-to-chaibasa",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 460,
-    "duration": "8-10",
-    "slug": "lohardaga-to-sahebganj",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 385,
-    "duration": "7-8",
-    "slug": "lohardaga-to-godda",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 60,
-    "duration": "1-2",
-    "slug": "lohardaga-to-latehar",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "lohardaga-to-tatanagar",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "lohardaga-to-adityapur",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "lohardaga-to-khunti",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 70,
-    "duration": "1-2",
-    "slug": "lohardaga-to-gumla",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "lohardaga-to-simdega",
-    "via": []
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 445,
-    "duration": "8-10",
-    "slug": "lohardaga-to-pakur",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "lohardaga-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "lohardaga-to-koderma",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "lohardaga-to-seraikela",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "lohardaga",
-    "fromName": "Lohardaga",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1700,6 +1700,20 @@
     "slug": "lohardaga-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "lohardaga",
+    "fromName": "Lohardaga",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 460,
+    "duration": "9-9.5",
+    "slug": "lohardaga-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -3,21 +3,6 @@
     "from": "jamtara",
     "fromName": "Jamtara",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "jamtara-to-kolkata",
-    "via": [
-      "NH 19",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -68,6 +53,342 @@
     "slug": "jamtara-to-giridih",
     "via": [
       "Dumka Road"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "jamtara-to-jamshedpur",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "jamtara-to-bokaro",
+    "via": [
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "jamtara-to-hazaribagh",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "jamtara-to-ramgarh",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "jamtara-to-palamu",
+    "via": [
+      "Dhanbad",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "jamtara-to-netarhat",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 350,
+    "duration": "6-8",
+    "slug": "jamtara-to-betla",
+    "via": [
+      "Dhanbad",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 90,
+    "duration": "1-3",
+    "slug": "jamtara-to-dumka",
+    "via": []
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "jamtara-to-chaibasa",
+    "via": [
+      "Dhanbad",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "jamtara-to-sahebganj",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "jamtara-to-godda",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "jamtara-to-latehar",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "jamtara-to-tatanagar",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "jamtara-to-adityapur",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "jamtara-to-khunti",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "jamtara-to-gumla",
+    "via": [
+      "Dhanbad",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "jamtara-to-simdega",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "jamtara-to-chatra",
+    "via": [
+      "Dhanbad",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "jamtara-to-lohardaga",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "jamtara-to-pakur",
+    "via": []
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "jamtara-to-koderma",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "jamtara-to-seraikela",
+    "via": [
+      "Jamshedpur",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "jamtara-to-kolkata",
+    "via": [
+      "NH 19",
+      "Asansol"
     ]
   },
   {
@@ -1298,327 +1619,6 @@
     "from": "jamtara",
     "fromName": "Jamtara",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "jamtara-to-jamshedpur",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "jamtara-to-bokaro",
-    "via": [
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "jamtara-to-hazaribagh",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "jamtara-to-ramgarh",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "jamtara-to-palamu",
-    "via": [
-      "Dhanbad",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "jamtara-to-netarhat",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 350,
-    "duration": "6-8",
-    "slug": "jamtara-to-betla",
-    "via": [
-      "Dhanbad",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 90,
-    "duration": "1-3",
-    "slug": "jamtara-to-dumka",
-    "via": []
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "jamtara-to-chaibasa",
-    "via": [
-      "Dhanbad",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "jamtara-to-sahebganj",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "jamtara-to-godda",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "jamtara-to-latehar",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "jamtara-to-tatanagar",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "jamtara-to-adityapur",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "jamtara-to-khunti",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "jamtara-to-gumla",
-    "via": [
-      "Dhanbad",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "jamtara-to-simdega",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "jamtara-to-chatra",
-    "via": [
-      "Dhanbad",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "jamtara-to-lohardaga",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "jamtara-to-pakur",
-    "via": []
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "jamtara-to-koderma",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "jamtara-to-seraikela",
-    "via": [
-      "Jamshedpur",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "jamtara",
-    "fromName": "Jamtara",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1733,6 +1733,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "jamtara",
+    "fromName": "Jamtara",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 405,
+    "duration": "8-8.5",
+    "slug": "jamtara-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

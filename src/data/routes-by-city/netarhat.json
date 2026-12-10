@@ -3,18 +3,6 @@
     "from": "netarhat",
     "fromName": "Netarhat",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 561,
-    "duration": "11-13",
-    "slug": "netarhat-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -24,18 +12,6 @@
     "via": [
       "Lohardaga"
     ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 506,
-    "duration": "10-12",
-    "slug": "netarhat-to-bhubaneswar",
-    "via": []
   },
   {
     "from": "netarhat",
@@ -59,6 +35,350 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "netarhat-to-latehar",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "netarhat-to-jamshedpur",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "netarhat-to-dhanbad",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "netarhat-to-bokaro",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "netarhat-to-hazaribagh",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 345,
+    "duration": "6-8",
+    "slug": "netarhat-to-deoghar",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 290,
+    "duration": "5-7",
+    "slug": "netarhat-to-giridih",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "netarhat-to-ramgarh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 80,
+    "duration": "1-3",
+    "slug": "netarhat-to-betla",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 405,
+    "duration": "7-9",
+    "slug": "netarhat-to-dumka",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "netarhat-to-chaibasa",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 505,
+    "duration": "9-11",
+    "slug": "netarhat-to-sahebganj",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "netarhat-to-godda",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "netarhat-to-tatanagar",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "netarhat-to-adityapur",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2-4",
+    "slug": "netarhat-to-khunti",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 85,
+    "duration": "1-3",
+    "slug": "netarhat-to-gumla",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "netarhat-to-simdega",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "netarhat-to-chatra",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 65,
+    "duration": "1-2",
+    "slug": "netarhat-to-lohardaga",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "netarhat-to-pakur",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "netarhat-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "netarhat-to-koderma",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "netarhat-to-seraikela",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 561,
+    "duration": "11-13",
+    "slug": "netarhat-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 506,
+    "duration": "10-12",
+    "slug": "netarhat-to-bhubaneswar",
     "via": []
   },
   {
@@ -1267,326 +1587,6 @@
     "from": "netarhat",
     "fromName": "Netarhat",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "netarhat-to-jamshedpur",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "netarhat-to-dhanbad",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "netarhat-to-bokaro",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "netarhat-to-hazaribagh",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 345,
-    "duration": "6-8",
-    "slug": "netarhat-to-deoghar",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 290,
-    "duration": "5-7",
-    "slug": "netarhat-to-giridih",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "netarhat-to-ramgarh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 80,
-    "duration": "1-3",
-    "slug": "netarhat-to-betla",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 405,
-    "duration": "7-9",
-    "slug": "netarhat-to-dumka",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "netarhat-to-chaibasa",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 505,
-    "duration": "9-11",
-    "slug": "netarhat-to-sahebganj",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "netarhat-to-godda",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "netarhat-to-tatanagar",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "netarhat-to-adityapur",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2-4",
-    "slug": "netarhat-to-khunti",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 85,
-    "duration": "1-3",
-    "slug": "netarhat-to-gumla",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "netarhat-to-simdega",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "netarhat-to-chatra",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 65,
-    "duration": "1-2",
-    "slug": "netarhat-to-lohardaga",
-    "via": []
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "netarhat-to-pakur",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "netarhat-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "netarhat-to-koderma",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "netarhat-to-seraikela",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "netarhat",
-    "fromName": "Netarhat",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1691,6 +1691,20 @@
     "slug": "netarhat-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "netarhat",
+    "fromName": "Netarhat",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 505,
+    "duration": "10-10.5",
+    "slug": "netarhat-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -18,30 +18,6 @@
     "from": "bakkhali",
     "fromName": "Bakkhali",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 470,
-    "duration": "9-11",
-    "slug": "bakkhali-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "bakkhali",
-    "fromName": "Bakkhali",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 375,
-    "duration": "7-9",
-    "slug": "bakkhali-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "bakkhali",
-    "fromName": "Bakkhali",
-    "fromState": "west-bengal",
     "to": "gangasagar",
     "toName": "Gangasagar",
     "toState": "west-bengal",
@@ -957,6 +933,30 @@
     "from": "bakkhali",
     "fromName": "Bakkhali",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 470,
+    "duration": "9-11",
+    "slug": "bakkhali-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "bakkhali",
+    "fromName": "Bakkhali",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-9",
+    "slug": "bakkhali-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "bakkhali",
+    "fromName": "Bakkhali",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1696,6 +1696,20 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "bakkhali",
+    "fromName": "Bakkhali",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 245,
+    "duration": "4-5",
+    "slug": "bakkhali-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

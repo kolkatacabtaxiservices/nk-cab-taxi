@@ -3,6 +3,356 @@
     "from": "ranchi",
     "fromName": "Ranchi",
     "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-3",
+    "slug": "ranchi-to-jamshedpur",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "ranchi-to-dhanbad",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 110,
+    "duration": "2-3",
+    "slug": "ranchi-to-bokaro",
+    "via": [
+      "NH 32"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 100,
+    "duration": "2-3",
+    "slug": "ranchi-to-hazaribagh",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "5-6",
+    "slug": "ranchi-to-deoghar",
+    "via": [
+      "Giridih"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 178,
+    "duration": "3-5",
+    "slug": "ranchi-to-giridih",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 50,
+    "duration": "1-2",
+    "slug": "ranchi-to-ramgarh",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-5",
+    "slug": "ranchi-to-palamu",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "3-4",
+    "slug": "ranchi-to-netarhat",
+    "via": [
+      "Lohardaga"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 178,
+    "duration": "3-5",
+    "slug": "ranchi-to-betla",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "6-7",
+    "slug": "ranchi-to-dumka",
+    "via": [
+      "Giridih",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-3",
+    "slug": "ranchi-to-chaibasa",
+    "via": [
+      "NH 75"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 412,
+    "duration": "8-10",
+    "slug": "ranchi-to-sahebganj",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 331,
+    "duration": "6-8",
+    "slug": "ranchi-to-godda",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 120,
+    "duration": "2-3",
+    "slug": "ranchi-to-latehar",
+    "via": [
+      "Lohardaga"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 144,
+    "duration": "2-4",
+    "slug": "ranchi-to-tatanagar",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 139,
+    "duration": "2-4",
+    "slug": "ranchi-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 38,
+    "duration": "1-1.5",
+    "slug": "ranchi-to-khunti",
+    "via": [
+      "Khunti Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 85,
+    "duration": "1.5-2",
+    "slug": "ranchi-to-gumla",
+    "via": [
+      "Lohardaga Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 150,
+    "duration": "2.5-3.5",
+    "slug": "ranchi-to-simdega",
+    "via": [
+      "Gumla Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 62,
+    "duration": "1.5-2",
+    "slug": "ranchi-to-lohardaga",
+    "via": [
+      "NH 23"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 95,
+    "duration": "1.5-2",
+    "slug": "ranchi-to-chatra",
+    "via": [
+      "Hazaribagh Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2.5-3.5",
+    "slug": "ranchi-to-koderma",
+    "via": [
+      "NH 33",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 130,
+    "duration": "2-3",
+    "slug": "ranchi-to-seraikela",
+    "via": [
+      "Jamshedpur Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 290,
+    "duration": "5-6",
+    "slug": "ranchi-to-pakur",
+    "via": [
+      "Dumka Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "ranchi-to-jamtara",
+    "via": [
+      "Giridih Road"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
     "to": "kolkata",
     "toName": "Kolkata",
     "toState": "west-bengal",
@@ -670,229 +1020,6 @@
     "from": "ranchi",
     "fromName": "Ranchi",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-3",
-    "slug": "ranchi-to-jamshedpur",
-    "via": [
-      "NH 33"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 170,
-    "duration": "3-4",
-    "slug": "ranchi-to-dhanbad",
-    "via": [
-      "NH 33"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 110,
-    "duration": "2-3",
-    "slug": "ranchi-to-bokaro",
-    "via": [
-      "NH 32"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 100,
-    "duration": "2-3",
-    "slug": "ranchi-to-hazaribagh",
-    "via": [
-      "NH 33"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "5-6",
-    "slug": "ranchi-to-deoghar",
-    "via": [
-      "Giridih"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 178,
-    "duration": "3-5",
-    "slug": "ranchi-to-giridih",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 50,
-    "duration": "1-2",
-    "slug": "ranchi-to-ramgarh",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-5",
-    "slug": "ranchi-to-palamu",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "3-4",
-    "slug": "ranchi-to-netarhat",
-    "via": [
-      "Lohardaga"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 178,
-    "duration": "3-5",
-    "slug": "ranchi-to-betla",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "6-7",
-    "slug": "ranchi-to-dumka",
-    "via": [
-      "Giridih",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-3",
-    "slug": "ranchi-to-chaibasa",
-    "via": [
-      "NH 75"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 412,
-    "duration": "8-10",
-    "slug": "ranchi-to-sahebganj",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 331,
-    "duration": "6-8",
-    "slug": "ranchi-to-godda",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 120,
-    "duration": "2-3",
-    "slug": "ranchi-to-latehar",
-    "via": [
-      "Lohardaga"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 144,
-    "duration": "2-4",
-    "slug": "ranchi-to-tatanagar",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 139,
-    "duration": "2-4",
-    "slug": "ranchi-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -915,133 +1042,6 @@
     "slug": "ranchi-to-gaya",
     "via": [
       "NH 2"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 38,
-    "duration": "1-1.5",
-    "slug": "ranchi-to-khunti",
-    "via": [
-      "Khunti Road"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 85,
-    "duration": "1.5-2",
-    "slug": "ranchi-to-gumla",
-    "via": [
-      "Lohardaga Road"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 150,
-    "duration": "2.5-3.5",
-    "slug": "ranchi-to-simdega",
-    "via": [
-      "Gumla Road"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 62,
-    "duration": "1.5-2",
-    "slug": "ranchi-to-lohardaga",
-    "via": [
-      "NH 23"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 95,
-    "duration": "1.5-2",
-    "slug": "ranchi-to-chatra",
-    "via": [
-      "Hazaribagh Road"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2.5-3.5",
-    "slug": "ranchi-to-koderma",
-    "via": [
-      "NH 33",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 130,
-    "duration": "2-3",
-    "slug": "ranchi-to-seraikela",
-    "via": [
-      "Jamshedpur Road"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 290,
-    "duration": "5-6",
-    "slug": "ranchi-to-pakur",
-    "via": [
-      "Dumka Road"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "ranchi-to-jamtara",
-    "via": [
-      "Giridih Road"
     ]
   },
   {
@@ -1551,6 +1551,20 @@
     "via": [
       "Varanasi",
       "Hazaribagh"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 399,
+    "duration": "7-8",
+    "slug": "ranchi-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

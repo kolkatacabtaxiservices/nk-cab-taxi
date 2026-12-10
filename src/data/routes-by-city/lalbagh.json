@@ -1693,5 +1693,19 @@
       "Deoghar",
       "Gaya"
     ]
+  },
+  {
+    "from": "lalbagh",
+    "fromName": "Lalbagh",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "lalbagh-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

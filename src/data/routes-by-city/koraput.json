@@ -3,30 +3,6 @@
     "from": "koraput",
     "fromName": "Koraput",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 938,
-    "duration": "18-20",
-    "slug": "koraput-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 743,
-    "duration": "14-16",
-    "slug": "koraput-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -45,6 +21,215 @@
     "distance": 30,
     "duration": "0-1",
     "slug": "koraput-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-10",
+    "slug": "koraput-to-puri",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 485,
+    "duration": "9-10",
+    "slug": "koraput-to-cuttack",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 540,
+    "duration": "10-11",
+    "slug": "koraput-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "7-9",
+    "slug": "koraput-to-sambalpur",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "koraput-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 650,
+    "duration": "12-13",
+    "slug": "koraput-to-balasore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 480,
+    "duration": "9-10",
+    "slug": "koraput-to-konark",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "koraput-to-chilika",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 465,
+    "duration": "8-10",
+    "slug": "koraput-to-dhenkanal",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 120,
+    "duration": "2-3",
+    "slug": "koraput-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "koraput-to-angul",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 465,
+    "duration": "8-10",
+    "slug": "koraput-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 665,
+    "duration": "12-14",
+    "slug": "koraput-to-baripada",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "koraput-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 938,
+    "duration": "18-20",
+    "slug": "koraput-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 743,
+    "duration": "14-16",
+    "slug": "koraput-to-ranchi",
     "via": []
   },
   {
@@ -1026,191 +1211,6 @@
     "from": "koraput",
     "fromName": "Koraput",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 445,
-    "duration": "8-10",
-    "slug": "koraput-to-puri",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 485,
-    "duration": "9-10",
-    "slug": "koraput-to-cuttack",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 540,
-    "duration": "10-11",
-    "slug": "koraput-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 415,
-    "duration": "7-9",
-    "slug": "koraput-to-sambalpur",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "koraput-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 650,
-    "duration": "12-13",
-    "slug": "koraput-to-balasore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 480,
-    "duration": "9-10",
-    "slug": "koraput-to-konark",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "koraput-to-chilika",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 465,
-    "duration": "8-10",
-    "slug": "koraput-to-dhenkanal",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 120,
-    "duration": "2-3",
-    "slug": "koraput-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "koraput-to-angul",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 465,
-    "duration": "8-10",
-    "slug": "koraput-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 665,
-    "duration": "12-14",
-    "slug": "koraput-to-baripada",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "koraput-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "koraput",
-    "fromName": "Koraput",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1706,6 +1706,20 @@
     "slug": "koraput-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "koraput",
+    "fromName": "Koraput",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 705,
+    "duration": "14-14.5",
+    "slug": "koraput-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

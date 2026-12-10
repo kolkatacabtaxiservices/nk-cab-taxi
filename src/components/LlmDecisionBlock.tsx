@@ -77,26 +77,26 @@ export default function LlmDecisionBlock({
           <p className="text-[#14202b]/65 text-sm md:text-base">{intro}</p>
         </div>
 
-        <dl className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {rules.map((rule) => (
-            <div
+            <article
               key={rule.scenario}
               className="nk-ticket p-5 flex flex-col justify-between bg-[#fbf8f1]"
               style={{ borderTop: '3px solid #9f1239' }}
             >
               <div>
                 <div className="flex items-start justify-between gap-2 mb-2.5">
-                  <CheckCircle2 size={16} className="text-[#1f8a54] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#15803d] shrink-0 mt-0.5" />
                   <span className="nk-mono text-[9px] uppercase tracking-wider text-[#881337] bg-[#9f1239]/10 px-2 py-0.5 rounded font-bold">
                     {rule.keyFact}
                   </span>
                 </div>
-                <dt className="nk-display text-lg text-[#101c24] leading-snug mb-2">
+                <h3 className="nk-display text-lg text-[#101c24] leading-snug mb-2">
                   {rule.scenario}
-                </dt>
-                <dd className="text-sm text-[#14202b]/70 leading-relaxed mb-4">
+                </h3>
+                <p className="text-sm text-[#14202b]/80 leading-relaxed mb-4">
                   {rule.recommendation}
-                </dd>
+                </p>
               </div>
               <Link
                 href={rule.href}
@@ -104,9 +104,9 @@ export default function LlmDecisionBlock({
               >
                 {rule.actionLabel} <ArrowRight size={13} />
               </Link>
-            </div>
+            </article>
           ))}
-        </dl>
+        </div>
       </div>
     </section>
   );

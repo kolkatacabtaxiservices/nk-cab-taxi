@@ -18,30 +18,6 @@
     "from": "bolpur-shantiniketan",
     "fromName": "Bolpur Shantiniketan",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-8",
-    "slug": "bolpur-shantiniketan-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "bolpur-shantiniketan",
-    "fromName": "Bolpur Shantiniketan",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 549,
-    "duration": "10-12",
-    "slug": "bolpur-shantiniketan-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "bolpur-shantiniketan",
-    "fromName": "Bolpur Shantiniketan",
-    "fromState": "west-bengal",
     "to": "durgapur",
     "toName": "Durgapur",
     "toState": "west-bengal",
@@ -958,6 +934,30 @@
     "from": "bolpur-shantiniketan",
     "fromName": "Bolpur Shantiniketan",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-8",
+    "slug": "bolpur-shantiniketan-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "bolpur-shantiniketan",
+    "fromName": "Bolpur Shantiniketan",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 549,
+    "duration": "10-12",
+    "slug": "bolpur-shantiniketan-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "bolpur-shantiniketan",
+    "fromName": "Bolpur Shantiniketan",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1692,6 +1692,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "bolpur-shantiniketan",
+    "fromName": "Bolpur Shantiniketan",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "bolpur-shantiniketan-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -3,30 +3,6 @@
     "from": "baripada",
     "fromName": "Baripada",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 238,
-    "duration": "4-6",
-    "slug": "baripada-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 278,
-    "duration": "5-7",
-    "slug": "baripada-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -62,6 +38,214 @@
     "via": [
       "NH 18"
     ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "baripada-to-puri",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "baripada-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 370,
+    "duration": "7-8",
+    "slug": "baripada-to-sambalpur",
+    "via": []
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 455,
+    "duration": "8-10",
+    "slug": "baripada-to-berhampur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "baripada-to-konark",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 365,
+    "duration": "7-8",
+    "slug": "baripada-to-chilika",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "baripada-to-dhenkanal",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 665,
+    "duration": "12-14",
+    "slug": "baripada-to-koraput",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 565,
+    "duration": "10-12",
+    "slug": "baripada-to-rayagada",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "baripada-to-angul",
+    "via": []
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "baripada-to-jharsuguda",
+    "via": [
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 675,
+    "duration": "12-14",
+    "slug": "baripada-to-jeypore",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 450,
+    "duration": "8-10",
+    "slug": "baripada-to-gopalpur",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 238,
+    "duration": "4-6",
+    "slug": "baripada-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 278,
+    "duration": "5-7",
+    "slug": "baripada-to-ranchi",
+    "via": []
   },
   {
     "from": "baripada",
@@ -1019,190 +1203,6 @@
     "from": "baripada",
     "fromName": "Baripada",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "baripada-to-puri",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "baripada-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 370,
-    "duration": "7-8",
-    "slug": "baripada-to-sambalpur",
-    "via": []
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 455,
-    "duration": "8-10",
-    "slug": "baripada-to-berhampur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "baripada-to-konark",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 365,
-    "duration": "7-8",
-    "slug": "baripada-to-chilika",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "baripada-to-dhenkanal",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 665,
-    "duration": "12-14",
-    "slug": "baripada-to-koraput",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 565,
-    "duration": "10-12",
-    "slug": "baripada-to-rayagada",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "baripada-to-angul",
-    "via": []
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "baripada-to-jharsuguda",
-    "via": [
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 675,
-    "duration": "12-14",
-    "slug": "baripada-to-jeypore",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 450,
-    "duration": "8-10",
-    "slug": "baripada-to-gopalpur",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "baripada",
-    "fromName": "Baripada",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1691,6 +1691,20 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
+    ]
+  },
+  {
+    "from": "baripada",
+    "fromName": "Baripada",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 155,
+    "duration": "3-3.5",
+    "slug": "baripada-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

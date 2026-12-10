@@ -3,22 +3,6 @@
     "from": "rajgir",
     "fromName": "Rajgir",
     "fromState": "bihar",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 540,
-    "duration": "10-12",
-    "slug": "rajgir-to-kolkata",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "rajgir",
-    "fromName": "Rajgir",
-    "fromState": "bihar",
     "to": "gaya",
     "toName": "Gaya",
     "toState": "bihar",
@@ -82,6 +66,36 @@
     "slug": "rajgir-to-muzaffarpur",
     "via": [
       "Patna Road"
+    ]
+  },
+  {
+    "from": "rajgir",
+    "fromName": "Rajgir",
+    "fromState": "bihar",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 570,
+    "duration": "11-11.5",
+    "slug": "rajgir-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "rajgir",
+    "fromName": "Rajgir",
+    "fromState": "bihar",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 540,
+    "duration": "10-12",
+    "slug": "rajgir-to-kolkata",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad",
+      "NH 19"
     ]
   },
   {

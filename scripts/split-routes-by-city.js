@@ -12,21 +12,50 @@
 const fs = require('fs');
 const path = require('path');
 
-const routesPath = path.join(__dirname, '../src/data/routes.json');
-const outDir = path.join(__dirname, '../src/data/routes-by-city');
+const dataDir = path.join(__dirname, '../src/data');
+const routesPath = path.join(dataDir, 'routes.json');
+const outDir = path.join(dataDir, 'routes-by-city');
 const shardsTsPath = path.join(__dirname, '../src/lib/cityRouteShards.ts');
-const popularRoutesPath = path.join(__dirname, '../src/data/popular-routes.json');
+const popularRoutesPath = path.join(dataDir, 'popular-routes.json');
 
-if (!fs.existsSync(routesPath)) {
-  console.error('ERROR: src/data/routes.json not found. Run generate-routes.js first.');
-  process.exit(1);
-}
+const SHARD_FILES = [
+  'routes-west-bengal.json',
+  'routes-jharkhand.json',
+  'routes-odisha.json',
+  'routes-bihar.json',
+  'routes-uttar-pradesh.json',
+  'routes-cross-wb.json',
+  'routes-cross-jh.json',
+  'routes-cross-od.json',
+  'routes-cross-other.json',
+];
 
 if (!fs.existsSync(outDir)) {
   fs.mkdirSync(outDir, { recursive: true });
 }
 
-const routes = JSON.parse(fs.readFileSync(routesPath, 'utf8'));
+// Merge canonical route shards (single source of truth matching routeDataStatic.ts & sitemaps)
+const routeMap = new Map();
+for (const shardFile of SHARD_FILES) {
+  const shardPath = path.join(dataDir, shardFile);
+  if (!fs.existsSync(shardPath)) continue;
+  const shardRoutes = JSON.parse(fs.readFileSync(shardPath, 'utf8'));
+  for (const r of shardRoutes) {
+    if (!routeMap.has(r.slug)) {
+      routeMap.set(r.slug, r);
+    }
+  }
+}
+
+const routes = Array.from(routeMap.values());
+if (routes.length === 0) {
+  console.error('ERROR: No routes loaded from src/data/routes-*.json shards.');
+  process.exit(1);
+}
+
+// Keep src/data/routes.json synced with all shards
+fs.writeFileSync(routesPath, JSON.stringify(routes));
+console.log(`✓ Merged ${routes.length} routes from shards and synced src/data/routes.json.`);
 
 // Group by fromCity slug
 const cityRoutes = {};
@@ -47,11 +76,12 @@ for (const slug of citySlugs) {
 console.log(`✓ Wrote ${citySlugs.length} city-specific route JSON files.`);
 
 // Pre-calculate popular routes
-const hubSlugs = ['kolkata', 'ranchi', 'bhubaneswar'];
+const hubSlugs = ['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna', 'siliguri', 'durgapur'];
 const popularDestinations = new Set([
   'darjeeling', 'puri', 'digha', 'deoghar', 'konark', 'ranchi',
   'bhubaneswar', 'kolkata', 'jamshedpur', 'mandarmani', 'gangasagar',
   'mayapur', 'siliguri', 'durgapur', 'asansol', 'dhanbad', 'bokaro',
+  'bodh-gaya', 'varanasi', 'prayagraj',
 ]);
 
 const popularRoutes = routes

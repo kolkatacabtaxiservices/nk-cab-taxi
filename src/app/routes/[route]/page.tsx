@@ -567,15 +567,15 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
           {
             scenario: `Solo or 2–4 passengers on a single-leg ${route.fromName} to ${route.toName} trip`,
             recommendation: `Pick an AC Sedan (Swift Dzire / Honda Amaze) one-way drop — billed for one direction only with zero empty return fee.`,
-            href: `/routes/${route.slug}/sedan`,
-            actionLabel: `View ${route.fromName}–${route.toName} Sedan`,
+            href: '#booking-form',
+            actionLabel: `Book ${route.fromName}–${route.toName} Sedan`,
             keyFact: '1–4 Pax · One-Way',
           },
           {
             scenario: `Family of 5–6 or heavy luggage (${route.distance} km highway)`,
             recommendation: `Upgrade to Maruti Ertiga SUV or Toyota Innova Crysta for captain-seat highway comfort, rear boot space, and stronger AC.`,
-            href: `/routes/${route.slug}/suv`,
-            actionLabel: `View ${route.fromName}–${route.toName} SUV`,
+            href: '#booking-form',
+            actionLabel: `Book ${route.fromName}–${route.toName} SUV`,
             keyFact: '5–7 Pax · Family',
           },
           {

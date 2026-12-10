@@ -3,30 +3,6 @@
     "from": "angul",
     "fromName": "Angul",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 505,
-    "duration": "10-12",
-    "slug": "angul-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 364,
-    "duration": "7-9",
-    "slug": "angul-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -64,6 +40,194 @@
     "via": [
       "NH 55"
     ]
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 190,
+    "duration": "3-5",
+    "slug": "angul-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "angul-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "angul-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 270,
+    "duration": "5-6",
+    "slug": "angul-to-balasore",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "angul-to-konark",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "angul-to-chilika",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 85,
+    "duration": "1-3",
+    "slug": "angul-to-dhenkanal",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "angul-to-koraput",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "angul-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "angul-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "angul-to-baripada",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 440,
+    "duration": "8-9",
+    "slug": "angul-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 235,
+    "duration": "4-6",
+    "slug": "angul-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 505,
+    "duration": "10-12",
+    "slug": "angul-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 364,
+    "duration": "7-9",
+    "slug": "angul-to-ranchi",
+    "via": []
   },
   {
     "from": "angul",
@@ -1043,170 +1207,6 @@
     "from": "angul",
     "fromName": "Angul",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 190,
-    "duration": "3-5",
-    "slug": "angul-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "angul-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "angul-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 270,
-    "duration": "5-6",
-    "slug": "angul-to-balasore",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "angul-to-konark",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "angul-to-chilika",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 85,
-    "duration": "1-3",
-    "slug": "angul-to-dhenkanal",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "angul-to-koraput",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "angul-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "angul-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "angul-to-baripada",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 440,
-    "duration": "8-9",
-    "slug": "angul-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 235,
-    "duration": "4-6",
-    "slug": "angul-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "angul",
-    "fromName": "Angul",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1684,6 +1684,20 @@
     "via": [
       "Varanasi",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "angul",
+    "fromName": "Angul",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-6.5",
+    "slug": "angul-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

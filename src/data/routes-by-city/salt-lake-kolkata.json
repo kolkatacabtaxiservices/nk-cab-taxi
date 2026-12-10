@@ -15,30 +15,6 @@
     "from": "salt-lake-kolkata",
     "fromName": "Salt Lake",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 427,
-    "duration": "8-10",
-    "slug": "salt-lake-kolkata-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "salt-lake-kolkata",
-    "fromName": "Salt Lake",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 480,
-    "duration": "9-11",
-    "slug": "salt-lake-kolkata-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "salt-lake-kolkata",
-    "fromName": "Salt Lake",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -955,6 +931,30 @@
     "from": "salt-lake-kolkata",
     "fromName": "Salt Lake",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 427,
+    "duration": "8-10",
+    "slug": "salt-lake-kolkata-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "salt-lake-kolkata",
+    "fromName": "Salt Lake",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 480,
+    "duration": "9-11",
+    "slug": "salt-lake-kolkata-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "salt-lake-kolkata",
+    "fromName": "Salt Lake",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1699,6 +1699,20 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
+    ]
+  },
+  {
+    "from": "salt-lake-kolkata",
+    "fromName": "Salt Lake",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 310,
+    "duration": "6-6.5",
+    "slug": "salt-lake-kolkata-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

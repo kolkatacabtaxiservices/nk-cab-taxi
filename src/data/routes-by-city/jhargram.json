@@ -1729,5 +1729,19 @@
       "Ranchi",
       "Jamshedpur"
     ]
+  },
+  {
+    "from": "jhargram",
+    "fromName": "Jhargram",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 200,
+    "duration": "4-4.5",
+    "slug": "jhargram-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

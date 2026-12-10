@@ -1693,5 +1693,19 @@
       "Asansol",
       "Durgapur"
     ]
+  },
+  {
+    "from": "bongaon",
+    "fromName": "Bongaon",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "bongaon-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

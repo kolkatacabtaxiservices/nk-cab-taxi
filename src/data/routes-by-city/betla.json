@@ -3,18 +3,6 @@
     "from": "betla",
     "fromName": "Betla",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 597,
-    "duration": "11-13",
-    "slug": "betla-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -27,24 +15,374 @@
     "from": "betla",
     "fromName": "Betla",
     "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 571,
-    "duration": "11-13",
-    "slug": "betla-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
     "to": "palamu",
     "toName": "Palamu",
     "toState": "jharkhand",
     "distance": 25,
     "duration": "0-1",
     "slug": "betla-to-palamu",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "betla-to-jamshedpur",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "betla-to-dhanbad",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "betla-to-bokaro",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "betla-to-hazaribagh",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 345,
+    "duration": "6-8",
+    "slug": "betla-to-deoghar",
+    "via": [
+      "Gaya",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "betla-to-giridih",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "betla-to-ramgarh",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 80,
+    "duration": "1-3",
+    "slug": "betla-to-netarhat",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 410,
+    "duration": "7-9",
+    "slug": "betla-to-dumka",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 305,
+    "duration": "5-7",
+    "slug": "betla-to-chaibasa",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "betla-to-sahebganj",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 425,
+    "duration": "8-9",
+    "slug": "betla-to-godda",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 70,
+    "duration": "1-2",
+    "slug": "betla-to-latehar",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "betla-to-tatanagar",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "betla-to-adityapur",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "betla-to-khunti",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "betla-to-gumla",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "betla-to-simdega",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 120,
+    "duration": "2-3",
+    "slug": "betla-to-chatra",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 115,
+    "duration": "2-3",
+    "slug": "betla-to-lohardaga",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "betla-to-pakur",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 350,
+    "duration": "6-8",
+    "slug": "betla-to-jamtara",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "betla-to-koderma",
+    "via": [
+      "Hazaribagh",
+      "Gaya"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "betla-to-seraikela",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 597,
+    "duration": "11-13",
+    "slug": "betla-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 571,
+    "duration": "11-13",
+    "slug": "betla-to-bhubaneswar",
     "via": []
   },
   {
@@ -1253,344 +1591,6 @@
     "from": "betla",
     "fromName": "Betla",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "betla-to-jamshedpur",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "betla-to-dhanbad",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "betla-to-bokaro",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "betla-to-hazaribagh",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 345,
-    "duration": "6-8",
-    "slug": "betla-to-deoghar",
-    "via": [
-      "Gaya",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "betla-to-giridih",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "betla-to-ramgarh",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 80,
-    "duration": "1-3",
-    "slug": "betla-to-netarhat",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 410,
-    "duration": "7-9",
-    "slug": "betla-to-dumka",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 305,
-    "duration": "5-7",
-    "slug": "betla-to-chaibasa",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "betla-to-sahebganj",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 425,
-    "duration": "8-9",
-    "slug": "betla-to-godda",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 70,
-    "duration": "1-2",
-    "slug": "betla-to-latehar",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "betla-to-tatanagar",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "betla-to-adityapur",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "betla-to-khunti",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "betla-to-gumla",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "betla-to-simdega",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 120,
-    "duration": "2-3",
-    "slug": "betla-to-chatra",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 115,
-    "duration": "2-3",
-    "slug": "betla-to-lohardaga",
-    "via": []
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "betla-to-pakur",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 350,
-    "duration": "6-8",
-    "slug": "betla-to-jamtara",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "betla-to-koderma",
-    "via": [
-      "Hazaribagh",
-      "Gaya"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "betla-to-seraikela",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "betla",
-    "fromName": "Betla",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1692,6 +1692,20 @@
     "slug": "betla-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "betla",
+    "fromName": "Betla",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 560,
+    "duration": "11-11.5",
+    "slug": "betla-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

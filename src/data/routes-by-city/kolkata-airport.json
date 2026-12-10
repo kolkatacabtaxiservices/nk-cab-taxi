@@ -15,30 +15,6 @@
     "from": "kolkata-airport",
     "fromName": "Kolkata Airport",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 429,
-    "duration": "8-10",
-    "slug": "kolkata-airport-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "kolkata-airport",
-    "fromName": "Kolkata Airport",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 490,
-    "duration": "9-11",
-    "slug": "kolkata-airport-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "kolkata-airport",
-    "fromName": "Kolkata Airport",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -918,6 +894,30 @@
     "from": "kolkata-airport",
     "fromName": "Kolkata Airport",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 429,
+    "duration": "8-10",
+    "slug": "kolkata-airport-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "kolkata-airport",
+    "fromName": "Kolkata Airport",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 490,
+    "duration": "9-11",
+    "slug": "kolkata-airport-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "kolkata-airport",
+    "fromName": "Kolkata Airport",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1662,6 +1662,20 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
+    ]
+  },
+  {
+    "from": "kolkata-airport",
+    "fromName": "Kolkata Airport",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 320,
+    "duration": "6-6.5",
+    "slug": "kolkata-airport-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -15,30 +15,6 @@
     "from": "dooars",
     "fromName": "Dooars",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 721,
-    "duration": "14-16",
-    "slug": "dooars-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "dooars",
-    "fromName": "Dooars",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 1040,
-    "duration": "20-22",
-    "slug": "dooars-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "dooars",
-    "fromName": "Dooars",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -986,6 +962,30 @@
     "from": "dooars",
     "fromName": "Dooars",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 721,
+    "duration": "14-16",
+    "slug": "dooars-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "dooars",
+    "fromName": "Dooars",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 1040,
+    "duration": "20-22",
+    "slug": "dooars-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "dooars",
+    "fromName": "Dooars",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1730,6 +1730,20 @@
     "via": [
       "Siliguri",
       "Patna"
+    ]
+  },
+  {
+    "from": "dooars",
+    "fromName": "Dooars",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 800,
+    "duration": "16-16.5",
+    "slug": "dooars-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

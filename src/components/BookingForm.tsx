@@ -344,9 +344,9 @@ export default function BookingForm({
   };
 
   const labelClass =
-    'nk-mono block text-[10px] font-semibold uppercase tracking-[0.12em] text-[#14202b]/70 mb-1';
+    'nk-mono block text-[10px] font-semibold uppercase tracking-[0.12em] text-[#14202b]/80 mb-1';
   const inputClass =
-    'nk-input block w-full min-w-0 max-w-full pl-9 pr-3 py-2 text-sm font-medium text-[#14202b] placeholder:text-[#14202b]/40 placeholder:font-normal';
+    'nk-input block w-full min-w-0 max-w-full pl-9 pr-3 py-2 text-sm font-medium text-[#14202b] placeholder:text-[#14202b]/65 placeholder:font-normal';
 
   const fromListId = `${uid}-cities-from`;
   const toListId = `${uid}-cities-to`;
@@ -359,11 +359,10 @@ export default function BookingForm({
 
   const containerClass = flat
     ? '@container w-full min-w-0'
-    : `@container nk-ticket relative w-full min-w-0 ${
-        compact
-          ? 'p-3.5 @sm:p-4 shadow-[5px_5px_0_rgba(16,28,36,0.12)]'
-          : 'p-3.5 @sm:p-5 @lg:p-6 shadow-[6px_6px_0_rgba(16,28,36,0.14)]'
-      } overflow-hidden`;
+    : `@container nk-ticket relative w-full min-w-0 ${compact
+      ? 'p-3.5 @sm:p-4 shadow-[5px_5px_0_rgba(16,28,36,0.12)]'
+      : 'p-3.5 @sm:p-5 @lg:p-6 shadow-[6px_6px_0_rgba(16,28,36,0.14)]'
+    } overflow-hidden`;
 
   return (
     <form
@@ -433,7 +432,7 @@ export default function BookingForm({
               href={submitted?.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="nk-mono inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs bg-[#1f8a54] text-white font-bold uppercase tracking-wider rounded-lg hover:bg-[#177045] transition-colors"
+              className="nk-mono inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs bg-[#15803d] text-white font-bold uppercase tracking-wider rounded-lg hover:bg-[#166534] transition-colors"
             >
               Send on WhatsApp
             </a>
@@ -445,7 +444,7 @@ export default function BookingForm({
               <RotateCcw size={14} /> New request
             </button>
           </div>
-          <p className="mt-3 pt-3 border-t border-white/10 text-[11px] text-white/60">
+          <p className="mt-3 pt-3 border-t border-white/10 text-[11px] text-white/75">
             Loved riding with us?{' '}
             <a
               href={BUSINESS.gbpReviewLink}
@@ -471,11 +470,10 @@ export default function BookingForm({
                     type="button"
                     aria-pressed={active}
                     onClick={() => setForm({ ...form, tripType: t.value })}
-                    className={`nk-mono px-2.5 py-1.5 rounded-md text-[10px] @sm:text-[11px] font-semibold uppercase tracking-wider transition-all cursor-pointer border whitespace-nowrap ${
-                      active
+                    className={`nk-mono px-2.5 py-1.5 rounded-md text-[10px] @sm:text-[11px] font-semibold uppercase tracking-wider transition-all cursor-pointer border whitespace-nowrap ${active
                         ? 'bg-[#101c24] text-white border-[#101c24] shadow-[2px_2px_0_#9f1239]'
                         : 'bg-[#fbf8f1] text-[#14202b]/80 border-[rgba(16,28,36,0.16)] hover:border-[#9f1239]/50 hover:text-[#101c24]'
-                    }`}
+                      }`}
                   >
                     {t.label}
                   </button>
@@ -483,7 +481,7 @@ export default function BookingForm({
               })}
             </div>
             <p className="mt-2 px-2.5 py-1.5 rounded bg-[#f4efe6] border border-[rgba(16,28,36,0.08)] text-[11px] text-[#14202b]/80 flex items-center gap-1.5">
-              <ShieldCheck size={13} className="text-[#1f8a54] shrink-0" />
+              <ShieldCheck size={13} className="text-[#15803d] shrink-0" />
               <span>{TRIP_REASSURANCE[form.tripType]}</span>
             </p>
           </div>
@@ -536,19 +534,17 @@ export default function BookingForm({
                         type="button"
                         aria-pressed={active}
                         onClick={() => setForm({ ...form, localPackage: pkg.value })}
-                        className={`flex flex-col items-start gap-0.5 px-2.5 py-2 rounded-lg border text-left transition-all cursor-pointer min-w-0 ${
-                          active
+                        className={`flex flex-col items-start gap-0.5 px-2.5 py-2 rounded-lg border text-left transition-all cursor-pointer min-w-0 ${active
                             ? 'bg-[#9f1239]/10 border-[#9f1239] text-[#101c24] shadow-[2px_2px_0_#9f1239]'
                             : 'bg-white border-[rgba(16,28,36,0.14)] text-[#14202b] hover:border-[rgba(16,28,36,0.35)]'
-                        }`}
+                          }`}
                       >
                         <span className="text-xs font-bold leading-tight text-[#101c24]">
                           {pkg.label}
                         </span>
                         <span
-                          className={`nk-mono text-[9px] uppercase tracking-wider ${
-                            active ? 'text-[#881337] font-bold' : 'text-[#14202b]/50'
-                          }`}
+                          className={`nk-mono text-[9px] uppercase tracking-wider ${active ? 'text-[#881337] font-bold' : 'text-[#14202b]/75'
+                            }`}
                         >
                           {pkg.hint}
                         </span>
@@ -621,7 +617,7 @@ export default function BookingForm({
                   <div className="relative">
                     <MapPin
                       size={15}
-                      className="absolute left-3 top-1/2 -translate-y-1/2 text-[#1f8a54] pointer-events-none"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 text-[#15803d] pointer-events-none"
                     />
                     <input
                       id={dropId}
@@ -657,22 +653,20 @@ export default function BookingForm({
                   <button
                     type="button"
                     onClick={() => setForm((p) => ({ ...p, date: getLocalOffsetDate(0) }))}
-                    className={`nk-mono text-[9px] uppercase px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${
-                      form.date === minDate
+                    className={`nk-mono text-[9px] uppercase px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${form.date === minDate
                         ? 'bg-[#101c24] text-white border-[#101c24]'
                         : 'bg-white text-[#881337] border-[rgba(159,18,57,0.25)] hover:border-[#9f1239]'
-                    }`}
+                      }`}
                   >
                     Today
                   </button>
                   <button
                     type="button"
                     onClick={() => setForm((p) => ({ ...p, date: getLocalOffsetDate(1) }))}
-                    className={`nk-mono text-[9px] uppercase px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${
-                      form.date === getLocalOffsetDate(1)
+                    className={`nk-mono text-[9px] uppercase px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${form.date === getLocalOffsetDate(1)
                         ? 'bg-[#101c24] text-white border-[#101c24]'
                         : 'bg-white text-[#881337] border-[rgba(159,18,57,0.25)] hover:border-[#9f1239]'
-                    }`}
+                      }`}
                   >
                     Tomorrow
                   </button>
@@ -718,11 +712,10 @@ export default function BookingForm({
                   <button
                     type="button"
                     onClick={() => setForm((p) => ({ ...p, time: '06:00' }))}
-                    className={`nk-mono text-[9px] uppercase px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${
-                      form.time === '06:00'
+                    className={`nk-mono text-[9px] uppercase px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${form.time === '06:00'
                         ? 'bg-[#101c24] text-white border-[#101c24]'
                         : 'bg-white text-[#14202b]/70 border-[rgba(16,28,36,0.18)] hover:border-[#9f1239]'
-                    }`}
+                      }`}
                   >
                     6 AM
                   </button>
@@ -758,11 +751,10 @@ export default function BookingForm({
                     type="button"
                     aria-pressed={active}
                     onClick={() => setForm({ ...form, vehicle: v.value })}
-                    className={`flex flex-col items-start gap-0.5 px-2.5 py-1.5 rounded-lg border text-left transition-all cursor-pointer min-w-0 ${
-                      active
+                    className={`flex flex-col items-start gap-0.5 px-2.5 py-1.5 rounded-lg border text-left transition-all cursor-pointer min-w-0 ${active
                         ? 'bg-[#9f1239]/10 border-[#9f1239] text-[#101c24] shadow-[2px_2px_0_#9f1239]'
                         : 'bg-[#fbf8f1] border-[rgba(16,28,36,0.14)] text-[#14202b] hover:border-[rgba(16,28,36,0.35)] hover:bg-white'
-                    }`}
+                      }`}
                   >
                     <span className="flex items-center gap-1.5 w-full min-w-0">
                       <Car
@@ -772,9 +764,8 @@ export default function BookingForm({
                       <span className="text-xs font-semibold leading-tight">{v.label}</span>
                     </span>
                     <span
-                      className={`nk-mono text-[9px] uppercase tracking-wider pl-[19px] ${
-                        active ? 'text-[#881337] font-bold' : 'text-[#14202b]/50'
-                      }`}
+                      className={`nk-mono text-[9px] uppercase tracking-wider pl-[19px] ${active ? 'text-[#881337] font-bold' : 'text-[#14202b]/75'
+                        }`}
                     >
                       {v.hint}
                     </span>
@@ -783,7 +774,7 @@ export default function BookingForm({
               })}
             </div>
             <p className="mt-2 px-2.5 py-1.5 rounded bg-[#f4efe6] border border-[rgba(16,28,36,0.08)] text-[11px] text-[#14202b]/80 flex items-center gap-1.5">
-              <ShieldCheck size={13} className="text-[#1f8a54] shrink-0" />
+              <ShieldCheck size={13} className="text-[#15803d] shrink-0" />
               <span>{TRIP_REASSURANCE[form.tripType]}</span>
             </p>
           </div>
@@ -885,7 +876,7 @@ export default function BookingForm({
                   from_city: form.from.trim(),
                 })
               }
-              className="mt-2 nk-mono w-full py-2.5 text-[11px] uppercase tracking-wider bg-[#1f8a54]/10 hover:bg-[#1f8a54] text-[#14532d] hover:text-white font-bold rounded-lg border border-[#1f8a54]/30 transition-colors flex items-center justify-center gap-1.5"
+              className="mt-2 nk-mono w-full py-2.5 text-[11px] uppercase tracking-wider bg-[#15803d]/10 hover:bg-[#15803d] text-[#14532d] hover:text-white font-bold rounded-lg border border-[#15803d]/30 transition-colors flex items-center justify-center gap-1.5"
             >
               <MessageCircle size={14} /> Skip form — instant quote on WhatsApp
             </a>
@@ -899,7 +890,7 @@ export default function BookingForm({
                     href={buildWhatsAppUrl(form, makeBookingId())}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="nk-mono inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-[#1f8a54] text-white font-bold uppercase tracking-wider rounded hover:bg-[#177045] transition-colors"
+                    className="nk-mono inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-[#15803d] text-white font-bold uppercase tracking-wider rounded hover:bg-[#166534] transition-colors"
                   >
                     Request via WhatsApp
                   </a>
@@ -913,7 +904,7 @@ export default function BookingForm({
               </div>
             )}
 
-            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/65">
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">
               <span className="inline-flex items-center gap-1 font-semibold text-[#881337]">
                 <ShieldCheck size={12} className="text-[#9f1239]" /> Token advance needed to confirm
               </span>

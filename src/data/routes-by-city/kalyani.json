@@ -1685,5 +1685,19 @@
       "Dhanbad",
       "Bardhaman"
     ]
+  },
+  {
+    "from": "kalyani",
+    "fromName": "Kalyani",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 355,
+    "duration": "7-7.5",
+    "slug": "kalyani-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

@@ -1721,5 +1721,19 @@
       "Patna",
       "Varanasi"
     ]
+  },
+  {
+    "from": "islampur",
+    "fromName": "Islampur",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 720,
+    "duration": "14-14.5",
+    "slug": "islampur-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

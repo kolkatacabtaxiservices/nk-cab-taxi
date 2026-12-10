@@ -17,30 +17,6 @@
     "from": "hooghly",
     "fromName": "Hooghly",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 415,
-    "duration": "8-10",
-    "slug": "hooghly-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "hooghly",
-    "fromName": "Hooghly",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 512,
-    "duration": "10-12",
-    "slug": "hooghly-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "hooghly",
-    "fromName": "Hooghly",
-    "fromState": "west-bengal",
     "to": "howrah",
     "toName": "Howrah",
     "toState": "west-bengal",
@@ -942,6 +918,30 @@
     "from": "hooghly",
     "fromName": "Hooghly",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 415,
+    "duration": "8-10",
+    "slug": "hooghly-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "hooghly",
+    "fromName": "Hooghly",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 512,
+    "duration": "10-12",
+    "slug": "hooghly-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "hooghly",
+    "fromName": "Hooghly",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1686,6 +1686,20 @@
     "via": [
       "Dhanbad",
       "Hazaribagh"
+    ]
+  },
+  {
+    "from": "hooghly",
+    "fromName": "Hooghly",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-7",
+    "slug": "hooghly-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

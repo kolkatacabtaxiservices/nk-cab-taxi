@@ -1694,5 +1694,19 @@
       "Gaya",
       "Deoghar"
     ]
+  },
+  {
+    "from": "karimpur",
+    "fromName": "Karimpur",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 470,
+    "duration": "9-9.5",
+    "slug": "karimpur-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

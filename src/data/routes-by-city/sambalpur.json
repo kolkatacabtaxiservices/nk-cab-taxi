@@ -3,30 +3,6 @@
     "from": "sambalpur",
     "fromName": "Sambalpur",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 609,
-    "duration": "12-14",
-    "slug": "sambalpur-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-8",
-    "slug": "sambalpur-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -100,6 +76,158 @@
     "via": [
       "NH 55"
     ]
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "sambalpur-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "sambalpur-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "sambalpur-to-balasore",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "sambalpur-to-konark",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "sambalpur-to-chilika",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "7-9",
+    "slug": "sambalpur-to-koraput",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "sambalpur-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 370,
+    "duration": "7-8",
+    "slug": "sambalpur-to-baripada",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "7-9",
+    "slug": "sambalpur-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "sambalpur-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 609,
+    "duration": "12-14",
+    "slug": "sambalpur-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-8",
+    "slug": "sambalpur-to-ranchi",
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1078,134 +1206,6 @@
     "from": "sambalpur",
     "fromName": "Sambalpur",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "sambalpur-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "sambalpur-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "sambalpur-to-balasore",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "sambalpur-to-konark",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "sambalpur-to-chilika",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 415,
-    "duration": "7-9",
-    "slug": "sambalpur-to-koraput",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "sambalpur-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 370,
-    "duration": "7-8",
-    "slug": "sambalpur-to-baripada",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 415,
-    "duration": "7-9",
-    "slug": "sambalpur-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "sambalpur-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "sambalpur",
-    "fromName": "Sambalpur",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1670,6 +1670,20 @@
     "slug": "sambalpur-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "sambalpur",
+    "fromName": "Sambalpur",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-9",
+    "slug": "sambalpur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

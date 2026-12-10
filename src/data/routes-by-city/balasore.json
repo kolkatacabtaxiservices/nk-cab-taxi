@@ -3,30 +3,6 @@
     "from": "balasore",
     "fromName": "Balasore",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 247,
-    "duration": "4-6",
-    "slug": "balasore-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 344,
-    "duration": "6-8",
-    "slug": "balasore-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -45,18 +21,6 @@
     "distance": 100,
     "duration": "2-3",
     "slug": "balasore-to-baripada",
-    "via": []
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "digha",
-    "toName": "Digha",
-    "toState": "west-bengal",
-    "distance": 95,
-    "duration": "2-3",
-    "slug": "balasore-to-digha",
     "via": []
   },
   {
@@ -86,6 +50,228 @@
     "via": [
       "NH 16"
     ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 290,
+    "duration": "5-7",
+    "slug": "balasore-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "balasore-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "balasore-to-sambalpur",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 420,
+    "duration": "8-9",
+    "slug": "balasore-to-berhampur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "balasore-to-konark",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "balasore-to-chilika",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "balasore-to-dhenkanal",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 650,
+    "duration": "12-13",
+    "slug": "balasore-to-koraput",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 550,
+    "duration": "10-12",
+    "slug": "balasore-to-rayagada",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 270,
+    "duration": "5-6",
+    "slug": "balasore-to-angul",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "balasore-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 660,
+    "duration": "12-14",
+    "slug": "balasore-to-jeypore",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 420,
+    "duration": "8-9",
+    "slug": "balasore-to-gopalpur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 247,
+    "duration": "4-6",
+    "slug": "balasore-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 344,
+    "duration": "6-8",
+    "slug": "balasore-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "balasore",
+    "fromName": "Balasore",
+    "fromState": "odisha",
+    "to": "digha",
+    "toName": "Digha",
+    "toState": "west-bengal",
+    "distance": 95,
+    "duration": "2-3",
+    "slug": "balasore-to-digha",
+    "via": []
   },
   {
     "from": "balasore",
@@ -1011,192 +1197,6 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 290,
-    "duration": "5-7",
-    "slug": "balasore-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "balasore-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "balasore-to-sambalpur",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 420,
-    "duration": "8-9",
-    "slug": "balasore-to-berhampur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "balasore-to-konark",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 330,
-    "duration": "6-7",
-    "slug": "balasore-to-chilika",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "balasore-to-dhenkanal",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 650,
-    "duration": "12-13",
-    "slug": "balasore-to-koraput",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 550,
-    "duration": "10-12",
-    "slug": "balasore-to-rayagada",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 270,
-    "duration": "5-6",
-    "slug": "balasore-to-angul",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "balasore-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 660,
-    "duration": "12-14",
-    "slug": "balasore-to-jeypore",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "balasore",
-    "fromName": "Balasore",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 420,
-    "duration": "8-9",
-    "slug": "balasore-to-gopalpur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
     ]
   },
   {

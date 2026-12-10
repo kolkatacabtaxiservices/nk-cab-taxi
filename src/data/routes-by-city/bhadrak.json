@@ -12,5 +12,1643 @@
     "via": [
       "NH 16"
     ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-adityapur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "alipurduar",
+    "toName": "Alipurduar",
+    "toState": "west-bengal",
+    "distance": 780,
+    "duration": "15-16",
+    "slug": "bhadrak-to-alipurduar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-angul",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "arambagh",
+    "toName": "Arambagh",
+    "toState": "west-bengal",
+    "distance": 290,
+    "duration": "5-6",
+    "slug": "bhadrak-to-arambagh",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "asansol",
+    "toName": "Asansol",
+    "toState": "west-bengal",
+    "distance": 375,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-asansol",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bagnan",
+    "toName": "Bagnan",
+    "toState": "west-bengal",
+    "distance": 260,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-bagnan",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "baharampur",
+    "toName": "Baharampur",
+    "toState": "west-bengal",
+    "distance": 465,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-baharampur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bakkhali",
+    "toName": "Bakkhali",
+    "toState": "west-bengal",
+    "distance": 245,
+    "duration": "4-5",
+    "slug": "bhadrak-to-bakkhali",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "balurghat",
+    "toName": "Balurghat",
+    "toState": "west-bengal",
+    "distance": 610,
+    "duration": "12-12.5",
+    "slug": "bhadrak-to-balurghat",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bankura",
+    "toName": "Bankura",
+    "toState": "west-bengal",
+    "distance": 310,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-bankura",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "barasat",
+    "toName": "Barasat",
+    "toState": "west-bengal",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "bhadrak-to-barasat",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bardhaman",
+    "toName": "Bardhaman",
+    "toState": "west-bengal",
+    "distance": 340,
+    "duration": "6-7",
+    "slug": "bhadrak-to-bardhaman",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 155,
+    "duration": "3-3.5",
+    "slug": "bhadrak-to-baripada",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "barrackpore",
+    "toName": "Barrackpore",
+    "toState": "west-bengal",
+    "distance": 325,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-barrackpore",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "basirhat",
+    "toName": "Basirhat",
+    "toState": "west-bengal",
+    "distance": 370,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-basirhat",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "beldanga",
+    "toName": "Beldanga",
+    "toState": "west-bengal",
+    "distance": 440,
+    "duration": "8-9",
+    "slug": "bhadrak-to-beldanga",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-berhampur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 560,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-betla",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 284,
+    "duration": "5-6",
+    "slug": "bhadrak-to-bhubaneswar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bishnupur",
+    "toName": "Bishnupur",
+    "toState": "west-bengal",
+    "distance": 295,
+    "duration": "5-6",
+    "slug": "bhadrak-to-bishnupur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bodh-gaya",
+    "toName": "Bodh Gaya",
+    "toState": "bihar",
+    "distance": 550,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-bodh-gaya",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "bhadrak-to-bokaro",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bolpur-shantiniketan",
+    "toName": "Bolpur Shantiniketan",
+    "toState": "west-bengal",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "bhadrak-to-bolpur-shantiniketan",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "bongaon",
+    "toName": "Bongaon",
+    "toState": "west-bengal",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "bhadrak-to-bongaon",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-chaibasa",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "chakdah",
+    "toName": "Chakdah",
+    "toState": "west-bengal",
+    "distance": 375,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-chakdah",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "chandannagar",
+    "toName": "Chandannagar",
+    "toState": "west-bengal",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "bhadrak-to-chandannagar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 525,
+    "duration": "10-10.5",
+    "slug": "bhadrak-to-chatra",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 385,
+    "duration": "7-8",
+    "slug": "bhadrak-to-chilika",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "contai",
+    "toName": "Contai",
+    "toState": "west-bengal",
+    "distance": 185,
+    "duration": "3-4",
+    "slug": "bhadrak-to-contai",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "cooch-behar",
+    "toName": "Cooch Behar",
+    "toState": "west-bengal",
+    "distance": 785,
+    "duration": "15-16",
+    "slug": "bhadrak-to-cooch-behar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 260,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-cuttack",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "dalkhola",
+    "toName": "Dalkhola",
+    "toState": "west-bengal",
+    "distance": 660,
+    "duration": "13-13.5",
+    "slug": "bhadrak-to-dalkhola",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "darjeeling",
+    "toName": "Darjeeling",
+    "toState": "west-bengal",
+    "distance": 800,
+    "duration": "16-16.5",
+    "slug": "bhadrak-to-darjeeling",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 480,
+    "duration": "9-10",
+    "slug": "bhadrak-to-deoghar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "bhadrak-to-dhanbad",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-dhenkanal",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "diamond-harbour",
+    "toName": "Diamond Harbour",
+    "toState": "west-bengal",
+    "distance": 255,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-diamond-harbour",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "digha",
+    "toName": "Digha",
+    "toState": "west-bengal",
+    "distance": 150,
+    "duration": "3-3.5",
+    "slug": "bhadrak-to-digha",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "dooars",
+    "toName": "Dooars",
+    "toState": "west-bengal",
+    "distance": 800,
+    "duration": "16-16.5",
+    "slug": "bhadrak-to-dooars",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "dum-dum",
+    "toName": "Dum Dum",
+    "toState": "west-bengal",
+    "distance": 315,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-dum-dum",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 450,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-dumka",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "durgapur",
+    "toName": "Durgapur",
+    "toState": "west-bengal",
+    "distance": 355,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-durgapur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "gangasagar",
+    "toName": "Gangasagar",
+    "toState": "west-bengal",
+    "distance": 220,
+    "duration": "4-4.5",
+    "slug": "bhadrak-to-gangasagar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "gaya",
+    "toName": "Gaya",
+    "toState": "bihar",
+    "distance": 565,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-gaya",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 445,
+    "duration": "8-9",
+    "slug": "bhadrak-to-giridih",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 530,
+    "duration": "10-11",
+    "slug": "bhadrak-to-godda",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-gopalpur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 440,
+    "duration": "8-9",
+    "slug": "bhadrak-to-gumla",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "habra",
+    "toName": "Habra",
+    "toState": "west-bengal",
+    "distance": 360,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-habra",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "haldia",
+    "toName": "Haldia",
+    "toState": "west-bengal",
+    "distance": 240,
+    "duration": "4-5",
+    "slug": "bhadrak-to-haldia",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 465,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-hazaribagh",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "hooghly",
+    "toName": "Hooghly",
+    "toState": "west-bengal",
+    "distance": 340,
+    "duration": "6-7",
+    "slug": "bhadrak-to-hooghly",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "howrah",
+    "toName": "Howrah",
+    "toState": "west-bengal",
+    "distance": 300,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-howrah",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "islampur",
+    "toName": "Islampur",
+    "toState": "west-bengal",
+    "distance": 720,
+    "duration": "14-14.5",
+    "slug": "bhadrak-to-islampur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "jalpaiguri",
+    "toName": "Jalpaiguri",
+    "toState": "west-bengal",
+    "distance": 775,
+    "duration": "15-15.5",
+    "slug": "bhadrak-to-jalpaiguri",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-jamshedpur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 405,
+    "duration": "8-8.5",
+    "slug": "bhadrak-to-jamtara",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 715,
+    "duration": "14-14.5",
+    "slug": "bhadrak-to-jeypore",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "jhargram",
+    "toName": "Jhargram",
+    "toState": "west-bengal",
+    "distance": 200,
+    "duration": "4-4.5",
+    "slug": "bhadrak-to-jhargram",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-9",
+    "slug": "bhadrak-to-jharsuguda",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kakdwip",
+    "toName": "Kakdwip",
+    "toState": "west-bengal",
+    "distance": 240,
+    "duration": "4-5",
+    "slug": "bhadrak-to-kakdwip",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kalna",
+    "toName": "Kalna",
+    "toState": "west-bengal",
+    "distance": 375,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-kalna",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kalyani",
+    "toName": "Kalyani",
+    "toState": "west-bengal",
+    "distance": 355,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-kalyani",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "karimpur",
+    "toName": "Karimpur",
+    "toState": "west-bengal",
+    "distance": 470,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-karimpur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "katwa",
+    "toName": "Katwa",
+    "toState": "west-bengal",
+    "distance": 400,
+    "duration": "8-8.5",
+    "slug": "bhadrak-to-katwa",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kharagpur",
+    "toName": "Kharagpur",
+    "toState": "west-bengal",
+    "distance": 195,
+    "duration": "3-4",
+    "slug": "bhadrak-to-kharagpur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "bhadrak-to-khunti",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 515,
+    "duration": "10-10.5",
+    "slug": "bhadrak-to-koderma",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kolaghat",
+    "toName": "Kolaghat",
+    "toState": "west-bengal",
+    "distance": 240,
+    "duration": "4-5",
+    "slug": "bhadrak-to-kolaghat",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 302,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-kolkata",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "kolkata-airport",
+    "toName": "Kolkata Airport",
+    "toState": "west-bengal",
+    "distance": 320,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-kolkata-airport",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 315,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-konark",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 705,
+    "duration": "14-14.5",
+    "slug": "bhadrak-to-koraput",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "krishnanagar",
+    "toName": "Krishnanagar",
+    "toState": "west-bengal",
+    "distance": 395,
+    "duration": "7-8",
+    "slug": "bhadrak-to-krishnanagar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "lalbagh",
+    "toName": "Lalbagh",
+    "toState": "west-bengal",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-lalbagh",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 505,
+    "duration": "10-10.5",
+    "slug": "bhadrak-to-latehar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 460,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-lohardaga",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "malda",
+    "toName": "Malda",
+    "toState": "west-bengal",
+    "distance": 555,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-malda",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "mandarmani",
+    "toName": "Mandarmani",
+    "toState": "west-bengal",
+    "distance": 175,
+    "duration": "3-3.5",
+    "slug": "bhadrak-to-mandarmani",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "mayapur",
+    "toName": "Mayapur",
+    "toState": "west-bengal",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "bhadrak-to-mayapur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "midnapore",
+    "toName": "Midnapore",
+    "toState": "west-bengal",
+    "distance": 210,
+    "duration": "4-4.5",
+    "slug": "bhadrak-to-midnapore",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "murshidabad",
+    "toName": "Murshidabad",
+    "toState": "west-bengal",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "bhadrak-to-murshidabad",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "muzaffarpur",
+    "toName": "Muzaffarpur",
+    "toState": "bihar",
+    "distance": 710,
+    "duration": "14-14.5",
+    "slug": "bhadrak-to-muzaffarpur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "nabadwip",
+    "toName": "Nabadwip",
+    "toState": "west-bengal",
+    "distance": 385,
+    "duration": "7-8",
+    "slug": "bhadrak-to-nabadwip",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "naihati",
+    "toName": "Naihati",
+    "toState": "west-bengal",
+    "distance": 345,
+    "duration": "6-7",
+    "slug": "bhadrak-to-naihati",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "nalanda",
+    "toName": "Nalanda",
+    "toState": "bihar",
+    "distance": 585,
+    "duration": "11-12",
+    "slug": "bhadrak-to-nalanda",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 505,
+    "duration": "10-10.5",
+    "slug": "bhadrak-to-netarhat",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "new-town-kolkata",
+    "toName": "New Town",
+    "toState": "west-bengal",
+    "distance": 315,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-new-town-kolkata",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 520,
+    "duration": "10-10.5",
+    "slug": "bhadrak-to-pakur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 560,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-palamu",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "patna",
+    "toName": "Patna",
+    "toState": "bihar",
+    "distance": 655,
+    "duration": "13-13.5",
+    "slug": "bhadrak-to-patna",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "prayagraj",
+    "toName": "Prayagraj",
+    "toState": "uttar-pradesh",
+    "distance": 855,
+    "duration": "17-17.5",
+    "slug": "bhadrak-to-prayagraj",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 345,
+    "duration": "6-7",
+    "slug": "bhadrak-to-puri",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "purulia",
+    "toName": "Purulia",
+    "toState": "west-bengal",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "bhadrak-to-purulia",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "raiganj",
+    "toName": "Raiganj",
+    "toState": "west-bengal",
+    "distance": 635,
+    "duration": "12-13",
+    "slug": "bhadrak-to-raiganj",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "rajgir",
+    "toName": "Rajgir",
+    "toState": "bihar",
+    "distance": 570,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-rajgir",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 410,
+    "duration": "8-8.5",
+    "slug": "bhadrak-to-ramgarh",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "ranaghat",
+    "toName": "Ranaghat",
+    "toState": "west-bengal",
+    "distance": 375,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-ranaghat",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 399,
+    "duration": "7-8",
+    "slug": "bhadrak-to-ranchi",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "raniganj",
+    "toName": "Raniganj",
+    "toState": "west-bengal",
+    "distance": 370,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-raniganj",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 605,
+    "duration": "12-12.5",
+    "slug": "bhadrak-to-rayagada",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 355,
+    "duration": "7-7.5",
+    "slug": "bhadrak-to-rourkela",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 570,
+    "duration": "11-11.5",
+    "slug": "bhadrak-to-sahebganj",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "salt-lake-kolkata",
+    "toName": "Salt Lake",
+    "toState": "west-bengal",
+    "distance": 310,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-salt-lake-kolkata",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-9",
+    "slug": "bhadrak-to-sambalpur",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "satragachhi",
+    "toName": "Satragachhi",
+    "toState": "west-bengal",
+    "distance": 295,
+    "duration": "5-6",
+    "slug": "bhadrak-to-satragachhi",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 265,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-seraikela",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "serampore",
+    "toName": "Serampore",
+    "toState": "west-bengal",
+    "distance": 320,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-serampore",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "siliguri",
+    "toName": "Siliguri",
+    "toState": "west-bengal",
+    "distance": 765,
+    "duration": "15-15.5",
+    "slug": "bhadrak-to-siliguri",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 415,
+    "duration": "8-8.5",
+    "slug": "bhadrak-to-simdega",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "sundarbans",
+    "toName": "Sundarbans",
+    "toState": "west-bengal",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "bhadrak-to-sundarbans",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "tamluk",
+    "toName": "Tamluk",
+    "toState": "west-bengal",
+    "distance": 235,
+    "duration": "4-5",
+    "slug": "bhadrak-to-tamluk",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "tarkeshwar",
+    "toName": "Tarkeshwar",
+    "toState": "west-bengal",
+    "distance": 305,
+    "duration": "6-6.5",
+    "slug": "bhadrak-to-tarkeshwar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-tatanagar",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "uluberia",
+    "toName": "Uluberia",
+    "toState": "west-bengal",
+    "distance": 270,
+    "duration": "5-5.5",
+    "slug": "bhadrak-to-uluberia",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhadrak",
+    "fromName": "Bhadrak",
+    "fromState": "odisha",
+    "to": "varanasi",
+    "toName": "Varanasi",
+    "toState": "uttar-pradesh",
+    "distance": 770,
+    "duration": "15-15.5",
+    "slug": "bhadrak-to-varanasi",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

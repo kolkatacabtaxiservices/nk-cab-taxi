@@ -15,30 +15,6 @@
     "from": "purulia",
     "fromName": "Purulia",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "purulia-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "purulia",
-    "fromName": "Purulia",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 445,
-    "duration": "8-10",
-    "slug": "purulia-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "purulia",
-    "fromName": "Purulia",
-    "fromState": "west-bengal",
     "to": "durgapur",
     "toName": "Durgapur",
     "toState": "west-bengal",
@@ -989,6 +965,30 @@
     "from": "purulia",
     "fromName": "Purulia",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "purulia-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "purulia",
+    "fromName": "Purulia",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-10",
+    "slug": "purulia-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "purulia",
+    "fromName": "Purulia",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1713,6 +1713,20 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
+    ]
+  },
+  {
+    "from": "purulia",
+    "fromName": "Purulia",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "purulia-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

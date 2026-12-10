@@ -1634,5 +1634,19 @@
       "Hazaribagh",
       "Bokaro"
     ]
+  },
+  {
+    "from": "dum-dum",
+    "fromName": "Dum Dum",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 315,
+    "duration": "6-6.5",
+    "slug": "dum-dum-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

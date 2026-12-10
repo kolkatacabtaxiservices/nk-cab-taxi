@@ -122,22 +122,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const taxiServiceSchema = generateTaxiServiceSchema();
   const howToBookSchema = generateHowToBookSchema();
 
-  // ItemList of services — eligible for Google\'s "Sitelinks" and rich results
-  const servicesItemList = {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    name: 'NK Cab & Taxi — Cab Services',
-    description: 'All taxi and cab services offered by NK Cab & Taxi across East India',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Outstation Cab Service', url: `${BUSINESS.domain}/services/outstation/` },
-      { '@type': 'ListItem', position: 2, name: 'Airport Transfer Service', url: `${BUSINESS.domain}/services/airport-transfer/` },
-      { '@type': 'ListItem', position: 3, name: 'Local Taxi Service', url: `${BUSINESS.domain}/services/local-taxi/` },
-      { '@type': 'ListItem', position: 4, name: 'One Way Cab Service', url: `${BUSINESS.domain}/services/one-way/` },
-      { '@type': 'ListItem', position: 5, name: 'Wedding Car Rental', url: `${BUSINESS.domain}/services/wedding-car-rental/` },
-      { '@type': 'ListItem', position: 6, name: 'Corporate Car Rental', url: `${BUSINESS.domain}/services/corporate-car-rental/` },
-    ],
-  };
-
   return (
     <html lang="en-IN" dir="ltr" className={`${manrope.variable} ${fraunces.variable} ${jetbrains.variable}`} suppressHydrationWarning>
       <head>
@@ -229,10 +213,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(howToBookSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesItemList) }}
         />
       </head>
       <body className={`${manrope.className} antialiased`} suppressHydrationWarning>

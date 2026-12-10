@@ -17,30 +17,6 @@
     "from": "tamluk",
     "fromName": "Tamluk",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 383,
-    "duration": "7-9",
-    "slug": "tamluk-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "tamluk",
-    "fromName": "Tamluk",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 397,
-    "duration": "7-9",
-    "slug": "tamluk-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "tamluk",
-    "fromName": "Tamluk",
-    "fromState": "west-bengal",
     "to": "howrah",
     "toName": "Howrah",
     "toState": "west-bengal",
@@ -947,6 +923,30 @@
     "from": "tamluk",
     "fromName": "Tamluk",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 383,
+    "duration": "7-9",
+    "slug": "tamluk-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "tamluk",
+    "fromName": "Tamluk",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 397,
+    "duration": "7-9",
+    "slug": "tamluk-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "tamluk",
+    "fromName": "Tamluk",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1688,6 +1688,20 @@
     "via": [
       "Midnapore",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "tamluk",
+    "fromName": "Tamluk",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 235,
+    "duration": "4-5",
+    "slug": "tamluk-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

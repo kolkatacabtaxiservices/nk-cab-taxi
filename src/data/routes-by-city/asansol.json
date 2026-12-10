@@ -18,50 +18,12 @@
     "from": "asansol",
     "fromName": "Asansol",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-6",
-    "slug": "asansol-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "asansol",
-    "fromName": "Asansol",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 514,
-    "duration": "10-12",
-    "slug": "asansol-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "asansol",
-    "fromName": "Asansol",
-    "fromState": "west-bengal",
     "to": "durgapur",
     "toName": "Durgapur",
     "toState": "west-bengal",
     "distance": 50,
     "duration": "1-2",
     "slug": "asansol-to-durgapur",
-    "via": [
-      "NH 19"
-    ]
-  },
-  {
-    "from": "asansol",
-    "fromName": "Asansol",
-    "fromState": "west-bengal",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 60,
-    "duration": "1-2",
-    "slug": "asansol-to-dhanbad",
     "via": [
       "NH 19"
     ]
@@ -1001,6 +963,44 @@
     "from": "asansol",
     "fromName": "Asansol",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-6",
+    "slug": "asansol-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "asansol",
+    "fromName": "Asansol",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 514,
+    "duration": "10-12",
+    "slug": "asansol-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "asansol",
+    "fromName": "Asansol",
+    "fromState": "west-bengal",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 60,
+    "duration": "1-2",
+    "slug": "asansol-to-dhanbad",
+    "via": [
+      "NH 19"
+    ]
+  },
+  {
+    "from": "asansol",
+    "fromName": "Asansol",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1708,6 +1708,20 @@
     "via": [
       "Dhanbad",
       "Hazaribagh"
+    ]
+  },
+  {
+    "from": "asansol",
+    "fromName": "Asansol",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-7.5",
+    "slug": "asansol-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

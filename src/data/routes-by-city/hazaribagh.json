@@ -3,18 +3,6 @@
     "from": "hazaribagh",
     "fromName": "Hazaribagh",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 448,
-    "duration": "8-10",
-    "slug": "hazaribagh-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -24,18 +12,6 @@
     "via": [
       "NH 33"
     ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 538,
-    "duration": "10-12",
-    "slug": "hazaribagh-to-bhubaneswar",
-    "via": []
   },
   {
     "from": "hazaribagh",
@@ -142,6 +118,267 @@
     "via": [
       "Ranchi Road"
     ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "hazaribagh-to-deoghar",
+    "via": []
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "hazaribagh-to-palamu",
+    "via": []
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "hazaribagh-to-netarhat",
+    "via": []
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 175,
+    "duration": "3-4",
+    "slug": "hazaribagh-to-betla",
+    "via": []
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "hazaribagh-to-dumka",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "hazaribagh-to-chaibasa",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 345,
+    "duration": "6-8",
+    "slug": "hazaribagh-to-sahebganj",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "hazaribagh-to-godda",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "hazaribagh-to-tatanagar",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "hazaribagh-to-adityapur",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "hazaribagh-to-khunti",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "hazaribagh-to-gumla",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 235,
+    "duration": "4-6",
+    "slug": "hazaribagh-to-simdega",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "hazaribagh-to-lohardaga",
+    "via": []
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "hazaribagh-to-pakur",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "hazaribagh-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "hazaribagh-to-seraikela",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 448,
+    "duration": "8-10",
+    "slug": "hazaribagh-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 538,
+    "duration": "10-12",
+    "slug": "hazaribagh-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1359,243 +1596,6 @@
     "from": "hazaribagh",
     "fromName": "Hazaribagh",
     "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "hazaribagh-to-deoghar",
-    "via": []
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "hazaribagh-to-palamu",
-    "via": []
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "hazaribagh-to-netarhat",
-    "via": []
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 175,
-    "duration": "3-4",
-    "slug": "hazaribagh-to-betla",
-    "via": []
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "hazaribagh-to-dumka",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "hazaribagh-to-chaibasa",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 345,
-    "duration": "6-8",
-    "slug": "hazaribagh-to-sahebganj",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "hazaribagh-to-godda",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "hazaribagh-to-tatanagar",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "hazaribagh-to-adityapur",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "hazaribagh-to-khunti",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "hazaribagh-to-gumla",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 235,
-    "duration": "4-6",
-    "slug": "hazaribagh-to-simdega",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "hazaribagh-to-lohardaga",
-    "via": []
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "hazaribagh-to-pakur",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "hazaribagh-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "hazaribagh-to-seraikela",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "hazaribagh",
-    "fromName": "Hazaribagh",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1700,6 +1700,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "hazaribagh",
+    "fromName": "Hazaribagh",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 465,
+    "duration": "9-9.5",
+    "slug": "hazaribagh-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

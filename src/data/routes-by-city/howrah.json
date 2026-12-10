@@ -15,30 +15,6 @@
     "from": "howrah",
     "fromName": "Howrah",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 408,
-    "duration": "8-10",
-    "slug": "howrah-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "howrah",
-    "fromName": "Howrah",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 467,
-    "duration": "9-11",
-    "slug": "howrah-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "howrah",
-    "fromName": "Howrah",
-    "fromState": "west-bengal",
     "to": "diamond-harbour",
     "toName": "Diamond Harbour",
     "toState": "west-bengal",
@@ -932,6 +908,30 @@
     "from": "howrah",
     "fromName": "Howrah",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 408,
+    "duration": "8-10",
+    "slug": "howrah-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "howrah",
+    "fromName": "Howrah",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 467,
+    "duration": "9-11",
+    "slug": "howrah-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "howrah",
+    "fromName": "Howrah",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1676,6 +1676,20 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
+    ]
+  },
+  {
+    "from": "howrah",
+    "fromName": "Howrah",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 300,
+    "duration": "6-6.5",
+    "slug": "howrah-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

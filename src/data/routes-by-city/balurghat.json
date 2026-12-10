@@ -15,30 +15,6 @@
     "from": "balurghat",
     "fromName": "Balurghat",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 530,
-    "duration": "10-12",
-    "slug": "balurghat-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "balurghat",
-    "fromName": "Balurghat",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 813,
-    "duration": "16-18",
-    "slug": "balurghat-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "balurghat",
-    "fromName": "Balurghat",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -964,6 +940,30 @@
     "from": "balurghat",
     "fromName": "Balurghat",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 530,
+    "duration": "10-12",
+    "slug": "balurghat-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "balurghat",
+    "fromName": "Balurghat",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 813,
+    "duration": "16-18",
+    "slug": "balurghat-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "balurghat",
+    "fromName": "Balurghat",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1703,6 +1703,20 @@
     "via": [
       "Varanasi",
       "Patna"
+    ]
+  },
+  {
+    "from": "balurghat",
+    "fromName": "Balurghat",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 610,
+    "duration": "12-12.5",
+    "slug": "balurghat-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

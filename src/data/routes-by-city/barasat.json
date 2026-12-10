@@ -1700,5 +1700,19 @@
       "Bokaro",
       "Hazaribagh"
     ]
+  },
+  {
+    "from": "barasat",
+    "fromName": "Barasat",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "barasat-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

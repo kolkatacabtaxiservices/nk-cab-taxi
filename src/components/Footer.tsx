@@ -79,13 +79,13 @@ export default async function Footer() {
             <div>
               <span className="nk-eyebrow nk-eyebrow-light mb-2">Open 24 / 7 / 365</span>
               <p className="nk-display text-white text-2xl md:text-3xl">Ready to travel?</p>
-              <p className="text-white/50 text-sm mt-1">Confirmation within 2 minutes · No app required · No surge</p>
+              <p className="text-white/75 text-sm mt-1">Confirmation within 2 minutes · No app required · No surge</p>
             </div>
             <div className="flex gap-3 w-full md:w-auto">
               <a href={`tel:${BUSINESS.phone}`} className="flex-1 md:flex-none flex items-center justify-center gap-2 px-6 py-3.5 btn-primary text-sm">
                 <Phone size={16} /> {BUSINESS.phoneDisplay}
               </a>
-              <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a cab.')}`} className="flex-1 md:flex-none flex items-center justify-center gap-2 px-6 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white rounded-lg font-bold text-sm transition-colors">
+              <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a cab.')}`} className="flex-1 md:flex-none flex items-center justify-center gap-2 px-6 py-3.5 bg-[#15803d] hover:bg-[#166534] text-white rounded-lg font-bold text-sm transition-colors">
                 WhatsApp
               </a>
             </div>
@@ -101,7 +101,7 @@ export default async function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-5">
               <Image
-                src="/logo.png"
+                src="/logo-nav.webp"
                 alt="NK Cab & Taxi — Kolkata Outstation, Airport & Local Cab Service"
                 width={46}
                 height={46}
@@ -259,10 +259,10 @@ export default async function Footer() {
       <div className="border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 py-5">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-3">
-            <p className="nk-mono text-white/65 text-[11px] text-center tracking-wide">
+            <p className="nk-mono text-white/75 text-[11px] text-center tracking-wide">
               © {new Date().getFullYear()} NK Cab &amp; Taxi · Kolkata, West Bengal, India
             </p>
-            <div className="nk-mono flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] uppercase tracking-wider text-white/65">
+            <div className="nk-mono flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] uppercase tracking-wider text-white/75">
               <Link href="/about/#brand-profile" className="hover:text-[#fcd34d] transition-colors">Brand Profile</Link>
               <a href="/llms.txt" className="hover:text-[#fcd34d] transition-colors">llms.txt</a>
               <a href="/facts.json" className="hover:text-[#fcd34d] transition-colors">facts.json</a>

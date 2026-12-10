@@ -3,21 +3,6 @@
     "from": "dhanbad",
     "fromName": "Dhanbad",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 290,
-    "duration": "5-6",
-    "slug": "dhanbad-to-kolkata",
-    "via": [
-      "Asansol",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -26,32 +11,6 @@
     "slug": "dhanbad-to-ranchi",
     "via": [
       "NH 33"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 512,
-    "duration": "10-12",
-    "slug": "dhanbad-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "asansol",
-    "toName": "Asansol",
-    "toState": "west-bengal",
-    "distance": 60,
-    "duration": "1-2",
-    "slug": "dhanbad-to-asansol",
-    "via": [
-      "NH 19"
     ]
   },
   {
@@ -106,20 +65,6 @@
     "slug": "dhanbad-to-deoghar",
     "via": [
       "Giridih"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "gaya",
-    "toName": "Gaya",
-    "toState": "bihar",
-    "distance": 205,
-    "duration": "4-5",
-    "slug": "dhanbad-to-gaya",
-    "via": [
-      "NH 2"
     ]
   },
   {
@@ -204,6 +149,282 @@
     "slug": "dhanbad-to-hazaribagh",
     "via": [
       "NH 33"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "dhanbad-to-palamu",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "dhanbad-to-netarhat",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "dhanbad-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "dhanbad-to-dumka",
+    "via": [
+      "Asansol"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "dhanbad-to-chaibasa",
+    "via": [
+      "Bokaro",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 265,
+    "duration": "5-6",
+    "slug": "dhanbad-to-sahebganj",
+    "via": [
+      "Deoghar",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "dhanbad-to-godda",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "dhanbad-to-latehar",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 160,
+    "duration": "3-4",
+    "slug": "dhanbad-to-tatanagar",
+    "via": [
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 160,
+    "duration": "3-4",
+    "slug": "dhanbad-to-adityapur",
+    "via": [
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "dhanbad-to-khunti",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "dhanbad-to-gumla",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "dhanbad-to-simdega",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "dhanbad-to-lohardaga",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "dhanbad-to-seraikela",
+    "via": [
+      "Jamshedpur",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 290,
+    "duration": "5-6",
+    "slug": "dhanbad-to-kolkata",
+    "via": [
+      "Asansol",
+      "NH 19"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 512,
+    "duration": "10-12",
+    "slug": "dhanbad-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "asansol",
+    "toName": "Asansol",
+    "toState": "west-bengal",
+    "distance": 60,
+    "duration": "1-2",
+    "slug": "dhanbad-to-asansol",
+    "via": [
+      "NH 19"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "gaya",
+    "toName": "Gaya",
+    "toState": "bihar",
+    "distance": 205,
+    "duration": "4-5",
+    "slug": "dhanbad-to-gaya",
+    "via": [
+      "NH 2"
     ]
   },
   {
@@ -1404,227 +1625,6 @@
     "from": "dhanbad",
     "fromName": "Dhanbad",
     "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "dhanbad-to-palamu",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "dhanbad-to-netarhat",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "dhanbad-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "dhanbad-to-dumka",
-    "via": [
-      "Asansol"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "dhanbad-to-chaibasa",
-    "via": [
-      "Bokaro",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 265,
-    "duration": "5-6",
-    "slug": "dhanbad-to-sahebganj",
-    "via": [
-      "Deoghar",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "dhanbad-to-godda",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "dhanbad-to-latehar",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 160,
-    "duration": "3-4",
-    "slug": "dhanbad-to-tatanagar",
-    "via": [
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 160,
-    "duration": "3-4",
-    "slug": "dhanbad-to-adityapur",
-    "via": [
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "dhanbad-to-khunti",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "dhanbad-to-gumla",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "dhanbad-to-simdega",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "dhanbad-to-lohardaga",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "dhanbad-to-seraikela",
-    "via": [
-      "Jamshedpur",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "dhanbad",
-    "fromName": "Dhanbad",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1723,6 +1723,20 @@
     "via": [
       "Hazaribagh",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "dhanbad",
+    "fromName": "Dhanbad",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "dhanbad-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

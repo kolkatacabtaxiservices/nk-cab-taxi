@@ -3,21 +3,6 @@
     "from": "pakur",
     "fromName": "Pakur",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 285,
-    "duration": "5-6",
-    "slug": "pakur-to-kolkata",
-    "via": [
-      "Jharkhand Border",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -68,6 +53,338 @@
     "slug": "pakur-to-deoghar",
     "via": [
       "Sahebganj Road"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 265,
+    "duration": "5-6",
+    "slug": "pakur-to-bokaro",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "pakur-to-hazaribagh",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "pakur-to-giridih",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "pakur-to-ramgarh",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 505,
+    "duration": "9-11",
+    "slug": "pakur-to-palamu",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "pakur-to-netarhat",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "pakur-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "pakur-to-dumka",
+    "via": []
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 400,
+    "duration": "7-9",
+    "slug": "pakur-to-chaibasa",
+    "via": [
+      "Jamshedpur",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "pakur-to-sahebganj",
+    "via": []
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 95,
+    "duration": "1-3",
+    "slug": "pakur-to-godda",
+    "via": []
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 450,
+    "duration": "8-10",
+    "slug": "pakur-to-latehar",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "pakur-to-tatanagar",
+    "via": [
+      "Durgapur",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 345,
+    "duration": "6-8",
+    "slug": "pakur-to-adityapur",
+    "via": [
+      "Durgapur",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 400,
+    "duration": "7-9",
+    "slug": "pakur-to-khunti",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 485,
+    "duration": "9-10",
+    "slug": "pakur-to-gumla",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 500,
+    "duration": "9-11",
+    "slug": "pakur-to-simdega",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "pakur-to-chatra",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 445,
+    "duration": "8-10",
+    "slug": "pakur-to-lohardaga",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "pakur-to-jamtara",
+    "via": []
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "pakur-to-koderma",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "pakur-to-seraikela",
+    "via": [
+      "Asansol",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 285,
+    "duration": "5-6",
+    "slug": "pakur-to-kolkata",
+    "via": [
+      "Jharkhand Border",
+      "Asansol"
     ]
   },
   {
@@ -1259,323 +1576,6 @@
     "from": "pakur",
     "fromName": "Pakur",
     "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 265,
-    "duration": "5-6",
-    "slug": "pakur-to-bokaro",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "pakur-to-hazaribagh",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "pakur-to-giridih",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "pakur-to-ramgarh",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 505,
-    "duration": "9-11",
-    "slug": "pakur-to-palamu",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "pakur-to-netarhat",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "pakur-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "pakur-to-dumka",
-    "via": []
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 400,
-    "duration": "7-9",
-    "slug": "pakur-to-chaibasa",
-    "via": [
-      "Jamshedpur",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "pakur-to-sahebganj",
-    "via": []
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 95,
-    "duration": "1-3",
-    "slug": "pakur-to-godda",
-    "via": []
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 450,
-    "duration": "8-10",
-    "slug": "pakur-to-latehar",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "pakur-to-tatanagar",
-    "via": [
-      "Durgapur",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 345,
-    "duration": "6-8",
-    "slug": "pakur-to-adityapur",
-    "via": [
-      "Durgapur",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 400,
-    "duration": "7-9",
-    "slug": "pakur-to-khunti",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 485,
-    "duration": "9-10",
-    "slug": "pakur-to-gumla",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 500,
-    "duration": "9-11",
-    "slug": "pakur-to-simdega",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "pakur-to-chatra",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 445,
-    "duration": "8-10",
-    "slug": "pakur-to-lohardaga",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "pakur-to-jamtara",
-    "via": []
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "pakur-to-koderma",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "pakur-to-seraikela",
-    "via": [
-      "Asansol",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "pakur",
-    "fromName": "Pakur",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1688,6 +1688,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "pakur",
+    "fromName": "Pakur",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 520,
+    "duration": "10-10.5",
+    "slug": "pakur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -3,6 +3,213 @@
     "from": "bhubaneswar",
     "fromName": "Bhubaneswar",
     "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 60,
+    "duration": "1-2",
+    "slug": "bhubaneswar-to-puri",
+    "via": [
+      "NH 316"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 30,
+    "duration": "0-1",
+    "slug": "bhubaneswar-to-cuttack",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 350,
+    "duration": "6-7",
+    "slug": "bhubaneswar-to-rourkela",
+    "via": [
+      "NH 49"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 302,
+    "duration": "6-8",
+    "slug": "bhubaneswar-to-sambalpur",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 199,
+    "duration": "3-5",
+    "slug": "bhubaneswar-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 229,
+    "duration": "4-6",
+    "slug": "bhubaneswar-to-balasore",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 65,
+    "duration": "1-2",
+    "slug": "bhubaneswar-to-konark",
+    "via": [
+      "Marine Drive Road"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 108,
+    "duration": "2-4",
+    "slug": "bhubaneswar-to-chilika",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 60,
+    "duration": "1-3",
+    "slug": "bhubaneswar-to-dhenkanal",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-11",
+    "slug": "bhubaneswar-to-koraput",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 367,
+    "duration": "7-9",
+    "slug": "bhubaneswar-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 150,
+    "duration": "3-4",
+    "slug": "bhubaneswar-to-angul",
+    "via": [
+      "NH 55"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 333,
+    "duration": "6-8",
+    "slug": "bhubaneswar-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "bhubaneswar-to-baripada",
+    "via": [
+      "NH 49"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 489,
+    "duration": "9-11",
+    "slug": "bhubaneswar-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 195,
+    "duration": "3-4",
+    "slug": "bhubaneswar-to-gopalpur",
+    "via": [
+      "NH 16",
+      "Berhampur"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
     "to": "kolkata",
     "toName": "Kolkata",
     "toState": "west-bengal",
@@ -473,213 +680,6 @@
     "duration": "9-11",
     "slug": "bhubaneswar-to-new-town-kolkata",
     "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 60,
-    "duration": "1-2",
-    "slug": "bhubaneswar-to-puri",
-    "via": [
-      "NH 316"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 30,
-    "duration": "0-1",
-    "slug": "bhubaneswar-to-cuttack",
-    "via": [
-      "NH 16"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 350,
-    "duration": "6-7",
-    "slug": "bhubaneswar-to-rourkela",
-    "via": [
-      "NH 49"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 302,
-    "duration": "6-8",
-    "slug": "bhubaneswar-to-sambalpur",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 199,
-    "duration": "3-5",
-    "slug": "bhubaneswar-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 229,
-    "duration": "4-6",
-    "slug": "bhubaneswar-to-balasore",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 65,
-    "duration": "1-2",
-    "slug": "bhubaneswar-to-konark",
-    "via": [
-      "Marine Drive Road"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 108,
-    "duration": "2-4",
-    "slug": "bhubaneswar-to-chilika",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 60,
-    "duration": "1-3",
-    "slug": "bhubaneswar-to-dhenkanal",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 475,
-    "duration": "9-11",
-    "slug": "bhubaneswar-to-koraput",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 367,
-    "duration": "7-9",
-    "slug": "bhubaneswar-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 150,
-    "duration": "3-4",
-    "slug": "bhubaneswar-to-angul",
-    "via": [
-      "NH 55"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 333,
-    "duration": "6-8",
-    "slug": "bhubaneswar-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "bhubaneswar-to-baripada",
-    "via": [
-      "NH 49"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 489,
-    "duration": "9-11",
-    "slug": "bhubaneswar-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 195,
-    "duration": "3-4",
-    "slug": "bhubaneswar-to-gopalpur",
-    "via": [
-      "NH 16",
-      "Berhampur"
-    ]
   },
   {
     "from": "bhubaneswar",
@@ -1561,6 +1561,20 @@
     "via": [
       "Cuttack",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 284,
+    "duration": "5-6",
+    "slug": "bhubaneswar-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

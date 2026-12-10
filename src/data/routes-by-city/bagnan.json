@@ -1691,5 +1691,19 @@
       "Hazaribagh",
       "Bokaro"
     ]
+  },
+  {
+    "from": "bagnan",
+    "fromName": "Bagnan",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 260,
+    "duration": "5-5.5",
+    "slug": "bagnan-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

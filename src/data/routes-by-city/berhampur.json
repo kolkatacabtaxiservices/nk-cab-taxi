@@ -3,30 +3,6 @@
     "from": "berhampur",
     "fromName": "Berhampur",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 674,
-    "duration": "13-15",
-    "slug": "berhampur-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 587,
-    "duration": "11-13",
-    "slug": "berhampur-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -60,6 +36,203 @@
     "via": [
       "NH 16"
     ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "berhampur-to-puri",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "berhampur-to-cuttack",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "7-9",
+    "slug": "berhampur-to-rourkela",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "berhampur-to-sambalpur",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 420,
+    "duration": "8-9",
+    "slug": "berhampur-to-balasore",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "berhampur-to-konark",
+    "via": [
+      "Puri"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "berhampur-to-dhenkanal",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "berhampur-to-koraput",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "berhampur-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "berhampur-to-angul",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "berhampur-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 455,
+    "duration": "8-10",
+    "slug": "berhampur-to-baripada",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "berhampur-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 674,
+    "duration": "13-15",
+    "slug": "berhampur-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 587,
+    "duration": "11-13",
+    "slug": "berhampur-to-ranchi",
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1040,179 +1213,6 @@
     "from": "berhampur",
     "fromName": "Berhampur",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 170,
-    "duration": "3-4",
-    "slug": "berhampur-to-puri",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "berhampur-to-cuttack",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 415,
-    "duration": "7-9",
-    "slug": "berhampur-to-rourkela",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "berhampur-to-sambalpur",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 420,
-    "duration": "8-9",
-    "slug": "berhampur-to-balasore",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "berhampur-to-konark",
-    "via": [
-      "Puri"
-    ]
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "berhampur-to-dhenkanal",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "berhampur-to-koraput",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "berhampur-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "berhampur-to-angul",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "berhampur-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 455,
-    "duration": "8-10",
-    "slug": "berhampur-to-baripada",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "berhampur-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "berhampur",
-    "fromName": "Berhampur",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1717,6 +1717,20 @@
     "via": [
       "Varanasi",
       "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "berhampur",
+    "fromName": "Berhampur",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-9.5",
+    "slug": "berhampur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

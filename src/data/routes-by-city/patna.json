@@ -3,22 +3,6 @@
     "from": "patna",
     "fromName": "Patna",
     "fromState": "bihar",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 600,
-    "duration": "11-13",
-    "slug": "patna-to-kolkata",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "patna",
-    "fromName": "Patna",
-    "fromState": "bihar",
     "to": "gaya",
     "toName": "Gaya",
     "toState": "bihar",
@@ -41,49 +25,6 @@
     "slug": "patna-to-nalanda",
     "via": [
       "NH 20"
-    ]
-  },
-  {
-    "from": "patna",
-    "fromName": "Patna",
-    "fromState": "bihar",
-    "to": "varanasi",
-    "toName": "Varanasi",
-    "toState": "uttar-pradesh",
-    "distance": 295,
-    "duration": "5-6",
-    "slug": "patna-to-varanasi",
-    "via": [
-      "NH 19"
-    ]
-  },
-  {
-    "from": "patna",
-    "fromName": "Patna",
-    "fromState": "bihar",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 328,
-    "duration": "6-8",
-    "slug": "patna-to-ranchi",
-    "via": [
-      "NH 139"
-    ]
-  },
-  {
-    "from": "patna",
-    "fromName": "Patna",
-    "fromState": "bihar",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 370,
-    "duration": "7-9",
-    "slug": "patna-to-jamshedpur",
-    "via": [
-      "Hazaribagh",
-      "NH 33"
     ]
   },
   {
@@ -127,6 +68,79 @@
     "slug": "patna-to-bodh-gaya",
     "via": [
       "Gaya"
+    ]
+  },
+  {
+    "from": "patna",
+    "fromName": "Patna",
+    "fromState": "bihar",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 655,
+    "duration": "13-13.5",
+    "slug": "patna-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "patna",
+    "fromName": "Patna",
+    "fromState": "bihar",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 600,
+    "duration": "11-13",
+    "slug": "patna-to-kolkata",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad",
+      "NH 19"
+    ]
+  },
+  {
+    "from": "patna",
+    "fromName": "Patna",
+    "fromState": "bihar",
+    "to": "varanasi",
+    "toName": "Varanasi",
+    "toState": "uttar-pradesh",
+    "distance": 295,
+    "duration": "5-6",
+    "slug": "patna-to-varanasi",
+    "via": [
+      "NH 19"
+    ]
+  },
+  {
+    "from": "patna",
+    "fromName": "Patna",
+    "fromState": "bihar",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 328,
+    "duration": "6-8",
+    "slug": "patna-to-ranchi",
+    "via": [
+      "NH 139"
+    ]
+  },
+  {
+    "from": "patna",
+    "fromName": "Patna",
+    "fromState": "bihar",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 370,
+    "duration": "7-9",
+    "slug": "patna-to-jamshedpur",
+    "via": [
+      "Hazaribagh",
+      "NH 33"
     ]
   },
   {

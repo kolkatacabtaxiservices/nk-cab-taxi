@@ -1690,5 +1690,19 @@
       "Gaya",
       "Varanasi"
     ]
+  },
+  {
+    "from": "beldanga",
+    "fromName": "Beldanga",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 440,
+    "duration": "8-9",
+    "slug": "beldanga-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

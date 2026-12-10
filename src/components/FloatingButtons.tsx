@@ -22,7 +22,7 @@ export default function FloatingButtons() {
         href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a cab. Please share the details.')}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-4 sm:bottom-6 right-4 sm:right-6 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-[#1f8a54] text-white rounded-full flex items-center justify-center ring-2 ring-white/25 shadow-[3px_3px_0_#101c24] hover:shadow-[5px_5px_0_#101c24] hover:-translate-x-0.5 hover:-translate-y-0.5 transition-all"
+        className="fixed bottom-4 sm:bottom-6 right-4 sm:right-6 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-[#15803d] text-white rounded-full flex items-center justify-center ring-2 ring-white/25 shadow-[3px_3px_0_#101c24] hover:shadow-[5px_5px_0_#101c24] hover:-translate-x-0.5 hover:-translate-y-0.5 transition-all"
         aria-label="Message us on WhatsApp"
         title="Message us on WhatsApp"
         id="whatsapp-float"

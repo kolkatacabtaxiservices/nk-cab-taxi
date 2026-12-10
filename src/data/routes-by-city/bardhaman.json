@@ -15,30 +15,6 @@
     "from": "bardhaman",
     "fromName": "Bardhaman",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 339,
-    "duration": "6-8",
-    "slug": "bardhaman-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "bardhaman",
-    "fromName": "Bardhaman",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 505,
-    "duration": "10-12",
-    "slug": "bardhaman-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "bardhaman",
-    "fromName": "Bardhaman",
-    "fromState": "west-bengal",
     "to": "durgapur",
     "toName": "Durgapur",
     "toState": "west-bengal",
@@ -923,6 +899,30 @@
     "from": "bardhaman",
     "fromName": "Bardhaman",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 339,
+    "duration": "6-8",
+    "slug": "bardhaman-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "bardhaman",
+    "fromName": "Bardhaman",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 505,
+    "duration": "10-12",
+    "slug": "bardhaman-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "bardhaman",
+    "fromName": "Bardhaman",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1665,6 +1665,20 @@
     "via": [
       "Dhanbad",
       "Asansol"
+    ]
+  },
+  {
+    "from": "bardhaman",
+    "fromName": "Bardhaman",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-7",
+    "slug": "bardhaman-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

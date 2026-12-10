@@ -127,7 +127,7 @@ export default function ContactPage() {
 
               <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer"
                 className="group mt-4 p-5 flex items-center gap-4 rounded-xl border border-[#f59e0b]/45 bg-[#fdf6ea] hover:shadow-[4px_4px_0_rgba(245,158,11,0.45)] transition-all">
-                <span className="w-11 h-11 bg-[#f59e0b] text-white rounded grid place-items-center shrink-0"><Star size={20} className="fill-white" /></span>
+                <span className="w-11 h-11 bg-[#f59e0b] text-[#101c24] rounded grid place-items-center shrink-0"><Star size={20} className="fill-[#101c24]" /></span>
                 <div className="flex-1 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="nk-display text-lg text-[#101c24]">Google Business</span>

@@ -3,22 +3,6 @@
     "from": "khunti",
     "fromName": "Khunti",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 340,
-    "duration": "6-7",
-    "slug": "khunti-to-kolkata",
-    "via": [
-      "Ranchi",
-      "Jamshedpur",
-      "NH 6"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -41,6 +25,354 @@
     "slug": "khunti-to-jamshedpur",
     "via": [
       "Ranchi Road"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "khunti-to-dhanbad",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2-4",
+    "slug": "khunti-to-bokaro",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "khunti-to-hazaribagh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "khunti-to-deoghar",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "khunti-to-giridih",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 95,
+    "duration": "1-3",
+    "slug": "khunti-to-ramgarh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "khunti-to-palamu",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2-4",
+    "slug": "khunti-to-netarhat",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "khunti-to-betla",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "khunti-to-dumka",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 115,
+    "duration": "2-3",
+    "slug": "khunti-to-chaibasa",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 435,
+    "duration": "8-9",
+    "slug": "khunti-to-sahebganj",
+    "via": [
+      "Bokaro",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "khunti-to-godda",
+    "via": [
+      "Bokaro",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 150,
+    "duration": "2-4",
+    "slug": "khunti-to-latehar",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "khunti-to-tatanagar",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "khunti-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 110,
+    "duration": "2-3",
+    "slug": "khunti-to-gumla",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "khunti-to-simdega",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "khunti-to-chatra",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "khunti-to-lohardaga",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 400,
+    "duration": "7-9",
+    "slug": "khunti-to-pakur",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "khunti-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "khunti-to-koderma",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 125,
+    "duration": "2-3",
+    "slug": "khunti-to-seraikela",
+    "via": []
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 340,
+    "duration": "6-7",
+    "slug": "khunti-to-kolkata",
+    "via": [
+      "Ranchi",
+      "Jamshedpur",
+      "NH 6"
     ]
   },
   {
@@ -1270,338 +1602,6 @@
     "from": "khunti",
     "fromName": "Khunti",
     "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "khunti-to-dhanbad",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2-4",
-    "slug": "khunti-to-bokaro",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "khunti-to-hazaribagh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "khunti-to-deoghar",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "khunti-to-giridih",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 95,
-    "duration": "1-3",
-    "slug": "khunti-to-ramgarh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "khunti-to-palamu",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2-4",
-    "slug": "khunti-to-netarhat",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "khunti-to-betla",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "khunti-to-dumka",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 115,
-    "duration": "2-3",
-    "slug": "khunti-to-chaibasa",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 435,
-    "duration": "8-9",
-    "slug": "khunti-to-sahebganj",
-    "via": [
-      "Bokaro",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "khunti-to-godda",
-    "via": [
-      "Bokaro",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 150,
-    "duration": "2-4",
-    "slug": "khunti-to-latehar",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "khunti-to-tatanagar",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "khunti-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 110,
-    "duration": "2-3",
-    "slug": "khunti-to-gumla",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "khunti-to-simdega",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "khunti-to-chatra",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "khunti-to-lohardaga",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 400,
-    "duration": "7-9",
-    "slug": "khunti-to-pakur",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "khunti-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "khunti-to-koderma",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 125,
-    "duration": "2-3",
-    "slug": "khunti-to-seraikela",
-    "via": []
-  },
-  {
-    "from": "khunti",
-    "fromName": "Khunti",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1716,6 +1716,20 @@
     "via": [
       "Ranchi",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "khunti",
+    "fromName": "Khunti",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "khunti-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

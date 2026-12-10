@@ -18,30 +18,6 @@
     "from": "siliguri",
     "fromName": "Siliguri",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 634,
-    "duration": "12-14",
-    "slug": "siliguri-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "siliguri",
-    "fromName": "Siliguri",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 990,
-    "duration": "19-21",
-    "slug": "siliguri-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "siliguri",
-    "fromName": "Siliguri",
-    "fromState": "west-bengal",
     "to": "darjeeling",
     "toName": "Darjeeling",
     "toState": "west-bengal",
@@ -985,6 +961,30 @@
     "from": "siliguri",
     "fromName": "Siliguri",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 634,
+    "duration": "12-14",
+    "slug": "siliguri-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 990,
+    "duration": "19-21",
+    "slug": "siliguri-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1716,6 +1716,20 @@
     "via": [
       "Varanasi",
       "Patna"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 765,
+    "duration": "15-15.5",
+    "slug": "siliguri-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

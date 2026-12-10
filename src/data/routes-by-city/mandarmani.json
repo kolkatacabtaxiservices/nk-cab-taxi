@@ -19,30 +19,6 @@
     "from": "mandarmani",
     "fromName": "Mandarmani",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 401,
-    "duration": "8-10",
-    "slug": "mandarmani-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "mandarmani",
-    "fromName": "Mandarmani",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 322,
-    "duration": "6-8",
-    "slug": "mandarmani-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "mandarmani",
-    "fromName": "Mandarmani",
-    "fromState": "west-bengal",
     "to": "digha",
     "toName": "Digha",
     "toState": "west-bengal",
@@ -956,6 +932,30 @@
     "from": "mandarmani",
     "fromName": "Mandarmani",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 401,
+    "duration": "8-10",
+    "slug": "mandarmani-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "mandarmani",
+    "fromName": "Mandarmani",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 322,
+    "duration": "6-8",
+    "slug": "mandarmani-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "mandarmani",
+    "fromName": "Mandarmani",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1693,6 +1693,20 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
+    ]
+  },
+  {
+    "from": "mandarmani",
+    "fromName": "Mandarmani",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 175,
+    "duration": "3-3.5",
+    "slug": "mandarmani-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

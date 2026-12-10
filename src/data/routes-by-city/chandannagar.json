@@ -1684,5 +1684,19 @@
       "Hazaribagh",
       "Bokaro"
     ]
+  },
+  {
+    "from": "chandannagar",
+    "fromName": "Chandannagar",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "chandannagar-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

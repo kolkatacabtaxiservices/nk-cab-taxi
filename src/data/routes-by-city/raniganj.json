@@ -1738,5 +1738,19 @@
       "Asansol",
       "Dhanbad"
     ]
+  },
+  {
+    "from": "raniganj",
+    "fromName": "Raniganj",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 370,
+    "duration": "7-7.5",
+    "slug": "raniganj-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

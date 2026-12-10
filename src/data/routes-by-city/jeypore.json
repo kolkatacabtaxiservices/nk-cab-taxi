@@ -3,30 +3,6 @@
     "from": "jeypore",
     "fromName": "Jeypore",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 950,
-    "duration": "19-20",
-    "slug": "jeypore-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 746,
-    "duration": "14-16",
-    "slug": "jeypore-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -45,6 +21,216 @@
     "distance": 30,
     "duration": "0-1",
     "slug": "jeypore-to-koraput",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 460,
+    "duration": "8-10",
+    "slug": "jeypore-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 500,
+    "duration": "9-11",
+    "slug": "jeypore-to-cuttack",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 540,
+    "duration": "10-11",
+    "slug": "jeypore-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "7-9",
+    "slug": "jeypore-to-sambalpur",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "jeypore-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 660,
+    "duration": "12-14",
+    "slug": "jeypore-to-balasore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "jeypore-to-konark",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "jeypore-to-chilika",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 480,
+    "duration": "9-10",
+    "slug": "jeypore-to-dhenkanal",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "jeypore-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 440,
+    "duration": "8-9",
+    "slug": "jeypore-to-angul",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 470,
+    "duration": "9-10",
+    "slug": "jeypore-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 675,
+    "duration": "12-14",
+    "slug": "jeypore-to-baripada",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "jeypore-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 950,
+    "duration": "19-20",
+    "slug": "jeypore-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 746,
+    "duration": "14-16",
+    "slug": "jeypore-to-ranchi",
     "via": []
   },
   {
@@ -1026,192 +1212,6 @@
     "from": "jeypore",
     "fromName": "Jeypore",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 460,
-    "duration": "8-10",
-    "slug": "jeypore-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 500,
-    "duration": "9-11",
-    "slug": "jeypore-to-cuttack",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 540,
-    "duration": "10-11",
-    "slug": "jeypore-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 415,
-    "duration": "7-9",
-    "slug": "jeypore-to-sambalpur",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "jeypore-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 660,
-    "duration": "12-14",
-    "slug": "jeypore-to-balasore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "jeypore-to-konark",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "jeypore-to-chilika",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 480,
-    "duration": "9-10",
-    "slug": "jeypore-to-dhenkanal",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "jeypore-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 440,
-    "duration": "8-9",
-    "slug": "jeypore-to-angul",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 470,
-    "duration": "9-10",
-    "slug": "jeypore-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 675,
-    "duration": "12-14",
-    "slug": "jeypore-to-baripada",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 330,
-    "duration": "6-7",
-    "slug": "jeypore-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "jeypore",
-    "fromName": "Jeypore",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1707,6 +1707,20 @@
     "slug": "jeypore-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "jeypore",
+    "fromName": "Jeypore",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 715,
+    "duration": "14-14.5",
+    "slug": "jeypore-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

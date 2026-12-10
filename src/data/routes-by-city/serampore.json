@@ -1686,5 +1686,19 @@
       "Bokaro",
       "Hazaribagh"
     ]
+  },
+  {
+    "from": "serampore",
+    "fromName": "Serampore",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 320,
+    "duration": "6-6.5",
+    "slug": "serampore-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

@@ -3,36 +3,12 @@
     "from": "palamu",
     "fromName": "Palamu",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 601,
-    "duration": "12-14",
-    "slug": "palamu-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
     "distance": 180,
     "duration": "3-5",
     "slug": "palamu-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 562,
-    "duration": "11-13",
-    "slug": "palamu-to-bhubaneswar",
     "via": []
   },
   {
@@ -98,6 +74,316 @@
     "via": [
       "Daltonganj Road"
     ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "palamu-to-jamshedpur",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "palamu-to-dhanbad",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "palamu-to-hazaribagh",
+    "via": []
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "palamu-to-deoghar",
+    "via": [
+      "Gaya",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 305,
+    "duration": "5-7",
+    "slug": "palamu-to-giridih",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "palamu-to-ramgarh",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 420,
+    "duration": "8-9",
+    "slug": "palamu-to-dumka",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "palamu-to-chaibasa",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 505,
+    "duration": "9-11",
+    "slug": "palamu-to-sahebganj",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 435,
+    "duration": "8-9",
+    "slug": "palamu-to-godda",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "palamu-to-tatanagar",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "palamu-to-adityapur",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "palamu-to-khunti",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "palamu-to-gumla",
+    "via": []
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "palamu-to-simdega",
+    "via": []
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 110,
+    "duration": "2-3",
+    "slug": "palamu-to-lohardaga",
+    "via": []
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 505,
+    "duration": "9-11",
+    "slug": "palamu-to-pakur",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "palamu-to-jamtara",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "palamu-to-koderma",
+    "via": [
+      "Hazaribagh",
+      "Gaya"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "palamu-to-seraikela",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 601,
+    "duration": "12-14",
+    "slug": "palamu-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 562,
+    "duration": "11-13",
+    "slug": "palamu-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "palamu",
@@ -1305,292 +1591,6 @@
     "from": "palamu",
     "fromName": "Palamu",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "palamu-to-jamshedpur",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "palamu-to-dhanbad",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "palamu-to-hazaribagh",
-    "via": []
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "palamu-to-deoghar",
-    "via": [
-      "Gaya",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 305,
-    "duration": "5-7",
-    "slug": "palamu-to-giridih",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "palamu-to-ramgarh",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 420,
-    "duration": "8-9",
-    "slug": "palamu-to-dumka",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "palamu-to-chaibasa",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 505,
-    "duration": "9-11",
-    "slug": "palamu-to-sahebganj",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 435,
-    "duration": "8-9",
-    "slug": "palamu-to-godda",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "palamu-to-tatanagar",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "palamu-to-adityapur",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "palamu-to-khunti",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "palamu-to-gumla",
-    "via": []
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "palamu-to-simdega",
-    "via": []
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 110,
-    "duration": "2-3",
-    "slug": "palamu-to-lohardaga",
-    "via": []
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 505,
-    "duration": "9-11",
-    "slug": "palamu-to-pakur",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "palamu-to-jamtara",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "palamu-to-koderma",
-    "via": [
-      "Hazaribagh",
-      "Gaya"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "palamu-to-seraikela",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "palamu",
-    "fromName": "Palamu",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1694,6 +1694,20 @@
     "slug": "palamu-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "palamu",
+    "fromName": "Palamu",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 560,
+    "duration": "11-11.5",
+    "slug": "palamu-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

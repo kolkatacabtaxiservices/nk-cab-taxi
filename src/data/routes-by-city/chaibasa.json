@@ -3,18 +3,6 @@
     "from": "chaibasa",
     "fromName": "Chaibasa",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 342,
-    "duration": "6-8",
-    "slug": "chaibasa-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -29,18 +17,6 @@
     "from": "chaibasa",
     "fromName": "Chaibasa",
     "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 326,
-    "duration": "6-8",
-    "slug": "chaibasa-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -50,6 +26,366 @@
     "via": [
       "NH 75"
     ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "chaibasa-to-dhanbad",
+    "via": [
+      "Jamshedpur",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "chaibasa-to-bokaro",
+    "via": [
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "chaibasa-to-hazaribagh",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "chaibasa-to-deoghar",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "chaibasa-to-giridih",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "chaibasa-to-ramgarh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "chaibasa-to-palamu",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "chaibasa-to-netarhat",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 305,
+    "duration": "5-7",
+    "slug": "chaibasa-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "chaibasa-to-dumka",
+    "via": [
+      "Jamshedpur",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 450,
+    "duration": "8-10",
+    "slug": "chaibasa-to-sahebganj",
+    "via": [
+      "Dhanbad",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "chaibasa-to-godda",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "chaibasa-to-latehar",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 75,
+    "duration": "1-2",
+    "slug": "chaibasa-to-tatanagar",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 70,
+    "duration": "1-2",
+    "slug": "chaibasa-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 115,
+    "duration": "2-3",
+    "slug": "chaibasa-to-khunti",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "chaibasa-to-gumla",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "chaibasa-to-simdega",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "chaibasa-to-chatra",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "chaibasa-to-lohardaga",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 400,
+    "duration": "7-9",
+    "slug": "chaibasa-to-pakur",
+    "via": [
+      "Asansol",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "chaibasa-to-jamtara",
+    "via": [
+      "Jamshedpur",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 285,
+    "duration": "5-6",
+    "slug": "chaibasa-to-koderma",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 25,
+    "duration": "0-1",
+    "slug": "chaibasa-to-seraikela",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 342,
+    "duration": "6-8",
+    "slug": "chaibasa-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 326,
+    "duration": "6-8",
+    "slug": "chaibasa-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "chaibasa",
@@ -1246,342 +1582,6 @@
     "from": "chaibasa",
     "fromName": "Chaibasa",
     "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "chaibasa-to-dhanbad",
-    "via": [
-      "Jamshedpur",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "chaibasa-to-bokaro",
-    "via": [
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "chaibasa-to-hazaribagh",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "chaibasa-to-deoghar",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "chaibasa-to-giridih",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 170,
-    "duration": "3-4",
-    "slug": "chaibasa-to-ramgarh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "chaibasa-to-palamu",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "chaibasa-to-netarhat",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 305,
-    "duration": "5-7",
-    "slug": "chaibasa-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "chaibasa-to-dumka",
-    "via": [
-      "Jamshedpur",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 450,
-    "duration": "8-10",
-    "slug": "chaibasa-to-sahebganj",
-    "via": [
-      "Dhanbad",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "chaibasa-to-godda",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "chaibasa-to-latehar",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 75,
-    "duration": "1-2",
-    "slug": "chaibasa-to-tatanagar",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 70,
-    "duration": "1-2",
-    "slug": "chaibasa-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 115,
-    "duration": "2-3",
-    "slug": "chaibasa-to-khunti",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "chaibasa-to-gumla",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "chaibasa-to-simdega",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "chaibasa-to-chatra",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "chaibasa-to-lohardaga",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 400,
-    "duration": "7-9",
-    "slug": "chaibasa-to-pakur",
-    "via": [
-      "Asansol",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "chaibasa-to-jamtara",
-    "via": [
-      "Jamshedpur",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 285,
-    "duration": "5-6",
-    "slug": "chaibasa-to-koderma",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 25,
-    "duration": "0-1",
-    "slug": "chaibasa-to-seraikela",
-    "via": []
-  },
-  {
-    "from": "chaibasa",
-    "fromName": "Chaibasa",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1696,6 +1696,20 @@
     "via": [
       "Ranchi",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "chaibasa",
+    "fromName": "Chaibasa",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-5.5",
+    "slug": "chaibasa-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

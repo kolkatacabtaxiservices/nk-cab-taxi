@@ -3,21 +3,6 @@
     "from": "simdega",
     "fromName": "Simdega",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 460,
-    "duration": "9-10",
-    "slug": "simdega-to-kolkata",
-    "via": [
-      "Ranchi",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -55,6 +40,336 @@
     "slug": "simdega-to-latehar",
     "via": [
       "Gumla Road"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "simdega-to-dhanbad",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-6",
+    "slug": "simdega-to-bokaro",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 235,
+    "duration": "4-6",
+    "slug": "simdega-to-hazaribagh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "simdega-to-deoghar",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "simdega-to-giridih",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "simdega-to-ramgarh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "simdega-to-palamu",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "simdega-to-netarhat",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "simdega-to-betla",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "simdega-to-dumka",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "simdega-to-chaibasa",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 530,
+    "duration": "10-11",
+    "slug": "simdega-to-sahebganj",
+    "via": [
+      "Ranchi",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 475,
+    "duration": "9-10",
+    "slug": "simdega-to-godda",
+    "via": [
+      "Deoghar",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "simdega-to-tatanagar",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "simdega-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "simdega-to-khunti",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 75,
+    "duration": "1-2",
+    "slug": "simdega-to-gumla",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "simdega-to-chatra",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "simdega-to-lohardaga",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 500,
+    "duration": "9-11",
+    "slug": "simdega-to-pakur",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "simdega-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "simdega-to-koderma",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "simdega-to-seraikela",
+    "via": []
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 460,
+    "duration": "9-10",
+    "slug": "simdega-to-kolkata",
+    "via": [
+      "Ranchi",
+      "Jamshedpur"
     ]
   },
   {
@@ -1265,321 +1580,6 @@
     "from": "simdega",
     "fromName": "Simdega",
     "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "simdega-to-dhanbad",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 270,
-    "duration": "5-6",
-    "slug": "simdega-to-bokaro",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 235,
-    "duration": "4-6",
-    "slug": "simdega-to-hazaribagh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "simdega-to-deoghar",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "simdega-to-giridih",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "simdega-to-ramgarh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "simdega-to-palamu",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "simdega-to-netarhat",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "simdega-to-betla",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "simdega-to-dumka",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "simdega-to-chaibasa",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 530,
-    "duration": "10-11",
-    "slug": "simdega-to-sahebganj",
-    "via": [
-      "Ranchi",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 475,
-    "duration": "9-10",
-    "slug": "simdega-to-godda",
-    "via": [
-      "Deoghar",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "simdega-to-tatanagar",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "simdega-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "simdega-to-khunti",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 75,
-    "duration": "1-2",
-    "slug": "simdega-to-gumla",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "simdega-to-chatra",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "simdega-to-lohardaga",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 500,
-    "duration": "9-11",
-    "slug": "simdega-to-pakur",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "simdega-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "simdega-to-koderma",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "simdega-to-seraikela",
-    "via": []
-  },
-  {
-    "from": "simdega",
-    "fromName": "Simdega",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1693,6 +1693,20 @@
     "via": [
       "Varanasi",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "simdega",
+    "fromName": "Simdega",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "8-8.5",
+    "slug": "simdega-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

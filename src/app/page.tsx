@@ -25,7 +25,7 @@ import {
 const GoogleMapEmbed = nextDynamic(() => import('@/components/GoogleMapEmbed'), {
   loading: () => (
     <div className="py-16 text-center">
-      <div className="inline-flex items-center gap-3 px-6 py-3 bg-[#101c24]/5 rounded-full nk-mono text-[#14202b]/50 text-xs border border-[rgba(16,28,36,0.1)] uppercase tracking-wider">
+      <div className="inline-flex items-center gap-3 px-6 py-3 bg-[#101c24]/5 rounded-full nk-mono text-[#14202b]/75 text-xs border border-[rgba(16,28,36,0.1)] uppercase tracking-wider">
         <div className="w-4 h-4 border-2 border-[#9f1239]/30 border-t-[#9f1239] rounded-full animate-spin" />
         Pulling up the map…
       </div>
@@ -176,7 +176,7 @@ export default async function HomePage() {
                 </a>
               </div>
 
-              <div className="flex flex-wrap gap-x-5 gap-y-2 nk-mono text-[11px] uppercase tracking-wider text-white/60">
+              <div className="flex flex-wrap gap-x-5 gap-y-2 nk-mono text-[11px] uppercase tracking-wider text-white/75">
                 <span className="flex items-center gap-1.5"><CheckCircle size={13} className="text-[#7fd6a3]" /> Police-verified drivers</span>
                 <span className="flex items-center gap-1.5"><CheckCircle size={13} className="text-[#7fd6a3]" /> No return charges</span>
                 <span className="flex items-center gap-1.5"><Star size={13} className="text-[#f59e0b] fill-[#f59e0b]" /> Route-specific quotations</span>
@@ -202,7 +202,7 @@ export default async function HomePage() {
               ].map(([v, l]) => (
                 <div key={l} className="px-4 py-3.5 first:pl-0">
                   <p className="nk-mono text-white text-lg font-bold leading-none">{v}</p>
-                  <p className="nk-mono text-white/40 text-[10px] uppercase tracking-wider mt-1">{l}</p>
+                  <p className="nk-mono text-white/75 text-[10px] uppercase tracking-wider mt-1">{l}</p>
                 </div>
               ))}
             </div>
@@ -250,7 +250,7 @@ export default async function HomePage() {
               <div key={stat.label} className="border-r border-b border-[rgba(16,28,36,0.14)] p-4 sm:p-8 hover:bg-white transition-colors group">
                 <p className="nk-display text-3xl sm:text-5xl text-[#101c24] group-hover:text-[#881337] transition-colors leading-none">{stat.value}</p>
                 <p className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/70 mt-3 font-semibold">{stat.label}</p>
-                <p className="text-xs text-[#14202b]/45 mt-1">{stat.sub}</p>
+                <p className="text-xs text-[#14202b]/75 mt-1">{stat.sub}</p>
               </div>
             ))}
           </div>
@@ -267,7 +267,7 @@ export default async function HomePage() {
                 Every type of <span className="text-gradient">cab &amp; taxi</span>
               </h2>
             </div>
-            <p className="text-[#14202b]/60 max-w-sm md:text-right text-sm">
+            <p className="text-[#14202b]/75 max-w-sm md:text-right text-sm">
               Local rides to long-distance trips, weddings to corporate travel — across Kolkata &amp; East India.
             </p>
           </div>
@@ -282,10 +282,10 @@ export default async function HomePage() {
                   <div className="w-11 h-11 bg-[#101c24] text-white rounded flex items-center justify-center group-hover:bg-[#9f1239] transition-colors">
                     {iconMap[service.icon] || <Car className="w-5 h-5" />}
                   </div>
-                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">0{idx + 1}</span>
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">0{idx + 1}</span>
                 </div>
                 <h3 className="nk-display text-lg text-[#101c24] mb-1.5 group-hover:text-[#881337] transition-colors">{service.name}</h3>
-                <p className="text-[#14202b]/55 text-sm leading-relaxed flex-1">{service.description}</p>
+                <p className="text-[#14202b]/75 text-sm leading-relaxed flex-1">{service.description}</p>
                 <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[11px] uppercase tracking-wider font-bold mt-4 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
                   Explore <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
                 </span>
@@ -305,7 +305,7 @@ export default async function HomePage() {
                 Cab service across <span className="text-gradient">West Bengal</span>
               </h2>
             </div>
-            <p className="text-[#14202b]/60 max-w-sm md:text-right text-sm">
+            <p className="text-[#14202b]/75 max-w-sm md:text-right text-sm">
               Pickup from every corner of West Bengal — all {wbCities.length}+ cities, hill stations, beaches &amp; heritage towns.
             </p>
           </div>
@@ -340,7 +340,7 @@ export default async function HomePage() {
                 <span className="nk-mono w-10 h-10 bg-[#9f1239] text-white rounded grid place-items-center text-sm font-bold">JH</span>
                 <div>
                   <h3 className="nk-display text-xl text-[#101c24]">Jharkhand</h3>
-                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40">Ranchi · Jamshedpur · Dhanbad</p>
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">Ranchi · Jamshedpur · Dhanbad</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -355,10 +355,10 @@ export default async function HomePage() {
 
             <div className="nk-ticket p-6" style={{ borderTop: '3px solid #f59e0b' }}>
               <div className="flex items-center gap-3 mb-5">
-                <span className="nk-mono w-10 h-10 bg-[#f59e0b] text-white rounded grid place-items-center text-sm font-bold">OD</span>
+                <span className="nk-mono w-10 h-10 bg-[#f59e0b] text-[#101c24] rounded grid place-items-center text-sm font-bold">OD</span>
                 <div>
                   <h3 className="nk-display text-xl text-[#101c24]">Odisha</h3>
-                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40">Bhubaneswar · Puri · Cuttack</p>
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">Bhubaneswar · Puri · Cuttack</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -380,7 +380,7 @@ export default async function HomePage() {
           <div className="max-w-2xl mb-10">
             <span className="nk-eyebrow nk-eyebrow-light mb-3">04 — Our footprint</span>
             <h2 className="nk-display text-3xl md:text-4xl text-white">Cab service across <span className="text-gradient-light">5 states</span></h2>
-            <p className="text-white/50 mt-3 text-sm">West Bengal, Jharkhand, Odisha, Bihar &amp; Uttar Pradesh — 80+ cities, 500+ routes, one operator.</p>
+            <p className="text-white/75 mt-3 text-sm">West Bengal, Jharkhand, Odisha, Bihar &amp; Uttar Pradesh — 80+ cities, 500+ routes, one operator.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {states.map((state) => (
@@ -388,7 +388,7 @@ export default async function HomePage() {
                 className="group relative border border-white/15 bg-white/[0.04] rounded-xl p-6 hover:bg-white/[0.08] hover:border-[#fb7185]/60 transition-all hover:-translate-y-1">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#fcd34d]">{state.no}</span>
                 <h3 className="nk-display text-white text-xl mt-2 mb-1 group-hover:text-[#fcd34d] transition-colors">{state.name}</h3>
-                <p className="text-white/55 text-xs leading-relaxed">{state.hubs}</p>
+                <p className="text-white/75 text-xs leading-relaxed">{state.hubs}</p>
                 <div className="mt-4 flex items-center justify-between pt-3 border-t border-white/10">
                   <span className="nk-mono text-[10px] uppercase tracking-wider text-[#fb7185] font-semibold">{state.cities}</span>
                   <ArrowRight size={14} className="text-[#fb7185] group-hover:translate-x-1 transition-transform" />
@@ -405,16 +405,16 @@ export default async function HomePage() {
         <div className="relative max-w-3xl mx-auto px-4 text-center">
           <span className="nk-eyebrow nk-eyebrow-light mb-4">05 — Fare quote</span>
           <h2 className="nk-display text-3xl md:text-5xl text-white mb-4">Kolkata cab <span className="italic text-gradient-light">fare quote</span></h2>
-          <p className="text-white/60 mb-8 max-w-xl mx-auto">Share your route and travel date — our team sends a personalised fare on WhatsApp. No hidden charges, no surge.</p>
+          <p className="text-white/75 mb-8 max-w-xl mx-auto">Share your route and travel date — our team sends a personalised fare on WhatsApp. No hidden charges, no surge.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#9f1239] hover:bg-[#881337] text-white font-bold rounded-lg text-sm uppercase tracking-wider shadow-[4px_4px_0_#0b1216] hover:shadow-[6px_6px_0_#0b1216] hover:-translate-x-0.5 hover:-translate-y-0.5 transition-all">
               <Phone size={16} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hi! I want to know the cab fare for my route.')}`} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hi! I want to know the cab fare for my route.')}`} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#15803d] hover:bg-[#166534] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
               WhatsApp for a quote
             </a>
           </div>
-          <p className="nk-mono text-white/40 text-[10px] uppercase tracking-wider mt-6">Usually replied within minutes · Available 24/7</p>
+          <p className="nk-mono text-white/75 text-[10px] uppercase tracking-wider mt-6">Usually replied within minutes · Available 24/7</p>
         </div>
       </section>
 
@@ -457,7 +457,7 @@ export default async function HomePage() {
               <span className="nk-eyebrow mb-3">07 — Routes</span>
               <h2 className="nk-display text-3xl md:text-4xl text-[#101c24]">Most booked <span className="text-gradient">routes</span></h2>
             </div>
-            <p className="text-[#14202b]/60 max-w-sm md:text-right text-sm">Top cab routes from Kolkata and across our service area</p>
+            <p className="text-[#14202b]/75 max-w-sm md:text-right text-sm">Top cab routes from Kolkata and across our service area</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
@@ -466,7 +466,7 @@ export default async function HomePage() {
                 <span className="nk-mono shrink-0 w-9 h-9 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><Route size={15} /></span>
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold text-[#101c24] text-sm truncate">{route.fromName} → {route.toName}</p>
-                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40 mt-0.5">{route.distance} km · get quote</p>
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 mt-0.5">{route.distance} km · get quote</p>
                 </div>
                 <ArrowRight size={14} className="text-[#9f1239] shrink-0 group-hover:translate-x-1 transition-transform" />
               </Link>
@@ -497,7 +497,7 @@ export default async function HomePage() {
           <div className="max-w-2xl mb-10">
             <span className="nk-eyebrow nk-eyebrow-light mb-3">08 — Why us</span>
             <h2 className="nk-display text-3xl md:text-4xl text-white"><span className="text-gradient-light">Plan</span> your next ride with clear details</h2>
-            <p className="text-white/50 mt-3 text-sm">Here&apos;s why so many riders in Kolkata choose us over app taxis and local fleets.</p>
+            <p className="text-white/75 mt-3 text-sm">Here&apos;s why so many riders in Kolkata choose us over app taxis and local fleets.</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 border border-white/10">
@@ -505,10 +505,10 @@ export default async function HomePage() {
               <div key={i} className="bg-[#0b1216] p-6 hover:bg-white/[0.03] transition-colors group">
                 <div className="flex items-start justify-between mb-4">
                   <span className="nk-mono w-11 h-11 bg-[#9f1239]/20 text-[#fb7185] rounded grid place-items-center group-hover:bg-[#9f1239] group-hover:text-white transition-colors">{item.icon}</span>
-                  <span className="nk-mono text-[10px] uppercase tracking-wider text-white/30">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-white/75">{String(i + 1).padStart(2, '0')}</span>
                 </div>
                 <h3 className="nk-display text-white text-lg mb-2">{item.title}</h3>
-                <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
+                <p className="text-white/75 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -523,9 +523,9 @@ export default async function HomePage() {
               <table className="w-full">
                 <thead>
                   <tr className="border-b border-white/10">
-                    <th className="nk-mono px-5 py-3 text-left text-white/40 text-[10px] uppercase tracking-wider font-semibold">Feature</th>
+                    <th className="nk-mono px-5 py-3 text-left text-white/75 text-[10px] uppercase tracking-wider font-semibold">Feature</th>
                     <th className="nk-mono px-5 py-3 text-center text-[#fb7185] text-[10px] uppercase tracking-wider font-semibold">NK Cab</th>
-                    <th className="nk-mono px-5 py-3 text-center text-white/40 text-[10px] uppercase tracking-wider font-semibold">Uber / Ola</th>
+                    <th className="nk-mono px-5 py-3 text-center text-white/75 text-[10px] uppercase tracking-wider font-semibold">Uber / Ola</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -541,7 +541,7 @@ export default async function HomePage() {
                     <tr key={i} className="border-b border-white/5">
                       <td className="px-5 py-3.5 text-white/70 text-sm font-medium">{feature}</td>
                       <td className="px-5 py-3.5 text-center text-[#7fd6a3] text-sm">{us}</td>
-                      <td className="px-5 py-3.5 text-center text-white/40 text-sm">{them}</td>
+                      <td className="px-5 py-3.5 text-center text-white/75 text-sm">{them}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -560,7 +560,7 @@ export default async function HomePage() {
           <div className="max-w-2xl mb-10">
             <span className="nk-eyebrow mb-3">09 — Plan your booking</span>
             <h2 className="nk-display text-3xl md:text-4xl text-[#101c24]">A cab for the <span className="text-gradient">trip you actually have</span></h2>
-            <p className="text-[#14202b]/60 mt-3 text-sm">Tell us the practical details and we will suggest the right service, vehicle and booking format.</p>
+            <p className="text-[#14202b]/75 mt-3 text-sm">Tell us the practical details and we will suggest the right service, vehicle and booking format.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -571,7 +571,7 @@ export default async function HomePage() {
                   <div className="w-10 h-10 bg-[#101c24] text-white rounded-full grid place-items-center nk-mono font-bold text-sm">{String(i + 1).padStart(2, '0')}</div>
                   <div>
                     <p className="text-[#101c24] font-bold text-sm">{t.name}</p>
-                    <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 flex items-center gap-1"><MapPin size={9} /> {t.location}</p>
+                    <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 flex items-center gap-1"><MapPin size={9} /> {t.location}</p>
                   </div>
                 </div>
               </div>
@@ -601,7 +601,7 @@ export default async function HomePage() {
           <div className="max-w-2xl mb-10">
             <span className="nk-eyebrow mb-3">10 — Festivals</span>
             <h2 className="nk-display text-3xl md:text-4xl text-[#101c24]">Festival &amp; <span className="text-gradient">seasonal service</span></h2>
-            <p className="text-[#14202b]/60 mt-3 text-sm max-w-lg">Durga Puja, Diwali, Christmas, summer vacations — personalised quotes, no surge, always available.</p>
+            <p className="text-[#14202b]/75 mt-3 text-sm max-w-lg">Durga Puja, Diwali, Christmas, summer vacations — personalised quotes, no surge, always available.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
@@ -620,7 +620,7 @@ export default async function HomePage() {
           </div>
           <div className="mt-6 bg-[#14312c] rounded-lg p-6 text-center">
             <p className="nk-display text-white text-xl mb-1">No surge pricing during festivals — guaranteed.</p>
-            <p className="text-white/60 text-sm">Unlike Ola and Uber, {BUSINESS.name} quotes the same way during Durga Puja, Diwali, Christmas &amp; all festivals. Call <a href={`tel:${BUSINESS.phone}`} className="nk-mono text-[#fcd34d] font-bold"> {BUSINESS.phone}</a></p>
+            <p className="text-white/75 text-sm">Unlike Ola and Uber, {BUSINESS.name} quotes the same way during Durga Puja, Diwali, Christmas &amp; all festivals. Call <a href={`tel:${BUSINESS.phone}`} className="nk-mono text-[#fcd34d] font-bold"> {BUSINESS.phone}</a></p>
           </div>
         </div>
       </section>
@@ -630,20 +630,20 @@ export default async function HomePage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="nk-eyebrow nk-eyebrow-light mb-4">Ready when you are</span>
           <h2 className="nk-display text-4xl md:text-6xl text-white mb-4">Reserve your <span className="italic text-gradient-light">Kolkata taxi</span> today</h2>
-          <p className="text-white/50 mb-8 max-w-lg mx-auto">Open round the clock. Confirmed in under two minutes, no app download.</p>
+          <p className="text-white/75 mb-8 max-w-lg mx-auto">Open round the clock. Confirmed in under two minutes, no app download.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-3 px-8 py-4 btn-primary text-sm uppercase tracking-wider">
               <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I want to book a cab in Kolkata.')}`} className="nk-mono inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white rounded-lg text-sm font-bold uppercase tracking-wider transition-colors">
+            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I want to book a cab in Kolkata.')}`} className="nk-mono inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#15803d] hover:bg-[#166534] text-white rounded-lg text-sm font-bold uppercase tracking-wider transition-colors">
               WhatsApp us
             </a>
           </div>
           <div className="flex flex-wrap justify-center gap-3 mt-6">
-            <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center gap-2 px-5 py-2.5 border border-white/15 text-white/60 hover:text-white rounded text-xs uppercase tracking-wider transition-colors">
+            <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center gap-2 px-5 py-2.5 border border-white/15 text-white/75 hover:text-white rounded text-xs uppercase tracking-wider transition-colors">
               <MapPin size={13} /> Find on Google Maps
             </a>
-            <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center gap-2 px-5 py-2.5 border border-white/15 text-white/60 hover:text-white rounded text-xs uppercase tracking-wider transition-colors">
+            <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center gap-2 px-5 py-2.5 border border-white/15 text-white/75 hover:text-white rounded text-xs uppercase tracking-wider transition-colors">
               <Star size={13} /> Leave a review
             </a>
           </div>
@@ -676,13 +676,13 @@ export default async function HomePage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
                   <div className="space-y-1.5">
                     <p className="font-bold text-white">NK Cab &amp; Taxi</p>
-                    <p className="text-white/50">Salt Lake Sector V, Kolkata</p>
-                    <p className="text-white/50">West Bengal, India — 700091</p>
+                    <p className="text-white/75">Salt Lake Sector V, Kolkata</p>
+                    <p className="text-white/75">West Bengal, India — 700091</p>
                   </div>
                   <div className="space-y-1.5">
                     <p><a href={`tel:${BUSINESS.phone}`} className="nk-mono text-[#fb7185] font-bold">{BUSINESS.phone}</a></p>
-                    <p><a href={`mailto:${BUSINESS.email}`} className="text-white/50 hover:text-white">{BUSINESS.email}</a></p>
-                    <p className="nk-mono text-white/40 text-xs uppercase tracking-wider">24/7 · 365 days</p>
+                    <p><a href={`mailto:${BUSINESS.email}`} className="text-white/75 hover:text-white">{BUSINESS.email}</a></p>
+                    <p className="nk-mono text-white/75 text-xs uppercase tracking-wider">24/7 · 365 days</p>
                   </div>
                 </div>
               </address>
@@ -702,7 +702,7 @@ export default async function HomePage() {
                     '80+ cities, 500+ routes covered',
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-2.5">
-                      <CheckCircle size={15} className="text-[#1f8a54] mt-0.5 shrink-0" />
+                      <CheckCircle size={15} className="text-[#15803d] mt-0.5 shrink-0" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -722,7 +722,7 @@ export default async function HomePage() {
                     { name: 'Kolkata to Darjeeling cab', href: '/routes/kolkata-to-darjeeling' },
                     { name: 'Kolkata to Puri cab', href: '/routes/kolkata-to-puri' },
                   ].map(({ name, href }) => (
-                    <Link key={href} href={href} className="nk-mono flex items-center gap-2 py-2 px-3 rounded text-xs text-white/60 hover:text-[#fcd34d] hover:bg-white/5 transition-all uppercase tracking-wider">
+                    <Link key={href} href={href} className="nk-mono flex items-center gap-2 py-2 px-3 rounded text-xs text-white/75 hover:text-[#fcd34d] hover:bg-white/5 transition-all uppercase tracking-wider">
                       <ArrowRight size={11} className="text-[#fb7185]" /> {name}
                     </Link>
                   ))}
@@ -769,7 +769,7 @@ export default async function HomePage() {
                   { name: 'Kharagpur', href: '/west-bengal/kharagpur' }, { name: 'Bardhaman', href: '/west-bengal/bardhaman' },
                   { name: 'Haldia', href: '/west-bengal/haldia' }, { name: 'Malda', href: '/west-bengal/malda' },
                   { name: 'Digha', href: '/west-bengal/digha' }, { name: 'Shantiniketan', href: '/west-bengal/bolpur-shantiniketan' },
-                ].map(c => <Link key={c.href} href={c.href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
+                ].map(c => <Link key={c.href} href={c.href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
               </div>
             </div>
             <div>
@@ -782,7 +782,7 @@ export default async function HomePage() {
                   { name: 'Bhubaneswar', href: '/odisha/bhubaneswar' }, { name: 'Puri', href: '/odisha/puri' },
                   { name: 'Cuttack', href: '/odisha/cuttack' }, { name: 'Rourkela', href: '/odisha/rourkela' },
                   { name: 'Patna', href: '/bihar/patna' }, { name: 'Gaya', href: '/bihar/gaya' },
-                ].map(c => <Link key={c.href} href={c.href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
+                ].map(c => <Link key={c.href} href={c.href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
               </div>
             </div>
             <div>
@@ -799,7 +799,7 @@ export default async function HomePage() {
                   ['Kolkata to Deoghar Cab', '/routes/kolkata-to-deoghar'],
                   ['Kolkata to Durgapur Cab', '/routes/kolkata-to-durgapur'],
                   ['Kolkata to Asansol Cab', '/routes/kolkata-to-asansol'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -816,7 +816,7 @@ export default async function HomePage() {
                   ['Patna to Kolkata Cab', '/routes/patna-to-kolkata'],
                   ['Howrah to Ranchi Cab', '/routes/howrah-to-ranchi'],
                   ['All Outstation Routes', '/routes'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
           </div>
@@ -830,7 +830,7 @@ export default async function HomePage() {
                   ['One-Way Taxi', '/services/one-way'], ['Round Trip', '/services/round-trip'],
                   ['Local Taxi', '/services/local-taxi'], ['Wedding Car', '/services/wedding-car-rental'],
                   ['Corporate Car', '/services/corporate-car-rental'], ['Tempo Traveller', '/fleet'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -841,7 +841,7 @@ export default async function HomePage() {
                   ['Sundarbans Safari', '/tours/sundarbans-tour'], ['Varanasi Tour', '/tours/varanasi-ayodhya-tour'],
                   ['North Bengal Tour', '/tours/north-bengal-tour'], ['Kolkata City Tour', '/tours/kolkata-city-tour'],
                   ['Digha & Mandarmani Beach', '/tours/kolkata-beach-tour'], ['Ranchi & Netarhat', '/tours/ranchi-netarhat-tour'],
-                ].map(([name, href]) => <Link key={name} href={href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={name} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -852,7 +852,7 @@ export default async function HomePage() {
                   ['Ranchi to Dhanbad Cab', '/routes/ranchi-to-dhanbad'], ['Ranchi to Bokaro Cab', '/routes/ranchi-to-bokaro'],
                   ['Ranchi to Hazaribagh Cab', '/routes/ranchi-to-hazaribagh'], ['Ranchi to Puri Cab', '/routes/ranchi-to-puri'],
                   ['Ranchi to Siliguri Cab', '/routes/ranchi-to-siliguri'], ['Ranchi to Darjeeling Cab', '/routes/ranchi-to-darjeeling'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -863,7 +863,7 @@ export default async function HomePage() {
                   ['Bhubaneswar to Cuttack Cab', '/routes/bhubaneswar-to-cuttack'], ['Bhubaneswar to Ranchi Cab', '/routes/bhubaneswar-to-ranchi'],
                   ['Bhubaneswar to Kolkata Cab', '/routes/bhubaneswar-to-kolkata'], ['Puri to Kolkata Cab', '/routes/puri-to-kolkata'],
                   ['Cuttack to Bhubaneswar Cab', '/routes/cuttack-to-bhubaneswar'], ['Rourkela to Bhubaneswar Cab', '/routes/rourkela-to-bhubaneswar'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/55 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
           </div>

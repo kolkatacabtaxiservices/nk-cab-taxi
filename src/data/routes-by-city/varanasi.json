@@ -3,6 +3,34 @@
     "from": "varanasi",
     "fromName": "Varanasi",
     "fromState": "uttar-pradesh",
+    "to": "prayagraj",
+    "toName": "Prayagraj",
+    "toState": "uttar-pradesh",
+    "distance": 125,
+    "duration": "2-3",
+    "slug": "varanasi-to-prayagraj",
+    "via": [
+      "NH 19"
+    ]
+  },
+  {
+    "from": "varanasi",
+    "fromName": "Varanasi",
+    "fromState": "uttar-pradesh",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 770,
+    "duration": "15-15.5",
+    "slug": "varanasi-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "varanasi",
+    "fromName": "Varanasi",
+    "fromState": "uttar-pradesh",
     "to": "kolkata",
     "toName": "Kolkata",
     "toState": "west-bengal",
@@ -27,20 +55,6 @@
     "slug": "varanasi-to-gaya",
     "via": [
       "NH 2"
-    ]
-  },
-  {
-    "from": "varanasi",
-    "fromName": "Varanasi",
-    "fromState": "uttar-pradesh",
-    "to": "prayagraj",
-    "toName": "Prayagraj",
-    "toState": "uttar-pradesh",
-    "distance": 125,
-    "duration": "2-3",
-    "slug": "varanasi-to-prayagraj",
-    "via": [
-      "NH 19"
     ]
   },
   {

@@ -1692,5 +1692,19 @@
       "Gaya",
       "Varanasi"
     ]
+  },
+  {
+    "from": "katwa",
+    "fromName": "Katwa",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 400,
+    "duration": "8-8.5",
+    "slug": "katwa-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

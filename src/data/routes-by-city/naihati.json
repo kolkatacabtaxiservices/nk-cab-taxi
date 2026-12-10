@@ -1688,5 +1688,19 @@
       "Dhanbad",
       "Hazaribagh"
     ]
+  },
+  {
+    "from": "naihati",
+    "fromName": "Naihati",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 345,
+    "duration": "6-7",
+    "slug": "naihati-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

@@ -3,30 +3,6 @@
     "from": "jharsuguda",
     "fromName": "Jharsuguda",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 592,
-    "duration": "11-13",
-    "slug": "jharsuguda-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 277,
-    "duration": "5-7",
-    "slug": "jharsuguda-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -57,6 +33,199 @@
     "distance": 135,
     "duration": "2-3",
     "slug": "jharsuguda-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "jharsuguda-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "jharsuguda-to-cuttack",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "jharsuguda-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "jharsuguda-to-balasore",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 395,
+    "duration": "7-9",
+    "slug": "jharsuguda-to-konark",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 350,
+    "duration": "6-8",
+    "slug": "jharsuguda-to-chilika",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "jharsuguda-to-dhenkanal",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 465,
+    "duration": "8-10",
+    "slug": "jharsuguda-to-koraput",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "jharsuguda-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "jharsuguda-to-angul",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "jharsuguda-to-baripada",
+    "via": [
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 470,
+    "duration": "9-10",
+    "slug": "jharsuguda-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "jharsuguda-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 592,
+    "duration": "11-13",
+    "slug": "jharsuguda-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 277,
+    "duration": "5-7",
+    "slug": "jharsuguda-to-ranchi",
     "via": []
   },
   {
@@ -1038,175 +1207,6 @@
     "from": "jharsuguda",
     "fromName": "Jharsuguda",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "jharsuguda-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 330,
-    "duration": "6-7",
-    "slug": "jharsuguda-to-cuttack",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "jharsuguda-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "jharsuguda-to-balasore",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 395,
-    "duration": "7-9",
-    "slug": "jharsuguda-to-konark",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 350,
-    "duration": "6-8",
-    "slug": "jharsuguda-to-chilika",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "jharsuguda-to-dhenkanal",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 465,
-    "duration": "8-10",
-    "slug": "jharsuguda-to-koraput",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "jharsuguda-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "jharsuguda-to-angul",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "jharsuguda-to-baripada",
-    "via": [
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 470,
-    "duration": "9-10",
-    "slug": "jharsuguda-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "jharsuguda-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "jharsuguda",
-    "fromName": "Jharsuguda",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1671,6 +1671,20 @@
     "slug": "jharsuguda-to-prayagraj",
     "via": [
       "Varanasi"
+    ]
+  },
+  {
+    "from": "jharsuguda",
+    "fromName": "Jharsuguda",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-9",
+    "slug": "jharsuguda-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

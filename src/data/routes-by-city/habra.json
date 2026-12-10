@@ -1698,5 +1698,19 @@
       "Dhanbad",
       "Bardhaman"
     ]
+  },
+  {
+    "from": "habra",
+    "fromName": "Habra",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "7-7.5",
+    "slug": "habra-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

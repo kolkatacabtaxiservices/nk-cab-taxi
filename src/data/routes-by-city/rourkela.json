@@ -3,30 +3,6 @@
     "from": "rourkela",
     "fromName": "Rourkela",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 470,
-    "duration": "9-11",
-    "slug": "rourkela-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 172,
-    "duration": "3-5",
-    "slug": "rourkela-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -59,6 +35,203 @@
     "distance": 135,
     "duration": "2-3",
     "slug": "rourkela-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 365,
+    "duration": "7-8",
+    "slug": "rourkela-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "rourkela-to-cuttack",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 415,
+    "duration": "7-9",
+    "slug": "rourkela-to-berhampur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "rourkela-to-balasore",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 370,
+    "duration": "7-8",
+    "slug": "rourkela-to-konark",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "rourkela-to-chilika",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "rourkela-to-dhenkanal",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 540,
+    "duration": "10-11",
+    "slug": "rourkela-to-koraput",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-10",
+    "slug": "rourkela-to-rayagada",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "rourkela-to-angul",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "rourkela-to-baripada",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 540,
+    "duration": "10-11",
+    "slug": "rourkela-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 425,
+    "duration": "8-9",
+    "slug": "rourkela-to-gopalpur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 470,
+    "duration": "9-11",
+    "slug": "rourkela-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 172,
+    "duration": "3-5",
+    "slug": "rourkela-to-ranchi",
     "via": []
   },
   {
@@ -1052,179 +1225,6 @@
     "from": "rourkela",
     "fromName": "Rourkela",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 365,
-    "duration": "7-8",
-    "slug": "rourkela-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "rourkela-to-cuttack",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 415,
-    "duration": "7-9",
-    "slug": "rourkela-to-berhampur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "rourkela-to-balasore",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 370,
-    "duration": "7-8",
-    "slug": "rourkela-to-konark",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "rourkela-to-chilika",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "rourkela-to-dhenkanal",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 540,
-    "duration": "10-11",
-    "slug": "rourkela-to-koraput",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 475,
-    "duration": "9-10",
-    "slug": "rourkela-to-rayagada",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "rourkela-to-angul",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "rourkela-to-baripada",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 540,
-    "duration": "10-11",
-    "slug": "rourkela-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 425,
-    "duration": "8-9",
-    "slug": "rourkela-to-gopalpur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "rourkela",
-    "fromName": "Rourkela",
-    "fromState": "odisha",
     "to": "dhanbad",
     "toName": "Dhanbad",
     "toState": "jharkhand",
@@ -1676,6 +1676,20 @@
     "via": [
       "Varanasi",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "rourkela",
+    "fromName": "Rourkela",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 355,
+    "duration": "7-7.5",
+    "slug": "rourkela-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

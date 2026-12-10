@@ -3,36 +3,12 @@
     "from": "godda",
     "fromName": "Godda",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 360,
-    "duration": "7-9",
-    "slug": "godda-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
     "distance": 331,
     "duration": "6-8",
     "slug": "godda-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 682,
-    "duration": "13-15",
-    "slug": "godda-to-bhubaneswar",
     "via": []
   },
   {
@@ -48,6 +24,377 @@
     "via": [
       "Sahebganj Road"
     ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "godda-to-jamshedpur",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "godda-to-dhanbad",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "godda-to-bokaro",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "godda-to-hazaribagh",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 165,
+    "duration": "3-4",
+    "slug": "godda-to-giridih",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 290,
+    "duration": "5-7",
+    "slug": "godda-to-ramgarh",
+    "via": [
+      "Bokaro",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 435,
+    "duration": "8-9",
+    "slug": "godda-to-palamu",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "godda-to-netarhat",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 425,
+    "duration": "8-9",
+    "slug": "godda-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 90,
+    "duration": "1-3",
+    "slug": "godda-to-dumka",
+    "via": []
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "godda-to-chaibasa",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 90,
+    "duration": "1-3",
+    "slug": "godda-to-sahebganj",
+    "via": []
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 385,
+    "duration": "7-8",
+    "slug": "godda-to-latehar",
+    "via": [
+      "Hazaribagh",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "godda-to-tatanagar",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "godda-to-adityapur",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 355,
+    "duration": "6-8",
+    "slug": "godda-to-khunti",
+    "via": [
+      "Deoghar",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 430,
+    "duration": "8-9",
+    "slug": "godda-to-gumla",
+    "via": [
+      "Deoghar",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 475,
+    "duration": "9-10",
+    "slug": "godda-to-simdega",
+    "via": [
+      "Ranchi",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "godda-to-chatra",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 385,
+    "duration": "7-8",
+    "slug": "godda-to-lohardaga",
+    "via": [
+      "Deoghar",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 95,
+    "duration": "1-3",
+    "slug": "godda-to-pakur",
+    "via": []
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "godda-to-jamtara",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "godda-to-koderma",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "godda-to-seraikela",
+    "via": [
+      "Dhanbad",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 360,
+    "duration": "7-9",
+    "slug": "godda-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 682,
+    "duration": "13-15",
+    "slug": "godda-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "godda",
@@ -1236,353 +1583,6 @@
     "from": "godda",
     "fromName": "Godda",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "godda-to-jamshedpur",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "godda-to-dhanbad",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "godda-to-bokaro",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "godda-to-hazaribagh",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 165,
-    "duration": "3-4",
-    "slug": "godda-to-giridih",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 290,
-    "duration": "5-7",
-    "slug": "godda-to-ramgarh",
-    "via": [
-      "Bokaro",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 435,
-    "duration": "8-9",
-    "slug": "godda-to-palamu",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "godda-to-netarhat",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 425,
-    "duration": "8-9",
-    "slug": "godda-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 90,
-    "duration": "1-3",
-    "slug": "godda-to-dumka",
-    "via": []
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "godda-to-chaibasa",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 90,
-    "duration": "1-3",
-    "slug": "godda-to-sahebganj",
-    "via": []
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 385,
-    "duration": "7-8",
-    "slug": "godda-to-latehar",
-    "via": [
-      "Hazaribagh",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "godda-to-tatanagar",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "godda-to-adityapur",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 355,
-    "duration": "6-8",
-    "slug": "godda-to-khunti",
-    "via": [
-      "Deoghar",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 430,
-    "duration": "8-9",
-    "slug": "godda-to-gumla",
-    "via": [
-      "Deoghar",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 475,
-    "duration": "9-10",
-    "slug": "godda-to-simdega",
-    "via": [
-      "Ranchi",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "godda-to-chatra",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 385,
-    "duration": "7-8",
-    "slug": "godda-to-lohardaga",
-    "via": [
-      "Deoghar",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 95,
-    "duration": "1-3",
-    "slug": "godda-to-pakur",
-    "via": []
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "godda-to-jamtara",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "godda-to-koderma",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "godda-to-seraikela",
-    "via": [
-      "Dhanbad",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "godda",
-    "fromName": "Godda",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1692,6 +1692,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "godda",
+    "fromName": "Godda",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 530,
+    "duration": "10-11",
+    "slug": "godda-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

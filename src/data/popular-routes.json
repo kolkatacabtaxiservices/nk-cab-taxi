@@ -15,6 +15,21 @@
     ]
   },
   {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 560,
+    "duration": "10-11",
+    "slug": "siliguri-to-kolkata",
+    "via": [
+      "Malda",
+      "NH 12"
+    ]
+  },
+  {
     "from": "kolkata",
     "fromName": "Kolkata",
     "fromState": "west-bengal",
@@ -39,6 +54,20 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "kolkata-to-durgapur",
+    "via": [
+      "NH 19"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "durgapur-to-kolkata",
     "via": [
       "NH 19"
     ]
@@ -121,6 +150,368 @@
     ]
   },
   {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "darjeeling",
+    "toName": "Darjeeling",
+    "toState": "west-bengal",
+    "distance": 70,
+    "duration": "2-3",
+    "slug": "siliguri-to-darjeeling",
+    "via": [
+      "Kurseong",
+      "NH 55"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "asansol",
+    "toName": "Asansol",
+    "toState": "west-bengal",
+    "distance": 50,
+    "duration": "1-2",
+    "slug": "durgapur-to-asansol",
+    "via": [
+      "NH 19"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "durgapur",
+    "toName": "Durgapur",
+    "toState": "west-bengal",
+    "distance": 475,
+    "duration": "9-10",
+    "slug": "siliguri-to-durgapur",
+    "via": [
+      "Malda",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "siliguri",
+    "toName": "Siliguri",
+    "toState": "west-bengal",
+    "distance": 475,
+    "duration": "9-10",
+    "slug": "durgapur-to-siliguri",
+    "via": [
+      "Asansol",
+      "Malda"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "asansol",
+    "toName": "Asansol",
+    "toState": "west-bengal",
+    "distance": 470,
+    "duration": "9-10",
+    "slug": "siliguri-to-asansol",
+    "via": [
+      "Malda",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "digha",
+    "toName": "Digha",
+    "toState": "west-bengal",
+    "distance": 700,
+    "duration": "13-14",
+    "slug": "siliguri-to-digha",
+    "via": [
+      "Malda",
+      "Bardhaman"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "mandarmani",
+    "toName": "Mandarmani",
+    "toState": "west-bengal",
+    "distance": 690,
+    "duration": "13-14",
+    "slug": "siliguri-to-mandarmani",
+    "via": [
+      "Malda",
+      "Bardhaman"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "gangasagar",
+    "toName": "Gangasagar",
+    "toState": "west-bengal",
+    "distance": 690,
+    "duration": "13-14",
+    "slug": "siliguri-to-gangasagar",
+    "via": [
+      "Malda",
+      "Howrah"
+    ]
+  },
+  {
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "mayapur",
+    "toName": "Mayapur",
+    "toState": "west-bengal",
+    "distance": 470,
+    "duration": "9-10",
+    "slug": "siliguri-to-mayapur",
+    "via": [
+      "Malda",
+      "Bardhaman"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "darjeeling",
+    "toName": "Darjeeling",
+    "toState": "west-bengal",
+    "distance": 490,
+    "duration": "9-10",
+    "slug": "durgapur-to-darjeeling",
+    "via": [
+      "Malda",
+      "Siliguri"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "digha",
+    "toName": "Digha",
+    "toState": "west-bengal",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "durgapur-to-digha",
+    "via": [
+      "Midnapore",
+      "Kharagpur"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "mandarmani",
+    "toName": "Mandarmani",
+    "toState": "west-bengal",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "durgapur-to-mandarmani",
+    "via": [
+      "Midnapore",
+      "Kharagpur"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "gangasagar",
+    "toName": "Gangasagar",
+    "toState": "west-bengal",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "durgapur-to-gangasagar",
+    "via": [
+      "Midnapore",
+      "Bardhaman"
+    ]
+  },
+  {
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "mayapur",
+    "toName": "Mayapur",
+    "toState": "west-bengal",
+    "distance": 150,
+    "duration": "2-4",
+    "slug": "durgapur-to-mayapur",
+    "via": [
+      "Bardhaman"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-3",
+    "slug": "ranchi-to-jamshedpur",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "jamshedpur",
+    "fromName": "Jamshedpur",
+    "fromState": "jharkhand",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-3",
+    "slug": "jamshedpur-to-ranchi",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "ranchi-to-dhanbad",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 110,
+    "duration": "2-3",
+    "slug": "ranchi-to-bokaro",
+    "via": [
+      "NH 32"
+    ]
+  },
+  {
+    "from": "ranchi",
+    "fromName": "Ranchi",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "5-6",
+    "slug": "ranchi-to-deoghar",
+    "via": [
+      "Giridih"
+    ]
+  },
+  {
+    "from": "jamshedpur",
+    "fromName": "Jamshedpur",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "jamshedpur-to-dhanbad",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "jamshedpur",
+    "fromName": "Jamshedpur",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 130,
+    "duration": "2-3",
+    "slug": "jamshedpur-to-bokaro",
+    "via": [
+      "NH 33"
+    ]
+  },
+  {
+    "from": "jamshedpur",
+    "fromName": "Jamshedpur",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "jamshedpur-to-deoghar",
+    "via": [
+      "Dumka Road"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 60,
+    "duration": "1-2",
+    "slug": "bhubaneswar-to-puri",
+    "via": [
+      "NH 316"
+    ]
+  },
+  {
+    "from": "bhubaneswar",
+    "fromName": "Bhubaneswar",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 65,
+    "duration": "1-2",
+    "slug": "bhubaneswar-to-konark",
+    "via": [
+      "Marine Drive Road"
+    ]
+  },
+  {
+    "from": "patna",
+    "fromName": "Patna",
+    "fromState": "bihar",
+    "to": "bodh-gaya",
+    "toName": "Bodh Gaya",
+    "toState": "bihar",
+    "distance": 115,
+    "duration": "2-3",
+    "slug": "patna-to-bodh-gaya",
+    "via": [
+      "Gaya"
+    ]
+  },
+  {
     "from": "kolkata",
     "fromName": "Kolkata",
     "fromState": "west-bengal",
@@ -134,22 +525,6 @@
       "NH 16",
       "Kharagpur",
       "Balasore"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 440,
-    "duration": "7-8",
-    "slug": "bhubaneswar-to-kolkata",
-    "via": [
-      "Balasore",
-      "Kharagpur",
-      "NH 16"
     ]
   },
   {
@@ -193,22 +568,6 @@
       "NH 16",
       "Kharagpur",
       "Jamshedpur"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 420,
-    "duration": "7-8",
-    "slug": "ranchi-to-kolkata",
-    "via": [
-      "Jamshedpur",
-      "Kharagpur",
-      "NH 16"
     ]
   },
   {
@@ -269,384 +628,98 @@
     ]
   },
   {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "siliguri",
-    "toName": "Siliguri",
-    "toState": "west-bengal",
-    "distance": 634,
-    "duration": "12-14",
-    "slug": "ranchi-to-siliguri",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "darjeeling",
-    "toName": "Darjeeling",
-    "toState": "west-bengal",
-    "distance": 659,
-    "duration": "13-15",
-    "slug": "ranchi-to-darjeeling",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "durgapur",
-    "toName": "Durgapur",
-    "toState": "west-bengal",
-    "distance": 267,
-    "duration": "5-7",
-    "slug": "ranchi-to-durgapur",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "asansol",
-    "toName": "Asansol",
-    "toState": "west-bengal",
-    "distance": 225,
-    "duration": "4-6",
-    "slug": "ranchi-to-asansol",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "digha",
-    "toName": "Digha",
-    "toState": "west-bengal",
-    "distance": 387,
-    "duration": "7-9",
-    "slug": "ranchi-to-digha",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "mandarmani",
-    "toName": "Mandarmani",
-    "toState": "west-bengal",
-    "distance": 401,
-    "duration": "8-10",
-    "slug": "ranchi-to-mandarmani",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "gangasagar",
-    "toName": "Gangasagar",
-    "toState": "west-bengal",
-    "distance": 445,
-    "duration": "8-10",
-    "slug": "ranchi-to-gangasagar",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "mayapur",
-    "toName": "Mayapur",
-    "toState": "west-bengal",
-    "distance": 409,
-    "duration": "8-10",
-    "slug": "ranchi-to-mayapur",
-    "via": []
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 510,
-    "duration": "9-10",
-    "slug": "ranchi-to-bhubaneswar",
-    "via": [
-      "Jamshedpur",
-      "Balasore"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
-    "distance": 510,
-    "duration": "9-10",
-    "slug": "bhubaneswar-to-ranchi",
-    "via": [
-      "Balasore",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 515,
-    "duration": "10-12",
-    "slug": "ranchi-to-puri",
+    "distance": 634,
+    "duration": "12-14",
+    "slug": "siliguri-to-ranchi",
     "via": []
   },
   {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 511,
-    "duration": "10-12",
-    "slug": "ranchi-to-konark",
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 267,
+    "duration": "5-7",
+    "slug": "durgapur-to-ranchi",
     "via": []
   },
   {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-3",
-    "slug": "ranchi-to-jamshedpur",
-    "via": [
-      "NH 33"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 170,
-    "duration": "3-4",
-    "slug": "ranchi-to-dhanbad",
-    "via": [
-      "NH 33"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 110,
-    "duration": "2-3",
-    "slug": "ranchi-to-bokaro",
-    "via": [
-      "NH 32"
-    ]
-  },
-  {
-    "from": "ranchi",
-    "fromName": "Ranchi",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "5-6",
-    "slug": "ranchi-to-deoghar",
-    "via": [
-      "Giridih"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "siliguri",
-    "toName": "Siliguri",
-    "toState": "west-bengal",
+    "from": "siliguri",
+    "fromName": "Siliguri",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
     "distance": 990,
     "duration": "19-21",
-    "slug": "bhubaneswar-to-siliguri",
+    "slug": "siliguri-to-bhubaneswar",
     "via": []
   },
   {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "darjeeling",
-    "toName": "Darjeeling",
-    "toState": "west-bengal",
-    "distance": 1026,
-    "duration": "20-22",
-    "slug": "bhubaneswar-to-darjeeling",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "durgapur",
-    "toName": "Durgapur",
-    "toState": "west-bengal",
+    "from": "durgapur",
+    "fromName": "Durgapur",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
     "distance": 507,
     "duration": "10-12",
-    "slug": "bhubaneswar-to-durgapur",
+    "slug": "durgapur-to-bhubaneswar",
     "via": []
   },
   {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "asansol",
-    "toName": "Asansol",
-    "toState": "west-bengal",
-    "distance": 514,
-    "duration": "10-12",
-    "slug": "bhubaneswar-to-asansol",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "digha",
-    "toName": "Digha",
-    "toState": "west-bengal",
-    "distance": 301,
-    "duration": "6-8",
-    "slug": "bhubaneswar-to-digha",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "mandarmani",
-    "toName": "Mandarmani",
-    "toState": "west-bengal",
-    "distance": 322,
-    "duration": "6-8",
-    "slug": "bhubaneswar-to-mandarmani",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "gangasagar",
-    "toName": "Gangasagar",
-    "toState": "west-bengal",
-    "distance": 361,
-    "duration": "7-9",
-    "slug": "bhubaneswar-to-gangasagar",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "mayapur",
-    "toName": "Mayapur",
-    "toState": "west-bengal",
-    "distance": 568,
-    "duration": "11-13",
-    "slug": "bhubaneswar-to-mayapur",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 60,
-    "duration": "1-2",
-    "slug": "bhubaneswar-to-puri",
-    "via": [
-      "NH 316"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 65,
-    "duration": "1-2",
-    "slug": "bhubaneswar-to-konark",
-    "via": [
-      "Marine Drive Road"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 383,
-    "duration": "7-9",
-    "slug": "bhubaneswar-to-jamshedpur",
-    "via": [
-      "NH 16",
-      "Balasore"
-    ]
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 512,
-    "duration": "10-12",
-    "slug": "bhubaneswar-to-dhanbad",
-    "via": []
-  },
-  {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 490,
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "bodh-gaya",
+    "toName": "Bodh Gaya",
+    "toState": "bihar",
+    "distance": 500,
     "duration": "9-11",
-    "slug": "bhubaneswar-to-bokaro",
-    "via": []
+    "slug": "kolkata-to-bodh-gaya",
+    "via": [
+      "NH 19",
+      "Dhanbad",
+      "Gaya"
+    ]
   },
   {
-    "from": "bhubaneswar",
-    "fromName": "Bhubaneswar",
-    "fromState": "odisha",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 616,
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "varanasi",
+    "toName": "Varanasi",
+    "toState": "uttar-pradesh",
+    "distance": 680,
     "duration": "12-14",
-    "slug": "bhubaneswar-to-deoghar",
-    "via": []
+    "slug": "kolkata-to-varanasi",
+    "via": [
+      "NH 19",
+      "Dhanbad",
+      "Gaya"
+    ]
+  },
+  {
+    "from": "kolkata",
+    "fromName": "Kolkata",
+    "fromState": "west-bengal",
+    "to": "prayagraj",
+    "toName": "Prayagraj",
+    "toState": "uttar-pradesh",
+    "distance": 800,
+    "duration": "14-16",
+    "slug": "kolkata-to-prayagraj",
+    "via": [
+      "NH 19",
+      "Varanasi"
+    ]
   }
 ]

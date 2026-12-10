@@ -3,22 +3,6 @@
     "from": "nalanda",
     "fromName": "Nalanda",
     "fromState": "bihar",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 520,
-    "duration": "10-11",
-    "slug": "nalanda-to-kolkata",
-    "via": [
-      "Rajgir",
-      "Dhanbad",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "nalanda",
-    "fromName": "Nalanda",
-    "fromState": "bihar",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -69,6 +53,50 @@
     "slug": "nalanda-to-rajgir",
     "via": [
       "Local Road"
+    ]
+  },
+  {
+    "from": "nalanda",
+    "fromName": "Nalanda",
+    "fromState": "bihar",
+    "to": "muzaffarpur",
+    "toName": "Muzaffarpur",
+    "toState": "bihar",
+    "distance": 150,
+    "duration": "2-4",
+    "slug": "nalanda-to-muzaffarpur",
+    "via": [
+      "Patna"
+    ]
+  },
+  {
+    "from": "nalanda",
+    "fromName": "Nalanda",
+    "fromState": "bihar",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 585,
+    "duration": "11-12",
+    "slug": "nalanda-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "nalanda",
+    "fromName": "Nalanda",
+    "fromState": "bihar",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 520,
+    "duration": "10-11",
+    "slug": "nalanda-to-kolkata",
+    "via": [
+      "Rajgir",
+      "Dhanbad",
+      "NH 19"
     ]
   },
   {
@@ -1682,20 +1710,6 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ]
-  },
-  {
-    "from": "nalanda",
-    "fromName": "Nalanda",
-    "fromState": "bihar",
-    "to": "muzaffarpur",
-    "toName": "Muzaffarpur",
-    "toState": "bihar",
-    "distance": 150,
-    "duration": "2-4",
-    "slug": "nalanda-to-muzaffarpur",
-    "via": [
-      "Patna"
     ]
   },
   {

@@ -15,30 +15,6 @@
     "from": "jalpaiguri",
     "fromName": "Jalpaiguri",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 643,
-    "duration": "12-14",
-    "slug": "jalpaiguri-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "jalpaiguri",
-    "fromName": "Jalpaiguri",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 981,
-    "duration": "19-21",
-    "slug": "jalpaiguri-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "jalpaiguri",
-    "fromName": "Jalpaiguri",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -984,6 +960,30 @@
     "from": "jalpaiguri",
     "fromName": "Jalpaiguri",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 643,
+    "duration": "12-14",
+    "slug": "jalpaiguri-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "jalpaiguri",
+    "fromName": "Jalpaiguri",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 981,
+    "duration": "19-21",
+    "slug": "jalpaiguri-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "jalpaiguri",
+    "fromName": "Jalpaiguri",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1725,6 +1725,20 @@
     "via": [
       "Patna",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "jalpaiguri",
+    "fromName": "Jalpaiguri",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 775,
+    "duration": "15-15.5",
+    "slug": "jalpaiguri-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

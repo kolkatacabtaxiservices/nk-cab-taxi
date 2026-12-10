@@ -18,30 +18,6 @@
     "from": "raiganj",
     "fromName": "Raiganj",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "raiganj-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "raiganj",
-    "fromName": "Raiganj",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 828,
-    "duration": "16-18",
-    "slug": "raiganj-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "raiganj",
-    "fromName": "Raiganj",
-    "fromState": "west-bengal",
     "to": "malda",
     "toName": "Malda",
     "toState": "west-bengal",
@@ -966,6 +942,30 @@
     "from": "raiganj",
     "fromName": "Raiganj",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "raiganj-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "raiganj",
+    "fromName": "Raiganj",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 828,
+    "duration": "16-18",
+    "slug": "raiganj-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "raiganj",
+    "fromName": "Raiganj",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1699,6 +1699,20 @@
     "via": [
       "Patna",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "raiganj",
+    "fromName": "Raiganj",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 635,
+    "duration": "12-13",
+    "slug": "raiganj-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

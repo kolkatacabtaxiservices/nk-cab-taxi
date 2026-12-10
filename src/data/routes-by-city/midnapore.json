@@ -15,30 +15,6 @@
     "from": "midnapore",
     "fromName": "Midnapore",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 299,
-    "duration": "5-7",
-    "slug": "midnapore-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "midnapore",
-    "fromName": "Midnapore",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 368,
-    "duration": "7-9",
-    "slug": "midnapore-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "midnapore",
-    "fromName": "Midnapore",
-    "fromState": "west-bengal",
     "to": "kharagpur",
     "toName": "Kharagpur",
     "toState": "west-bengal",
@@ -937,6 +913,30 @@
     "from": "midnapore",
     "fromName": "Midnapore",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 299,
+    "duration": "5-7",
+    "slug": "midnapore-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "midnapore",
+    "fromName": "Midnapore",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 368,
+    "duration": "7-9",
+    "slug": "midnapore-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "midnapore",
+    "fromName": "Midnapore",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1661,6 +1661,20 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
+    ]
+  },
+  {
+    "from": "midnapore",
+    "fromName": "Midnapore",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 210,
+    "duration": "4-4.5",
+    "slug": "midnapore-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -3,30 +3,6 @@
     "from": "dhenkanal",
     "fromName": "Dhenkanal",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 464,
-    "duration": "9-11",
-    "slug": "dhenkanal-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 391,
-    "duration": "7-9",
-    "slug": "dhenkanal-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -62,6 +38,214 @@
     "via": [
       "NH 55"
     ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "dhenkanal-to-puri",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "dhenkanal-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "dhenkanal-to-berhampur",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "dhenkanal-to-balasore",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "dhenkanal-to-konark",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 150,
+    "duration": "2-4",
+    "slug": "dhenkanal-to-chilika",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 465,
+    "duration": "8-10",
+    "slug": "dhenkanal-to-koraput",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "dhenkanal-to-rayagada",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 85,
+    "duration": "1-3",
+    "slug": "dhenkanal-to-angul",
+    "via": []
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "dhenkanal-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 245,
+    "duration": "4-6",
+    "slug": "dhenkanal-to-baripada",
+    "via": [
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 480,
+    "duration": "9-10",
+    "slug": "dhenkanal-to-jeypore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "dhenkanal-to-gopalpur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 464,
+    "duration": "9-11",
+    "slug": "dhenkanal-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 391,
+    "duration": "7-9",
+    "slug": "dhenkanal-to-ranchi",
+    "via": []
   },
   {
     "from": "dhenkanal",
@@ -1042,190 +1226,6 @@
     "from": "dhenkanal",
     "fromName": "Dhenkanal",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "dhenkanal-to-puri",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "dhenkanal-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "dhenkanal-to-berhampur",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "dhenkanal-to-balasore",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "dhenkanal-to-konark",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 150,
-    "duration": "2-4",
-    "slug": "dhenkanal-to-chilika",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 465,
-    "duration": "8-10",
-    "slug": "dhenkanal-to-koraput",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "dhenkanal-to-rayagada",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 85,
-    "duration": "1-3",
-    "slug": "dhenkanal-to-angul",
-    "via": []
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "dhenkanal-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 245,
-    "duration": "4-6",
-    "slug": "dhenkanal-to-baripada",
-    "via": [
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 480,
-    "duration": "9-10",
-    "slug": "dhenkanal-to-jeypore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "dhenkanal-to-gopalpur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "dhenkanal",
-    "fromName": "Dhenkanal",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1724,6 +1724,20 @@
     "via": [
       "Varanasi",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "dhenkanal",
+    "fromName": "Dhenkanal",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-5.5",
+    "slug": "dhenkanal-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

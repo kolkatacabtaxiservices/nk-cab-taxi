@@ -17,30 +17,6 @@
     "from": "baharampur",
     "fromName": "Baharampur",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 404,
-    "duration": "8-10",
-    "slug": "baharampur-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "baharampur",
-    "fromName": "Baharampur",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 639,
-    "duration": "12-14",
-    "slug": "baharampur-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "baharampur",
-    "fromName": "Baharampur",
-    "fromState": "west-bengal",
     "to": "murshidabad",
     "toName": "Murshidabad",
     "toState": "west-bengal",
@@ -954,6 +930,30 @@
     "from": "baharampur",
     "fromName": "Baharampur",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 404,
+    "duration": "8-10",
+    "slug": "baharampur-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "baharampur",
+    "fromName": "Baharampur",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 639,
+    "duration": "12-14",
+    "slug": "baharampur-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "baharampur",
+    "fromName": "Baharampur",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1685,6 +1685,20 @@
     "via": [
       "Gaya",
       "Deoghar"
+    ]
+  },
+  {
+    "from": "baharampur",
+    "fromName": "Baharampur",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 465,
+    "duration": "9-9.5",
+    "slug": "baharampur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

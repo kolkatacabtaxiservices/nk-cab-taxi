@@ -3,18 +3,6 @@
     "from": "bokaro",
     "fromName": "Bokaro",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 334,
-    "duration": "6-8",
-    "slug": "bokaro-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -24,18 +12,6 @@
     "via": [
       "NH 32"
     ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 490,
-    "duration": "9-11",
-    "slug": "bokaro-to-bhubaneswar",
-    "via": []
   },
   {
     "from": "bokaro",
@@ -158,6 +134,259 @@
     "via": [
       "Ranchi Road"
     ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "bokaro-to-deoghar",
+    "via": [
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "bokaro-to-netarhat",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "bokaro-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "bokaro-to-dumka",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 180,
+    "duration": "3-4",
+    "slug": "bokaro-to-chaibasa",
+    "via": [
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 305,
+    "duration": "5-7",
+    "slug": "bokaro-to-sahebganj",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "bokaro-to-godda",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "bokaro-to-tatanagar",
+    "via": []
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "bokaro-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2-4",
+    "slug": "bokaro-to-khunti",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 235,
+    "duration": "4-6",
+    "slug": "bokaro-to-gumla",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-6",
+    "slug": "bokaro-to-simdega",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "bokaro-to-lohardaga",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 265,
+    "duration": "5-6",
+    "slug": "bokaro-to-pakur",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 105,
+    "duration": "2-3",
+    "slug": "bokaro-to-jamtara",
+    "via": [
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 165,
+    "duration": "3-4",
+    "slug": "bokaro-to-seraikela",
+    "via": [
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 334,
+    "duration": "6-8",
+    "slug": "bokaro-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 490,
+    "duration": "9-11",
+    "slug": "bokaro-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "bokaro",
@@ -1374,235 +1603,6 @@
     "from": "bokaro",
     "fromName": "Bokaro",
     "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "bokaro-to-deoghar",
-    "via": [
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "bokaro-to-netarhat",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "bokaro-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "bokaro-to-dumka",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 180,
-    "duration": "3-4",
-    "slug": "bokaro-to-chaibasa",
-    "via": [
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 305,
-    "duration": "5-7",
-    "slug": "bokaro-to-sahebganj",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "bokaro-to-godda",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "bokaro-to-tatanagar",
-    "via": []
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "bokaro-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2-4",
-    "slug": "bokaro-to-khunti",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 235,
-    "duration": "4-6",
-    "slug": "bokaro-to-gumla",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 270,
-    "duration": "5-6",
-    "slug": "bokaro-to-simdega",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "bokaro-to-lohardaga",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 265,
-    "duration": "5-6",
-    "slug": "bokaro-to-pakur",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 105,
-    "duration": "2-3",
-    "slug": "bokaro-to-jamtara",
-    "via": [
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 165,
-    "duration": "3-4",
-    "slug": "bokaro-to-seraikela",
-    "via": [
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "bokaro",
-    "fromName": "Bokaro",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1717,6 +1717,20 @@
     "via": [
       "Hazaribagh",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "bokaro",
+    "fromName": "Bokaro",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "bokaro-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

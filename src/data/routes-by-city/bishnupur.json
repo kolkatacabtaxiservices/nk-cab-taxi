@@ -15,30 +15,6 @@
     "from": "bishnupur",
     "fromName": "Bishnupur",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 270,
-    "duration": "5-7",
-    "slug": "bishnupur-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "bishnupur",
-    "fromName": "Bishnupur",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 450,
-    "duration": "9-10",
-    "slug": "bishnupur-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "bishnupur",
-    "fromName": "Bishnupur",
-    "fromState": "west-bengal",
     "to": "bankura",
     "toName": "Bankura",
     "toState": "west-bengal",
@@ -956,6 +932,30 @@
     "from": "bishnupur",
     "fromName": "Bishnupur",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-7",
+    "slug": "bishnupur-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "bishnupur",
+    "fromName": "Bishnupur",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 450,
+    "duration": "9-10",
+    "slug": "bishnupur-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "bishnupur",
+    "fromName": "Bishnupur",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1689,6 +1689,20 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
+    ]
+  },
+  {
+    "from": "bishnupur",
+    "fromName": "Bishnupur",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 295,
+    "duration": "5-6",
+    "slug": "bishnupur-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

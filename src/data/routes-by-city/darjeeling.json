@@ -18,30 +18,6 @@
     "from": "darjeeling",
     "fromName": "Darjeeling",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 659,
-    "duration": "13-15",
-    "slug": "darjeeling-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "darjeeling",
-    "fromName": "Darjeeling",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 1026,
-    "duration": "20-22",
-    "slug": "darjeeling-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "darjeeling",
-    "fromName": "Darjeeling",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -997,6 +973,30 @@
     "from": "darjeeling",
     "fromName": "Darjeeling",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 659,
+    "duration": "13-15",
+    "slug": "darjeeling-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "darjeeling",
+    "fromName": "Darjeeling",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 1026,
+    "duration": "20-22",
+    "slug": "darjeeling-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "darjeeling",
+    "fromName": "Darjeeling",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1738,6 +1738,20 @@
     "via": [
       "Varanasi",
       "Patna"
+    ]
+  },
+  {
+    "from": "darjeeling",
+    "fromName": "Darjeeling",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 800,
+    "duration": "16-16.5",
+    "slug": "darjeeling-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

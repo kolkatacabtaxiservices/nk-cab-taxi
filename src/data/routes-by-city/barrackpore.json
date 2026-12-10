@@ -1687,5 +1687,19 @@
       "Bokaro",
       "Hazaribagh"
     ]
+  },
+  {
+    "from": "barrackpore",
+    "fromName": "Barrackpore",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-6.5",
+    "slug": "barrackpore-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

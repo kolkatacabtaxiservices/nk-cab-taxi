@@ -3,33 +3,6 @@
     "from": "puri",
     "fromName": "Puri",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 500,
-    "duration": "8-9",
-    "slug": "puri-to-kolkata",
-    "via": [
-      "Bhubaneswar",
-      "NH 16"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 515,
-    "duration": "10-12",
-    "slug": "puri-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -79,6 +52,205 @@
     "via": [
       "Bhubaneswar"
     ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 365,
+    "duration": "7-8",
+    "slug": "puri-to-rourkela",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "puri-to-sambalpur",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "puri-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 290,
+    "duration": "5-7",
+    "slug": "puri-to-balasore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "puri-to-dhenkanal",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-10",
+    "slug": "puri-to-koraput",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "puri-to-rayagada",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 190,
+    "duration": "3-5",
+    "slug": "puri-to-angul",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "puri-to-jharsuguda",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "puri-to-baripada",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 460,
+    "duration": "8-10",
+    "slug": "puri-to-jeypore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 160,
+    "duration": "3-4",
+    "slug": "puri-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 500,
+    "duration": "8-9",
+    "slug": "puri-to-kolkata",
+    "via": [
+      "Bhubaneswar",
+      "NH 16"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 515,
+    "duration": "10-12",
+    "slug": "puri-to-ranchi",
+    "via": []
   },
   {
     "from": "puri",
@@ -1059,178 +1231,6 @@
     "from": "puri",
     "fromName": "Puri",
     "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 365,
-    "duration": "7-8",
-    "slug": "puri-to-rourkela",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "puri-to-sambalpur",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 170,
-    "duration": "3-4",
-    "slug": "puri-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 290,
-    "duration": "5-7",
-    "slug": "puri-to-balasore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "puri-to-dhenkanal",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 445,
-    "duration": "8-10",
-    "slug": "puri-to-koraput",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "puri-to-rayagada",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 190,
-    "duration": "3-5",
-    "slug": "puri-to-angul",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "puri-to-jharsuguda",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "puri-to-baripada",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 460,
-    "duration": "8-10",
-    "slug": "puri-to-jeypore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 160,
-    "duration": "3-4",
-    "slug": "puri-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "puri",
-    "fromName": "Puri",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1735,6 +1735,20 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
+    ]
+  },
+  {
+    "from": "puri",
+    "fromName": "Puri",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 345,
+    "duration": "6-7",
+    "slug": "puri-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

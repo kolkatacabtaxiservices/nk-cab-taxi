@@ -1702,5 +1702,19 @@
       "Midnapore",
       "Kharagpur"
     ]
+  },
+  {
+    "from": "kakdwip",
+    "fromName": "Kakdwip",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 240,
+    "duration": "4-5",
+    "slug": "kakdwip-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

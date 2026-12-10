@@ -3,21 +3,6 @@
     "from": "muzaffarpur",
     "fromName": "Muzaffarpur",
     "fromState": "bihar",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 695,
-    "duration": "13-15",
-    "slug": "muzaffarpur-to-kolkata",
-    "via": [
-      "Patna",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "muzaffarpur",
-    "fromName": "Muzaffarpur",
-    "fromState": "bihar",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -54,6 +39,63 @@
     "slug": "muzaffarpur-to-gaya",
     "via": [
       "Patna Road"
+    ]
+  },
+  {
+    "from": "muzaffarpur",
+    "fromName": "Muzaffarpur",
+    "fromState": "bihar",
+    "to": "bodh-gaya",
+    "toName": "Bodh Gaya",
+    "toState": "bihar",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "muzaffarpur-to-bodh-gaya",
+    "via": [
+      "Patna"
+    ]
+  },
+  {
+    "from": "muzaffarpur",
+    "fromName": "Muzaffarpur",
+    "fromState": "bihar",
+    "to": "nalanda",
+    "toName": "Nalanda",
+    "toState": "bihar",
+    "distance": 150,
+    "duration": "2-4",
+    "slug": "muzaffarpur-to-nalanda",
+    "via": [
+      "Patna"
+    ]
+  },
+  {
+    "from": "muzaffarpur",
+    "fromName": "Muzaffarpur",
+    "fromState": "bihar",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 710,
+    "duration": "14-14.5",
+    "slug": "muzaffarpur-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "muzaffarpur",
+    "fromName": "Muzaffarpur",
+    "fromState": "bihar",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 695,
+    "duration": "13-15",
+    "slug": "muzaffarpur-to-kolkata",
+    "via": [
+      "Patna",
+      "NH 19"
     ]
   },
   {
@@ -1689,34 +1731,6 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ]
-  },
-  {
-    "from": "muzaffarpur",
-    "fromName": "Muzaffarpur",
-    "fromState": "bihar",
-    "to": "bodh-gaya",
-    "toName": "Bodh Gaya",
-    "toState": "bihar",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "muzaffarpur-to-bodh-gaya",
-    "via": [
-      "Patna"
-    ]
-  },
-  {
-    "from": "muzaffarpur",
-    "fromName": "Muzaffarpur",
-    "fromState": "bihar",
-    "to": "nalanda",
-    "toName": "Nalanda",
-    "toState": "bihar",
-    "distance": 150,
-    "duration": "2-4",
-    "slug": "muzaffarpur-to-nalanda",
-    "via": [
-      "Patna"
     ]
   },
   {

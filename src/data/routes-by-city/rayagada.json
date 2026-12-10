@@ -3,6 +3,215 @@
     "from": "rayagada",
     "fromName": "Rayagada",
     "fromState": "odisha",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 367,
+    "duration": "7-9",
+    "slug": "rayagada-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "puri",
+    "toName": "Puri",
+    "toState": "odisha",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "rayagada-to-puri",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "cuttack",
+    "toName": "Cuttack",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "rayagada-to-cuttack",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 475,
+    "duration": "9-10",
+    "slug": "rayagada-to-rourkela",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 335,
+    "duration": "6-7",
+    "slug": "rayagada-to-sambalpur",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "rayagada-to-berhampur",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 550,
+    "duration": "10-12",
+    "slug": "rayagada-to-balasore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "konark",
+    "toName": "Konark",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "rayagada-to-konark",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "rayagada-to-chilika",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "rayagada-to-dhenkanal",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 120,
+    "duration": "2-3",
+    "slug": "rayagada-to-koraput",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "rayagada-to-angul",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 390,
+    "duration": "7-8",
+    "slug": "rayagada-to-jharsuguda",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 565,
+    "duration": "10-12",
+    "slug": "rayagada-to-baripada",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "rayagada-to-jeypore",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "rayagada-to-gopalpur",
+    "via": []
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
     "to": "kolkata",
     "toName": "Kolkata",
     "toState": "west-bengal",
@@ -21,18 +230,6 @@
     "distance": 655,
     "duration": "13-15",
     "slug": "rayagada-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 367,
-    "duration": "7-9",
-    "slug": "rayagada-to-bhubaneswar",
     "via": []
   },
   {
@@ -1014,203 +1211,6 @@
     "from": "rayagada",
     "fromName": "Rayagada",
     "fromState": "odisha",
-    "to": "puri",
-    "toName": "Puri",
-    "toState": "odisha",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "rayagada-to-puri",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "cuttack",
-    "toName": "Cuttack",
-    "toState": "odisha",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "rayagada-to-cuttack",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 475,
-    "duration": "9-10",
-    "slug": "rayagada-to-rourkela",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 335,
-    "duration": "6-7",
-    "slug": "rayagada-to-sambalpur",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "rayagada-to-berhampur",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 550,
-    "duration": "10-12",
-    "slug": "rayagada-to-balasore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "konark",
-    "toName": "Konark",
-    "toState": "odisha",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "rayagada-to-konark",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "rayagada-to-chilika",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "rayagada-to-dhenkanal",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 120,
-    "duration": "2-3",
-    "slug": "rayagada-to-koraput",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "rayagada-to-angul",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 390,
-    "duration": "7-8",
-    "slug": "rayagada-to-jharsuguda",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 565,
-    "duration": "10-12",
-    "slug": "rayagada-to-baripada",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "rayagada-to-jeypore",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "rayagada-to-gopalpur",
-    "via": []
-  },
-  {
-    "from": "rayagada",
-    "fromName": "Rayagada",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1705,6 +1705,20 @@
     "via": [
       "Varanasi",
       "Ranchi"
+    ]
+  },
+  {
+    "from": "rayagada",
+    "fromName": "Rayagada",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 605,
+    "duration": "12-12.5",
+    "slug": "rayagada-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

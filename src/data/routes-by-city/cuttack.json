@@ -3,30 +3,6 @@
     "from": "cuttack",
     "fromName": "Cuttack",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 452,
-    "duration": "9-11",
-    "slug": "cuttack-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 424,
-    "duration": "8-10",
-    "slug": "cuttack-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -134,6 +110,148 @@
     "via": [
       "NH 18"
     ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "cuttack-to-rourkela",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "cuttack-to-berhampur",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "chilika",
+    "toName": "Chilika",
+    "toState": "odisha",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "cuttack-to-chilika",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 485,
+    "duration": "9-10",
+    "slug": "cuttack-to-koraput",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "cuttack-to-rayagada",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "cuttack-to-jharsuguda",
+    "via": [
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 500,
+    "duration": "9-11",
+    "slug": "cuttack-to-jeypore",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "cuttack-to-gopalpur",
+    "via": [
+      "Bhubaneswar",
+      "Puri"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 452,
+    "duration": "9-11",
+    "slug": "cuttack-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 424,
+    "duration": "8-10",
+    "slug": "cuttack-to-ranchi",
+    "via": []
   },
   {
     "from": "cuttack",
@@ -1107,124 +1225,6 @@
     "from": "cuttack",
     "fromName": "Cuttack",
     "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "cuttack-to-rourkela",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "cuttack-to-berhampur",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "chilika",
-    "toName": "Chilika",
-    "toState": "odisha",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "cuttack-to-chilika",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 485,
-    "duration": "9-10",
-    "slug": "cuttack-to-koraput",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "cuttack-to-rayagada",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 330,
-    "duration": "6-7",
-    "slug": "cuttack-to-jharsuguda",
-    "via": [
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 500,
-    "duration": "9-11",
-    "slug": "cuttack-to-jeypore",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "cuttack-to-gopalpur",
-    "via": [
-      "Bhubaneswar",
-      "Puri"
-    ]
-  },
-  {
-    "from": "cuttack",
-    "fromName": "Cuttack",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1724,6 +1724,20 @@
     "via": [
       "Bhubaneswar",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "cuttack",
+    "fromName": "Cuttack",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 260,
+    "duration": "5-5.5",
+    "slug": "cuttack-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

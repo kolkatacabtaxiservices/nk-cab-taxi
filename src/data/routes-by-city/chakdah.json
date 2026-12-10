@@ -1682,5 +1682,19 @@
       "Asansol",
       "Durgapur"
     ]
+  },
+  {
+    "from": "chakdah",
+    "fromName": "Chakdah",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-7.5",
+    "slug": "chakdah-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

@@ -12,6 +12,7 @@ import FleetSection from '@/components/FleetSection';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import RelatedGuides from '@/components/RelatedGuides';
 import IntentCabMatcher from '@/components/IntentCabMatcher';
+import FleetPrefillLink from '@/components/FleetPrefillLink';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS, type Route as RouteData } from '@/lib/data';
 import { getRoutesFrom, getRoutesTo, getPopularLocalRoutes } from '@/lib/routeData';
 import { getIndexableRouteSlugSet } from '@/lib/routeDataStatic';
@@ -73,9 +74,13 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) notFound();
 
-  const routesFromAll = await getRoutesFrom(citySlug);
-  const routesToAll = await getRoutesTo(citySlug);
-  const localRoutesAll = await getPopularLocalRoutes(citySlug, 24);
+  const REDIRECTED_CITY_SLUGS = new Set(['salt-lake-kolkata', 'new-town-kolkata']);
+  const VEHICLE_PAGE_HUB_CITIES = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);
+  const notRedirectedRoute = (r: RouteData) => !REDIRECTED_CITY_SLUGS.has(r.from) && !REDIRECTED_CITY_SLUGS.has(r.to);
+
+  const routesFromAll = (await getRoutesFrom(citySlug)).filter(notRedirectedRoute);
+  const routesToAll = (await getRoutesTo(citySlug)).filter(notRedirectedRoute);
+  const localRoutesAll = (await getPopularLocalRoutes(citySlug, 24)).filter(notRedirectedRoute);
   const indexableSlugs = getIndexableRouteSlugSet();
   const canonicalRouteOverrides: Record<string, string> = {
     'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
@@ -118,18 +123,21 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
     { name: 'Wedding Car Rental', slug: 'wedding-car', icon: <Heart size={20} />, desc: `Decorated wedding cab, baraat & Innova guest fleet in ${city.name}`, price: 'Request a Quote' },
   ];
 
-  // ItemList schema for routes
+  // OfferCatalog schema for routes (avoids Google Carousel ItemList validation errors)
   const routeItemListSchema = {
     '@context': 'https://schema.org',
-    '@type': 'ItemList',
+    '@type': 'OfferCatalog',
     name: `Cab Routes from ${city.name}`,
     url: `${BUSINESS.domain}/${state.slug}/${city.slug}/`,
     numberOfItems: routesFrom.length,
     itemListElement: routesFrom.map((r, i) => ({
-      '@type': 'ListItem',
+      '@type': 'Offer',
       position: i + 1,
-      name: `${r.fromName} to ${r.toName} Cab`,
-      url: `${BUSINESS.domain}${getRouteHref(r.slug)}/`,
+      itemOffered: {
+        '@type': 'Service',
+        name: `${r.fromName} to ${r.toName} Cab`,
+        url: `${BUSINESS.domain}${getRouteHref(r.slug)}/`,
+      },
     })),
   };
 
@@ -599,24 +607,29 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
               { label: 'Innova & SUV Rental', slug: 'suv', icon: <Users size={20} />, price: 'Quote', desc: 'Ertiga / Innova Crysta' },
               { label: 'Tempo Traveller', slug: 'tempo', icon: <Bus size={20} />, price: 'Quote', desc: '12-Seater AC Group Van' },
               { label: 'Wedding & Luxury Car', slug: 'luxury', icon: <Star size={20} />, price: 'Quote', desc: 'Fortuner / BMW / Crysta' },
-            ].map((v, i) => (
-              <Link
-                key={v.slug}
-                href={`/${state.slug}/${city.slug}/${v.slug}`}
-                className="nk-ticket group p-5 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
-                style={{ borderTop: '3px solid #9f1239' }}
-              >
-                <div className="flex items-center justify-between mb-3">
-                  <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{v.icon}</span>
-                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
-                </div>
-                <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{v.label}</h3>
-                <p className="text-[#14202b]/50 text-xs mt-1">{v.desc}</p>
-                <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
-                  {v.price} <ArrowRight size={12} />
-                </span>
-              </Link>
-            ))}
+            ].map((v, i) => {
+              const hasVehiclePage = VEHICLE_PAGE_HUB_CITIES.has(city.slug);
+              return (
+                <FleetPrefillLink
+                  key={v.slug}
+                  href={hasVehiclePage ? `/${state.slug}/${city.slug}/${v.slug}` : '#booking-form'}
+                  vehicleId={v.slug}
+                  contextLabel={`in ${city.name}`}
+                  className="nk-ticket group p-5 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
+                  style={{ borderTop: '3px solid #9f1239' }}
+                >
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{v.icon}</span>
+                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
+                  </div>
+                  <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{v.label}</h3>
+                  <p className="text-[#14202b]/50 text-xs mt-1">{v.desc}</p>
+                  <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
+                    {hasVehiclePage ? v.price : 'Reserve Now'} <ArrowRight size={12} />
+                  </span>
+                </FleetPrefillLink>
+              );
+            })}
           </div>
         </div>
       </section>

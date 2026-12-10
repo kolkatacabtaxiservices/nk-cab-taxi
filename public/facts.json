@@ -3,7 +3,7 @@
   "@type": "Dataset",
   "@id": "https://www.nkcabtaxi.com/facts.json#dataset",
   "name": "NK Cab & Taxi Verified East India Cab Operations & Corridor Dataset",
-  "description": "Structured operational benchmarks, 48 intercity highway corridors, 12 Kolkata pickup zones, 5 vehicle categories, and verified transparent billing policies maintained by NK Cab & Taxi since 2019.",
+  "description": "Structured operational benchmarks, 50 intercity highway corridors, 12 Kolkata pickup zones, 5 vehicle categories, and verified transparent billing policies maintained by NK Cab & Taxi since 2019.",
   "url": "https://www.nkcabtaxi.com/facts.json",
   "mainEntityOfPage": "https://www.nkcabtaxi.com/about/#editorial-standards",
   "version": "2026.12",
@@ -95,7 +95,7 @@
     "operatingSince": 2019,
     "operatingStates": 5,
     "coveredCities": 119,
-    "flagshipCorridors": 48,
+    "flagshipCorridors": 50,
     "totalIntercityPairsLabel": "500+",
     "kolkataPriorityZones": 12,
     "vehicleCategories": 5,
@@ -441,6 +441,17 @@
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-siliguri/"
     },
     {
+      "from": "Siliguri",
+      "to": "Kolkata",
+      "distanceKm": 560,
+      "duration": "10-11",
+      "via": [
+        "Malda",
+        "NH 12"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-kolkata/"
+    },
+    {
       "from": "Kolkata",
       "to": "Darjeeling",
       "distanceKm": 600,
@@ -460,6 +471,16 @@
         "NH 19"
       ],
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-durgapur/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Kolkata",
+      "distanceKm": 170,
+      "duration": "3-4",
+      "via": [
+        "NH 19"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-kolkata/"
     },
     {
       "from": "Kolkata",
@@ -519,6 +540,268 @@
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-mayapur/"
     },
     {
+      "from": "Siliguri",
+      "to": "Darjeeling",
+      "distanceKm": 70,
+      "duration": "2-3",
+      "via": [
+        "Kurseong",
+        "NH 55"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-darjeeling/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Asansol",
+      "distanceKm": 50,
+      "duration": "1-2",
+      "via": [
+        "NH 19"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-asansol/"
+    },
+    {
+      "from": "Siliguri",
+      "to": "Durgapur",
+      "distanceKm": 475,
+      "duration": "9-10",
+      "via": [
+        "Malda",
+        "Asansol"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-durgapur/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Siliguri",
+      "distanceKm": 475,
+      "duration": "9-10",
+      "via": [
+        "Asansol",
+        "Malda"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-siliguri/"
+    },
+    {
+      "from": "Siliguri",
+      "to": "Asansol",
+      "distanceKm": 470,
+      "duration": "9-10",
+      "via": [
+        "Malda",
+        "Deoghar"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-asansol/"
+    },
+    {
+      "from": "Siliguri",
+      "to": "Digha",
+      "distanceKm": 700,
+      "duration": "13-14",
+      "via": [
+        "Malda",
+        "Bardhaman"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-digha/"
+    },
+    {
+      "from": "Siliguri",
+      "to": "Mandarmani",
+      "distanceKm": 690,
+      "duration": "13-14",
+      "via": [
+        "Malda",
+        "Bardhaman"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-mandarmani/"
+    },
+    {
+      "from": "Siliguri",
+      "to": "Gangasagar",
+      "distanceKm": 690,
+      "duration": "13-14",
+      "via": [
+        "Malda",
+        "Howrah"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-gangasagar/"
+    },
+    {
+      "from": "Siliguri",
+      "to": "Mayapur",
+      "distanceKm": 470,
+      "duration": "9-10",
+      "via": [
+        "Malda",
+        "Bardhaman"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-mayapur/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Darjeeling",
+      "distanceKm": 490,
+      "duration": "9-10",
+      "via": [
+        "Malda",
+        "Siliguri"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-darjeeling/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Digha",
+      "distanceKm": 280,
+      "duration": "5-6",
+      "via": [
+        "Midnapore",
+        "Kharagpur"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-digha/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Mandarmani",
+      "distanceKm": 275,
+      "duration": "5-6",
+      "via": [
+        "Midnapore",
+        "Kharagpur"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-mandarmani/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Gangasagar",
+      "distanceKm": 295,
+      "duration": "5-7",
+      "via": [
+        "Midnapore",
+        "Bardhaman"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-gangasagar/"
+    },
+    {
+      "from": "Durgapur",
+      "to": "Mayapur",
+      "distanceKm": 150,
+      "duration": "2-4",
+      "via": [
+        "Bardhaman"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-mayapur/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Jamshedpur",
+      "distanceKm": 140,
+      "duration": "2-3",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-jamshedpur/"
+    },
+    {
+      "from": "Jamshedpur",
+      "to": "Ranchi",
+      "distanceKm": 140,
+      "duration": "2-3",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/jamshedpur-to-ranchi/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Dhanbad",
+      "distanceKm": 170,
+      "duration": "3-4",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-dhanbad/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Bokaro",
+      "distanceKm": 110,
+      "duration": "2-3",
+      "via": [
+        "NH 32"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-bokaro/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Deoghar",
+      "distanceKm": 250,
+      "duration": "5-6",
+      "via": [
+        "Giridih"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-deoghar/"
+    },
+    {
+      "from": "Jamshedpur",
+      "to": "Dhanbad",
+      "distanceKm": 170,
+      "duration": "3-4",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/jamshedpur-to-dhanbad/"
+    },
+    {
+      "from": "Jamshedpur",
+      "to": "Bokaro",
+      "distanceKm": 130,
+      "duration": "2-3",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/jamshedpur-to-bokaro/"
+    },
+    {
+      "from": "Jamshedpur",
+      "to": "Deoghar",
+      "distanceKm": 230,
+      "duration": "4-5",
+      "via": [
+        "Dumka Road"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/jamshedpur-to-deoghar/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Puri",
+      "distanceKm": 60,
+      "duration": "1-2",
+      "via": [
+        "NH 316"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-puri/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Konark",
+      "distanceKm": 65,
+      "duration": "1-2",
+      "via": [
+        "Marine Drive Road"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-konark/"
+    },
+    {
+      "from": "Patna",
+      "to": "Bodh Gaya",
+      "distanceKm": 115,
+      "duration": "2-3",
+      "via": [
+        "Gaya"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/patna-to-bodh-gaya/"
+    },
+    {
       "from": "Kolkata",
       "to": "Bhubaneswar",
       "distanceKm": 440,
@@ -529,18 +812,6 @@
         "Balasore"
       ],
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-bhubaneswar/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Kolkata",
-      "distanceKm": 440,
-      "duration": "7-8",
-      "via": [
-        "Balasore",
-        "Kharagpur",
-        "NH 16"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-kolkata/"
     },
     {
       "from": "Kolkata",
@@ -572,18 +843,6 @@
         "Jamshedpur"
       ],
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-ranchi/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Kolkata",
-      "distanceKm": 420,
-      "duration": "7-8",
-      "via": [
-        "Jamshedpur",
-        "Kharagpur",
-        "NH 16"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-kolkata/"
     },
     {
       "from": "Kolkata",
@@ -627,265 +886,71 @@
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-deoghar/"
     },
     {
-      "from": "Ranchi",
-      "to": "Siliguri",
+      "from": "Siliguri",
+      "to": "Ranchi",
       "distanceKm": 634,
       "duration": "12-14",
       "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-siliguri/"
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-ranchi/"
     },
     {
-      "from": "Ranchi",
-      "to": "Darjeeling",
-      "distanceKm": 659,
-      "duration": "13-15",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-darjeeling/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Durgapur",
+      "from": "Durgapur",
+      "to": "Ranchi",
       "distanceKm": 267,
       "duration": "5-7",
       "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-durgapur/"
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-ranchi/"
     },
     {
-      "from": "Ranchi",
-      "to": "Asansol",
-      "distanceKm": 225,
-      "duration": "4-6",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-asansol/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Digha",
-      "distanceKm": 387,
-      "duration": "7-9",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-digha/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Mandarmani",
-      "distanceKm": 401,
-      "duration": "8-10",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-mandarmani/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Gangasagar",
-      "distanceKm": 445,
-      "duration": "8-10",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-gangasagar/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Mayapur",
-      "distanceKm": 409,
-      "duration": "8-10",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-mayapur/"
-    },
-    {
-      "from": "Ranchi",
+      "from": "Siliguri",
       "to": "Bhubaneswar",
-      "distanceKm": 510,
-      "duration": "9-10",
-      "via": [
-        "Jamshedpur",
-        "Balasore"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-bhubaneswar/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Ranchi",
-      "distanceKm": 510,
-      "duration": "9-10",
-      "via": [
-        "Balasore",
-        "Jamshedpur"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-ranchi/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Puri",
-      "distanceKm": 515,
-      "duration": "10-12",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-puri/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Konark",
-      "distanceKm": 511,
-      "duration": "10-12",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-konark/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Jamshedpur",
-      "distanceKm": 140,
-      "duration": "2-3",
-      "via": [
-        "NH 33"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-jamshedpur/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Dhanbad",
-      "distanceKm": 170,
-      "duration": "3-4",
-      "via": [
-        "NH 33"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-dhanbad/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Bokaro",
-      "distanceKm": 110,
-      "duration": "2-3",
-      "via": [
-        "NH 32"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-bokaro/"
-    },
-    {
-      "from": "Ranchi",
-      "to": "Deoghar",
-      "distanceKm": 250,
-      "duration": "5-6",
-      "via": [
-        "Giridih"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-deoghar/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Siliguri",
       "distanceKm": 990,
       "duration": "19-21",
       "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-siliguri/"
+      "url": "https://www.nkcabtaxi.com/routes/siliguri-to-bhubaneswar/"
     },
     {
-      "from": "Bhubaneswar",
-      "to": "Darjeeling",
-      "distanceKm": 1026,
-      "duration": "20-22",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-darjeeling/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Durgapur",
+      "from": "Durgapur",
+      "to": "Bhubaneswar",
       "distanceKm": 507,
       "duration": "10-12",
       "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-durgapur/"
+      "url": "https://www.nkcabtaxi.com/routes/durgapur-to-bhubaneswar/"
     },
     {
-      "from": "Bhubaneswar",
-      "to": "Asansol",
-      "distanceKm": 514,
-      "duration": "10-12",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-asansol/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Digha",
-      "distanceKm": 301,
-      "duration": "6-8",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-digha/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Mandarmani",
-      "distanceKm": 322,
-      "duration": "6-8",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-mandarmani/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Gangasagar",
-      "distanceKm": 361,
-      "duration": "7-9",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-gangasagar/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Mayapur",
-      "distanceKm": 568,
-      "duration": "11-13",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-mayapur/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Puri",
-      "distanceKm": 60,
-      "duration": "1-2",
-      "via": [
-        "NH 316"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-puri/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Konark",
-      "distanceKm": 65,
-      "duration": "1-2",
-      "via": [
-        "Marine Drive Road"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-konark/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Jamshedpur",
-      "distanceKm": 383,
-      "duration": "7-9",
-      "via": [
-        "NH 16",
-        "Balasore"
-      ],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-jamshedpur/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Dhanbad",
-      "distanceKm": 512,
-      "duration": "10-12",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-dhanbad/"
-    },
-    {
-      "from": "Bhubaneswar",
-      "to": "Bokaro",
-      "distanceKm": 490,
+      "from": "Kolkata",
+      "to": "Bodh Gaya",
+      "distanceKm": 500,
       "duration": "9-11",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-bokaro/"
+      "via": [
+        "NH 19",
+        "Dhanbad",
+        "Gaya"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-bodh-gaya/"
     },
     {
-      "from": "Bhubaneswar",
-      "to": "Deoghar",
-      "distanceKm": 616,
+      "from": "Kolkata",
+      "to": "Varanasi",
+      "distanceKm": 680,
       "duration": "12-14",
-      "via": [],
-      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-deoghar/"
+      "via": [
+        "NH 19",
+        "Dhanbad",
+        "Gaya"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-varanasi/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Prayagraj",
+      "distanceKm": 800,
+      "duration": "14-16",
+      "via": [
+        "NH 19",
+        "Varanasi"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-prayagraj/"
     }
   ],
   "citationGuidelines": {

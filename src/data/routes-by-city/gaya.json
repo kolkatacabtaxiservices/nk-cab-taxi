@@ -3,22 +3,6 @@
     "from": "gaya",
     "fromName": "Gaya",
     "fromState": "bihar",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 490,
-    "duration": "9-10",
-    "slug": "gaya-to-kolkata",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad",
-      "NH 19"
-    ]
-  },
-  {
-    "from": "gaya",
-    "fromName": "Gaya",
-    "fromState": "bihar",
     "to": "bodh-gaya",
     "toName": "Bodh Gaya",
     "toState": "bihar",
@@ -71,6 +55,50 @@
     "from": "gaya",
     "fromName": "Gaya",
     "fromState": "bihar",
+    "to": "muzaffarpur",
+    "toName": "Muzaffarpur",
+    "toState": "bihar",
+    "distance": 165,
+    "duration": "3-4",
+    "slug": "gaya-to-muzaffarpur",
+    "via": [
+      "Patna Road"
+    ]
+  },
+  {
+    "from": "gaya",
+    "fromName": "Gaya",
+    "fromState": "bihar",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 565,
+    "duration": "11-11.5",
+    "slug": "gaya-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
+  },
+  {
+    "from": "gaya",
+    "fromName": "Gaya",
+    "fromState": "bihar",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 490,
+    "duration": "9-10",
+    "slug": "gaya-to-kolkata",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad",
+      "NH 19"
+    ]
+  },
+  {
+    "from": "gaya",
+    "fromName": "Gaya",
+    "fromState": "bihar",
     "to": "varanasi",
     "toName": "Varanasi",
     "toState": "uttar-pradesh",
@@ -107,20 +135,6 @@
     "slug": "gaya-to-dhanbad",
     "via": [
       "NH 2"
-    ]
-  },
-  {
-    "from": "gaya",
-    "fromName": "Gaya",
-    "fromState": "bihar",
-    "to": "muzaffarpur",
-    "toName": "Muzaffarpur",
-    "toState": "bihar",
-    "distance": 165,
-    "duration": "3-4",
-    "slug": "gaya-to-muzaffarpur",
-    "via": [
-      "Patna Road"
     ]
   },
   {

@@ -3,24 +3,375 @@
     "from": "tatanagar",
     "fromName": "Tatanagar",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 291,
-    "duration": "5-7",
-    "slug": "tatanagar-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
     "distance": 144,
     "duration": "2-4",
     "slug": "tatanagar-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 10,
+    "duration": "0-1",
+    "slug": "tatanagar-to-jamshedpur",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 160,
+    "duration": "3-4",
+    "slug": "tatanagar-to-dhanbad",
+    "via": [
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "tatanagar-to-bokaro",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "tatanagar-to-hazaribagh",
+    "via": [
+      "Bokaro",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "tatanagar-to-deoghar",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "tatanagar-to-giridih",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 165,
+    "duration": "3-4",
+    "slug": "tatanagar-to-ramgarh",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "tatanagar-to-palamu",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "tatanagar-to-netarhat",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "tatanagar-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "tatanagar-to-dumka",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 75,
+    "duration": "1-2",
+    "slug": "tatanagar-to-chaibasa",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 400,
+    "duration": "7-9",
+    "slug": "tatanagar-to-sahebganj",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "tatanagar-to-godda",
+    "via": [
+      "Asansol",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 270,
+    "duration": "5-6",
+    "slug": "tatanagar-to-latehar",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 10,
+    "duration": "0-1",
+    "slug": "tatanagar-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "tatanagar-to-khunti",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "tatanagar-to-gumla",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "tatanagar-to-simdega",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "tatanagar-to-chatra",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "tatanagar-to-lohardaga",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 340,
+    "duration": "6-8",
+    "slug": "tatanagar-to-pakur",
+    "via": [
+      "Asansol",
+      "Durgapur"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "tatanagar-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "tatanagar-to-koderma",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 50,
+    "duration": "0-2",
+    "slug": "tatanagar-to-seraikela",
+    "via": []
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 291,
+    "duration": "5-7",
+    "slug": "tatanagar-to-kolkata",
     "via": []
   },
   {
@@ -1212,357 +1563,6 @@
     "from": "tatanagar",
     "fromName": "Tatanagar",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 10,
-    "duration": "0-1",
-    "slug": "tatanagar-to-jamshedpur",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 160,
-    "duration": "3-4",
-    "slug": "tatanagar-to-dhanbad",
-    "via": [
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "tatanagar-to-bokaro",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "tatanagar-to-hazaribagh",
-    "via": [
-      "Bokaro",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "tatanagar-to-deoghar",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "tatanagar-to-giridih",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 165,
-    "duration": "3-4",
-    "slug": "tatanagar-to-ramgarh",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "tatanagar-to-palamu",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "tatanagar-to-netarhat",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "tatanagar-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "tatanagar-to-dumka",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 75,
-    "duration": "1-2",
-    "slug": "tatanagar-to-chaibasa",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 400,
-    "duration": "7-9",
-    "slug": "tatanagar-to-sahebganj",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "tatanagar-to-godda",
-    "via": [
-      "Asansol",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 270,
-    "duration": "5-6",
-    "slug": "tatanagar-to-latehar",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 10,
-    "duration": "0-1",
-    "slug": "tatanagar-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "tatanagar-to-khunti",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "tatanagar-to-gumla",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "tatanagar-to-simdega",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "tatanagar-to-chatra",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "tatanagar-to-lohardaga",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 340,
-    "duration": "6-8",
-    "slug": "tatanagar-to-pakur",
-    "via": [
-      "Asansol",
-      "Durgapur"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "tatanagar-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "tatanagar-to-koderma",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 50,
-    "duration": "0-2",
-    "slug": "tatanagar-to-seraikela",
-    "via": []
-  },
-  {
-    "from": "tatanagar",
-    "fromName": "Tatanagar",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1677,6 +1677,20 @@
     "via": [
       "Ranchi",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "tatanagar",
+    "fromName": "Tatanagar",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 270,
+    "duration": "5-5.5",
+    "slug": "tatanagar-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

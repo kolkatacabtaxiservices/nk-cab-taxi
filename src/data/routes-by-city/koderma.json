@@ -3,21 +3,6 @@
     "from": "koderma",
     "fromName": "Koderma",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 320,
-    "duration": "6-7",
-    "slug": "koderma-to-kolkata",
-    "via": [
-      "Hazaribagh",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -83,6 +68,324 @@
     "slug": "koderma-to-giridih",
     "via": [
       "NH 2"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "koderma-to-jamshedpur",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 155,
+    "duration": "2-4",
+    "slug": "koderma-to-deoghar",
+    "via": []
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 135,
+    "duration": "2-4",
+    "slug": "koderma-to-ramgarh",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "koderma-to-palamu",
+    "via": [
+      "Gaya",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "koderma-to-netarhat",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "koderma-to-betla",
+    "via": [
+      "Gaya",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "koderma-to-dumka",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 285,
+    "duration": "5-6",
+    "slug": "koderma-to-chaibasa",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "koderma-to-sahebganj",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 225,
+    "duration": "4-5",
+    "slug": "koderma-to-godda",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 190,
+    "duration": "3-5",
+    "slug": "koderma-to-latehar",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "koderma-to-tatanagar",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "koderma-to-adityapur",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "koderma-to-khunti",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "koderma-to-gumla",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "koderma-to-simdega",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 115,
+    "duration": "2-3",
+    "slug": "koderma-to-chatra",
+    "via": []
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "koderma-to-lohardaga",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "koderma-to-pakur",
+    "via": [
+      "Dhanbad",
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 185,
+    "duration": "3-5",
+    "slug": "koderma-to-jamtara",
+    "via": [
+      "Deoghar",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "koderma-to-seraikela",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 320,
+    "duration": "6-7",
+    "slug": "koderma-to-kolkata",
+    "via": [
+      "Hazaribagh",
+      "Dhanbad"
     ]
   },
   {
@@ -1318,309 +1621,6 @@
     "from": "koderma",
     "fromName": "Koderma",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "koderma-to-jamshedpur",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 155,
-    "duration": "2-4",
-    "slug": "koderma-to-deoghar",
-    "via": []
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 135,
-    "duration": "2-4",
-    "slug": "koderma-to-ramgarh",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "koderma-to-palamu",
-    "via": [
-      "Gaya",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "koderma-to-netarhat",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "koderma-to-betla",
-    "via": [
-      "Gaya",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "koderma-to-dumka",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 285,
-    "duration": "5-6",
-    "slug": "koderma-to-chaibasa",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "koderma-to-sahebganj",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 225,
-    "duration": "4-5",
-    "slug": "koderma-to-godda",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 190,
-    "duration": "3-5",
-    "slug": "koderma-to-latehar",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "koderma-to-tatanagar",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "koderma-to-adityapur",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "koderma-to-khunti",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "koderma-to-gumla",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "koderma-to-simdega",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 115,
-    "duration": "2-3",
-    "slug": "koderma-to-chatra",
-    "via": []
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "koderma-to-lohardaga",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "koderma-to-pakur",
-    "via": [
-      "Dhanbad",
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 185,
-    "duration": "3-5",
-    "slug": "koderma-to-jamtara",
-    "via": [
-      "Deoghar",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "koderma-to-seraikela",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "koderma",
-    "fromName": "Koderma",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1722,6 +1722,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "koderma",
+    "fromName": "Koderma",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 515,
+    "duration": "10-10.5",
+    "slug": "koderma-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -1710,5 +1710,19 @@
       "Patna",
       "Varanasi"
     ]
+  },
+  {
+    "from": "dalkhola",
+    "fromName": "Dalkhola",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 660,
+    "duration": "13-13.5",
+    "slug": "dalkhola-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

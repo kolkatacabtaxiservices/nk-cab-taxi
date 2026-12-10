@@ -3,21 +3,6 @@
     "from": "seraikela",
     "fromName": "Seraikela",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 270,
-    "duration": "5-6",
-    "slug": "seraikela-to-kolkata",
-    "via": [
-      "Jamshedpur",
-      "NH 6"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
@@ -40,6 +25,363 @@
     "slug": "seraikela-to-jamshedpur",
     "via": [
       "Local Road"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "dhanbad",
+    "toName": "Dhanbad",
+    "toState": "jharkhand",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "seraikela-to-dhanbad",
+    "via": [
+      "Bokaro",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "bokaro",
+    "toName": "Bokaro",
+    "toState": "jharkhand",
+    "distance": 165,
+    "duration": "3-4",
+    "slug": "seraikela-to-bokaro",
+    "via": [
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "hazaribagh",
+    "toName": "Hazaribagh",
+    "toState": "jharkhand",
+    "distance": 220,
+    "duration": "4-5",
+    "slug": "seraikela-to-hazaribagh",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "deoghar",
+    "toName": "Deoghar",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "seraikela-to-deoghar",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "giridih",
+    "toName": "Giridih",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "seraikela-to-giridih",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 170,
+    "duration": "3-4",
+    "slug": "seraikela-to-ramgarh",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "seraikela-to-palamu",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "seraikela-to-netarhat",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 315,
+    "duration": "6-7",
+    "slug": "seraikela-to-betla",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "dumka",
+    "toName": "Dumka",
+    "toState": "jharkhand",
+    "distance": 300,
+    "duration": "5-7",
+    "slug": "seraikela-to-dumka",
+    "via": [
+      "Asansol",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 25,
+    "duration": "0-1",
+    "slug": "seraikela-to-chaibasa",
+    "via": []
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 435,
+    "duration": "8-9",
+    "slug": "seraikela-to-sahebganj",
+    "via": [
+      "Dhanbad",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "seraikela-to-godda",
+    "via": [
+      "Jamshedpur",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 255,
+    "duration": "4-6",
+    "slug": "seraikela-to-latehar",
+    "via": [
+      "Jamshedpur",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 50,
+    "duration": "0-2",
+    "slug": "seraikela-to-tatanagar",
+    "via": []
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 50,
+    "duration": "0-2",
+    "slug": "seraikela-to-adityapur",
+    "via": []
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 125,
+    "duration": "2-3",
+    "slug": "seraikela-to-khunti",
+    "via": []
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "seraikela-to-gumla",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "seraikela-to-simdega",
+    "via": []
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 275,
+    "duration": "5-6",
+    "slug": "seraikela-to-chatra",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 210,
+    "duration": "4-5",
+    "slug": "seraikela-to-lohardaga",
+    "via": [
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 380,
+    "duration": "7-8",
+    "slug": "seraikela-to-pakur",
+    "via": [
+      "Jamshedpur",
+      "Asansol"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "jamtara",
+    "toName": "Jamtara",
+    "toState": "jharkhand",
+    "distance": 230,
+    "duration": "4-5",
+    "slug": "seraikela-to-jamtara",
+    "via": [
+      "Dhanbad",
+      "Jamshedpur"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "koderma",
+    "toName": "Koderma",
+    "toState": "jharkhand",
+    "distance": 280,
+    "duration": "5-6",
+    "slug": "seraikela-to-koderma",
+    "via": [
+      "Bokaro",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 270,
+    "duration": "5-6",
+    "slug": "seraikela-to-kolkata",
+    "via": [
+      "Jamshedpur",
+      "NH 6"
     ]
   },
   {
@@ -1256,348 +1598,6 @@
     "from": "seraikela",
     "fromName": "Seraikela",
     "fromState": "jharkhand",
-    "to": "dhanbad",
-    "toName": "Dhanbad",
-    "toState": "jharkhand",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "seraikela-to-dhanbad",
-    "via": [
-      "Bokaro",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "bokaro",
-    "toName": "Bokaro",
-    "toState": "jharkhand",
-    "distance": 165,
-    "duration": "3-4",
-    "slug": "seraikela-to-bokaro",
-    "via": [
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "hazaribagh",
-    "toName": "Hazaribagh",
-    "toState": "jharkhand",
-    "distance": 220,
-    "duration": "4-5",
-    "slug": "seraikela-to-hazaribagh",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "deoghar",
-    "toName": "Deoghar",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "seraikela-to-deoghar",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "giridih",
-    "toName": "Giridih",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "seraikela-to-giridih",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 170,
-    "duration": "3-4",
-    "slug": "seraikela-to-ramgarh",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "seraikela-to-palamu",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "seraikela-to-netarhat",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 315,
-    "duration": "6-7",
-    "slug": "seraikela-to-betla",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "dumka",
-    "toName": "Dumka",
-    "toState": "jharkhand",
-    "distance": 300,
-    "duration": "5-7",
-    "slug": "seraikela-to-dumka",
-    "via": [
-      "Asansol",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 25,
-    "duration": "0-1",
-    "slug": "seraikela-to-chaibasa",
-    "via": []
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 435,
-    "duration": "8-9",
-    "slug": "seraikela-to-sahebganj",
-    "via": [
-      "Dhanbad",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "seraikela-to-godda",
-    "via": [
-      "Jamshedpur",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 255,
-    "duration": "4-6",
-    "slug": "seraikela-to-latehar",
-    "via": [
-      "Jamshedpur",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 50,
-    "duration": "0-2",
-    "slug": "seraikela-to-tatanagar",
-    "via": []
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 50,
-    "duration": "0-2",
-    "slug": "seraikela-to-adityapur",
-    "via": []
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 125,
-    "duration": "2-3",
-    "slug": "seraikela-to-khunti",
-    "via": []
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "seraikela-to-gumla",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "seraikela-to-simdega",
-    "via": []
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 275,
-    "duration": "5-6",
-    "slug": "seraikela-to-chatra",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 210,
-    "duration": "4-5",
-    "slug": "seraikela-to-lohardaga",
-    "via": [
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 380,
-    "duration": "7-8",
-    "slug": "seraikela-to-pakur",
-    "via": [
-      "Jamshedpur",
-      "Asansol"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "jamtara",
-    "toName": "Jamtara",
-    "toState": "jharkhand",
-    "distance": 230,
-    "duration": "4-5",
-    "slug": "seraikela-to-jamtara",
-    "via": [
-      "Dhanbad",
-      "Jamshedpur"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
-    "to": "koderma",
-    "toName": "Koderma",
-    "toState": "jharkhand",
-    "distance": 280,
-    "duration": "5-6",
-    "slug": "seraikela-to-koderma",
-    "via": [
-      "Bokaro",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "seraikela",
-    "fromName": "Seraikela",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1712,6 +1712,20 @@
     "via": [
       "Ranchi",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "seraikela",
+    "fromName": "Seraikela",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 265,
+    "duration": "5-5.5",
+    "slug": "seraikela-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -18,30 +18,6 @@
     "from": "nabadwip",
     "fromName": "Nabadwip",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 406,
-    "duration": "8-10",
-    "slug": "nabadwip-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "nabadwip",
-    "fromName": "Nabadwip",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 564,
-    "duration": "11-13",
-    "slug": "nabadwip-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "nabadwip",
-    "fromName": "Nabadwip",
-    "fromState": "west-bengal",
     "to": "mayapur",
     "toName": "Mayapur",
     "toState": "west-bengal",
@@ -923,6 +899,30 @@
     "from": "nabadwip",
     "fromName": "Nabadwip",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 406,
+    "duration": "8-10",
+    "slug": "nabadwip-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "nabadwip",
+    "fromName": "Nabadwip",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 564,
+    "duration": "11-13",
+    "slug": "nabadwip-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "nabadwip",
+    "fromName": "Nabadwip",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1664,6 +1664,20 @@
     "via": [
       "Asansol",
       "Dhanbad"
+    ]
+  },
+  {
+    "from": "nabadwip",
+    "fromName": "Nabadwip",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 385,
+    "duration": "7-8",
+    "slug": "nabadwip-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

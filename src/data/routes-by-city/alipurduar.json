@@ -18,30 +18,6 @@
     "from": "alipurduar",
     "fromName": "Alipurduar",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 716,
-    "duration": "14-16",
-    "slug": "alipurduar-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "alipurduar",
-    "fromName": "Alipurduar",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 1021,
-    "duration": "20-22",
-    "slug": "alipurduar-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "alipurduar",
-    "fromName": "Alipurduar",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -981,6 +957,30 @@
     "from": "alipurduar",
     "fromName": "Alipurduar",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 716,
+    "duration": "14-16",
+    "slug": "alipurduar-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "alipurduar",
+    "fromName": "Alipurduar",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 1021,
+    "duration": "20-22",
+    "slug": "alipurduar-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "alipurduar",
+    "fromName": "Alipurduar",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1724,6 +1724,20 @@
     "via": [
       "Patna",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "alipurduar",
+    "fromName": "Alipurduar",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 780,
+    "duration": "15-16",
+    "slug": "alipurduar-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

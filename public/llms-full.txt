@@ -11,7 +11,7 @@
 - Email: nkcabtaxi@gmail.com
 - Google Business Profile: https://g.page/r/CVj0IXiBoX-NEBM/review
 - Verified Customer Rating: 4.8 / 5 across 5,000+ completed trips
-- Operating Coverage: 5 states, 119 covered cities, 48 flagship highway corridors (500+ intercity pairs), 12 priority Kolkata pickup zones
+- Operating Coverage: 5 states, 119 covered cities, 50 flagship highway corridors (500+ intercity pairs), 12 priority Kolkata pickup zones
 - Driver Vetting Standard: Police verification, minimum 5 years commercial experience, pre-trip vehicle fitness check
 - Surge Policy: Zero surge pricing 24/7 (same confirmed quotation in monsoon, 3 AM departures, and Durga Puja)
 - One-Way Billing Rule: Directional one-way fare only — zero empty return fee on active intercity corridors
@@ -35,7 +35,7 @@
 - [Round-Trip Tour Cabs](https://www.nkcabtaxi.com/services/round-trip/): Multi-day family & pilgrimage tours with dedicated chauffeur
 - [Wedding Car Rental](https://www.nkcabtaxi.com/services/wedding-car-rental/): Flower-decorated Innova Crysta, Fortuner & luxury sedans
 - [Corporate Car Rental](https://www.nkcabtaxi.com/services/corporate-car-rental/): Monthly contracts and GST-compliant invoices
-- [Routes Directory](https://www.nkcabtaxi.com/routes/): Complete East India intercity highway distance matrix (48 flagship routes)
+- [Routes Directory](https://www.nkcabtaxi.com/routes/): Complete East India intercity highway distance matrix (50 flagship routes)
 - [Kolkata Pickup Zones](https://www.nkcabtaxi.com/kolkata/): 12 priority zones including Salt Lake, New Town, Dum Dum, Howrah, Ballygunge & Park Street
 - [Fleet Specifications](https://www.nkcabtaxi.com/fleet/): 5 vehicle categories (Sedan, SUV, Innova Crysta, Tempo Traveller & Luxury)
 - [Fare & Custom Quote Policy](https://www.nkcabtaxi.com/fare-chart/): Personalised upfront quotation methodology & GST billing breakdown
@@ -46,17 +46,17 @@
 - [Kolkata to Jamshedpur Cab](https://www.nkcabtaxi.com/kolkata-to-jamshedpur-cab/): ~270 km (285 km from CCU Airport) via NH 16 & NH 18, 4–5 hrs
 - [Jamshedpur to Kolkata Cab](https://www.nkcabtaxi.com/jamshedpur-to-kolkata-cab/): ~270 km via NH 18 & NH 16, Tatanagar/Bistupur/Sakchi pickups 24/7
 - [Kolkata to Siliguri Cab](https://www.nkcabtaxi.com/routes/kolkata-to-siliguri/): 560 km (10-11) via NH 12, Malda
+- [Siliguri to Kolkata Cab](https://www.nkcabtaxi.com/routes/siliguri-to-kolkata/): 560 km (10-11) via Malda, NH 12
 - [Kolkata to Darjeeling Cab](https://www.nkcabtaxi.com/routes/kolkata-to-darjeeling/): 600 km (11-12) via NH 12, Siliguri
 - [Kolkata to Durgapur Cab](https://www.nkcabtaxi.com/routes/kolkata-to-durgapur/): 170 km (3-4) via NH 19
+- [Durgapur to Kolkata Cab](https://www.nkcabtaxi.com/routes/durgapur-to-kolkata/): 170 km (3-4) via NH 19
 - [Kolkata to Asansol Cab](https://www.nkcabtaxi.com/routes/kolkata-to-asansol/): 210 km (4-5) via NH 19, Durgapur
 - [Kolkata to Digha Cab](https://www.nkcabtaxi.com/routes/kolkata-to-digha/): 185 km (3-4) via NH 116B, Kolaghat
 - [Kolkata to Mandarmani Cab](https://www.nkcabtaxi.com/routes/kolkata-to-mandarmani/): 170 km (3-4) via NH 116B, Kolaghat, Contai
 - [Kolkata to Gangasagar Cab](https://www.nkcabtaxi.com/routes/kolkata-to-gangasagar/): 130 km (3-4) via Diamond Harbour Road, Kakdwip, Kachuberia Ghat
 - [Kolkata to Mayapur Cab](https://www.nkcabtaxi.com/routes/kolkata-to-mayapur/): 130 km (3-4) via NH 12, Krishnanagar
-- [Kolkata to Bhubaneswar Cab](https://www.nkcabtaxi.com/routes/kolkata-to-bhubaneswar/): 440 km (7-8) via NH 16, Kharagpur, Balasore
-- [Bhubaneswar to Kolkata Cab](https://www.nkcabtaxi.com/routes/bhubaneswar-to-kolkata/): 440 km (7-8) via Balasore, Kharagpur, NH 16
-- [Kolkata to Puri Cab](https://www.nkcabtaxi.com/routes/kolkata-to-puri/): 500 km (8-9) via NH 16, Bhubaneswar
-- [Kolkata to Konark Cab](https://www.nkcabtaxi.com/routes/kolkata-to-konark/): 494 km (9-11)
+- [Siliguri to Darjeeling Cab](https://www.nkcabtaxi.com/routes/siliguri-to-darjeeling/): 70 km (2-3) via Kurseong, NH 55
+- [Durgapur to Asansol Cab](https://www.nkcabtaxi.com/routes/durgapur-to-asansol/): 50 km (1-2) via NH 19
 
 ## Travel & Route Guides (18 Guides)
 - [Kolkata Cab Service Guide 2026 — How to Book, Pricing & What to Expect](https://www.nkcabtaxi.com/blog/complete-guide-cab-service-kolkata/): NK Cab & Taxi's insider guide to booking a cab in Kolkata — honest pricing breakdown, best booking method, which areas get fastest service, and how to avoid overpaying.
@@ -129,55 +129,57 @@
 - [Gariahat](https://www.nkcabtaxi.com/kolkata/gariahat/): Airport distance 19 km · Key hubs: Gariahat Market, South City Mall, Golpark, Dhakuria Lake
 - [Jadavpur](https://www.nkcabtaxi.com/kolkata/jadavpur/): Airport distance 20 km · Key hubs: Jadavpur University, 8B Bus Stand, Jadavpur Station, Sulekha More
 
-## Complete Flagship Intercity Corridors (48 Routes)
+## Complete Flagship Intercity Corridors (50 Routes)
 - [Kolkata to Siliguri](https://www.nkcabtaxi.com/routes/kolkata-to-siliguri/): 560 km · 10-11 · Via NH 12, Malda
+- [Siliguri to Kolkata](https://www.nkcabtaxi.com/routes/siliguri-to-kolkata/): 560 km · 10-11 · Via Malda, NH 12
 - [Kolkata to Darjeeling](https://www.nkcabtaxi.com/routes/kolkata-to-darjeeling/): 600 km · 11-12 · Via NH 12, Siliguri
 - [Kolkata to Durgapur](https://www.nkcabtaxi.com/routes/kolkata-to-durgapur/): 170 km · 3-4 · Via NH 19
+- [Durgapur to Kolkata](https://www.nkcabtaxi.com/routes/durgapur-to-kolkata/): 170 km · 3-4 · Via NH 19
 - [Kolkata to Asansol](https://www.nkcabtaxi.com/routes/kolkata-to-asansol/): 210 km · 4-5 · Via NH 19, Durgapur
 - [Kolkata to Digha](https://www.nkcabtaxi.com/routes/kolkata-to-digha/): 185 km · 3-4 · Via NH 116B, Kolaghat
 - [Kolkata to Mandarmani](https://www.nkcabtaxi.com/routes/kolkata-to-mandarmani/): 170 km · 3-4 · Via NH 116B, Kolaghat, Contai
 - [Kolkata to Gangasagar](https://www.nkcabtaxi.com/routes/kolkata-to-gangasagar/): 130 km · 3-4 · Via Diamond Harbour Road, Kakdwip, Kachuberia Ghat
 - [Kolkata to Mayapur](https://www.nkcabtaxi.com/routes/kolkata-to-mayapur/): 130 km · 3-4 · Via NH 12, Krishnanagar
+- [Siliguri to Darjeeling](https://www.nkcabtaxi.com/routes/siliguri-to-darjeeling/): 70 km · 2-3 · Via Kurseong, NH 55
+- [Durgapur to Asansol](https://www.nkcabtaxi.com/routes/durgapur-to-asansol/): 50 km · 1-2 · Via NH 19
+- [Siliguri to Durgapur](https://www.nkcabtaxi.com/routes/siliguri-to-durgapur/): 475 km · 9-10 · Via Malda, Asansol
+- [Durgapur to Siliguri](https://www.nkcabtaxi.com/routes/durgapur-to-siliguri/): 475 km · 9-10 · Via Asansol, Malda
+- [Siliguri to Asansol](https://www.nkcabtaxi.com/routes/siliguri-to-asansol/): 470 km · 9-10 · Via Malda, Deoghar
+- [Siliguri to Digha](https://www.nkcabtaxi.com/routes/siliguri-to-digha/): 700 km · 13-14 · Via Malda, Bardhaman
+- [Siliguri to Mandarmani](https://www.nkcabtaxi.com/routes/siliguri-to-mandarmani/): 690 km · 13-14 · Via Malda, Bardhaman
+- [Siliguri to Gangasagar](https://www.nkcabtaxi.com/routes/siliguri-to-gangasagar/): 690 km · 13-14 · Via Malda, Howrah
+- [Siliguri to Mayapur](https://www.nkcabtaxi.com/routes/siliguri-to-mayapur/): 470 km · 9-10 · Via Malda, Bardhaman
+- [Durgapur to Darjeeling](https://www.nkcabtaxi.com/routes/durgapur-to-darjeeling/): 490 km · 9-10 · Via Malda, Siliguri
+- [Durgapur to Digha](https://www.nkcabtaxi.com/routes/durgapur-to-digha/): 280 km · 5-6 · Via Midnapore, Kharagpur
+- [Durgapur to Mandarmani](https://www.nkcabtaxi.com/routes/durgapur-to-mandarmani/): 275 km · 5-6 · Via Midnapore, Kharagpur
+- [Durgapur to Gangasagar](https://www.nkcabtaxi.com/routes/durgapur-to-gangasagar/): 295 km · 5-7 · Via Midnapore, Bardhaman
+- [Durgapur to Mayapur](https://www.nkcabtaxi.com/routes/durgapur-to-mayapur/): 150 km · 2-4 · Via Bardhaman
+- [Ranchi to Jamshedpur](https://www.nkcabtaxi.com/routes/ranchi-to-jamshedpur/): 140 km · 2-3 · Via NH 33
+- [Jamshedpur to Ranchi](https://www.nkcabtaxi.com/routes/jamshedpur-to-ranchi/): 140 km · 2-3 · Via NH 33
+- [Ranchi to Dhanbad](https://www.nkcabtaxi.com/routes/ranchi-to-dhanbad/): 170 km · 3-4 · Via NH 33
+- [Ranchi to Bokaro](https://www.nkcabtaxi.com/routes/ranchi-to-bokaro/): 110 km · 2-3 · Via NH 32
+- [Ranchi to Deoghar](https://www.nkcabtaxi.com/routes/ranchi-to-deoghar/): 250 km · 5-6 · Via Giridih
+- [Jamshedpur to Dhanbad](https://www.nkcabtaxi.com/routes/jamshedpur-to-dhanbad/): 170 km · 3-4 · Via NH 33
+- [Jamshedpur to Bokaro](https://www.nkcabtaxi.com/routes/jamshedpur-to-bokaro/): 130 km · 2-3 · Via NH 33
+- [Jamshedpur to Deoghar](https://www.nkcabtaxi.com/routes/jamshedpur-to-deoghar/): 230 km · 4-5 · Via Dumka Road
+- [Bhubaneswar to Puri](https://www.nkcabtaxi.com/routes/bhubaneswar-to-puri/): 60 km · 1-2 · Via NH 316
+- [Bhubaneswar to Konark](https://www.nkcabtaxi.com/routes/bhubaneswar-to-konark/): 65 km · 1-2 · Via Marine Drive Road
+- [Patna to Bodh Gaya](https://www.nkcabtaxi.com/routes/patna-to-bodh-gaya/): 115 km · 2-3 · Via Gaya
 - [Kolkata to Bhubaneswar](https://www.nkcabtaxi.com/routes/kolkata-to-bhubaneswar/): 440 km · 7-8 · Via NH 16, Kharagpur, Balasore
-- [Bhubaneswar to Kolkata](https://www.nkcabtaxi.com/routes/bhubaneswar-to-kolkata/): 440 km · 7-8 · Via Balasore, Kharagpur, NH 16
 - [Kolkata to Puri](https://www.nkcabtaxi.com/routes/kolkata-to-puri/): 500 km · 8-9 · Via NH 16, Bhubaneswar
 - [Kolkata to Konark](https://www.nkcabtaxi.com/routes/kolkata-to-konark/): 494 km · 9-11
 - [Kolkata to Ranchi](https://www.nkcabtaxi.com/routes/kolkata-to-ranchi/): 420 km · 7-8 · Via NH 16, Kharagpur, Jamshedpur
-- [Ranchi to Kolkata](https://www.nkcabtaxi.com/routes/ranchi-to-kolkata/): 420 km · 7-8 · Via Jamshedpur, Kharagpur, NH 16
 - [Kolkata to Jamshedpur](https://www.nkcabtaxi.com/kolkata-to-jamshedpur-cab/): 270 km · 4-5 · Via NH 16, Kharagpur
 - [Kolkata to Dhanbad](https://www.nkcabtaxi.com/routes/kolkata-to-dhanbad/): 290 km · 5-6 · Via NH 19, Asansol
 - [Kolkata to Bokaro](https://www.nkcabtaxi.com/routes/kolkata-to-bokaro/): 334 km · 6-8
 - [Kolkata to Deoghar](https://www.nkcabtaxi.com/routes/kolkata-to-deoghar/): 370 km · 6-7 · Via NH 19, Dhanbad
-- [Ranchi to Siliguri](https://www.nkcabtaxi.com/routes/ranchi-to-siliguri/): 634 km · 12-14
-- [Ranchi to Darjeeling](https://www.nkcabtaxi.com/routes/ranchi-to-darjeeling/): 659 km · 13-15
-- [Ranchi to Durgapur](https://www.nkcabtaxi.com/routes/ranchi-to-durgapur/): 267 km · 5-7
-- [Ranchi to Asansol](https://www.nkcabtaxi.com/routes/ranchi-to-asansol/): 225 km · 4-6
-- [Ranchi to Digha](https://www.nkcabtaxi.com/routes/ranchi-to-digha/): 387 km · 7-9
-- [Ranchi to Mandarmani](https://www.nkcabtaxi.com/routes/ranchi-to-mandarmani/): 401 km · 8-10
-- [Ranchi to Gangasagar](https://www.nkcabtaxi.com/routes/ranchi-to-gangasagar/): 445 km · 8-10
-- [Ranchi to Mayapur](https://www.nkcabtaxi.com/routes/ranchi-to-mayapur/): 409 km · 8-10
-- [Ranchi to Bhubaneswar](https://www.nkcabtaxi.com/routes/ranchi-to-bhubaneswar/): 510 km · 9-10 · Via Jamshedpur, Balasore
-- [Bhubaneswar to Ranchi](https://www.nkcabtaxi.com/routes/bhubaneswar-to-ranchi/): 510 km · 9-10 · Via Balasore, Jamshedpur
-- [Ranchi to Puri](https://www.nkcabtaxi.com/routes/ranchi-to-puri/): 515 km · 10-12
-- [Ranchi to Konark](https://www.nkcabtaxi.com/routes/ranchi-to-konark/): 511 km · 10-12
-- [Ranchi to Jamshedpur](https://www.nkcabtaxi.com/routes/ranchi-to-jamshedpur/): 140 km · 2-3 · Via NH 33
-- [Ranchi to Dhanbad](https://www.nkcabtaxi.com/routes/ranchi-to-dhanbad/): 170 km · 3-4 · Via NH 33
-- [Ranchi to Bokaro](https://www.nkcabtaxi.com/routes/ranchi-to-bokaro/): 110 km · 2-3 · Via NH 32
-- [Ranchi to Deoghar](https://www.nkcabtaxi.com/routes/ranchi-to-deoghar/): 250 km · 5-6 · Via Giridih
-- [Bhubaneswar to Siliguri](https://www.nkcabtaxi.com/routes/bhubaneswar-to-siliguri/): 990 km · 19-21
-- [Bhubaneswar to Darjeeling](https://www.nkcabtaxi.com/routes/bhubaneswar-to-darjeeling/): 1026 km · 20-22
-- [Bhubaneswar to Durgapur](https://www.nkcabtaxi.com/routes/bhubaneswar-to-durgapur/): 507 km · 10-12
-- [Bhubaneswar to Asansol](https://www.nkcabtaxi.com/routes/bhubaneswar-to-asansol/): 514 km · 10-12
-- [Bhubaneswar to Digha](https://www.nkcabtaxi.com/routes/bhubaneswar-to-digha/): 301 km · 6-8
-- [Bhubaneswar to Mandarmani](https://www.nkcabtaxi.com/routes/bhubaneswar-to-mandarmani/): 322 km · 6-8
-- [Bhubaneswar to Gangasagar](https://www.nkcabtaxi.com/routes/bhubaneswar-to-gangasagar/): 361 km · 7-9
-- [Bhubaneswar to Mayapur](https://www.nkcabtaxi.com/routes/bhubaneswar-to-mayapur/): 568 km · 11-13
-- [Bhubaneswar to Puri](https://www.nkcabtaxi.com/routes/bhubaneswar-to-puri/): 60 km · 1-2 · Via NH 316
-- [Bhubaneswar to Konark](https://www.nkcabtaxi.com/routes/bhubaneswar-to-konark/): 65 km · 1-2 · Via Marine Drive Road
-- [Bhubaneswar to Jamshedpur](https://www.nkcabtaxi.com/routes/bhubaneswar-to-jamshedpur/): 383 km · 7-9 · Via NH 16, Balasore
-- [Bhubaneswar to Dhanbad](https://www.nkcabtaxi.com/routes/bhubaneswar-to-dhanbad/): 512 km · 10-12
-- [Bhubaneswar to Bokaro](https://www.nkcabtaxi.com/routes/bhubaneswar-to-bokaro/): 490 km · 9-11
-- [Bhubaneswar to Deoghar](https://www.nkcabtaxi.com/routes/bhubaneswar-to-deoghar/): 616 km · 12-14
+- [Siliguri to Ranchi](https://www.nkcabtaxi.com/routes/siliguri-to-ranchi/): 634 km · 12-14
+- [Durgapur to Ranchi](https://www.nkcabtaxi.com/routes/durgapur-to-ranchi/): 267 km · 5-7
+- [Siliguri to Bhubaneswar](https://www.nkcabtaxi.com/routes/siliguri-to-bhubaneswar/): 990 km · 19-21
+- [Durgapur to Bhubaneswar](https://www.nkcabtaxi.com/routes/durgapur-to-bhubaneswar/): 507 km · 10-12
+- [Kolkata to Bodh Gaya](https://www.nkcabtaxi.com/routes/kolkata-to-bodh-gaya/): 500 km · 9-11 · Via NH 19, Dhanbad, Gaya
+- [Kolkata to Varanasi](https://www.nkcabtaxi.com/routes/kolkata-to-varanasi/): 680 km · 12-14 · Via NH 19, Dhanbad, Gaya
+- [Kolkata to Prayagraj](https://www.nkcabtaxi.com/routes/kolkata-to-prayagraj/): 800 km · 14-16 · Via NH 19, Varanasi
 
 ## Operating States & Cities (5 States · 119 Cities)
 - **West Bengal** (https://www.nkcabtaxi.com/west-bengal/ — 66 cities): Kolkata, Siliguri, Darjeeling, Durgapur, Asansol, Howrah, Kharagpur, Bardhaman, Malda, Murshidabad, Cooch Behar, Jalpaiguri, Bankura, Purulia, Midnapore, Digha, Sundarbans, Bishnupur, Bolpur Shantiniketan, Dooars, Mandarmani, Bakkhali, Gangasagar, Mayapur, Nabadwip, Krishnanagar, Diamond Harbour, Haldia, Contai, Tamluk, Alipurduar, Raiganj, Balurghat, Baharampur, Hooghly, Kolkata Airport, Salt Lake, New Town, Satragachhi, Uluberia, Serampore, Chandannagar, Tarkeshwar, Kolaghat, Bagnan, Arambagh, Barasat, Kalyani, Bongaon, Ranaghat, Basirhat, Barrackpore, Dum Dum, Habra, Naihati, Kakdwip, Jhargram, Raniganj, Kalna, Katwa, Chakdah, Islampur, Dalkhola, Lalbagh, Beldanga, Karimpur

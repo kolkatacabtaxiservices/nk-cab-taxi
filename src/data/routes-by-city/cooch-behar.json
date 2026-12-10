@@ -15,30 +15,6 @@
     "from": "cooch-behar",
     "fromName": "Cooch Behar",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 694,
-    "duration": "13-15",
-    "slug": "cooch-behar-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "cooch-behar",
-    "fromName": "Cooch Behar",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 997,
-    "duration": "19-21",
-    "slug": "cooch-behar-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "cooch-behar",
-    "fromName": "Cooch Behar",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -976,6 +952,30 @@
     "from": "cooch-behar",
     "fromName": "Cooch Behar",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 694,
+    "duration": "13-15",
+    "slug": "cooch-behar-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "cooch-behar",
+    "fromName": "Cooch Behar",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 997,
+    "duration": "19-21",
+    "slug": "cooch-behar-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "cooch-behar",
+    "fromName": "Cooch Behar",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1718,6 +1718,20 @@
     "via": [
       "Patna",
       "Varanasi"
+    ]
+  },
+  {
+    "from": "cooch-behar",
+    "fromName": "Cooch Behar",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 785,
+    "duration": "15-16",
+    "slug": "cooch-behar-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

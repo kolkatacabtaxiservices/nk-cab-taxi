@@ -3,30 +3,6 @@
     "from": "konark",
     "fromName": "Konark",
     "fromState": "odisha",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 494,
-    "duration": "9-11",
-    "slug": "konark-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 511,
-    "duration": "10-12",
-    "slug": "konark-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
     "to": "bhubaneswar",
     "toName": "Bhubaneswar",
     "toState": "odisha",
@@ -78,6 +54,208 @@
     "via": [
       "Puri"
     ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "rourkela",
+    "toName": "Rourkela",
+    "toState": "odisha",
+    "distance": 370,
+    "duration": "7-8",
+    "slug": "konark-to-rourkela",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "sambalpur",
+    "toName": "Sambalpur",
+    "toState": "odisha",
+    "distance": 360,
+    "duration": "6-8",
+    "slug": "konark-to-sambalpur",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "berhampur",
+    "toName": "Berhampur",
+    "toState": "odisha",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "konark-to-berhampur",
+    "via": [
+      "Puri"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "balasore",
+    "toName": "Balasore",
+    "toState": "odisha",
+    "distance": 260,
+    "duration": "5-6",
+    "slug": "konark-to-balasore",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "dhenkanal",
+    "toName": "Dhenkanal",
+    "toState": "odisha",
+    "distance": 145,
+    "duration": "2-4",
+    "slug": "konark-to-dhenkanal",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "koraput",
+    "toName": "Koraput",
+    "toState": "odisha",
+    "distance": 480,
+    "duration": "9-10",
+    "slug": "konark-to-koraput",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "rayagada",
+    "toName": "Rayagada",
+    "toState": "odisha",
+    "distance": 375,
+    "duration": "7-8",
+    "slug": "konark-to-rayagada",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "angul",
+    "toName": "Angul",
+    "toState": "odisha",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "konark-to-angul",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "jharsuguda",
+    "toName": "Jharsuguda",
+    "toState": "odisha",
+    "distance": 395,
+    "duration": "7-9",
+    "slug": "konark-to-jharsuguda",
+    "via": [
+      "Bhubaneswar",
+      "Cuttack"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "baripada",
+    "toName": "Baripada",
+    "toState": "odisha",
+    "distance": 310,
+    "duration": "5-7",
+    "slug": "konark-to-baripada",
+    "via": [
+      "Cuttack",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "jeypore",
+    "toName": "Jeypore",
+    "toState": "odisha",
+    "distance": 495,
+    "duration": "9-11",
+    "slug": "konark-to-jeypore",
+    "via": [
+      "Puri",
+      "Bhubaneswar"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "gopalpur",
+    "toName": "Gopalpur",
+    "toState": "odisha",
+    "distance": 195,
+    "duration": "3-5",
+    "slug": "konark-to-gopalpur",
+    "via": [
+      "Puri"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 494,
+    "duration": "9-11",
+    "slug": "konark-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 511,
+    "duration": "10-12",
+    "slug": "konark-to-ranchi",
+    "via": []
   },
   {
     "from": "konark",
@@ -1058,184 +1236,6 @@
     "from": "konark",
     "fromName": "Konark",
     "fromState": "odisha",
-    "to": "rourkela",
-    "toName": "Rourkela",
-    "toState": "odisha",
-    "distance": 370,
-    "duration": "7-8",
-    "slug": "konark-to-rourkela",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "sambalpur",
-    "toName": "Sambalpur",
-    "toState": "odisha",
-    "distance": 360,
-    "duration": "6-8",
-    "slug": "konark-to-sambalpur",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "berhampur",
-    "toName": "Berhampur",
-    "toState": "odisha",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "konark-to-berhampur",
-    "via": [
-      "Puri"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "balasore",
-    "toName": "Balasore",
-    "toState": "odisha",
-    "distance": 260,
-    "duration": "5-6",
-    "slug": "konark-to-balasore",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "dhenkanal",
-    "toName": "Dhenkanal",
-    "toState": "odisha",
-    "distance": 145,
-    "duration": "2-4",
-    "slug": "konark-to-dhenkanal",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "koraput",
-    "toName": "Koraput",
-    "toState": "odisha",
-    "distance": 480,
-    "duration": "9-10",
-    "slug": "konark-to-koraput",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "rayagada",
-    "toName": "Rayagada",
-    "toState": "odisha",
-    "distance": 375,
-    "duration": "7-8",
-    "slug": "konark-to-rayagada",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "angul",
-    "toName": "Angul",
-    "toState": "odisha",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "konark-to-angul",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "jharsuguda",
-    "toName": "Jharsuguda",
-    "toState": "odisha",
-    "distance": 395,
-    "duration": "7-9",
-    "slug": "konark-to-jharsuguda",
-    "via": [
-      "Bhubaneswar",
-      "Cuttack"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "baripada",
-    "toName": "Baripada",
-    "toState": "odisha",
-    "distance": 310,
-    "duration": "5-7",
-    "slug": "konark-to-baripada",
-    "via": [
-      "Cuttack",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "jeypore",
-    "toName": "Jeypore",
-    "toState": "odisha",
-    "distance": 495,
-    "duration": "9-11",
-    "slug": "konark-to-jeypore",
-    "via": [
-      "Puri",
-      "Bhubaneswar"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
-    "to": "gopalpur",
-    "toName": "Gopalpur",
-    "toState": "odisha",
-    "distance": 195,
-    "duration": "3-5",
-    "slug": "konark-to-gopalpur",
-    "via": [
-      "Puri"
-    ]
-  },
-  {
-    "from": "konark",
-    "fromName": "Konark",
-    "fromState": "odisha",
     "to": "jamshedpur",
     "toName": "Jamshedpur",
     "toState": "jharkhand",
@@ -1740,6 +1740,20 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
+    ]
+  },
+  {
+    "from": "konark",
+    "fromName": "Konark",
+    "fromState": "odisha",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 315,
+    "duration": "6-6.5",
+    "slug": "konark-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

@@ -1691,5 +1691,19 @@
       "Hazaribagh",
       "Bokaro"
     ]
+  },
+  {
+    "from": "uluberia",
+    "fromName": "Uluberia",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 270,
+    "duration": "5-5.5",
+    "slug": "uluberia-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

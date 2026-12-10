@@ -15,30 +15,6 @@
     "from": "sundarbans",
     "fromName": "Sundarbans",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 518,
-    "duration": "10-12",
-    "slug": "sundarbans-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "sundarbans",
-    "fromName": "Sundarbans",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 477,
-    "duration": "9-11",
-    "slug": "sundarbans-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "sundarbans",
-    "fromName": "Sundarbans",
-    "fromState": "west-bengal",
     "to": "siliguri",
     "toName": "Siliguri",
     "toState": "west-bengal",
@@ -959,6 +935,30 @@
     "from": "sundarbans",
     "fromName": "Sundarbans",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 518,
+    "duration": "10-12",
+    "slug": "sundarbans-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "sundarbans",
+    "fromName": "Sundarbans",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 477,
+    "duration": "9-11",
+    "slug": "sundarbans-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "sundarbans",
+    "fromName": "Sundarbans",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1700,6 +1700,20 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
+    ]
+  },
+  {
+    "from": "sundarbans",
+    "fromName": "Sundarbans",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 330,
+    "duration": "6-7",
+    "slug": "sundarbans-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

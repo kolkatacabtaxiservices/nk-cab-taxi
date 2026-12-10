@@ -17,30 +17,6 @@
     "from": "diamond-harbour",
     "fromName": "Diamond Harbour",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 419,
-    "duration": "8-10",
-    "slug": "diamond-harbour-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "diamond-harbour",
-    "fromName": "Diamond Harbour",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 420,
-    "duration": "8-10",
-    "slug": "diamond-harbour-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "diamond-harbour",
-    "fromName": "Diamond Harbour",
-    "fromState": "west-bengal",
     "to": "howrah",
     "toName": "Howrah",
     "toState": "west-bengal",
@@ -954,6 +930,30 @@
     "from": "diamond-harbour",
     "fromName": "Diamond Harbour",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 419,
+    "duration": "8-10",
+    "slug": "diamond-harbour-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "diamond-harbour",
+    "fromName": "Diamond Harbour",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 420,
+    "duration": "8-10",
+    "slug": "diamond-harbour-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "diamond-harbour",
+    "fromName": "Diamond Harbour",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1695,6 +1695,20 @@
     "via": [
       "Hazaribagh",
       "Midnapore"
+    ]
+  },
+  {
+    "from": "diamond-harbour",
+    "fromName": "Diamond Harbour",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 255,
+    "duration": "5-5.5",
+    "slug": "diamond-harbour-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

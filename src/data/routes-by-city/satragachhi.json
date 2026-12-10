@@ -1655,5 +1655,19 @@
       "Hazaribagh",
       "Bokaro"
     ]
+  },
+  {
+    "from": "satragachhi",
+    "fromName": "Satragachhi",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 295,
+    "duration": "5-6",
+    "slug": "satragachhi-to-bhadrak",
+    "via": [
+      "NH 16"
+    ]
   }
 ]

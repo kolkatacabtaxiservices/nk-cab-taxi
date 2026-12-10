@@ -17,30 +17,6 @@
     "from": "krishnanagar",
     "fromName": "Krishnanagar",
     "fromState": "west-bengal",
-    "to": "ranchi",
-    "toName": "Ranchi",
-    "toState": "jharkhand",
-    "distance": 426,
-    "duration": "8-10",
-    "slug": "krishnanagar-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "krishnanagar",
-    "fromName": "Krishnanagar",
-    "fromState": "west-bengal",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 576,
-    "duration": "11-13",
-    "slug": "krishnanagar-to-bhubaneswar",
-    "via": []
-  },
-  {
-    "from": "krishnanagar",
-    "fromName": "Krishnanagar",
-    "fromState": "west-bengal",
     "to": "nabadwip",
     "toName": "Nabadwip",
     "toState": "west-bengal",
@@ -925,6 +901,30 @@
     "from": "krishnanagar",
     "fromName": "Krishnanagar",
     "fromState": "west-bengal",
+    "to": "ranchi",
+    "toName": "Ranchi",
+    "toState": "jharkhand",
+    "distance": 426,
+    "duration": "8-10",
+    "slug": "krishnanagar-to-ranchi",
+    "via": []
+  },
+  {
+    "from": "krishnanagar",
+    "fromName": "Krishnanagar",
+    "fromState": "west-bengal",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 576,
+    "duration": "11-13",
+    "slug": "krishnanagar-to-bhubaneswar",
+    "via": []
+  },
+  {
+    "from": "krishnanagar",
+    "fromName": "Krishnanagar",
+    "fromState": "west-bengal",
     "to": "puri",
     "toName": "Puri",
     "toState": "odisha",
@@ -1664,6 +1664,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "krishnanagar",
+    "fromName": "Krishnanagar",
+    "fromState": "west-bengal",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 395,
+    "duration": "7-8",
+    "slug": "krishnanagar-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

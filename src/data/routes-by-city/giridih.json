@@ -3,36 +3,12 @@
     "from": "giridih",
     "fromName": "Giridih",
     "fromState": "jharkhand",
-    "to": "kolkata",
-    "toName": "Kolkata",
-    "toState": "west-bengal",
-    "distance": 360,
-    "duration": "7-9",
-    "slug": "giridih-to-kolkata",
-    "via": []
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
     "to": "ranchi",
     "toName": "Ranchi",
     "toState": "jharkhand",
     "distance": 178,
     "duration": "3-5",
     "slug": "giridih-to-ranchi",
-    "via": []
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "bhubaneswar",
-    "toName": "Bhubaneswar",
-    "toState": "odisha",
-    "distance": 565,
-    "duration": "11-13",
-    "slug": "giridih-to-bhubaneswar",
     "via": []
   },
   {
@@ -126,6 +102,295 @@
     "via": [
       "Deoghar Road"
     ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "jamshedpur",
+    "toName": "Jamshedpur",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "giridih-to-jamshedpur",
+    "via": [
+      "Dhanbad",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "ramgarh",
+    "toName": "Ramgarh",
+    "toState": "jharkhand",
+    "distance": 140,
+    "duration": "2-4",
+    "slug": "giridih-to-ramgarh",
+    "via": [
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "palamu",
+    "toName": "Palamu",
+    "toState": "jharkhand",
+    "distance": 305,
+    "duration": "5-7",
+    "slug": "giridih-to-palamu",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "netarhat",
+    "toName": "Netarhat",
+    "toState": "jharkhand",
+    "distance": 290,
+    "duration": "5-7",
+    "slug": "giridih-to-netarhat",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "betla",
+    "toName": "Betla",
+    "toState": "jharkhand",
+    "distance": 295,
+    "duration": "5-7",
+    "slug": "giridih-to-betla",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "chaibasa",
+    "toName": "Chaibasa",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "giridih-to-chaibasa",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "sahebganj",
+    "toName": "Sahebganj",
+    "toState": "jharkhand",
+    "distance": 235,
+    "duration": "4-6",
+    "slug": "giridih-to-sahebganj",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "godda",
+    "toName": "Godda",
+    "toState": "jharkhand",
+    "distance": 165,
+    "duration": "3-4",
+    "slug": "giridih-to-godda",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "latehar",
+    "toName": "Latehar",
+    "toState": "jharkhand",
+    "distance": 250,
+    "duration": "4-6",
+    "slug": "giridih-to-latehar",
+    "via": [
+      "Hazaribagh",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "tatanagar",
+    "toName": "Tatanagar",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "giridih-to-tatanagar",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "adityapur",
+    "toName": "Adityapur",
+    "toState": "jharkhand",
+    "distance": 205,
+    "duration": "3-5",
+    "slug": "giridih-to-adityapur",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "khunti",
+    "toName": "Khunti",
+    "toState": "jharkhand",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "giridih-to-khunti",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "gumla",
+    "toName": "Gumla",
+    "toState": "jharkhand",
+    "distance": 290,
+    "duration": "5-7",
+    "slug": "giridih-to-gumla",
+    "via": [
+      "Ranchi",
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "simdega",
+    "toName": "Simdega",
+    "toState": "jharkhand",
+    "distance": 325,
+    "duration": "6-7",
+    "slug": "giridih-to-simdega",
+    "via": [
+      "Ranchi",
+      "Bokaro"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "chatra",
+    "toName": "Chatra",
+    "toState": "jharkhand",
+    "distance": 200,
+    "duration": "3-5",
+    "slug": "giridih-to-chatra",
+    "via": [
+      "Hazaribagh"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "lohardaga",
+    "toName": "Lohardaga",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "giridih-to-lohardaga",
+    "via": [
+      "Hazaribagh",
+      "Ranchi"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "pakur",
+    "toName": "Pakur",
+    "toState": "jharkhand",
+    "distance": 215,
+    "duration": "4-5",
+    "slug": "giridih-to-pakur",
+    "via": [
+      "Deoghar"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "seraikela",
+    "toName": "Seraikela",
+    "toState": "jharkhand",
+    "distance": 240,
+    "duration": "4-6",
+    "slug": "giridih-to-seraikela",
+    "via": [
+      "Bokaro",
+      "Dhanbad"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "kolkata",
+    "toName": "Kolkata",
+    "toState": "west-bengal",
+    "distance": 360,
+    "duration": "7-9",
+    "slug": "giridih-to-kolkata",
+    "via": []
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "bhubaneswar",
+    "toName": "Bhubaneswar",
+    "toState": "odisha",
+    "distance": 565,
+    "duration": "11-13",
+    "slug": "giridih-to-bhubaneswar",
+    "via": []
   },
   {
     "from": "giridih",
@@ -1345,271 +1610,6 @@
     "from": "giridih",
     "fromName": "Giridih",
     "fromState": "jharkhand",
-    "to": "jamshedpur",
-    "toName": "Jamshedpur",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "giridih-to-jamshedpur",
-    "via": [
-      "Dhanbad",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "ramgarh",
-    "toName": "Ramgarh",
-    "toState": "jharkhand",
-    "distance": 140,
-    "duration": "2-4",
-    "slug": "giridih-to-ramgarh",
-    "via": [
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "palamu",
-    "toName": "Palamu",
-    "toState": "jharkhand",
-    "distance": 305,
-    "duration": "5-7",
-    "slug": "giridih-to-palamu",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "netarhat",
-    "toName": "Netarhat",
-    "toState": "jharkhand",
-    "distance": 290,
-    "duration": "5-7",
-    "slug": "giridih-to-netarhat",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "betla",
-    "toName": "Betla",
-    "toState": "jharkhand",
-    "distance": 295,
-    "duration": "5-7",
-    "slug": "giridih-to-betla",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "chaibasa",
-    "toName": "Chaibasa",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "giridih-to-chaibasa",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "sahebganj",
-    "toName": "Sahebganj",
-    "toState": "jharkhand",
-    "distance": 235,
-    "duration": "4-6",
-    "slug": "giridih-to-sahebganj",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "godda",
-    "toName": "Godda",
-    "toState": "jharkhand",
-    "distance": 165,
-    "duration": "3-4",
-    "slug": "giridih-to-godda",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "latehar",
-    "toName": "Latehar",
-    "toState": "jharkhand",
-    "distance": 250,
-    "duration": "4-6",
-    "slug": "giridih-to-latehar",
-    "via": [
-      "Hazaribagh",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "tatanagar",
-    "toName": "Tatanagar",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "giridih-to-tatanagar",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "adityapur",
-    "toName": "Adityapur",
-    "toState": "jharkhand",
-    "distance": 205,
-    "duration": "3-5",
-    "slug": "giridih-to-adityapur",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "khunti",
-    "toName": "Khunti",
-    "toState": "jharkhand",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "giridih-to-khunti",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "gumla",
-    "toName": "Gumla",
-    "toState": "jharkhand",
-    "distance": 290,
-    "duration": "5-7",
-    "slug": "giridih-to-gumla",
-    "via": [
-      "Ranchi",
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "simdega",
-    "toName": "Simdega",
-    "toState": "jharkhand",
-    "distance": 325,
-    "duration": "6-7",
-    "slug": "giridih-to-simdega",
-    "via": [
-      "Ranchi",
-      "Bokaro"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "chatra",
-    "toName": "Chatra",
-    "toState": "jharkhand",
-    "distance": 200,
-    "duration": "3-5",
-    "slug": "giridih-to-chatra",
-    "via": [
-      "Hazaribagh"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "lohardaga",
-    "toName": "Lohardaga",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "giridih-to-lohardaga",
-    "via": [
-      "Hazaribagh",
-      "Ranchi"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "pakur",
-    "toName": "Pakur",
-    "toState": "jharkhand",
-    "distance": 215,
-    "duration": "4-5",
-    "slug": "giridih-to-pakur",
-    "via": [
-      "Deoghar"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
-    "to": "seraikela",
-    "toName": "Seraikela",
-    "toState": "jharkhand",
-    "distance": 240,
-    "duration": "4-6",
-    "slug": "giridih-to-seraikela",
-    "via": [
-      "Bokaro",
-      "Dhanbad"
-    ]
-  },
-  {
-    "from": "giridih",
-    "fromName": "Giridih",
-    "fromState": "jharkhand",
     "to": "patna",
     "toName": "Patna",
     "toState": "bihar",
@@ -1714,6 +1714,20 @@
     "via": [
       "Varanasi",
       "Gaya"
+    ]
+  },
+  {
+    "from": "giridih",
+    "fromName": "Giridih",
+    "fromState": "jharkhand",
+    "to": "bhadrak",
+    "toName": "Bhadrak",
+    "toState": "odisha",
+    "distance": 445,
+    "duration": "8-9",
+    "slug": "giridih-to-bhadrak",
+    "via": [
+      "NH 16"
     ]
   }
 ]

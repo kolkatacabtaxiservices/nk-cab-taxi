@@ -114,9 +114,9 @@ export default function Header() {
           <div className="flex justify-between items-center h-16 lg:h-[74px]">
 
             {/* Wordmark */}
-            <Link href="/" className="flex items-center gap-3 shrink-0 group">
+            <Link href="/" prefetch={false} className="flex items-center gap-3 shrink-0 group">
               <Image
-                src="/logo.png"
+                src="/logo-nav.webp"
                 alt="NK Cab & Taxi — Kolkata Outstation, Airport & Local Cab Service"
                 width={46}
                 height={46}
@@ -153,6 +153,7 @@ export default function Header() {
                   >
                     <Link
                       href={item.href}
+                      prefetch={false}
                       aria-current={active ? 'page' : undefined}
                       aria-expanded={item.children ? dropdownOpen : undefined}
                       aria-haspopup={item.children ? 'true' : undefined}
@@ -164,7 +165,7 @@ export default function Header() {
                       {item.children && (
                         <ChevronDown
                           size={12}
-                          className={`transition-transform duration-200 ${dropdownOpen ? 'rotate-180 text-[#9f1239]' : 'text-[#14202b]/40'}`}
+                          className={`transition-transform duration-200 ${dropdownOpen ? 'rotate-180 text-[#9f1239]' : 'text-[#14202b]/70'}`}
                         />
                       )}
                       <span
@@ -177,7 +178,7 @@ export default function Header() {
                     {item.children && dropdownOpen && (
                       <div className="absolute top-full left-0 pt-2 w-60 animate-fadeIn">
                         <div className="bg-white border border-[rgba(16,28,36,0.14)] rounded-xl shadow-[6px_6px_0_rgba(16,28,36,0.12)] overflow-hidden" style={{ borderTop: '3px solid #9f1239' }}>
-                          <div className="nk-mono px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-[#14202b]/50 border-b border-[rgba(16,28,36,0.08)]">
+                          <div className="nk-mono px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-[#14202b]/75 border-b border-[rgba(16,28,36,0.08)]">
                             {item.name}
                           </div>
                           <div className="py-1.5">
@@ -185,6 +186,7 @@ export default function Header() {
                               <Link
                                 key={child.name}
                                 href={child.href}
+                                prefetch={false}
                                 onClick={() => setOpenDropdown(null)}
                                 aria-current={pathname === child.href ? 'page' : undefined}
                                 className="flex items-center justify-between px-4 py-2 text-sm text-[#14202b] hover:text-[#881337] hover:bg-[#f4efe6] transition-colors font-medium"
@@ -241,6 +243,7 @@ export default function Header() {
                   <div className="flex items-center justify-between w-full">
                     <Link
                       href={item.href}
+                      prefetch={false}
                       className="flex-1 px-2 py-3.5 text-[#101c24] font-semibold hover:text-[#881337] transition-colors text-sm uppercase tracking-wide"
                       onClick={() => setMobileOpen(false)}
                     >
@@ -266,6 +269,7 @@ export default function Header() {
                         <Link
                           key={child.name}
                           href={child.href}
+                          prefetch={false}
                           onClick={() => setMobileOpen(false)}
                           className="block px-3 py-2 text-sm text-[#14202b]/70 hover:text-[#881337] hover:bg-white rounded transition-colors"
                         >
