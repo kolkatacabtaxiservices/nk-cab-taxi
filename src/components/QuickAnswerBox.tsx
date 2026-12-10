@@ -25,7 +25,7 @@ export default function QuickAnswerBox({
           <Sparkles size={12} /> Quick answer
         </span>
         {voiceQuery && (
-          <span className="nk-mono text-[10px] text-[#14202b]/60 bg-white border border-[rgba(16,28,36,0.12)] px-2.5 py-0.5 rounded-full inline-flex items-center gap-1.5">
+          <span className="nk-mono text-[10px] text-[#14202b]/75 bg-white border border-[rgba(16,28,36,0.12)] px-2.5 py-0.5 rounded-full inline-flex items-center gap-1.5">
             <Mic size={11} className="text-[#9f1239]" /> {voiceQuery}
           </span>
         )}

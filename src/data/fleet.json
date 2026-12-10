@@ -69,10 +69,10 @@
       "id": "luxury",
       "name": "Luxury Car",
       "models": [
-        "Toyota Innova Crysta",
-        "Toyota Fortuner",
+        "BMW 5 Series",
         "Mercedes-Benz E-Class",
-        "BMW 5 Series"
+        "Toyota Innova Crysta",
+        "Toyota Fortuner"
       ],
       "capacity": 4,
       "luggage": 3,

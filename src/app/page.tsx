@@ -491,6 +491,66 @@ export default async function HomePage() {
       {/* ═══ FLEET ═══ */}
       <FleetSection />
 
+      {/* ═══ PACKAGE & BILLING OVERVIEW TABLE ═══ */}
+      <section className="py-10 lg:py-14 bg-white border-t border-[rgba(16,28,36,0.08)]" id="package-overview">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="mb-6 flex flex-col md:flex-row md:items-end md:justify-between gap-3">
+            <div>
+              <span className="nk-eyebrow mb-2">Kolkata Car Rental &amp; Package Formats</span>
+              <h2 className="nk-display text-2xl md:text-3xl text-[#101c24]">
+                Transparent local, airport &amp; <span className="text-gradient">outstation cab options</span>
+              </h2>
+            </div>
+            <p className="text-sm text-[#14202b]/75 max-w-md md:text-right">
+              Every ride is quoted upfront on call or WhatsApp before dispatch — no surge multiplier, no hidden return fare on one-way drops.
+            </p>
+          </div>
+          <div className="nk-ticket overflow-x-auto bg-white" style={{ borderTop: '3px solid #9f1239' }}>
+            <table className="w-full text-left border-collapse min-w-[640px]">
+              <thead>
+                <tr className="bg-[#f4efe6] border-b border-[rgba(16,28,36,0.14)] nk-mono text-[10px] uppercase tracking-wider text-[#101c24]">
+                  <th className="px-4 py-3 font-bold">Vehicle Category</th>
+                  <th className="px-4 py-3 font-bold">Seating &amp; Luggage</th>
+                  <th className="px-4 py-3 font-bold">Kolkata Local Slabs</th>
+                  <th className="px-4 py-3 font-bold">Outstation &amp; Airport Format</th>
+                  <th className="px-4 py-3 font-bold">Quotation &amp; Advance</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[rgba(16,28,36,0.1)] text-sm text-[#14202b]">
+                <tr>
+                  <td className="px-4 py-3.5 font-bold text-[#101c24]">AC Sedan (Dzire / Amaze)</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Up to 4 Pax · 2–3 Bags</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">4h/40km · 8h/80km · 10h/100km</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">One-Way Drop, Round Trip, CCU Airport</td>
+                  <td className="px-4 py-3.5 nk-mono text-xs font-semibold text-[#881337]">Custom Upfront Quote · UPI Token Lock</td>
+                </tr>
+                <tr className="bg-[#fbf8f1]">
+                  <td className="px-4 py-3.5 font-bold text-[#101c24]">7-Seater SUV (Maruti Ertiga)</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Up to 6 Pax · 4 Bags</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">8h/80km · 10h/100km · 12h/120km</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Intercity Family Trips &amp; Station Transfers</td>
+                  <td className="px-4 py-3.5 nk-mono text-xs font-semibold text-[#881337]">Custom Upfront Quote · UPI Token Lock</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-bold text-[#101c24]">Toyota Innova Crysta</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Up to 7 Pax · 5 Bags</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">8h/80km · 12h/120km · Executive</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Corporate GST, Wedding &amp; Highway Tours</td>
+                  <td className="px-4 py-3.5 nk-mono text-xs font-semibold text-[#881337]">Custom Upfront Quote · 20% Outstation Lock</td>
+                </tr>
+                <tr className="bg-[#fbf8f1]">
+                  <td className="px-4 py-3.5 font-bold text-[#101c24]">Tempo Traveller (12–17 Seater)</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">12–17 Pax · Roof Carrier</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Full-Day Event / Group Sightseeing</td>
+                  <td className="px-4 py-3.5 text-[#14202b]/75">Group Pilgrimage, Weddings &amp; Hill Stations</td>
+                  <td className="px-4 py-3.5 nk-mono text-xs font-semibold text-[#881337]">Custom Upfront Quote · 20% Outstation Lock</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* ═══ WHY CHOOSE US (dark) ═══ */}
       <section className="py-16 lg:py-24 bg-[#0b1216]" id="why-choose-us">
         <div className="max-w-7xl mx-auto px-4">
@@ -594,6 +654,70 @@ export default async function HomePage() {
         title="Our service area — Kolkata & East India"
         subtitle="Reaching 80+ cities across West Bengal, Jharkhand, Odisha, Bihar & Uttar Pradesh."
       />
+
+      {/* ═══ FESTIVAL & SIGHTSEEING ITINERARY ═══ */}
+      <section className="py-14 lg:py-18 bg-[#fbf8f1] border-t border-[rgba(16,28,36,0.08)]" id="kolkata-sightseeing">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-7">
+              <span className="nk-eyebrow mb-3">Hourly Car Rental &amp; City Tours</span>
+              <h2 className="nk-display text-2xl md:text-4xl text-[#101c24] mb-3">
+                1-Day <span className="text-gradient">Kolkata sightseeing cab</span> &amp; station transfers
+              </h2>
+              <p className="text-sm text-[#14202b]/75 mb-5 leading-relaxed">
+                Whether you need hourly car rental in Kolkata for family sightseeing, a Dumdum Airport cab with flight tracking, or luxury car rental &amp; Tempo Traveller in Kolkata for group travel, plan every stop comfortably in one cab booking in Kolkata.
+              </p>
+              <div className="grid sm:grid-cols-2 gap-3">
+                {[
+                  { time: '08:30 AM Pickup', stop: 'Dakshineswar & Belur Math', note: 'Doorstep hotel/home pickup in Salt Lake, New Town or South Kolkata' },
+                  { time: '11:30 AM Heritage', stop: 'Victoria Memorial & St. Paul’s', note: 'Dedicated car waits nearby while your family explores' },
+                  { time: '02:00 PM Midtown', stop: 'Indian Museum & Park Street', note: 'Comfort AC breaks between lunch, shopping & museum visits' },
+                  { time: '05:00 PM Waterfront', stop: 'Prinsep Ghat & Howrah Bridge', note: 'Smooth evening sunset drop back to hotel, CCU Airport or Howrah' },
+                ].map((slot) => (
+                  <div key={slot.time} className="nk-ticket p-4 bg-white" style={{ borderTop: '3px solid #9f1239' }}>
+                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">{slot.time}</span>
+                    <h3 className="nk-display text-base text-[#101c24] mt-1 mb-1">{slot.stop}</h3>
+                    <p className="text-xs text-[#14202b]/75 leading-relaxed">{slot.note}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 space-y-4">
+              <div className="nk-ticket p-6 bg-white" style={{ borderTop: '3px solid #f59e0b' }}>
+                <span className="nk-eyebrow mb-2">Service Guarantees</span>
+                <h3 className="nk-display text-xl text-[#101c24] mb-4">Dispatch &amp; passenger safeguards</h3>
+                <ul className="space-y-3 text-sm text-[#14202b]/75">
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle size={16} className="text-[#15803d] shrink-0 mt-0.5" />
+                    <span><strong className="text-[#101c24]">60-Min Airport Delay Buffer:</strong> Flight-tracked CCU (Dumdum) arrivals at Gates 3 &amp; 4 with name board.</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle size={16} className="text-[#15803d] shrink-0 mt-0.5" />
+                    <span><strong className="text-[#101c24]">Howrah Old/New Complex &amp; Sealdah:</strong> Station platform-aligned pickup coordination with driver contact ahead.</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle size={16} className="text-[#15803d] shrink-0 mt-0.5" />
+                    <span><strong className="text-[#101c24]">90-Day Advance &amp; 4-Hr Free Cancel:</strong> Reserve weddings, airport runs &amp; senior-friendly hospital cabs early.</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle size={16} className="text-[#15803d] shrink-0 mt-0.5" />
+                    <span><strong className="text-[#101c24]">Driver Conduct Policy:</strong> Police-verified chauffeurs, zero-alcohol tolerance &amp; 24/7 dispatch support.</span>
+                  </li>
+                </ul>
+                <div className="mt-5 pt-4 border-t border-dashed border-[rgba(16,28,36,0.16)] flex flex-wrap gap-2.5">
+                  <a href="#booking-form" className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-primary text-xs uppercase tracking-wider">
+                    Book Kolkata Cab <ArrowRight size={14} />
+                  </a>
+                  <Link href="/services/local-taxi" prefetch={false} className="nk-mono inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#f4efe6] hover:bg-[#101c24] text-[#101c24] hover:text-white rounded text-xs uppercase tracking-wider font-bold transition-colors">
+                    4h / 8h / 10h Packages
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* ═══ FESTIVAL ═══ */}
       <section className="py-16 lg:py-20 bg-white" id="seasonal">

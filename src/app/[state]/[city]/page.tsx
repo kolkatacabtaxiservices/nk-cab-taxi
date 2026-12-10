@@ -180,8 +180,8 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
           ]} light />
           <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">{state.name} · Local, Outstation &amp; Car Rental</span>
           <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-3xl">
-            {city.name} Cab, Taxi &amp; <span className="italic text-gradient-light">Car Rental</span>
-            <span className="block nk-mono text-sm md:text-base font-medium tracking-wider text-white/60 mt-3 uppercase">In &amp; from {city.name} · Local · One-Way · Outstation · Innova · Wedding</span>
+            {city.name} Cab, Taxi &amp; <span className="italic text-gradient-light">Car Rental</span>{' '}
+            <span className="block nk-mono text-sm md:text-base font-medium tracking-wider text-white/75 mt-3 uppercase">In &amp; from {city.name} · Local · One-Way · Outstation · Innova · Wedding</span>
           </h1>
           {city.alternateNames && city.alternateNames.length > 0 && (
             <p className="nk-mono text-[11px] text-white/40 mb-3 uppercase tracking-wider">
@@ -623,10 +623,10 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
                 >
                   <div className="flex items-center justify-between mb-3">
                     <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{v.icon}</span>
-                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">{String(i + 1).padStart(2, '0')}</span>
                   </div>
                   <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{v.label}</h3>
-                  <p className="text-[#14202b]/50 text-xs mt-1">{v.desc}</p>
+                  <p className="text-[#14202b]/75 text-xs mt-1">{v.desc}</p>
                   <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
                     {hasVehiclePage ? v.price : 'Reserve Now'} <ArrowRight size={12} />
                   </span>
@@ -637,6 +637,15 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         </div>
       </section>
 
+      {/* City Coverage Map */}
+      <GoogleMapEmbed
+        cityName={city.name}
+        cityLat={city.lat}
+        cityLng={city.lng}
+        title={`Cab pickup zones in ${city.name}, ${state.name}`}
+        subtitle={`Doorstep pickup and drop-off coverage across ${city.name}, railway stations, and nearby highways.`}
+      />
+
       {/* CTA */}
       <RelatedGuides guides={getGuidesForCity(city.slug, state.slug)} heading={`Travel guides for ${city.name} & ${state.name}`} />
 
@@ -644,12 +653,12 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="nk-eyebrow nk-eyebrow-light mb-4">Reserve today</span>
           <h2 className="nk-display text-3xl md:text-5xl text-white mb-4">Taxi in {city.name} — <span className="italic text-gradient-light">book in minutes</span></h2>
-          <p className="text-white/50 mb-8 max-w-lg mx-auto">One call and you are set. Available day and night in {city.name}.</p>
+          <p className="text-white/75 mb-8 max-w-lg mx-auto">One call and you are set. Available day and night in {city.name}.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
               <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#15803d] hover:bg-[#166534] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
               WhatsApp us
             </a>
           </div>

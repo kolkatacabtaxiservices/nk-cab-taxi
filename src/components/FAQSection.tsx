@@ -92,7 +92,7 @@ export default function FAQSection({ faqs, title = 'Common Questions & Answers' 
                   </h3>
                 </span>
                 <span className={`shrink-0 w-7 h-7 flex items-center justify-center rounded border transition-colors ${
-                  open ? 'bg-[#9f1239] border-[#9f1239] text-white' : 'bg-[#fbf8f1] border-[rgba(16,28,36,0.2)] text-[#14202b]/60 group-hover:border-[#9f1239]'
+                  open ? 'bg-[#9f1239] border-[#9f1239] text-white' : 'bg-[#fbf8f1] border-[rgba(16,28,36,0.2)] text-[#14202b]/75 group-hover:border-[#9f1239]'
                 }`}>
                   {open ? <Minus size={14} /> : <Plus size={14} />}
                 </span>

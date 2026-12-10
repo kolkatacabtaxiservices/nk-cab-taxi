@@ -14,7 +14,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata = {
   title: { absolute: `Contact NK Cab & Taxi | Book Cab 24/7` },
-  description: `Hire ${BUSINESS.name} in minutes — ring ${BUSINESS.phone} or WhatsApp. No app or sign-up needed. Airport runs, outstation trips, wedding cars, 80+ cities. Confirmed in two minutes.`,
+  description: `Book NK Cab & Taxi 24/7 by call or WhatsApp (${BUSINESS.phone}). Airport pickups, one-way drops, wedding cars & outstation cabs across 80+ cities.`,
   openGraph: {
     title: `Talk to Us — Call ${BUSINESS.phone} | ${BUSINESS.name} 24/7`,
     description: `Ring or WhatsApp ${BUSINESS.phone}. No app. Booking confirmed in 2 minutes across 80+ cities.`,
@@ -58,12 +58,14 @@ export default function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: 'Contact Us', url: `${BUSINESS.domain}/contact` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/contact/', 'Contact NK Cab & Taxi 24/7')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(contactFaqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWebPageSchema(
-        'Reach NK Cab & Taxi',
-        `Get in touch with ${BUSINESS.name} to book a cab. Call ${BUSINESS.phone} — open 24/7.`,
-        `${BUSINESS.domain}/contact`,
-        'ContactPage'
-      )) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: JSON.stringify(generateWebPageSchema(
+          'Reach NK Cab & Taxi',
+          `Get in touch with ${BUSINESS.name} to book a cab. Call ${BUSINESS.phone} — open 24/7.`,
+          `${BUSINESS.domain}/contact`,
+          'ContactPage'
+        ))
+      }} />
 
       <meta name="geo.region" content="IN-WB" />
       <meta name="geo.placename" content="Kolkata" />

@@ -44,7 +44,7 @@ export default function FleetSection({
               ? <>Select your car — <span className="text-gradient">{fromName} to {toName}</span></>
               : <>Our fleet — vehicles ready <span className="text-gradient">{context}</span></>}
           </h2>
-          <p className="text-[#14202b]/60 text-sm mt-3">
+          <p className="text-[#14202b]/75 text-sm mt-3">
             {isRoute
               ? `Air-conditioned, GPS-monitored cars for your ${distance} km trip. Pick the one that fits your group and luggage.`
               : `Clean, air-conditioned cars ready around the clock ${context}. Sedan, SUV, Innova Crysta and Tempo Traveller.`}

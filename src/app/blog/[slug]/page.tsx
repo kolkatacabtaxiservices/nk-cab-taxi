@@ -11,7 +11,7 @@ import GeoCitationBlock from '@/components/GeoCitationBlock';
 import ArticleReadingShell from '@/components/ArticleReadingShell';
 import BookingForm from '@/components/BookingForm';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema, generateArticleSchema, generateFaqSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateArticleSchema, generateFaqSchema, generateSpeakableSchema, fitTitle, formatMetaDescription } from '@/lib/seo';
 import { getClusterLinksForArticle, getRelatedBlogsForArticle } from '@/lib/topicalClusters';
 import { getBlogAeoQuestions } from '@/lib/aeoQuestions';
 import blogsData from '@/data/blogs.json';
@@ -170,8 +170,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const blog = blogs.find(b => b.slug === slug);
   if (!blog) return {};
   return {
-    title: blog.title.length > 55 ? `${blog.title.slice(0, 52)}... | ${BUSINESS.name}` : `${blog.title} | ${BUSINESS.name}`,
-    description: blog.description,
+    title: fitTitle([`${blog.title} | NK Cab`, blog.title]),
+    description: formatMetaDescription(blog.description),
     keywords: blog.keywords,
     openGraph: {
       title: blog.title,

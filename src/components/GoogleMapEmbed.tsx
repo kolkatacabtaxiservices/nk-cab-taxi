@@ -21,10 +21,6 @@ interface GoogleMapEmbedProps {
 export default function GoogleMapEmbed({
   fromCity,
   toCity,
-  fromLat,
-  fromLng,
-  toLat,
-  toLng,
   cityName,
   cityLat,
   cityLng,
@@ -55,8 +51,8 @@ export default function GoogleMapEmbed({
   let mapSrc = '';
   let mapTitle = '';
 
-  if (fromCity && toCity && fromLat && fromLng && toLat && toLng) {
-    mapSrc = `https://maps.google.com/maps?width=100%25&height=100%25&hl=en&saddr=${encodeURIComponent(fromCity + ', India')}&daddr=${encodeURIComponent(toCity + ', India')}&t=&ie=UTF8&iwloc=B&output=embed`;
+  if (fromCity && toCity) {
+    mapSrc = `https://maps.google.com/maps?f=d&source=s_d&saddr=${encodeURIComponent(fromCity + ', India')}&daddr=${encodeURIComponent(toCity + ', India')}&hl=en&output=embed`;
     mapTitle = `${fromCity} to ${toCity} Driving Route`;
   } else if (cityName && cityLat && cityLng) {
     mapSrc = `https://maps.google.com/maps?width=100%25&height=100%25&hl=en&q=${encodeURIComponent(cityName + ', India')}&t=&z=12&ie=UTF8&iwloc=B&output=embed`;
@@ -77,7 +73,7 @@ export default function GoogleMapEmbed({
             <span className="nk-eyebrow mb-2">Locations &amp; Routes</span>
             <h2 className="nk-display text-2xl md:text-3xl text-[#101c24]">{displayTitle}</h2>
           </div>
-          <p className="text-[#14202b]/60 text-sm max-w-md md:text-right">{displaySubtitle}</p>
+          <p className="text-[#14202b]/75 text-sm max-w-md md:text-right">{displaySubtitle}</p>
         </div>
 
         {/* Map plate */}
@@ -109,7 +105,7 @@ export default function GoogleMapEmbed({
                 <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center shadow-[3px_3px_0_#101c24]">
                   <MapPin size={26} className="text-[#9f1239]" />
                 </div>
-                <p className="nk-mono text-[#14202b]/60 text-xs uppercase tracking-wider">Map appears as you scroll</p>
+                <p className="nk-mono text-[#14202b]/75 text-xs uppercase tracking-wider">Map appears as you scroll</p>
                 <button
                   type="button"
                   onClick={() => setLoaded(true)}

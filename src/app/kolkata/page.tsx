@@ -16,7 +16,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: { absolute: `Kolkata Pickup Zones & Area Taxi Service | NK Cab` },
-  description: `Book local, airport, and outstation cabs across Salt Lake Sector V, New Town, Howrah, Dum Dum Airport (CCU), Ballygunge, Park Street & South Kolkata. Call ${BUSINESS.phone}.`,
+  description: `Book local, CCU airport & outstation cabs in Salt Lake, New Town, Howrah, Dum Dum, Park Street & South Kolkata 24/7. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `Kolkata Area-Wise Cab Service | ${BUSINESS.name}`,
     description: `24/7 doorstep pickups across every major Kolkata neighbourhood and IT hub. Call ${BUSINESS.phone}.`,

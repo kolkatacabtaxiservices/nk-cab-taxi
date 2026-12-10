@@ -9,7 +9,7 @@ import HeroBanner from '@/components/HeroBanner';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import AioKeyTakeaways from '@/components/AioKeyTakeaways';
 import { BUSINESS, getTour, getTourSlugs } from '@/lib/data';
-import { generateBreadcrumbSchema, generateFaqSchema, generateTourSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateFaqSchema, generateTourSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -24,7 +24,11 @@ export async function generateMetadata({ params }: { params: Promise<{ tour: str
   );
   const canonicalUrl = `${BUSINESS.domain}/tours/${tour.slug}/`;
   return {
-    title: `${tour.name} | ${tour.duration} Cab Tour`,
+    title: fitTitle([
+      `${tour.name} | ${tour.duration} | NK Cab`,
+      `${tour.name} Cab Tour | NK Cab`,
+      `${tour.name} | NK Cab`,
+    ]),
     description,
     openGraph: {
       title: `${tour.name} (${tour.duration}) | ${BUSINESS.name}`,

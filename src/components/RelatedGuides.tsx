@@ -38,6 +38,7 @@ export default function RelatedGuides({
             <Link
               key={guide.slug}
               href={`/blog/${guide.slug}`}
+              prefetch={false}
               className="nk-ticket group p-5 flex flex-col justify-between hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
               style={{ borderTop: '3px solid #9f1239' }}
             >
@@ -46,7 +47,7 @@ export default function RelatedGuides({
                   <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] bg-[#9f1239]/10 border border-[#9f1239]/25 px-2 py-0.5 rounded inline-flex items-center gap-1">
                     <BookOpen size={10} /> {guide.category}
                   </span>
-                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 inline-flex items-center gap-1">
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 inline-flex items-center gap-1">
                     <Clock size={10} /> {guide.readTime}
                   </span>
                 </div>

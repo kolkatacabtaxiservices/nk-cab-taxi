@@ -24,6 +24,9 @@ export default async function Footer() {
     { name: 'Murshidabad', href: '/west-bengal/murshidabad' },
     { name: 'Bankura', href: '/west-bengal/bankura' },
     { name: 'Midnapore', href: '/west-bengal/midnapore' },
+    { name: 'Barasat', href: '/west-bengal/barasat' },
+    { name: 'Jalpaiguri', href: '/west-bengal/jalpaiguri' },
+    { name: 'Krishnanagar', href: '/west-bengal/krishnanagar' },
   ];
 
   const kolkataAreas = [
@@ -241,6 +244,7 @@ export default async function Footer() {
                 ['Wedding Car Rental', '/services/wedding-car-rental'],
                 ['Corporate Cabs', '/services/corporate-car-rental'],
                 ['Request a Quote', '/fare-chart'],
+                ['FAQs', '/faq'],
                 ['NK Cab vs Ola & Uber', '/kolkata-cab-vs-ola-uber'],
                 ['About Us', '/about'],
                 ['Contact', '/contact'],

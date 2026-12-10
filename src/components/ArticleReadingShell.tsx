@@ -110,7 +110,7 @@ export default function ArticleReadingShell({
               <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold inline-flex items-center gap-1.5">
                 <ListFilter size={12} /> In this guide
               </span>
-              <span className="nk-mono text-[10px] text-[#14202b]/55 font-semibold">
+              <span className="nk-mono text-[10px] text-[#14202b]/75 font-semibold">
                 {progress}%
               </span>
             </div>
@@ -148,7 +148,7 @@ export default function ArticleReadingShell({
               </nav>
             )}
 
-            <div className="mt-4 pt-3 border-t border-dashed border-[rgba(16,28,36,0.14)] flex items-center justify-between text-[10px] nk-mono text-[#14202b]/55">
+            <div className="mt-4 pt-3 border-t border-dashed border-[rgba(16,28,36,0.14)] flex items-center justify-between text-[10px] nk-mono text-[#14202b]/75">
               <span>{wordCount.toLocaleString()} words</span>
               <span>{readTime}</span>
             </div>

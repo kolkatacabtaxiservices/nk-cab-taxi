@@ -299,7 +299,16 @@ export default function KolkataToJamshedpurCabPage() {
       </section>
 
       {/* CTA */}
-      <GoogleMapEmbed />
+      <GoogleMapEmbed
+        fromCity="Kolkata"
+        toCity="Jamshedpur"
+        fromLat={22.5726}
+        fromLng={88.3639}
+        toLat={22.8046}
+        toLng={86.2029}
+        title="Kolkata to Jamshedpur driving route map"
+        subtitle="NH 16 highway corridor via Kolaghat, Kharagpur & Baharagora (~280 km, 5–6 hours)."
+      />
 
       <RelatedGuides guides={getGuidesForRoute('kolkata', 'jamshedpur')} heading="Kolkata – Jamshedpur NH 16 travel guides" />
 

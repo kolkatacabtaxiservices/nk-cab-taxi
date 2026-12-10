@@ -19,7 +19,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata = {
   title: { absolute: `Car Rental Kolkata With Driver | Innova & SUV | NK Cab` },
-  description: `Book chauffeur-driven car rental in Kolkata with zero surge pricing. Clean AC Dzire, Ertiga, Innova Crysta & Tempo Traveller for local, airport & outstation rides. Call ${BUSINESS.phone}.`,
+  description: `Chauffeur-driven AC car rental in Kolkata — Dzire, Ertiga, Innova Crysta & Tempo Traveller for airport, local & outstation. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `Car Rental Kolkata With Driver — Innova, Ertiga, Sedan | ${BUSINESS.name}`,
     description: `Chauffeur-driven AC fleet in Kolkata, Ranchi & 80+ cities. No surge pricing, verified drivers. WhatsApp or call ${BUSINESS.phone}.`,

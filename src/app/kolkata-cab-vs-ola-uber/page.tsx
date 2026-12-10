@@ -20,7 +20,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: { absolute: `NK Cab & Taxi vs Ola vs Uber — A Fair 2026 Showdown` },
-  description: `See how ${BUSINESS.name} measures up against Ola, Uber, Rapido and InDrive in Kolkata. Surge-free fares, fixed rates, vetted chauffeurs. Find out why 5000+ riders prefer us to app taxis. Call ${BUSINESS.phone}.`,
+  description: `Compare ${BUSINESS.name} vs Ola, Uber & inDrive in Kolkata — zero surge pricing, confirmed quotes, verified drivers & 500+ outstation routes. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: 'NK Cab & Taxi vs Ola vs Uber — Straight-Talk Comparison',
     description: 'Flat fares, zero surge, vetted drivers. Discover why riders move away from Ola and Uber.',

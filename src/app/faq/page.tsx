@@ -14,7 +14,7 @@ export const revalidate = false;
 export const metadata: Metadata = {
   // `absolute` prevents layout template from appending "| NK Cab & Taxi" again
   title: { absolute: `NK Cab & Taxi Q&A | Booking, Fares, Routes & Payment` },
-  description: `Straight answers from NK Cab & Taxi — how to book, personalised fare quotations, payment choices, airport transfers, cancellations, wedding cars and corporate hire. Call ${BUSINESS.phone}.`,
+  description: `FAQs on NK Cab & Taxi Kolkata — booking, token advance, UPI payment, zero-surge pricing, CCU airport pickups, wedding & corporate cabs. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `NK Cab & Taxi Q&A — Booking, Fares & Routes`,
     description: `Practical answers to common questions — booking, fare quotations, payment, cancellations, airport runs, wedding cars. Call ${BUSINESS.phone}.`,

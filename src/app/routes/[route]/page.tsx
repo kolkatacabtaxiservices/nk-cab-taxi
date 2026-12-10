@@ -8,6 +8,7 @@ import {
 import Breadcrumbs from '@/components/Breadcrumbs';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
+import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import HeroBanner from '@/components/HeroBanner';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import AioKeyTakeaways from '@/components/AioKeyTakeaways';
@@ -478,12 +479,12 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
 
           {/* Popular searches */}
           <div>
-            <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/40 mb-3">People also search for</h3>
+            <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/75 mb-3">People also search for</h3>
             <div className="flex flex-wrap gap-2">
               {popularSearches.map((keyword) => (
                 <span
                   key={keyword}
-                  className="px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/55"
+                  className="px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/75"
                 >
                   {keyword}
                 </span>
@@ -506,7 +507,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
             <ul className="space-y-1.5">
               {content.keyHighlights.map((h) => (
                 <li key={h.label} className="flex items-center justify-between gap-3 text-xs">
-                  <span className="nk-mono uppercase tracking-wider text-[#14202b]/40">{h.label}</span>
+                  <span className="nk-mono uppercase tracking-wider text-[#14202b]/75">{h.label}</span>
                   <span className="text-[#14202b]/80 font-semibold text-right">{h.value}</span>
                 </li>
               ))}
@@ -552,6 +553,18 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
           />
         </div>
       </section>
+
+      {/* ── Route Map ── */}
+      <GoogleMapEmbed
+        fromCity={route.fromName}
+        toCity={route.toName}
+        fromLat={fromCity?.lat}
+        fromLng={fromCity?.lng}
+        toLat={toCity?.lat}
+        toLng={toCity?.lng}
+        title={`${route.fromName} to ${route.toName} driving route map`}
+        subtitle={`Live highway route from ${route.fromName} to ${route.toName} (${route.distance} km, approx. ${route.duration}).${route.via.length > 0 ? ` Route via ${route.via.join(', ')}.` : ''}`}
+      />
 
       {/* ── FAQ ── */}
       <section className="bg-[#f4efe6] border-t border-[rgba(16,28,36,0.1)]">
@@ -600,7 +613,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
           <h2 className="nk-display text-3xl md:text-5xl text-white mb-4">
             {route.fromName} to {route.toName} — <span className="italic text-gradient-light">book in minutes</span>
           </h2>
-          <p className="text-white/50 mb-8 max-w-lg mx-auto">
+          <p className="text-white/75 mb-8 max-w-lg mx-auto">
             One call and you are set. Available day and night on this route.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -611,7 +624,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
               href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab from ${route.fromName} to ${route.toName}.`)}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors"
+              className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#15803d] hover:bg-[#166534] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors"
             >
               WhatsApp us
             </a>

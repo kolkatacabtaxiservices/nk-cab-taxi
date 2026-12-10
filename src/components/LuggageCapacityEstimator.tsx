@@ -116,7 +116,7 @@ export default function LuggageCapacityEstimator({
 
       <div className="grid sm:grid-cols-2 gap-4 mb-5">
         <div>
-          <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/60 font-bold mb-2 flex items-center gap-1.5">
+          <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 font-bold mb-2 flex items-center gap-1.5">
             <Users size={12} className="text-[#9f1239]" /> Group size
           </p>
           <div className="grid grid-cols-2 gap-1.5">
@@ -138,7 +138,7 @@ export default function LuggageCapacityEstimator({
         </div>
 
         <div>
-          <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/60 font-bold mb-2 flex items-center gap-1.5">
+          <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 font-bold mb-2 flex items-center gap-1.5">
             <Luggage size={12} className="text-[#9f1239]" /> Luggage load
           </p>
           <div className="flex flex-col gap-1.5">

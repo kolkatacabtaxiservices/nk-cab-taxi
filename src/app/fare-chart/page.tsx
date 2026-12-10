@@ -17,7 +17,7 @@ import { getGuidesForService } from '@/lib/topicalClusters';
 
 export const metadata: Metadata = {
   title: { absolute: 'Cab Fare & Taxi Rates Kolkata | Quote | NK Cab' },
-  description: 'Get a personalised cab fare quote for Kolkata outstation, airport transfers & local taxi. No surge pricing ever. AC Innova Crysta, Ertiga, Sedan. WhatsApp for instant rates.',
+  description: `Get a personalised cab fare quote for Kolkata outstation, CCU airport & local 4hr/8hr hire. Zero surge pricing, AC Sedan, Ertiga & Innova. Call ${BUSINESS.phone}.`,
   alternates: { canonical: `${BUSINESS.domain}/fare-chart/` },
   openGraph: {
     title: 'Cab Fare & Taxi Rates | NK Cab & Taxi Kolkata',
