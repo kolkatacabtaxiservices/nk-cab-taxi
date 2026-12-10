@@ -9,7 +9,7 @@ import FAQSection from '@/components/FAQSection';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle } from '@/lib/seo';
 import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { getCityAreas } from '@/lib/cityContent';
 import { generateLocalServiceContent } from '@/lib/serviceContent';
@@ -33,7 +33,10 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const stateName = state?.name || stateSlug;
   const canonicalUrl = `${BUSINESS.domain}/${stateSlug}/${citySlug}/local/`;
   return {
-    title: `Local Cab, Taxi & Car Rental in ${city.name} | 4h, 8h, 10h`,
+    title: fitTitle([
+      `Local Cab in ${city.name} | 4h, 8h & 10h | NK Cab`,
+      `${city.name} Local Taxi & Hourly Cab | NK Cab`,
+    ]),
     description: formatMetaDescription(
       `Hourly local cab, taxi & car rental in ${city.name}, ${stateName} (4hr/40km, 8hr/80km, 10hr/100km) in Sedan & Innova 24/7. Call ${BUSINESS.phone}.`
     ),

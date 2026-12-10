@@ -42,7 +42,7 @@ export default function QuickAnswerBox({
         <dl className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4 pt-3.5 border-t border-dashed border-[rgba(16,28,36,0.16)]">
           {facts.map((fact) => (
             <div key={fact.label}>
-              <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/50">{fact.label}</dt>
+              <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/75">{fact.label}</dt>
               <dd className="nk-mono text-xs font-bold text-[#101c24] mt-0.5">{fact.value}</dd>
             </div>
           ))}

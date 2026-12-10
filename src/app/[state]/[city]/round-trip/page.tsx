@@ -8,7 +8,7 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { generateRoundTripServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -28,7 +28,10 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   if (!city) return {};
   const canonicalUrl = `${BUSINESS.domain}/${stateSlug}/${citySlug}/round-trip/`;
   return {
-    title: `Round-Trip Cab from ${city.name} | Multi-Day Tour Taxi`,
+    title: fitTitle([
+      `Round-Trip Cab from ${city.name} | Tour Taxi | NK Cab`,
+      `Round-Trip Taxi from ${city.name} | NK Cab`,
+    ]),
     description: formatMetaDescription(
       `Hire a round-trip cab from ${city.name} with the same chauffeur for multi-day family tours and pilgrimages 24/7. Call ${BUSINESS.phone}.`
     ),

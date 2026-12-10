@@ -146,7 +146,7 @@ export default async function Footer() {
 
             <div className="flex flex-wrap gap-1.5 mt-6">
               {states.map((s) => (
-                <Link key={s.name} href={s.href}
+                <Link key={s.name} href={s.href} prefetch={false}
                   className="nk-mono px-2.5 py-1 bg-[#9f1239]/10 text-[#fcd34d] hover:bg-[#9f1239] hover:text-white transition-colors text-[10px] uppercase tracking-wider rounded border border-[#9f1239]/25">
                   {s.name}
                 </Link>
@@ -162,13 +162,13 @@ export default async function Footer() {
             </h3>
             <div className="grid grid-cols-2 gap-x-3">
               {wbCities.map((city) => (
-                <Link key={city.href} href={city.href} className={footerLink}>
+                <Link key={city.href} href={city.href} className={footerLink} prefetch={false}>
                   <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
                   {city.name}
                 </Link>
               ))}
             </div>
-            <Link href="/west-bengal" className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mt-4 hover:gap-2 transition-all">
+            <Link href="/west-bengal" prefetch={false} className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mt-4 hover:gap-2 transition-all">
               View all WB cities <ArrowRight size={12} />
             </Link>
           </div>
@@ -181,13 +181,13 @@ export default async function Footer() {
             </h3>
             <div className="space-y-0.5 mb-3">
               {kolkataAreas.slice(0, 6).map((area) => (
-                <Link key={area.href} href={area.href} className={footerLink}>
+                <Link key={area.href} href={area.href} className={footerLink} prefetch={false}>
                   <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
                   {area.name}
                 </Link>
               ))}
             </div>
-            <Link href="/kolkata" className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mb-6 hover:gap-2 transition-all">
+            <Link href="/kolkata" prefetch={false} className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mb-6 hover:gap-2 transition-all">
               All 12 Kolkata zones <ArrowRight size={12} />
             </Link>
             <h3 className={footerColTitle}>
@@ -196,7 +196,7 @@ export default async function Footer() {
             </h3>
             <div className="grid grid-cols-2 gap-x-3">
               {otherStateCities.map((city) => (
-                <Link key={city.href} href={city.href} className={footerLink}>
+                <Link key={city.href} href={city.href} className={footerLink} prefetch={false}>
                   <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
                   {city.name}
                 </Link>
@@ -218,14 +218,14 @@ export default async function Footer() {
                     ? '/jamshedpur-to-kolkata-cab'
                     : `/routes/${r.slug}`;
                 return (
-                  <Link key={r.slug} href={href} className={footerLink}>
+                  <Link key={r.slug} href={href} className={footerLink} prefetch={false}>
                     <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
                     {r.fromName} → {r.toName}
                   </Link>
                 );
               })}
             </div>
-            <Link href="/routes" className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mb-6 hover:gap-2 transition-all">
+            <Link href="/routes" prefetch={false} className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mb-6 hover:gap-2 transition-all">
               Browse all outstation routes <ArrowRight size={12} />
             </Link>
             <h3 className={footerColTitle}>
@@ -245,7 +245,7 @@ export default async function Footer() {
                 ['About Us', '/about'],
                 ['Contact', '/contact'],
               ].map(([name, href]) => (
-                <Link key={href} href={href} className={footerLink}>
+                <Link key={href} href={href} className={footerLink} prefetch={false}>
                   <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
                   {name}
                 </Link>
@@ -263,12 +263,12 @@ export default async function Footer() {
               © {new Date().getFullYear()} NK Cab &amp; Taxi · Kolkata, West Bengal, India
             </p>
             <div className="nk-mono flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] uppercase tracking-wider text-white/75">
-              <Link href="/about/#brand-profile" className="hover:text-[#fcd34d] transition-colors">Brand Profile</Link>
+              <Link href="/about/#brand-profile" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Brand Profile</Link>
               <a href="/llms.txt" className="hover:text-[#fcd34d] transition-colors">llms.txt</a>
               <a href="/facts.json" className="hover:text-[#fcd34d] transition-colors">facts.json</a>
-              <Link href="/privacy-policy" className="hover:text-[#fcd34d] transition-colors">Privacy</Link>
-              <Link href="/terms" className="hover:text-[#fcd34d] transition-colors">Terms</Link>
-              <Link href="/sitemap.xml" className="hover:text-[#fcd34d] transition-colors">Sitemap</Link>
+              <Link href="/privacy-policy" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Privacy</Link>
+              <Link href="/terms" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Terms</Link>
+              <Link href="/sitemap.xml" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Sitemap</Link>
               <a href="https://www.basant.me" target="_blank" rel="noopener noreferrer" className="hover:text-[#fcd34d] transition-colors">
                 Crafted by Basant Kumar
               </a>

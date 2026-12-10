@@ -19,7 +19,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Wedding Car Rental Kolkata | Decorated Innova & Fortuner`,
+  title: { absolute: `Wedding Car Rental Kolkata | Innova & Luxury | NK Cab` },
   description: formatMetaDescription(`Flower-decorated wedding car rental in Kolkata — Innova Crysta, Fortuner & Sedan for baraat, vidaai & guest shuttles. Book ahead at ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/wedding-car-rental/` },
   openGraph: {

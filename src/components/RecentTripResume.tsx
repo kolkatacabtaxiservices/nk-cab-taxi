@@ -82,7 +82,7 @@ export default function RecentTripResume({ compact = false }: RecentTripResumePr
               clearTripMemory();
               setDismissed(true);
             }}
-            className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/45 hover:text-[#881337] cursor-pointer"
+            className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/75 hover:text-[#881337] cursor-pointer"
           >
             Clear
           </button>
@@ -90,7 +90,7 @@ export default function RecentTripResume({ compact = false }: RecentTripResumePr
             type="button"
             onClick={() => setDismissed(true)}
             aria-label="Hide recent trips"
-            className="text-[#14202b]/45 hover:text-[#101c24] cursor-pointer"
+            className="text-[#14202b]/75 hover:text-[#101c24] cursor-pointer"
           >
             <X size={14} />
           </button>
@@ -100,7 +100,7 @@ export default function RecentTripResume({ compact = false }: RecentTripResumePr
       {memory.lastBooking && (
         <div className="p-3 rounded-lg bg-white border border-[rgba(16,28,36,0.12)] mb-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
           <div className="min-w-0">
-            <span className="nk-mono text-[9px] uppercase tracking-wider text-[#1f8a54] font-bold block">
+            <span className="nk-mono text-[9px] uppercase tracking-wider text-[#15803d] font-bold block">
               Recent Request · {memory.lastBooking.bookingId}
             </span>
             <p className="text-sm font-semibold text-[#101c24] truncate">
@@ -122,7 +122,7 @@ export default function RecentTripResume({ compact = false }: RecentTripResumePr
               href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent(`Hi! Following up on my Booking ID ${memory.lastBooking.bookingId}.`)}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="nk-mono inline-flex items-center gap-1 px-3 py-1.5 bg-[#1f8a54]/10 text-[#14532d] hover:bg-[#1f8a54] hover:text-white border border-[#1f8a54]/30 rounded text-[10px] uppercase tracking-wider font-bold transition-colors"
+              className="nk-mono inline-flex items-center gap-1 px-3 py-1.5 bg-[#15803d]/10 text-[#14532d] hover:bg-[#15803d] hover:text-white border border-[#15803d]/30 rounded text-[10px] uppercase tracking-wider font-bold transition-colors"
             >
               WhatsApp Update
             </a>
@@ -132,7 +132,7 @@ export default function RecentTripResume({ compact = false }: RecentTripResumePr
 
       {orderedRoutes.length > 0 && (
         <div>
-          <p className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/50 mb-1.5">
+          <p className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/75 mb-1.5">
             Recently viewed &amp; saved corridors
           </p>
           <div className="flex flex-wrap gap-2">
@@ -153,12 +153,12 @@ export default function RecentTripResume({ compact = false }: RecentTripResumePr
                   {isSaved ? (
                     <Bookmark size={11} className="text-[#9f1239] fill-[#9f1239]" />
                   ) : (
-                    <Clock size={11} className="text-[#14202b]/45" />
+                    <Clock size={11} className="text-[#14202b]/75" />
                   )}
                   <span>
                     {r.fromName} → {r.toName}
                   </span>
-                  <span className="nk-mono text-[10px] text-[#14202b]/45">{r.distance} km</span>
+                  <span className="nk-mono text-[10px] text-[#14202b]/75">{r.distance} km</span>
                 </Link>
               );
             })}

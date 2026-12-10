@@ -155,15 +155,15 @@ export default async function HomePage() {
             <div className="text-white animate-slideUp">
               <div className="nk-mono inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-[#fcd34d] mb-5 border border-[#f59e0b]/40 px-3 py-1.5 rounded">
                 <span className="w-1.5 h-1.5 bg-[#f59e0b] animate-pulse" />
-                4.8 Google rating · since 2019
+                One-way drop specialist · 4.8★ Google rated since 2019
               </div>
 
-              <h1 className="nk-display text-4xl sm:text-5xl lg:text-[4.2rem] leading-[1.02] mb-5">
-                Kolkata&apos;s one-way drop <span className="italic text-gradient-light">specialist</span> since 2019.
+              <h1 className="nk-display text-4xl sm:text-5xl lg:text-[4.1rem] leading-[1.04] mb-5">
+                Best cab &amp; taxi service in <span className="italic text-gradient-light">Kolkata</span> — one-way, airport &amp; local.
               </h1>
 
-              <p className="text-white/70 text-base sm:text-lg leading-relaxed mb-7 max-w-xl">
-                You pay only for your direction — no return fare, no surge, no algorithm. Police-verified drivers, AC fleet, and a real person on the phone 24/7. Booking confirmed in two minutes.
+              <p className="text-white/75 text-base sm:text-lg leading-relaxed mb-7 max-w-xl">
+                Pay only for your direction with zero return fare, zero rain or festival surge, and 24/7 CCU airport, Howrah &amp; Sealdah station pickups. Police-verified drivers and clean AC Sedans, Ertigas &amp; Innovas confirmed in two minutes.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 mb-7">
@@ -275,7 +275,7 @@ export default async function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {services.map((service, idx) => (
-                <Link key={service.id} href={`/services/${service.slug}`}
+                <Link key={service.id} href={`/services/${service.slug}`} prefetch={false}
                 className="nk-ticket group p-5 flex flex-col hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
                 style={{ borderTop: '3px solid #9f1239' }}>
                 <div className="flex items-start justify-between mb-4">
@@ -313,14 +313,14 @@ export default async function HomePage() {
           <div className="bg-white border border-[rgba(16,28,36,0.14)] rounded-lg p-5">
             <div className="hex-grid">
               {wbCities.map((city) => (
-                <Link key={city.slug} href={city.slug} className="hex-item">
+                <Link key={city.slug} href={city.slug} prefetch={false} className="hex-item">
                   <MapPin size={12} className="text-[#9f1239] mr-1.5 shrink-0" />
                   {city.name}
                 </Link>
               ))}
             </div>
             <div className="nk-rule my-5" />
-            <Link href="/west-bengal" className="nk-mono inline-flex items-center gap-2 text-[#881337] text-xs uppercase tracking-wider font-bold hover:gap-3 transition-all">
+            <Link href="/west-bengal" prefetch={false} className="nk-mono inline-flex items-center gap-2 text-[#881337] text-xs uppercase tracking-wider font-bold hover:gap-3 transition-all">
               All WB cities &amp; routes <ArrowRight size={14} />
             </Link>
           </div>
@@ -345,10 +345,10 @@ export default async function HomePage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 {jhCities.map((city) => (
-                  <Link key={city.slug} href={city.slug} className="hex-item">{city.name}</Link>
+                  <Link key={city.slug} href={city.slug} prefetch={false} className="hex-item">{city.name}</Link>
                 ))}
               </div>
-              <Link href="/jharkhand" className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-xs uppercase tracking-wider font-bold mt-5 hover:gap-2.5 transition-all">
+              <Link href="/jharkhand" prefetch={false} className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-xs uppercase tracking-wider font-bold mt-5 hover:gap-2.5 transition-all">
                 All Jharkhand cities <ArrowRight size={14} />
               </Link>
             </div>
@@ -363,10 +363,10 @@ export default async function HomePage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 {odCities.map((city) => (
-                  <Link key={city.slug} href={city.slug} className="hex-item">{city.name}</Link>
+                  <Link key={city.slug} href={city.slug} prefetch={false} className="hex-item">{city.name}</Link>
                 ))}
               </div>
-              <Link href="/odisha" className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-xs uppercase tracking-wider font-bold mt-5 hover:gap-2.5 transition-all">
+              <Link href="/odisha" prefetch={false} className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-xs uppercase tracking-wider font-bold mt-5 hover:gap-2.5 transition-all">
                 All Odisha cities <ArrowRight size={14} />
               </Link>
             </div>
@@ -384,7 +384,7 @@ export default async function HomePage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {states.map((state) => (
-              <Link key={state.slug} href={`/${state.slug}`}
+              <Link key={state.slug} href={`/${state.slug}`} prefetch={false}
                 className="group relative border border-white/15 bg-white/[0.04] rounded-xl p-6 hover:bg-white/[0.08] hover:border-[#fb7185]/60 transition-all hover:-translate-y-1">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#fcd34d]">{state.no}</span>
                 <h3 className="nk-display text-white text-xl mt-2 mb-1 group-hover:text-[#fcd34d] transition-colors">{state.name}</h3>
@@ -462,7 +462,7 @@ export default async function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
             {popularRoutes.map((route) => (
-              <Link key={route.slug} href={`/routes/${route.slug}`} className="route-card group p-4 flex items-center gap-3">
+              <Link key={route.slug} href={`/routes/${route.slug}`} prefetch={false} className="route-card group p-4 flex items-center gap-3">
                 <span className="nk-mono shrink-0 w-9 h-9 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><Route size={15} /></span>
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold text-[#101c24] text-sm truncate">{route.fromName} → {route.toName}</p>
@@ -473,7 +473,7 @@ export default async function HomePage() {
             ))}
           </div>
           <div className="mt-8">
-            <Link href="/west-bengal/kolkata" className="nk-mono inline-flex items-center gap-2 px-6 py-3 btn-dark text-xs uppercase tracking-wider">
+            <Link href="/west-bengal/kolkata" prefetch={false} className="nk-mono inline-flex items-center gap-2 px-6 py-3 btn-dark text-xs uppercase tracking-wider">
               Browse Kolkata routes <ArrowRight size={15} />
             </Link>
           </div>
@@ -667,8 +667,8 @@ export default async function HomePage() {
               </div>
 
               <div className="bg-[#f4efe6] rounded-lg p-6 border border-[rgba(16,28,36,0.1)]">
-                <h3 className="nk-display text-lg text-[#101c24] mb-3 flex items-center gap-2"><Plane size={18} className="text-[#9f1239]" /> Kolkata CCU airport — taxi transfers</h3>
-                <p className="text-[#14202b]/70 text-sm leading-relaxed">NSCBI Airport (CCU) is in Dum Dum — 30–45 minutes from central Kolkata depending on traffic. NK Cab tracks your flight arrival in real time; the driver is at the arrivals gate (Terminal 1 or 2) with a name board, ready before you clear baggage.</p>
+                <h3 className="nk-display text-lg text-[#101c24] mb-3 flex items-center gap-2"><Plane size={18} className="text-[#9f1239]" /> Kolkata CCU airport, Howrah &amp; Sealdah pickups</h3>
+                <p className="text-[#14202b]/75 text-sm leading-relaxed">NSCBI Airport (CCU) in Dum Dum is 30–45 minutes from central Kolkata, Salt Lake Sector V, and New Town. NK Cab tracks your flight arrival in real time and greets you at Terminal 1 or 2 with a name board — and handles punctual 24/7 pickups at Howrah Junction (Old &amp; New Complex), Sealdah Station, and Santragachi Terminal with upfront surge-free quotes.</p>
               </div>
 
               <address className="bg-[#0b1216] rounded-lg p-6 not-italic">
@@ -722,7 +722,7 @@ export default async function HomePage() {
                     { name: 'Kolkata to Darjeeling cab', href: '/routes/kolkata-to-darjeeling' },
                     { name: 'Kolkata to Puri cab', href: '/routes/kolkata-to-puri' },
                   ].map(({ name, href }) => (
-                    <Link key={href} href={href} className="nk-mono flex items-center gap-2 py-2 px-3 rounded text-xs text-white/75 hover:text-[#fcd34d] hover:bg-white/5 transition-all uppercase tracking-wider">
+                    <Link key={href} href={href} prefetch={false} className="nk-mono flex items-center gap-2 py-2 px-3 rounded text-xs text-white/75 hover:text-[#fcd34d] hover:bg-white/5 transition-all uppercase tracking-wider">
                       <ArrowRight size={11} className="text-[#fb7185]" /> {name}
                     </Link>
                   ))}
@@ -769,7 +769,7 @@ export default async function HomePage() {
                   { name: 'Kharagpur', href: '/west-bengal/kharagpur' }, { name: 'Bardhaman', href: '/west-bengal/bardhaman' },
                   { name: 'Haldia', href: '/west-bengal/haldia' }, { name: 'Malda', href: '/west-bengal/malda' },
                   { name: 'Digha', href: '/west-bengal/digha' }, { name: 'Shantiniketan', href: '/west-bengal/bolpur-shantiniketan' },
-                ].map(c => <Link key={c.href} href={c.href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
+                ].map(c => <Link key={c.href} href={c.href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
               </div>
             </div>
             <div>
@@ -782,7 +782,7 @@ export default async function HomePage() {
                   { name: 'Bhubaneswar', href: '/odisha/bhubaneswar' }, { name: 'Puri', href: '/odisha/puri' },
                   { name: 'Cuttack', href: '/odisha/cuttack' }, { name: 'Rourkela', href: '/odisha/rourkela' },
                   { name: 'Patna', href: '/bihar/patna' }, { name: 'Gaya', href: '/bihar/gaya' },
-                ].map(c => <Link key={c.href} href={c.href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
+                ].map(c => <Link key={c.href} href={c.href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">Cab in {c.name}</Link>)}
               </div>
             </div>
             <div>
@@ -799,7 +799,7 @@ export default async function HomePage() {
                   ['Kolkata to Deoghar Cab', '/routes/kolkata-to-deoghar'],
                   ['Kolkata to Durgapur Cab', '/routes/kolkata-to-durgapur'],
                   ['Kolkata to Asansol Cab', '/routes/kolkata-to-asansol'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -816,7 +816,7 @@ export default async function HomePage() {
                   ['Patna to Kolkata Cab', '/routes/patna-to-kolkata'],
                   ['Howrah to Ranchi Cab', '/routes/howrah-to-ranchi'],
                   ['All Outstation Routes', '/routes'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
           </div>
@@ -830,7 +830,7 @@ export default async function HomePage() {
                   ['One-Way Taxi', '/services/one-way'], ['Round Trip', '/services/round-trip'],
                   ['Local Taxi', '/services/local-taxi'], ['Wedding Car', '/services/wedding-car-rental'],
                   ['Corporate Car', '/services/corporate-car-rental'], ['Tempo Traveller', '/fleet'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -841,7 +841,7 @@ export default async function HomePage() {
                   ['Sundarbans Safari', '/tours/sundarbans-tour'], ['Varanasi Tour', '/tours/varanasi-ayodhya-tour'],
                   ['North Bengal Tour', '/tours/north-bengal-tour'], ['Kolkata City Tour', '/tours/kolkata-city-tour'],
                   ['Digha & Mandarmani Beach', '/tours/kolkata-beach-tour'], ['Ranchi & Netarhat', '/tours/ranchi-netarhat-tour'],
-                ].map(([name, href]) => <Link key={name} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={name} href={href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -852,7 +852,7 @@ export default async function HomePage() {
                   ['Ranchi to Dhanbad Cab', '/routes/ranchi-to-dhanbad'], ['Ranchi to Bokaro Cab', '/routes/ranchi-to-bokaro'],
                   ['Ranchi to Hazaribagh Cab', '/routes/ranchi-to-hazaribagh'], ['Ranchi to Puri Cab', '/routes/ranchi-to-puri'],
                   ['Ranchi to Siliguri Cab', '/routes/ranchi-to-siliguri'], ['Ranchi to Darjeeling Cab', '/routes/ranchi-to-darjeeling'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
             <div>
@@ -863,7 +863,7 @@ export default async function HomePage() {
                   ['Bhubaneswar to Cuttack Cab', '/routes/bhubaneswar-to-cuttack'], ['Bhubaneswar to Ranchi Cab', '/routes/bhubaneswar-to-ranchi'],
                   ['Bhubaneswar to Kolkata Cab', '/routes/bhubaneswar-to-kolkata'], ['Puri to Kolkata Cab', '/routes/puri-to-kolkata'],
                   ['Cuttack to Bhubaneswar Cab', '/routes/cuttack-to-bhubaneswar'], ['Rourkela to Bhubaneswar Cab', '/routes/rourkela-to-bhubaneswar'],
-                ].map(([name, href]) => <Link key={href} href={href} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
+                ].map(([name, href]) => <Link key={href} href={href} prefetch={false} className="block py-1 text-sm text-[#14202b]/75 hover:text-[#881337] transition-colors">{name}</Link>)}
               </div>
             </div>
           </div>

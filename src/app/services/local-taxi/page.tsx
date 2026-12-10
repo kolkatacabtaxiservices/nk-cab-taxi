@@ -17,7 +17,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Kolkata Local Taxi | 4hr, 8hr & 10hr Hourly Cab Rental`,
+  title: { absolute: `Kolkata Local Taxi | 4hr, 8hr & 10hr Cabs | NK Cab` },
   description: formatMetaDescription(`Hourly local cab rental in Kolkata (4hr/40km, 8hr/80km, 10hr/100km) across Salt Lake, New Town, Howrah & Behala 24/7. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/local-taxi/` },
   openGraph: {

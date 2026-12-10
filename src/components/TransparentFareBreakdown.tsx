@@ -117,7 +117,7 @@ export default function TransparentFareBreakdown({
           ? `${fromName} to ${toName}${distance ? ` (${distance} km)` : ''} fare breakdown`
           : 'How your cab quotation stays 100% transparent'}
       </h3>
-      <p className="text-sm text-[#14202b]/70 mb-4">{current.headline}</p>
+      <p className="text-sm text-[#14202b]/75 mb-4">{current.headline}</p>
 
       {/* Mode Switcher */}
       <div className="flex flex-wrap gap-2 mb-5" role="group" aria-label="Fare calculation mode">
@@ -147,7 +147,7 @@ export default function TransparentFareBreakdown({
           <ul className="space-y-2">
             {current.includedRows.map((row) => (
               <li key={row.item} className="flex items-start gap-2 text-xs text-[#14202b]/80">
-                <CheckCircle size={14} className="text-[#1f8a54] shrink-0 mt-0.5" />
+                <CheckCircle size={14} className="text-[#15803d] shrink-0 mt-0.5" />
                 <span>
                   <strong className="text-[#101c24]">{row.item}:</strong> {row.detail}
                 </span>
@@ -173,12 +173,12 @@ export default function TransparentFareBreakdown({
 
       {/* SLA Trust Bar + CTA */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-4 border-t border-dashed border-[rgba(16,28,36,0.16)]">
-        <div className="flex flex-wrap gap-x-4 gap-y-1 text-[11px] nk-mono text-[#14202b]/70">
+        <div className="flex flex-wrap gap-x-4 gap-y-1 text-[11px] nk-mono text-[#14202b]/75">
           <span className="inline-flex items-center gap-1">
-            <ShieldCheck size={13} className="text-[#1f8a54]" /> Zero driver cancellations after token
+            <ShieldCheck size={13} className="text-[#15803d]" /> Zero driver cancellations after token
           </span>
           <span className="inline-flex items-center gap-1">
-            <ShieldCheck size={13} className="text-[#1f8a54]" /> AC car class assured
+            <ShieldCheck size={13} className="text-[#15803d]" /> AC car class assured
           </span>
         </div>
         <button

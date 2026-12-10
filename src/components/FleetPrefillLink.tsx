@@ -45,7 +45,7 @@ export default function FleetPrefillLink({
   };
 
   return (
-    <Link href={href} onClick={handleClick} className={className} style={style}>
+    <Link href={href} prefetch={false} onClick={handleClick} className={className} style={style}>
       {children}
     </Link>
   );

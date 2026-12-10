@@ -22,7 +22,7 @@ import { getGuidesForRoute } from '@/lib/topicalClusters';
 import { getRoute, getRoutesFrom } from '@/lib/routeData';
 import { getAllRouteSlugs, isIndexableRouteSlug } from '@/lib/routeDataStatic';
 import { generateRoutePageContent } from '@/lib/routeContent';
-import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 import { parseParagraphsWithBold } from '@/lib/textHelper';
 
 export const dynamic = 'force-static';
@@ -36,10 +36,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ route: string }> }): Promise<Metadata> {
   const route = await getRoute((await params).route);
   if (!route) return {};
-  const pairLen = route.fromName.length + route.toName.length;
-  const title = pairLen <= 22
-    ? `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental | One-Way`
-    : `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental`;
+  const title = fitTitle([
+    `${route.fromName} to ${route.toName} Cab & Taxi Service | NK Cab`,
+    `${route.fromName} to ${route.toName} Cab & Taxi | NK Cab`,
+    `${route.fromName} to ${route.toName} Cab | NK Cab`,
+  ]);
   const description = formatMetaDescription(
     `Book AC cab, taxi or car rental from ${route.fromName} to ${route.toName} (${route.distance} km, ${route.duration}). Budget Sedan, Innova & Tempo 24/7. Call ${BUSINESS.phone}.`
   );
@@ -441,6 +442,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
             </div>
             <Link
               href={getRouteHref(content.reverseRouteSlug)}
+              prefetch={false}
               className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-dark text-[11px] uppercase tracking-wider shrink-0"
             >
               <ArrowLeft size={14} /> {content.reverseRouteLabel}
@@ -459,6 +461,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
                   <Link
                     key={onward.slug}
                     href={getRouteHref(onward.slug)}
+                    prefetch={false}
                     className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-lg bg-[#fbf8f1] border border-[rgba(16,28,36,0.12)] hover:border-[#9f1239] transition-colors group"
                   >
                     <span className="text-sm font-medium text-[#101c24] group-hover:text-[#881337] truncate">

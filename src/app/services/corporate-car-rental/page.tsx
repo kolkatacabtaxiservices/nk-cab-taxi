@@ -19,7 +19,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Corporate Car Rental Kolkata | GST Invoice & Monthly Fleet`,
+  title: { absolute: `Corporate Car Rental Kolkata | GST Fleet | NK Cab` },
   description: formatMetaDescription(`B2B corporate cab rental in Kolkata with GST invoicing, ITC support, and dedicated employee commutes across Sector V & New Town. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/corporate-car-rental/` },
   openGraph: {

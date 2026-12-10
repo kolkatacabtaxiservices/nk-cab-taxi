@@ -81,16 +81,16 @@ export default function AggregatorBenchmark({
                 <td className="px-4 py-3 font-semibold text-[#101c24] border-t border-[rgba(16,28,36,0.08)]">
                   {row.factor}
                 </td>
-                <td className="px-4 py-3 bg-[#1f8a54]/10 text-[#101c24] border-t border-[rgba(16,28,36,0.08)]">
+                <td className="px-4 py-3 bg-[#15803d]/10 text-[#101c24] border-t border-[rgba(16,28,36,0.08)]">
                   <span className="flex items-start gap-1.5 text-xs sm:text-sm font-medium">
-                    <CheckCircle size={14} className="text-[#1f8a54] shrink-0 mt-0.5" />
+                    <CheckCircle size={14} className="text-[#15803d] shrink-0 mt-0.5" />
                     <span>{row.nk}</span>
                   </span>
                 </td>
-                <td className="px-4 py-3 text-xs sm:text-sm text-[#14202b]/70 border-t border-[rgba(16,28,36,0.08)]">
+                <td className="px-4 py-3 text-xs sm:text-sm text-[#14202b]/75 border-t border-[rgba(16,28,36,0.08)]">
                   {row.aggregators}
                 </td>
-                <td className="px-4 py-3 text-xs sm:text-sm text-[#14202b]/60 border-t border-[rgba(16,28,36,0.08)]">
+                <td className="px-4 py-3 text-xs sm:text-sm text-[#14202b]/75 border-t border-[rgba(16,28,36,0.08)]">
                   {row.apps}
                 </td>
               </tr>

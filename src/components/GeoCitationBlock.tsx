@@ -41,7 +41,7 @@ export default function GeoCitationBlock({
           <BookOpenCheck size={13} className="text-[#9f1239]" />
           {title}
         </span>
-        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#1f8a54] bg-[#1f8a54]/10 border border-[#1f8a54]/25 px-2.5 py-0.5 rounded inline-flex items-center gap-1">
+        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#15803d] bg-[#15803d]/10 border border-[#15803d]/25 px-2.5 py-0.5 rounded inline-flex items-center gap-1">
           <ShieldCheck size={11} />
           Updated <time dateTime={verifiedDate}>{verifiedDate}</time>
         </span>
@@ -54,7 +54,7 @@ export default function GeoCitationBlock({
               key={stat.label}
               className="bg-white rounded-md p-2.5 border border-[rgba(16,28,36,0.08)]"
             >
-              <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/50 mb-0.5">
+              <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/75 mb-0.5">
                 {stat.label}
               </dt>
               <dd className="nk-display text-sm sm:text-base text-[#101c24] font-semibold">

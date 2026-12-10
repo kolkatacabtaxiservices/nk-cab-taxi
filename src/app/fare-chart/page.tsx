@@ -16,7 +16,7 @@ import { FARE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 import { getGuidesForService } from '@/lib/topicalClusters';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Cab Fare & Taxi Rates Kolkata | Custom Quote | NK Cab & Taxi' },
+  title: { absolute: 'Cab Fare & Taxi Rates Kolkata | Quote | NK Cab' },
   description: 'Get a personalised cab fare quote for Kolkata outstation, airport transfers & local taxi. No surge pricing ever. AC Innova Crysta, Ertiga, Sedan. WhatsApp for instant rates.',
   alternates: { canonical: `${BUSINESS.domain}/fare-chart/` },
   openGraph: {

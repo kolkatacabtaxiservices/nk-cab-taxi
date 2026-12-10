@@ -8,7 +8,7 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { generateAirportServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -29,7 +29,11 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const airportName = city.airport || `${city.name} Airport`;
   const canonicalUrl = `${BUSINESS.domain}/${stateSlug}/${citySlug}/airport-transfer/`;
   return {
-    title: `Airport Taxi in ${city.name} | ${airportName} Pickup & Drop`,
+    title: fitTitle([
+      `Airport Taxi in ${city.name} | ${airportName} 24/7 | NK Cab`,
+      `Airport Cab in ${city.name} | Pickup & Drop | NK Cab`,
+      `${city.name} Airport Taxi 24/7 | NK Cab`,
+    ]),
     description: formatMetaDescription(
       `Airport cab in ${city.name} for ${airportName} pickups and drops. AC Sedan, SUV & Tempo Traveller with flight tracking 24/7. Call ${BUSINESS.phone}.`
     ),

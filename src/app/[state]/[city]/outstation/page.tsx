@@ -8,7 +8,7 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle } from '@/lib/seo';
 import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { generateOutstationServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -33,7 +33,10 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const stateName = state?.name || stateSlug;
   const canonicalUrl = `${BUSINESS.domain}/${stateSlug}/${citySlug}/outstation/`;
   return {
-    title: `Outstation Cab, Taxi & Car Rental from ${city.name} | 24/7`,
+    title: fitTitle([
+      `Outstation Cab from ${city.name} | 24/7 Taxi | NK Cab`,
+      `Outstation Taxi from ${city.name} | NK Cab`,
+    ]),
     description: formatMetaDescription(
       `Hire an AC outstation cab, taxi & car rental from ${city.name}, ${stateName} — budget Sedan, Ertiga SUV, Innova Crysta & Tempo 24/7. Call ${BUSINESS.phone}.`
     ),

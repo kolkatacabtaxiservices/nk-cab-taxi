@@ -15,7 +15,7 @@ import blogsData from '@/data/blogs.json';
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata: Metadata = {
-  title: { absolute: `Kolkata Travel Blog — ${BUSINESS.name} | Route Guides, Tips & Fare Guides` },
+  title: { absolute: `Kolkata Travel Blog | Route & Cab Guides | NK Cab` },
   description: `Browse route guides, travel tips, fare guides, and booking how-tos from ${BUSINESS.name}. Practical advice for cab journeys in Kolkata and across East India.`,
   openGraph: {
     title: `Kolkata Travel Blog — ${BUSINESS.name} | Route Guides & Cab Tips`,

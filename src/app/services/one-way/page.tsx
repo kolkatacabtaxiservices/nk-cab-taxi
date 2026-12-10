@@ -19,7 +19,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `One-Way Cab Kolkata | Zero Return Fare | 500+ Routes`,
+  title: { absolute: `One-Way Cab Kolkata | Zero Return Fare | NK Cab` },
   description: formatMetaDescription(`Book a one-way taxi from Kolkata and pay only for your drop direction across 500+ East India routes — zero return charges. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/one-way/` },
   openGraph: {

@@ -15,7 +15,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Kolkata Area-Wise Cab Service & Pickup Zones`,
+  title: { absolute: `Kolkata Pickup Zones & Area Taxi Service | NK Cab` },
   description: `Book local, airport, and outstation cabs across Salt Lake Sector V, New Town, Howrah, Dum Dum Airport (CCU), Ballygunge, Park Street & South Kolkata. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `Kolkata Area-Wise Cab Service | ${BUSINESS.name}`,
@@ -97,7 +97,7 @@ export default function KolkataZonesPage() {
             <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 btn-primary text-sm uppercase tracking-wider">
               <Phone size={16} /> Call {BUSINESS.phoneDisplay}
             </a>
-            <Link href="/west-bengal/kolkata" className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-lg text-sm uppercase tracking-wider transition-colors">
+            <Link href="/west-bengal/kolkata" prefetch={false} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-lg text-sm uppercase tracking-wider transition-colors">
               Full Kolkata taxi guide <ArrowRight size={15} />
             </Link>
           </div>
@@ -154,6 +154,7 @@ export default function KolkataZonesPage() {
                   </div>
                   <Link
                     href={`/kolkata/${area.slug}`}
+                    prefetch={false}
                     className="nk-mono inline-flex items-center justify-between text-[#881337] text-[11px] uppercase tracking-wider font-bold pt-3 border-t border-dashed border-[rgba(16,28,36,0.16)] hover:gap-2 transition-all"
                   >
                     Explore {area.shortName} pickups <ArrowRight size={14} />
@@ -167,13 +168,13 @@ export default function KolkataZonesPage() {
             <BookingForm defaultFrom="Kolkata" compact />
             <div className="nk-ticket p-5 space-y-2">
               <p className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Kolkata dedicated pages</p>
-              <Link href="/west-bengal/kolkata/local" className="flex items-center justify-between text-sm text-[#101c24] hover:text-[#881337] py-1">
+              <Link href="/west-bengal/kolkata/local" prefetch={false} className="flex items-center justify-between text-sm text-[#101c24] hover:text-[#881337] py-1">
                 Local 4hr / 8hr / 10hr packages <ArrowRight size={14} />
               </Link>
-              <Link href="/west-bengal/kolkata/airport-transfer" className="flex items-center justify-between text-sm text-[#101c24] hover:text-[#881337] py-1">
+              <Link href="/west-bengal/kolkata/airport-transfer" prefetch={false} className="flex items-center justify-between text-sm text-[#101c24] hover:text-[#881337] py-1">
                 CCU Airport transfers <ArrowRight size={14} />
               </Link>
-              <Link href="/west-bengal/kolkata/one-way" className="flex items-center justify-between text-sm text-[#101c24] hover:text-[#881337] py-1">
+              <Link href="/west-bengal/kolkata/one-way" prefetch={false} className="flex items-center justify-between text-sm text-[#101c24] hover:text-[#881337] py-1">
                 One-way outstation drops <ArrowRight size={14} />
               </Link>
             </div>

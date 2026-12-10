@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: 'East India Cab Tours & Sightseeing Packages',
+  title: { absolute: 'East India Cab Tours & Sightseeing | NK Cab' },
   description: `Explore Darjeeling, Puri, Konark, Sundarbans & Varanasi with chauffeur-driven AC cabs from Kolkata. Transparent multi-day quotes. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `East India Cab Tours | ${BUSINESS.name}`,

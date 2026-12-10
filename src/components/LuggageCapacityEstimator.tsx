@@ -126,11 +126,10 @@ export default function LuggageCapacityEstimator({
                 type="button"
                 aria-pressed={paxId === opt.id}
                 onClick={() => setPaxId(opt.id)}
-                className={`nk-mono text-[10px] uppercase tracking-wider px-2.5 py-2 rounded border font-semibold transition-colors cursor-pointer ${
-                  paxId === opt.id
+                className={`nk-mono text-[10px] uppercase tracking-wider px-2.5 py-2 rounded border font-semibold transition-colors cursor-pointer ${paxId === opt.id
                     ? 'bg-[#101c24] text-white border-[#101c24]'
                     : 'bg-white text-[#101c24] border-[rgba(16,28,36,0.14)] hover:border-[#9f1239]'
-                }`}
+                  }`}
               >
                 {opt.label}
               </button>
@@ -149,11 +148,10 @@ export default function LuggageCapacityEstimator({
                 type="button"
                 aria-pressed={bagId === opt.id}
                 onClick={() => setBagId(opt.id)}
-                className={`nk-mono text-[10px] uppercase tracking-wider px-3 py-1.5 rounded border text-left font-semibold transition-colors cursor-pointer ${
-                  bagId === opt.id
+                className={`nk-mono text-[10px] uppercase tracking-wider px-3 py-1.5 rounded border text-left font-semibold transition-colors cursor-pointer ${bagId === opt.id
                     ? 'bg-[#9f1239] text-white border-[#9f1239]'
                     : 'bg-white text-[#101c24] border-[rgba(16,28,36,0.14)] hover:border-[#9f1239]'
-                }`}
+                  }`}
               >
                 {opt.label}
               </button>
@@ -165,7 +163,7 @@ export default function LuggageCapacityEstimator({
       <div className="p-4 rounded-lg bg-white border border-[rgba(16,28,36,0.14)] flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="nk-mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#1f8a54] text-white font-bold">
+            <span className="nk-mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#15803d] text-white font-bold">
               Best Boot Match
             </span>
             <span className="nk-display text-lg text-[#101c24]">{rec.name}</span>
@@ -174,7 +172,7 @@ export default function LuggageCapacityEstimator({
             Fits: <strong>{rec.trolleys}</strong> · Models: {rec.models}
           </p>
           <p className="text-xs text-[#14202b]/65 flex items-start gap-1.5">
-            <CheckCircle size={13} className="text-[#1f8a54] shrink-0 mt-0.5" />
+            <CheckCircle size={13} className="text-[#15803d] shrink-0 mt-0.5" />
             <span>{rec.warning}</span>
           </p>
         </div>

@@ -18,7 +18,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: 'Kolkata Airport Cab | CCU Pickup & Drop Taxi 24/7',
+  title: { absolute: 'Kolkata Airport Cab & CCU Taxi Transfer 24/7 | NK Cab' },
   description: formatMetaDescription(`24/7 airport taxi in Kolkata (CCU), Ranchi (IXR) & Bhubaneswar (BBI) with live flight tracking and arrivals meet & greet. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/airport-transfer/` },
   openGraph: {

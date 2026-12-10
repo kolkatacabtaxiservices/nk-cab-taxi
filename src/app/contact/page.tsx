@@ -13,7 +13,7 @@ import { generateContactPageSchema, generateBreadcrumbSchema, generateFaqSchema,
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata = {
-  title: { absolute: `Reach ${BUSINESS.name} — Call or WhatsApp ${BUSINESS.phone} 24/7` },
+  title: { absolute: `Contact NK Cab & Taxi | Book Cab 24/7` },
   description: `Hire ${BUSINESS.name} in minutes — ring ${BUSINESS.phone} or WhatsApp. No app or sign-up needed. Airport runs, outstation trips, wedding cars, 80+ cities. Confirmed in two minutes.`,
   openGraph: {
     title: `Talk to Us — Call ${BUSINESS.phone} | ${BUSINESS.name} 24/7`,

@@ -22,7 +22,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Jamshedpur to Kolkata Cab | One-Way Drop & Round Trip`,
+  title: { absolute: `Jamshedpur to Kolkata Cab | One-Way & Round Trip | NK Cab` },
   description: `Book a 24/7 Jamshedpur to Kolkata AC cab via NH 16 (${DISTANCE} km, ${DURATION} hrs). One-way drops, round trips & CCU airport transfers. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `Jamshedpur to Kolkata Taxi | ${BUSINESS.name}`,

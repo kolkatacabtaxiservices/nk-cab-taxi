@@ -86,7 +86,7 @@ export default function IntentRouteFinder({
     <div className="nk-ticket p-5 sm:p-6 bg-white" style={{ borderTop: '3px solid #9f1239' }}>
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
         <span className="nk-eyebrow">Instant Route Finder</span>
-        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50">
+        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">
           {filtered.length} matching corridor{filtered.length === 1 ? '' : 's'}
         </span>
       </div>
@@ -109,7 +109,7 @@ export default function IntentRouteFinder({
             type="button"
             onClick={() => setQuery('')}
             aria-label="Clear route search"
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-[#14202b]/45 hover:text-[#9f1239]"
+            className="absolute right-3 top-1/2 -translate-y-1/2 text-[#14202b]/75 hover:text-[#9f1239]"
           >
             <X size={16} />
           </button>
@@ -167,7 +167,7 @@ export default function IntentRouteFinder({
                   <p className="text-sm font-semibold text-[#101c24] group-hover:text-[#881337] truncate">
                     {route.fromName} → {route.toName}
                   </p>
-                  <p className="nk-mono text-[10px] text-[#14202b]/55 mt-0.5 flex items-center gap-2.5">
+                  <p className="nk-mono text-[10px] text-[#14202b]/75 mt-0.5 flex items-center gap-2.5">
                     <span className="inline-flex items-center gap-1">
                       <RouteIcon size={10} /> {route.distance} km
                     </span>
@@ -181,7 +181,7 @@ export default function IntentRouteFinder({
             ))}
           </div>
           {filtered.length > 12 && (
-            <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50 mt-3">
+            <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 mt-3">
               Showing top 12 of {filtered.length} routes — refine your search keyword above to narrow results.
             </p>
           )}

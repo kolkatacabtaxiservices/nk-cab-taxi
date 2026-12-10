@@ -16,7 +16,7 @@ import FleetPrefillLink from '@/components/FleetPrefillLink';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS, type Route as RouteData } from '@/lib/data';
 import { getRoutesFrom, getRoutesTo, getPopularLocalRoutes } from '@/lib/routeData';
 import { getIndexableRouteSlugSet } from '@/lib/routeDataStatic';
-import { generateFaqSchema, generateBreadcrumbSchema, generateCityServiceSchema, getCityGeoMeta, generateCityGeoCircleSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateCityServiceSchema, getCityGeoMeta, generateCityGeoCircleSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 import { generateCityPageContent } from '@/lib/cityContent';
 import { getGuidesForCity } from '@/lib/topicalClusters';
 import { formatBoldText } from '@/lib/textHelper';
@@ -39,9 +39,12 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) return {};
   const canonicalUrl = `${BUSINESS.domain}/${state.slug}/${city.slug}/`;
-  const title = city.name.length > 13
-    ? `${city.name} Cab, Taxi & Car Rental | Outstation & Local`
-    : `Cab, Taxi & Car Rental in ${city.name} | Outstation & Local`;
+  const title = fitTitle([
+    `Cab Service in ${city.name} | Outstation & Local | NK Cab`,
+    `Cab Service in ${city.name} | Taxi & Rental | NK Cab`,
+    `${city.name} Cab & Taxi Service | NK Cab`,
+    `${city.name} Cab Service | NK Cab`,
+  ]);
   const description = formatMetaDescription(
     `Book AC cab, taxi & car rental in & from ${city.name} — budget Sedan, Innova, local, one-way, outstation & wedding cars 24/7. Call ${BUSINESS.phone}.`
   );
@@ -49,7 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
     title,
     description,
     openGraph: {
-      title,
+      title: `Cab Service in ${city.name}, ${state.name} | ${BUSINESS.name}`,
       description,
       type: 'website',
       siteName: BUSINESS.name,
@@ -59,7 +62,7 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: `Cab Service in ${city.name} | ${BUSINESS.name}`,
       description,
       images: [`${BUSINESS.domain}/herobanner.webp`],
     },
@@ -198,10 +201,10 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
             <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/25 rounded-lg text-sm uppercase tracking-wider transition-colors">
               <Phone size={16} /> Call {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider">
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-[#15803d] hover:bg-[#166534] text-white font-bold rounded-lg text-sm uppercase tracking-wider">
               WhatsApp
             </a>
-            <Link href={`/${stateSlug}/${citySlug}/local`} className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-white/5 hover:bg-white/15 text-[#fcd34d] border border-[#f59e0b]/40 rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
+            <Link href={`/${stateSlug}/${citySlug}/local`} prefetch={false} className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-white/5 hover:bg-white/15 text-[#fcd34d] border border-[#f59e0b]/40 rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
               8h / 80km Local Plan →
             </Link>
           </div>
@@ -239,7 +242,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
                   { dt: 'Coverage', dd: 'Across the city' },
                 ].map((f) => (
                   <div key={f.dt} className="bg-[#f4efe6] rounded-lg p-3">
-                    <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/40 mb-1">{f.dt}</dt>
+                    <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/75 mb-1">{f.dt}</dt>
                     <dd className="nk-display text-base text-[#101c24]">{f.dd}</dd>
                   </div>
                 ))}
@@ -269,13 +272,13 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
           <p className="text-[#14202b]/60 text-sm mb-6">Local hourly, one-way drop, outstation, Innova &amp; wedding car rental in and from {city.name} with zero-surge transparent quotes</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {serviceTypes.map((srv, idx) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-5 flex flex-col hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} prefetch={false} className="nk-ticket group p-5 flex flex-col hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <div className="flex items-start justify-between mb-3">
                   <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{srv.icon}</span>
-                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(idx + 1).padStart(2, '0')}</span>
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">{String(idx + 1).padStart(2, '0')}</span>
                 </div>
                 <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{srv.name}</h3>
-                <p className="text-[#14202b]/50 text-xs mt-1 flex-1">{srv.desc}</p>
+                <p className="text-[#14202b]/75 text-xs mt-1 flex-1">{srv.desc}</p>
                 <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)] group-hover:gap-2.5 transition-all">
                   {srv.price} <ArrowRight size={12} />
                 </span>
@@ -393,7 +396,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
             <p className="text-[#14202b]/60 text-sm mb-6">Plan an outstation trip from {city.name} with a quote on WhatsApp. One-way and round-trip on every route.</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
               {localRoutes.map((route) => (
-                <Link key={route.slug} href={getRouteHref(route.slug)} className="route-card group p-4">
+                <Link key={route.slug} href={getRouteHref(route.slug)} prefetch={false} className="route-card group p-4">
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
                     <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{route.fromName} → {route.toName}</p>
@@ -421,7 +424,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
             <p className="text-[#14202b]/60 text-sm mb-6">{routesFrom.length} outstation routes from {city.name} — one-way and round-trip available</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {routesFrom.map((route) => (
-                <Link key={route.slug} href={getRouteHref(route.slug)} className="route-card group flex items-center justify-between gap-2 p-3.5">
+                <Link key={route.slug} href={getRouteHref(route.slug)} prefetch={false} className="route-card group flex items-center justify-between gap-2 p-3.5">
                   <span className="nk-mono text-xs font-semibold text-[#101c24] group-hover:text-[#881337] truncate">{route.fromName} → {route.toName}</span>
                   <span className="nk-mono text-[9px] uppercase tracking-wider text-[#881337] font-bold shrink-0">Quote</span>
                 </Link>
@@ -442,7 +445,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
             <p className="text-[#14202b]/60 text-sm mb-6">Reserve a ride from nearby cities to {city.name}</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {routesTo.map((route) => (
-                <Link key={route.slug} href={getRouteHref(route.slug)} className="route-card group flex items-center justify-between gap-2 p-3.5">
+                <Link key={route.slug} href={getRouteHref(route.slug)} prefetch={false} className="route-card group flex items-center justify-between gap-2 p-3.5">
                   <span className="nk-mono text-xs font-semibold text-[#101c24] group-hover:text-[#881337] truncate">{route.fromName} → {route.toName}</span>
                   <span className="nk-mono text-[9px] uppercase tracking-wider text-[#881337] font-bold shrink-0">Quote</span>
                 </Link>

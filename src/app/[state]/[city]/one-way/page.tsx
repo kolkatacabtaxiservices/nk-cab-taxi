@@ -8,7 +8,7 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { generateOneWayServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -29,7 +29,10 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   if (!city) return {};
   const canonicalUrl = `${BUSINESS.domain}/${stateSlug}/${citySlug}/one-way/`;
   return {
-    title: `One-Way Cab, Taxi & Car Rental from ${city.name} | Drop`,
+    title: fitTitle([
+      `One-Way Cab from ${city.name} | Drop Taxi | NK Cab`,
+      `One-Way Taxi from ${city.name} | NK Cab`,
+    ]),
     description: formatMetaDescription(
       `Book a budget-friendly one-way cab, taxi or car rental from ${city.name} with zero return fare — Sedan & Innova 24/7. Call ${BUSINESS.phone}.`
     ),

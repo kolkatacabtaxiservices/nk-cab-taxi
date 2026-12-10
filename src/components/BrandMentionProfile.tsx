@@ -75,7 +75,7 @@ export default function BrandMentionProfile({
                       href={item.href}
                       className="flex items-start gap-2 p-3 bg-white rounded-lg border border-[rgba(16,28,36,0.1)] hover:border-[#9f1239] text-xs sm:text-sm text-[#14202b]/80 hover:text-[#881337] transition-colors"
                     >
-                      <CheckCircle2 size={14} className="text-[#1f8a54] shrink-0 mt-0.5" />
+                      <CheckCircle2 size={14} className="text-[#15803d] shrink-0 mt-0.5" />
                       <span>{item.label}</span>
                     </Link>
                   </li>

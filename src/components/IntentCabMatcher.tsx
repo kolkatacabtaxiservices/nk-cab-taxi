@@ -156,7 +156,7 @@ export default function IntentCabMatcher({
         <span className="nk-eyebrow">
           <Sparkles size={12} className="inline mr-1" /> Smart Trip &amp; Cab Matcher · {contextLabel}
         </span>
-        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#1f8a54] font-bold">
+        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#15803d] font-bold">
           Zero Surge · 2-Min Dispatch
         </span>
       </div>
@@ -166,7 +166,7 @@ export default function IntentCabMatcher({
 
       {/* Step 1: Travel Intent */}
       <div className="mb-5">
-        <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/55 font-bold mb-2">
+        <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 font-bold mb-2">
           1 · Select your trip intent
         </p>
         <div className="flex flex-wrap gap-2">
@@ -186,7 +186,7 @@ export default function IntentCabMatcher({
                 <span className="block text-xs font-bold leading-tight">{opt.label}</span>
                 <span
                   className={`block nk-mono text-[9px] uppercase tracking-wider mt-0.5 ${
-                    active ? 'text-[#fcd34d]' : 'text-[#14202b]/50'
+                    active ? 'text-[#fcd34d]' : 'text-[#14202b]/75'
                   }`}
                 >
                   {opt.tag}
@@ -224,7 +224,7 @@ export default function IntentCabMatcher({
 
       {/* Step 2: Passenger & Luggage Fit */}
       <div className="mb-5">
-        <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/55 font-bold mb-2">
+        <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75 font-bold mb-2">
           2 · Select group size &amp; luggage
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
@@ -266,22 +266,22 @@ export default function IntentCabMatcher({
               <span className="nk-mono text-[11px] font-bold text-[#101c24] flex items-center gap-1">
                 <Car size={13} className="text-[#9f1239]" /> {activeTier.vehicleName}
               </span>
-              <span className="nk-mono text-[11px] text-[#14202b]/65 flex items-center gap-1">
+              <span className="nk-mono text-[11px] text-[#14202b]/75 flex items-center gap-1">
                 {tripType === 'airport' ? <Plane size={12} /> : <Route size={12} />} {activeIntent.label}
               </span>
             </div>
             <p className="text-sm text-[#101c24] font-medium leading-relaxed">
-              {activeIntent.billingRule} <span className="text-[#14202b]/70 font-normal">{activeTier.fitNote}</span>
+              {activeIntent.billingRule} <span className="text-[#14202b]/75 font-normal">{activeTier.fitNote}</span>
             </p>
-            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#14202b]/70">
+            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#14202b]/75">
               <span className="inline-flex items-center gap-1">
-                <CheckCircle size={13} className="text-[#1f8a54]" /> Upfront quote before pickup
+                <CheckCircle size={13} className="text-[#15803d]" /> Upfront quote before pickup
               </span>
               <span className="inline-flex items-center gap-1">
-                <CheckCircle size={13} className="text-[#1f8a54]" /> Verified driver &amp; car number
+                <CheckCircle size={13} className="text-[#15803d]" /> Verified driver &amp; car number
               </span>
               <span className="inline-flex items-center gap-1">
-                <CheckCircle size={13} className="text-[#1f8a54]" /> {activeIntent.bestFor}
+                <CheckCircle size={13} className="text-[#15803d]" /> {activeIntent.bestFor}
               </span>
             </div>
           </div>
@@ -298,7 +298,7 @@ export default function IntentCabMatcher({
               href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent(whatsappSummary)}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="nk-mono inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#1f8a54] hover:bg-[#177045] text-white rounded-lg text-xs font-bold uppercase tracking-wider transition-colors"
+              className="nk-mono inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#15803d] hover:bg-[#166534] text-white rounded-lg text-xs font-bold uppercase tracking-wider transition-colors"
             >
               WhatsApp This Setup
             </a>

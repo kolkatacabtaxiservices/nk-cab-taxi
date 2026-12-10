@@ -20,7 +20,7 @@ const HUB_CITY_SLUGS = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur'
 const RAIL: Record<string, string> = {
   sedan: '#9f1239',
   suv: '#f59e0b',
-  tempo: '#1f8a54',
+  tempo: '#15803d',
   luxury: '#14312c',
   wedding: '#b23a6b',
 };
@@ -89,11 +89,11 @@ export default function FleetSection({
                     <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">
                       {vehicle.name}
                     </h3>
-                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40">
+                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">
                       {vehicle.capacity} pax
                     </span>
                   </div>
-                  <p className="nk-mono text-[10px] text-[#14202b]/45 mt-1 mb-3 uppercase tracking-wider">
+                  <p className="nk-mono text-[10px] text-[#14202b]/75 mt-1 mb-3 uppercase tracking-wider">
                     {vehicle.models.slice(0, 2).join(' · ')}
                   </p>
                   <div className="flex flex-wrap gap-1.5 mb-4 mt-auto">

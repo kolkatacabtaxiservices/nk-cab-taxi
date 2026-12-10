@@ -26,7 +26,7 @@ export default function AioKeyTakeaways({
     >
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
         <h2 className="nk-display text-lg sm:text-xl text-[#101c24]">{title}</h2>
-        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#1f8a54] bg-[#1f8a54]/10 border border-[#1f8a54]/25 px-2.5 py-0.5 rounded inline-flex items-center gap-1">
+        <span className="nk-mono text-[10px] uppercase tracking-wider text-[#15803d] bg-[#15803d]/10 border border-[#15803d]/25 px-2.5 py-0.5 rounded inline-flex items-center gap-1">
           <ShieldCheck size={11} />
           Verified operations data
           {verifiedDate && (

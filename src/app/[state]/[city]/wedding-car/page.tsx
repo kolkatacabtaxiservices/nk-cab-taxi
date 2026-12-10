@@ -7,7 +7,7 @@ import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { BUSINESS, getAllCities, getCity, getState } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
 import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { generateWeddingCarServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -26,7 +26,10 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   if (!city) return {};
   const canonicalUrl = `${BUSINESS.domain}/${state}/${citySlug}/wedding-car/`;
   return {
-    title: `Wedding Car Rental, Cab & Taxi in ${city.name} | Baraat`,
+    title: fitTitle([
+      `Wedding Car Rental in ${city.name} | Baraat | NK Cab`,
+      `Wedding Car in ${city.name} | NK Cab`,
+    ]),
     description: formatMetaDescription(
       `Decorated wedding car rental, cab & taxi in ${city.name} — Innova Crysta, Fortuner & luxury sedans for baraat, vidaai & guest shuttles. Call ${BUSINESS.phone}.`
     ),

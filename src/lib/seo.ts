@@ -5,6 +5,24 @@ const DOMAIN = BUSINESS.domain;
 const LOGO_URL = `${DOMAIN}/logo.png`;
 const OG_IMAGE_URL = `${DOMAIN}/herobanner.webp`;
 
+/**
+ * Picks the longest title candidate within `maxLen` (default 60 chars)
+ * and returns `{ absolute }` so layout templates do not push `<title>`
+ * over SERP / Ahrefs length thresholds.
+ */
+export function fitTitle(candidates: string[], maxLen = 60): { absolute: string } {
+  for (const candidate of candidates) {
+    if (candidate.length <= maxLen) {
+      return { absolute: candidate };
+    }
+  }
+  const fallback = candidates[candidates.length - 1] || BUSINESS.name;
+  if (fallback.length <= maxLen) {
+    return { absolute: fallback };
+  }
+  return { absolute: `${fallback.slice(0, maxLen - 1).trimEnd()}…` };
+}
+
 export const BUSINESS_ENTITY_ID = `${DOMAIN}/#nk-cab-taxi`;
 export const ORG_ENTITY_ID = `${DOMAIN}/#organization`;
 export const BRAND_ENTITY_ID = `${DOMAIN}/#brand`;
@@ -102,8 +120,8 @@ export function getCityGeoMeta(cityName: string, stateSlug: string, lat?: number
 export function generateHomePageMetadata(): Metadata {
   return {
     // `absolute` prevents layout template from appending again
-    title: { absolute: 'NK Cab & Taxi Kolkata | One-Way Drop Specialist | Outstation & Airport Taxi Since 2019' },
-    description: `NK Cab & Taxi provides one-way and round-trip cabs from Kolkata across East India. CCU airport transfers, local hourly hire, AC fleet and driver details shared before booking. Call ${BUSINESS.phone}`,
+    title: { absolute: 'Best Cab Service in Kolkata | Outstation & Airport | NK Cab' },
+    description: `Best cab service in Kolkata — 24/7 CCU airport, local 4hr/8hr & one-way outstation taxis. Surge-free AC Sedan, Ertiga & Innova. Call ${BUSINESS.phone}.`,
     alternates: {
       canonical: `${DOMAIN}/`,
       languages: {
@@ -642,7 +660,7 @@ export function generateStateMetadata(stateName: string): Metadata {
   };
 
   return {
-    title: config.title,
+    title: fitTitle([`${config.title} | ${BUSINESS.name}`, `${config.title} | NK Cab`]),
     description: formatMetaDescription(config.desc),
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
@@ -669,7 +687,7 @@ export function generateStateMetadata(stateName: string): Metadata {
 
 export function generateAboutMetadata(): Metadata {
   return {
-    title: `About Us | Verified Fleet & 80+ Cities Since ${BUSINESS.foundYear}`,
+    title: fitTitle([`About NK Cab & Taxi | 80+ Cities Since ${BUSINESS.foundYear}`]),
     description: formatMetaDescription(`Established ${BUSINESS.foundYear} in Kolkata, ${BUSINESS.name} runs one-way outstation, airport, and local cabs across 80+ East India cities with verified drivers. Call ${BUSINESS.phone}.`),
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
@@ -696,7 +714,7 @@ export function generateAboutMetadata(): Metadata {
 
 export function generateContactMetadata(): Metadata {
   return {
-    title: `Book Cab Now — Call or WhatsApp 24/7`,
+    title: fitTitle([`Contact NK Cab & Taxi | Book Cab 24/7`]),
     description: formatMetaDescription(`Book your cab instantly — call or WhatsApp ${BUSINESS.phone}. ${BUSINESS.name} serves 80+ East India cities 24/7 for airport, outstation & local rides.`),
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
@@ -723,7 +741,7 @@ export function generateContactMetadata(): Metadata {
 
 export function generateFleetMetadata(): Metadata {
   return {
-    title: `Car Rental Kolkata With Driver | Innova, Sedan & SUV`,
+    title: fitTitle([`Car Rental Kolkata With Driver | Innova & SUV | NK Cab`]),
     description: formatMetaDescription(`Car rental in Kolkata with driver: AC Sedan (Dzire), SUV Ertiga, Innova Crysta & Tempo Traveller for airport and outstation across 80+ cities. Call ${BUSINESS.phone}.`),
     keywords: [
       'car rental kolkata', 'car hire kolkata', 'cab rental kolkata',
@@ -761,7 +779,7 @@ export function generateFleetMetadata(): Metadata {
 
 export function generateToursListingMetadata(): Metadata {
   return {
-    title: `Tour Packages from Kolkata | Darjeeling Puri Varanasi | AC Cab + Driver`,
+    title: fitTitle([`Tour Packages from Kolkata | Darjeeling & Puri | NK Cab`]),
     description: `Curated tour packages from Kolkata: Darjeeling (2N/3D), Puri-Konark, Sundarbans, Varanasi, Ayodhya. AC cab + driver included. Custom pickups from Ranchi & Jamshedpur. Call ${BUSINESS.phone}.`.slice(0, 160),
     keywords: [
       'tour packages from kolkata', 'darjeeling tour package from kolkata',
@@ -797,7 +815,7 @@ export function generateTourMetadata(tourName: string, destination: string, dura
   const tourSlug = tourName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
   const desc = `${tourName} — ${duration}, AC cab, driver, sightseeing. Sedan & SUV available. Pickup from Kolkata/Ranchi/Bhubaneswar. Book now`.slice(0, 160);
   return {
-    title: `${tourName} | ${duration} | ${BUSINESS.name}`,
+    title: fitTitle([`${tourName} | ${duration} | NK Cab`, `${tourName} | NK Cab`]),
     description: desc,
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
@@ -972,7 +990,7 @@ export function generateServiceCityMetadata(
 ): Metadata {
   const citySlug = cityName.toLowerCase().replace(/\s+/g, '-');
   const canonicalUrl = `${DOMAIN}/services/${serviceSlug}/${citySlug}/`;
-  const title = `${serviceName} in ${cityName} | Book 24/7 | ${BUSINESS.name}`;
+  const title = fitTitle([`${serviceName} in ${cityName} | NK Cab`, `${cityName} ${serviceName} | NK Cab`]);
   const desc = `${serviceName} service in ${cityName}, ${stateName}. AC Sedan, SUV, Innova Crysta. Verified drivers, no surge pricing. 24/7. Call ${BUSINESS.phone}`.slice(0, 160);
 
   const keywords = [
@@ -1040,8 +1058,7 @@ export function generateVehicleRouteMetadata(
   const v = VEHICLE_DISPLAY[vehicleSlug] || VEHICLE_DISPLAY.sedan;
   const canonicalUrl = `${DOMAIN}/routes/${routeSlug}/${vehicleSlug}/`;
   
-  // Short title — under 60 chars
-  const title = `${fromName} to ${toName} ${v.name} | Book 24/7`;
+  const title = fitTitle([`${fromName} to ${toName} ${v.name} | NK Cab`, `${fromName} to ${toName} ${v.name}`]);
   const desc = `${fromName} to ${toName} ${v.name} cab. Book ${v.models} for ${distance} km trip. ${v.cap}, AC, GPS. One-way & round trip. 24/7.`.slice(0, 160);
   
   // Vehicle-specific keywords for Bing/DDG

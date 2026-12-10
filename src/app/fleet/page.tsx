@@ -18,7 +18,7 @@ import { FLEET_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata = {
-  title: `Car Rental Kolkata With Driver | Innova, Sedan & SUV`,
+  title: { absolute: `Car Rental Kolkata With Driver | Innova & SUV | NK Cab` },
   description: `Book chauffeur-driven car rental in Kolkata with zero surge pricing. Clean AC Dzire, Ertiga, Innova Crysta & Tempo Traveller for local, airport & outstation rides. Call ${BUSINESS.phone}.`,
   openGraph: {
     title: `Car Rental Kolkata With Driver — Innova, Ertiga, Sedan | ${BUSINESS.name}`,

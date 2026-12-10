@@ -20,7 +20,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Round Trip Cab Kolkata | Multi-Day Tour Cabs`,
+  title: { absolute: `Round-Trip Cab Kolkata | Multi-Day Taxi | NK Cab` },
   description: formatMetaDescription(`Multi-day round-trip cab from Kolkata with dedicated chauffeur for Darjeeling, Puri, Konark & Varanasi tours. No surge pricing. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/round-trip/` },
   openGraph: {

@@ -81,7 +81,7 @@ export default function FAQSection({ faqs, title = 'Common Questions & Answers' 
                 className="w-full flex items-center justify-between gap-3 sm:gap-4 px-4 py-3.5 sm:px-5 sm:py-4 text-left group cursor-pointer"
               >
                 <span className="flex items-start gap-3 flex-1 min-w-0">
-                  <span className={`nk-mono text-[11px] font-semibold shrink-0 mt-1 transition-colors ${open ? 'text-[#9f1239]' : 'text-[#14202b]/40'}`}>
+                  <span className={`nk-mono text-[11px] font-semibold shrink-0 mt-1 transition-colors ${open ? 'text-[#9f1239]' : 'text-[#14202b]/75'}`}>
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <h3

@@ -21,7 +21,7 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Outstation Taxi Kolkata | One-Way & Return Cabs 24/7`,
+  title: { absolute: `Outstation Cab Service in Kolkata 24/7 | NK Cab` },
   description: formatMetaDescription(`Book AC outstation cabs from Kolkata on 500+ routes including Darjeeling, Puri, Digha, Ranchi, Jamshedpur & Bhubaneswar 24/7. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/outstation/` },
   openGraph: {
