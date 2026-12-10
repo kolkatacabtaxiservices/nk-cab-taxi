@@ -12,10 +12,7 @@
     "via": [
       "Krishnanagar",
       "NH 12"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3700,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "nabadwip",
@@ -27,10 +24,7 @@
     "distance": 406,
     "duration": "8-10",
     "slug": "nabadwip-to-ranchi",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -42,10 +36,7 @@
     "distance": 564,
     "duration": "11-13",
     "slug": "nabadwip-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -59,10 +50,7 @@
     "slug": "nabadwip-to-mayapur",
     "via": [
       "Ferry/Bridge"
-    ],
-    "priceSaloon": 1600,
-    "priceSuv": 2100,
-    "priceTempo": 3100
+    ]
   },
   {
     "from": "nabadwip",
@@ -74,10 +62,7 @@
     "distance": 25,
     "duration": "0-1",
     "slug": "nabadwip-to-krishnanagar",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -91,10 +76,7 @@
     "slug": "nabadwip-to-bardhaman",
     "via": [
       "NH 2"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -109,10 +91,7 @@
     "via": [
       "Krishnanagar",
       "NH 12"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -127,10 +106,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "nabadwip",
@@ -145,10 +121,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "nabadwip",
@@ -162,10 +135,7 @@
     "slug": "nabadwip-to-durgapur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "nabadwip",
@@ -180,10 +150,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "nabadwip",
@@ -197,10 +164,7 @@
     "slug": "nabadwip-to-howrah",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -215,10 +179,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "nabadwip",
@@ -230,10 +191,7 @@
     "distance": 235,
     "duration": "4-6",
     "slug": "nabadwip-to-malda",
-    "via": [],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -248,10 +206,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "nabadwip",
@@ -266,10 +221,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "nabadwip",
@@ -284,10 +236,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "nabadwip",
@@ -302,10 +251,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nabadwip",
@@ -320,10 +266,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "nabadwip",
@@ -338,10 +281,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "nabadwip",
@@ -356,10 +296,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "nabadwip",
@@ -373,10 +310,7 @@
     "slug": "nabadwip-to-bishnupur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "nabadwip",
@@ -388,10 +322,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "nabadwip-to-bolpur-shantiniketan",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -406,10 +337,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "nabadwip",
@@ -424,10 +352,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nabadwip",
@@ -442,10 +367,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nabadwip",
@@ -460,10 +382,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "nabadwip",
@@ -478,10 +397,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "nabadwip",
@@ -496,10 +412,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "nabadwip",
@@ -514,10 +427,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "nabadwip",
@@ -532,10 +442,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "nabadwip",
@@ -550,10 +457,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "nabadwip",
@@ -567,10 +471,7 @@
     "slug": "nabadwip-to-raiganj",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "nabadwip",
@@ -584,10 +485,7 @@
     "slug": "nabadwip-to-balurghat",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nabadwip",
@@ -599,10 +497,7 @@
     "distance": 115,
     "duration": "2-3",
     "slug": "nabadwip-to-baharampur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -614,10 +509,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "nabadwip-to-hooghly",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -629,10 +521,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "nabadwip-to-kolkata-airport",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -647,10 +536,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -665,10 +551,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -682,10 +565,7 @@
     "slug": "nabadwip-to-satragachhi",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -700,10 +580,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "nabadwip",
@@ -715,10 +592,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "nabadwip-to-serampore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -730,10 +604,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "nabadwip-to-chandannagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -745,10 +616,7 @@
     "distance": 100,
     "duration": "1-3",
     "slug": "nabadwip-to-tarkeshwar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -763,10 +631,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "nabadwip",
@@ -781,10 +646,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "nabadwip",
@@ -798,10 +660,7 @@
     "slug": "nabadwip-to-arambagh",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nabadwip",
@@ -813,10 +672,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "nabadwip-to-barasat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -828,10 +684,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "nabadwip-to-kalyani",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -843,10 +696,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "nabadwip-to-bongaon",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -858,10 +708,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "nabadwip-to-ranaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -875,10 +722,7 @@
     "slug": "nabadwip-to-basirhat",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "nabadwip",
@@ -890,10 +734,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "nabadwip-to-barrackpore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -905,10 +746,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "nabadwip-to-dum-dum",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -920,10 +758,7 @@
     "distance": 100,
     "duration": "1-3",
     "slug": "nabadwip-to-habra",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -935,10 +770,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "nabadwip-to-naihati",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -953,10 +785,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "nabadwip",
@@ -971,10 +800,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "nabadwip",
@@ -989,10 +815,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1004,10 +827,7 @@
     "distance": 35,
     "duration": "0-2",
     "slug": "nabadwip-to-kalna",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1019,10 +839,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "nabadwip-to-katwa",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1034,10 +851,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "nabadwip-to-chakdah",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1052,10 +866,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "nabadwip",
@@ -1070,10 +881,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "nabadwip",
@@ -1085,10 +893,7 @@
     "distance": 125,
     "duration": "2-3",
     "slug": "nabadwip-to-lalbagh",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1100,10 +905,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "nabadwip-to-beldanga",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1115,10 +917,7 @@
     "distance": 100,
     "duration": "1-3",
     "slug": "nabadwip-to-karimpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1133,10 +932,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "nabadwip",
@@ -1151,10 +947,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nabadwip",
@@ -1169,10 +962,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "nabadwip",
@@ -1187,10 +977,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "nabadwip",
@@ -1205,10 +992,7 @@
     "via": [
       "Cuttack",
       "Midnapore"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1223,10 +1007,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "nabadwip",
@@ -1241,10 +1022,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "nabadwip",
@@ -1259,10 +1037,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "nabadwip",
@@ -1277,10 +1052,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1295,10 +1067,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "nabadwip",
@@ -1313,10 +1082,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "nabadwip",
@@ -1331,10 +1097,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "nabadwip",
@@ -1349,10 +1112,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "nabadwip",
@@ -1367,10 +1127,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "nabadwip",
@@ -1385,10 +1142,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1403,10 +1157,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1421,10 +1172,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "nabadwip",
@@ -1439,10 +1187,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "nabadwip",
@@ -1457,10 +1202,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1475,10 +1217,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "nabadwip",
@@ -1493,10 +1232,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "nabadwip",
@@ -1511,10 +1247,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1529,10 +1262,7 @@
     "via": [
       "Durgapur",
       "Bokaro"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "nabadwip",
@@ -1547,10 +1277,7 @@
     "via": [
       "Durgapur",
       "Bokaro"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "nabadwip",
@@ -1565,10 +1292,7 @@
     "via": [
       "Durgapur",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1583,10 +1307,7 @@
     "via": [
       "Bokaro",
       "Durgapur"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "nabadwip",
@@ -1601,10 +1322,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "nabadwip",
@@ -1619,10 +1337,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "nabadwip",
@@ -1637,10 +1352,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "nabadwip",
@@ -1655,10 +1367,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1673,10 +1382,7 @@
     "via": [
       "Durgapur",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nabadwip",
@@ -1691,10 +1397,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "nabadwip",
@@ -1709,10 +1412,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "nabadwip",
@@ -1727,10 +1427,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "nabadwip",
@@ -1745,10 +1442,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nabadwip",
@@ -1763,10 +1457,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "nabadwip",
@@ -1781,10 +1472,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "nabadwip",
@@ -1799,10 +1487,7 @@
     "via": [
       "Durgapur",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "nabadwip",
@@ -1814,10 +1499,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "nabadwip-to-pakur",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "nabadwip",
@@ -1832,10 +1514,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "nabadwip",
@@ -1850,10 +1529,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "nabadwip",
@@ -1868,10 +1544,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "nabadwip",
@@ -1886,10 +1559,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "nabadwip",
@@ -1904,10 +1574,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "nabadwip",
@@ -1922,10 +1589,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "nabadwip",
@@ -1940,10 +1604,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "nabadwip",
@@ -1958,10 +1619,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "nabadwip",
@@ -1976,10 +1634,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "nabadwip",
@@ -1994,10 +1649,7 @@
     "via": [
       "Gaya",
       "Asansol"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "nabadwip",
@@ -2012,9 +1664,6 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   }
 ]

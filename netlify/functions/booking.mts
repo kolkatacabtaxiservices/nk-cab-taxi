@@ -18,13 +18,23 @@ import type { Context } from "@netlify/functions";
 
 interface BookingBody {
   tripType?: string;
+  localPackage?: string;
   from?: string;
   to?: string;
   date?: string;
+  time?: string;
+  vehicle?: string;
   carType?: string;
   name?: string;
   phone?: string;
 }
+
+const LOCAL_PACKAGE_LABELS: Record<string, string> = {
+  "4hrs-40km": "4 Hrs / 40 Km",
+  "8hrs-80km": "8 Hrs / 80 Km",
+  "10hrs-100km": "10 Hrs / 100 Km",
+  "12hrs-120km": "12 Hrs / 120 Km",
+};
 
 // ─────────────────────────────────────────────────────────────────
 // In-memory rate limiter
@@ -60,9 +70,12 @@ function isRateLimited(ip: string): boolean {
 // ─────────────────────────────────────────────────────────────────
 const MAX_LENGTHS: Record<string, number> = {
   tripType: 30,
+  localPackage: 40,
   from: 150,
   to: 150,
   date: 20,
+  time: 10,
+  vehicle: 40,
   carType: 30,
   name: 100,
   phone: 20,
@@ -141,7 +154,20 @@ export default async function handler(req: Request, context: Context) {
       });
     }
 
-    const { tripType, from, to, date, carType, name, phone } = body;
+    const name = (body.name || "").trim();
+    const phone = (body.phone || "").trim();
+    const from = (body.from || "").trim();
+    const to = (body.to || "").trim();
+    const date = (body.date || "").trim();
+    const time = (body.time || "").trim();
+    const tripType = (body.tripType || "one-way").trim();
+    const localPackage = (body.localPackage || "").trim();
+    const vehicle = (body.vehicle || body.carType || "any").trim();
+
+    const pkgLabel = localPackage ? (LOCAL_PACKAGE_LABELS[localPackage] || localPackage) : "";
+    const isLocalTrip = tripType === "local";
+    const tripLabel = isLocalTrip ? (pkgLabel ? `Local (${pkgLabel})` : "Local Hourly Rental") : tripType;
+    const dropDisplay = isLocalTrip ? (pkgLabel ? `Local · ${pkgLabel}` : "Local (Same City)") : (to || "N/A");
 
     // Validate required fields
     if (!from || !date || !name || !phone) {
@@ -169,10 +195,16 @@ export default async function handler(req: Request, context: Context) {
       );
     }
 
+    const now = new Date();
+    const bookingId = `NK-${String(now.getFullYear()).slice(-2)}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}-${Math.random().toString(36).slice(2, 6).toUpperCase().padEnd(4, "0")}`;
+
+    const RESEND_API_KEY = (process.env.RESEND_API_KEY || "").replace(/[\r\n]/g, "").trim();
+    const RESEND_FROM_EMAIL = (process.env.RESEND_FROM_EMAIL || "NK Cab & Taxi <onboarding@resend.dev>").replace(/[\r\n]/g, "").trim();
+    const BOOKING_NOTIFY_EMAIL = (process.env.BOOKING_NOTIFY_EMAIL || "nkcabtaxi@gmail.com").replace(/[\r\n]/g, "").trim();
     const GOOGLE_SCRIPT_URL = (process.env.GOOGLE_SCRIPT_URL || "").replace(/[\r\n]/g, "").trim();
 
-    if (!GOOGLE_SCRIPT_URL) {
-      console.error("GOOGLE_SCRIPT_URL env variable is not set!");
+    if (!RESEND_API_KEY && !GOOGLE_SCRIPT_URL) {
+      console.error("Neither RESEND_API_KEY nor GOOGLE_SCRIPT_URL env variable is set!");
       return new Response(
         JSON.stringify({ success: false, error: "Booking service not configured. Please call us directly." }),
         {
@@ -182,65 +214,70 @@ export default async function handler(req: Request, context: Context) {
       );
     }
 
-    const bookingPayload = {
-      tripType: tripType || "One-Way",
-      pickupCity: from,
-      dropCity: to || "N/A",
-      travelDate: date,
-      carType: carType || "Sedan",
-      name,
-      phone,
-      timestamp: new Date().toISOString(),
-      source: "website",
-    };
+    const esc = (s: string) =>
+      s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    const waDigits = cleanPhone.length === 10 ? `91${cleanPhone}` : cleanPhone;
 
-    try {
-      const controller = new AbortController();
-      // 25s timeout — accounts for Google Apps Script latency
-      const timeoutId = setTimeout(() => controller.abort(), 25000);
-
-      const response = await fetch(GOOGLE_SCRIPT_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(bookingPayload),
-        redirect: "follow", // Google Apps Script uses 302 redirect — must follow
-        signal: controller.signal,
-      });
-
-      clearTimeout(timeoutId);
-
-      if (response.ok) {
-        const resText = await response.text().catch(() => "");
-        console.log("Booking sent to Google Sheets. Status:", response.status, "| Response:", resText.substring(0, 200));
-        return new Response(
-          JSON.stringify({
-            success: true,
-            message: "Booking submitted successfully! We will call you shortly.",
+    const emailPromise = RESEND_API_KEY
+      ? fetch("https://api.resend.com/emails", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${RESEND_API_KEY}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            from: RESEND_FROM_EMAIL,
+            to: [BOOKING_NOTIFY_EMAIL],
+            subject: isLocalTrip
+              ? `[${bookingId}] Local Cab (${pkgLabel || "Hourly"}) · ${from} · ${name}`
+              : `[${bookingId}] ${tripLabel} Cab · ${from} → ${dropDisplay} · ${name}`,
+            html: `<div style="font-family:Arial,sans-serif;max-width:580px;border:1px solid #e5e7eb;border-radius:8px;padding:20px;"><h2 style="margin-top:0;color:#9f1239;">New Booking ${esc(bookingId)}</h2><p><strong>Name:</strong> ${esc(name)}<br/><strong>Mobile:</strong> <a href="tel:+${esc(waDigits)}">${esc(phone)}</a><br/><strong>Trip Type:</strong> ${esc(tripLabel)}<br/><strong>Pickup:</strong> ${esc(from)}<br/><strong>${isLocalTrip ? "Package" : "Drop"}:</strong> ${esc(dropDisplay)}<br/><strong>Date &amp; Time:</strong> ${esc(date)} ${esc(time)}<br/><strong>Vehicle:</strong> ${esc(vehicle)}</p><p><a href="https://wa.me/${esc(waDigits)}" style="display:inline-block;background:#1f8a54;color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none;font-weight:bold;">Reply on WhatsApp</a></p></div>`,
+            text: `New Booking ${bookingId}\nName: ${name}\nMobile: ${phone}\nTrip: ${tripLabel}\nPickup: ${from}\n${isLocalTrip ? "Package" : "Drop"}: ${dropDisplay}\nDate/Time: ${date} ${time}\nVehicle: ${vehicle}`,
           }),
-          { status: 200, headers: { ...CORS_HEADERS, "Content-Type": "application/json" } }
-        );
-      } else {
-        const errText = await response.text().catch(() => "unknown");
-        console.error("Google Script HTTP error:", response.status, errText.substring(0, 300));
-        return new Response(
-          JSON.stringify({ success: false, error: "Unable to submit booking. Please call us directly." }),
-          { status: 502, headers: { ...CORS_HEADERS, "Content-Type": "application/json" } }
-        );
-      }
-    } catch (err: unknown) {
-      if (err instanceof Error && err.name === "AbortError") {
-        console.error("Google Script timed out after 25s");
-        return new Response(
-          JSON.stringify({ success: false, error: "Request timed out. Please call us at +919883619471." }),
-          { status: 504, headers: { ...CORS_HEADERS, "Content-Type": "application/json" } }
-        );
-      }
-      console.error("Google Script fetch error:", err);
+        })
+      : Promise.resolve(null);
+
+    const sheetPromise = GOOGLE_SCRIPT_URL
+      ? fetch(GOOGLE_SCRIPT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            bookingId,
+            tripType: tripLabel,
+            pickupCity: from,
+            dropCity: dropDisplay,
+            travelDate: date,
+            time,
+            carType: vehicle,
+            name,
+            phone,
+            timestamp: now.toISOString(),
+            source: "website",
+          }),
+          redirect: "follow",
+        })
+      : Promise.resolve(null);
+
+    const [emailRes, sheetRes] = await Promise.allSettled([emailPromise, sheetPromise]);
+    const emailOk = emailRes.status === "fulfilled" && emailRes.value !== null && emailRes.value.ok;
+    const sheetOk = sheetRes.status === "fulfilled" && sheetRes.value !== null && sheetRes.value.ok;
+
+    if (emailOk || sheetOk) {
       return new Response(
-        JSON.stringify({ success: false, error: "Unable to submit booking. Please call us directly." }),
-        { status: 502, headers: { ...CORS_HEADERS, "Content-Type": "application/json" } }
+        JSON.stringify({
+          success: true,
+          bookingId,
+          emailSent: emailOk,
+          message: "Booking submitted successfully! We will contact you shortly.",
+        }),
+        { status: 200, headers: { ...CORS_HEADERS, "Content-Type": "application/json" } }
       );
     }
+
+    return new Response(
+      JSON.stringify({ success: false, error: "Unable to submit booking. Please call us directly." }),
+      { status: 502, headers: { ...CORS_HEADERS, "Content-Type": "application/json" } }
+    );
   } catch (error) {
     console.error("Booking API error:", error);
     return new Response(

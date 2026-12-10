@@ -12,10 +12,7 @@
     "via": [
       "Barasat",
       "NH 12"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -29,10 +26,7 @@
     "slug": "kalyani-to-barasat",
     "via": [
       "Kalyani Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -47,10 +41,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "kalyani",
@@ -65,10 +56,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "kalyani",
@@ -82,10 +70,7 @@
     "slug": "kalyani-to-durgapur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "kalyani",
@@ -100,10 +85,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "kalyani",
@@ -117,10 +99,7 @@
     "slug": "kalyani-to-howrah",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -135,10 +114,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "kalyani",
@@ -150,10 +126,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "kalyani-to-bardhaman",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -168,10 +141,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "kalyani",
@@ -185,10 +155,7 @@
     "slug": "kalyani-to-murshidabad",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "kalyani",
@@ -203,10 +170,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "kalyani",
@@ -221,10 +185,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "kalyani",
@@ -239,10 +200,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "kalyani",
@@ -257,10 +215,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "kalyani",
@@ -275,10 +230,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "kalyani",
@@ -293,10 +245,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "kalyani",
@@ -311,10 +260,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "kalyani",
@@ -328,10 +274,7 @@
     "slug": "kalyani-to-bishnupur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "kalyani",
@@ -346,10 +289,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "kalyani",
@@ -364,10 +304,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "kalyani",
@@ -382,10 +319,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "kalyani",
@@ -400,10 +334,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "kalyani",
@@ -418,10 +349,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kalyani",
@@ -433,10 +361,7 @@
     "distance": 80,
     "duration": "1-3",
     "slug": "kalyani-to-mayapur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -448,10 +373,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "kalyani-to-nabadwip",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -463,10 +385,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "kalyani-to-krishnanagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -481,10 +400,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -499,10 +415,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "kalyani",
@@ -517,10 +430,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "kalyani",
@@ -535,10 +445,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "kalyani",
@@ -553,10 +460,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "kalyani",
@@ -571,10 +475,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "kalyani",
@@ -589,10 +490,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "kalyani",
@@ -606,10 +504,7 @@
     "slug": "kalyani-to-baharampur",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "kalyani",
@@ -621,10 +516,7 @@
     "distance": 15,
     "duration": "0-1",
     "slug": "kalyani-to-hooghly",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -636,10 +528,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "kalyani-to-kolkata-airport",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -653,10 +542,7 @@
     "slug": "kalyani-to-salt-lake-kolkata",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -670,10 +556,7 @@
     "slug": "kalyani-to-new-town-kolkata",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -687,10 +570,7 @@
     "slug": "kalyani-to-satragachhi",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -705,10 +585,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -720,10 +597,7 @@
     "distance": 45,
     "duration": "0-2",
     "slug": "kalyani-to-serampore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -735,10 +609,7 @@
     "distance": 25,
     "duration": "0-1",
     "slug": "kalyani-to-chandannagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -750,10 +621,7 @@
     "distance": 70,
     "duration": "1-2",
     "slug": "kalyani-to-tarkeshwar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -768,10 +636,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -786,10 +651,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -801,10 +663,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "kalyani-to-arambagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -816,10 +675,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "kalyani-to-bongaon",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -831,10 +687,7 @@
     "distance": 45,
     "duration": "0-2",
     "slug": "kalyani-to-ranaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -848,10 +701,7 @@
     "slug": "kalyani-to-basirhat",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -863,10 +713,7 @@
     "distance": 40,
     "duration": "0-2",
     "slug": "kalyani-to-barrackpore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -878,10 +725,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "kalyani-to-dum-dum",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -893,10 +737,7 @@
     "distance": 45,
     "duration": "0-2",
     "slug": "kalyani-to-habra",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -908,10 +749,7 @@
     "distance": 15,
     "duration": "0-1",
     "slug": "kalyani-to-naihati",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -926,10 +764,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "kalyani",
@@ -944,10 +779,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "kalyani",
@@ -962,10 +794,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "kalyani",
@@ -977,10 +806,7 @@
     "distance": 45,
     "duration": "0-2",
     "slug": "kalyani-to-kalna",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -994,10 +820,7 @@
     "slug": "kalyani-to-katwa",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kalyani",
@@ -1009,10 +832,7 @@
     "distance": 25,
     "duration": "0-1",
     "slug": "kalyani-to-chakdah",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kalyani",
@@ -1027,10 +847,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "kalyani",
@@ -1045,10 +862,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "kalyani",
@@ -1062,10 +876,7 @@
     "slug": "kalyani-to-lalbagh",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "kalyani",
@@ -1079,10 +890,7 @@
     "slug": "kalyani-to-beldanga",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "kalyani",
@@ -1096,10 +904,7 @@
     "slug": "kalyani-to-karimpur",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "kalyani",
@@ -1114,10 +919,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "kalyani",
@@ -1132,10 +934,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "kalyani",
@@ -1150,10 +949,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "kalyani",
@@ -1168,10 +964,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "kalyani",
@@ -1186,10 +979,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "kalyani",
@@ -1204,10 +994,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "kalyani",
@@ -1222,10 +1009,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "kalyani",
@@ -1240,10 +1024,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "kalyani",
@@ -1258,10 +1039,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "kalyani",
@@ -1276,10 +1054,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "kalyani",
@@ -1294,10 +1069,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "kalyani",
@@ -1312,10 +1084,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "kalyani",
@@ -1330,10 +1099,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "kalyani",
@@ -1348,10 +1114,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "kalyani",
@@ -1366,10 +1129,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "kalyani",
@@ -1384,10 +1144,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "kalyani",
@@ -1402,10 +1159,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "kalyani",
@@ -1420,10 +1174,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "kalyani",
@@ -1438,10 +1189,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "kalyani",
@@ -1456,10 +1204,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "kalyani",
@@ -1474,10 +1219,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "kalyani",
@@ -1492,10 +1234,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "kalyani",
@@ -1510,10 +1249,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "kalyani",
@@ -1528,10 +1264,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "kalyani",
@@ -1546,10 +1279,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "kalyani",
@@ -1564,10 +1294,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "kalyani",
@@ -1582,10 +1309,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "kalyani",
@@ -1600,10 +1324,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "kalyani",
@@ -1618,10 +1339,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "kalyani",
@@ -1636,10 +1354,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "kalyani",
@@ -1654,10 +1369,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "kalyani",
@@ -1672,10 +1384,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "kalyani",
@@ -1690,10 +1399,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "kalyani",
@@ -1708,10 +1414,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "kalyani",
@@ -1726,10 +1429,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "kalyani",
@@ -1744,10 +1444,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "kalyani",
@@ -1762,10 +1459,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "kalyani",
@@ -1780,10 +1474,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "kalyani",
@@ -1798,10 +1489,7 @@
     "via": [
       "Bardhaman",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "kalyani",
@@ -1816,10 +1504,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "kalyani",
@@ -1834,10 +1519,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "kalyani",
@@ -1852,10 +1534,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "kalyani",
@@ -1870,10 +1549,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "kalyani",
@@ -1888,10 +1564,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "kalyani",
@@ -1906,10 +1579,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "kalyani",
@@ -1924,10 +1594,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "kalyani",
@@ -1942,10 +1609,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "kalyani",
@@ -1960,10 +1624,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "kalyani",
@@ -1978,10 +1639,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "kalyani",
@@ -1996,10 +1654,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "kalyani",
@@ -2014,10 +1669,7 @@
     "via": [
       "Bardhaman",
       "Asansol"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "kalyani",
@@ -2032,9 +1684,6 @@
     "via": [
       "Dhanbad",
       "Bardhaman"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   }
 ]

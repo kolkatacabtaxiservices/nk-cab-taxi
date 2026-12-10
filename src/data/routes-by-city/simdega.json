@@ -12,10 +12,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "simdega",
@@ -29,10 +26,7 @@
     "slug": "simdega-to-ranchi",
     "via": [
       "Gumla Road"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "simdega",
@@ -47,10 +41,7 @@
     "via": [
       "Gumla",
       "Ranchi Road"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "simdega",
@@ -64,10 +55,7 @@
     "slug": "simdega-to-latehar",
     "via": [
       "Gumla Road"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "simdega",
@@ -82,10 +70,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "simdega",
@@ -100,10 +85,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "simdega",
@@ -118,10 +100,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "simdega",
@@ -136,10 +115,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "simdega",
@@ -154,10 +130,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -172,10 +145,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "simdega",
@@ -190,10 +160,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "simdega",
@@ -208,10 +175,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "simdega",
@@ -226,10 +190,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "simdega",
@@ -244,10 +205,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "simdega",
@@ -262,10 +220,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "simdega",
@@ -280,10 +235,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "simdega",
@@ -298,10 +250,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "simdega",
@@ -316,10 +265,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "simdega",
@@ -334,10 +280,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "simdega",
@@ -352,10 +295,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "simdega",
@@ -370,10 +310,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "simdega",
@@ -388,10 +325,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "simdega",
@@ -406,10 +340,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "simdega",
@@ -424,10 +355,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "simdega",
@@ -442,10 +370,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -460,10 +385,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -478,10 +400,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -496,10 +415,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -514,10 +430,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "simdega",
@@ -532,10 +445,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -550,10 +460,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "simdega",
@@ -568,10 +475,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "simdega",
@@ -586,10 +490,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "simdega",
@@ -604,10 +505,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "simdega",
@@ -622,10 +520,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "simdega",
@@ -640,10 +535,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "simdega",
@@ -658,10 +550,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "simdega",
@@ -676,10 +565,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -694,10 +580,7 @@
     "via": [
       "Jamshedpur",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -712,10 +595,7 @@
     "via": [
       "Jamshedpur",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -730,10 +610,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -748,10 +625,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -766,10 +640,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "simdega",
@@ -784,10 +655,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "simdega",
@@ -802,10 +670,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "simdega",
@@ -820,10 +685,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "simdega",
@@ -838,10 +700,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "simdega",
@@ -856,10 +715,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "simdega",
@@ -874,10 +730,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "simdega",
@@ -892,10 +745,7 @@
     "via": [
       "Howrah",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "simdega",
@@ -910,10 +760,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -928,10 +775,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "simdega",
@@ -946,10 +790,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "simdega",
@@ -964,10 +805,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "simdega",
@@ -982,10 +820,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "simdega",
@@ -1000,10 +835,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "simdega",
@@ -1018,10 +850,7 @@
     "via": [
       "Barasat",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "simdega",
@@ -1036,10 +865,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -1054,10 +880,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -1072,10 +895,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "simdega",
@@ -1090,10 +910,7 @@
     "via": [
       "Ranchi",
       "Asansol"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "simdega",
@@ -1108,10 +925,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -1126,10 +940,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "simdega",
@@ -1144,10 +955,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "simdega",
@@ -1162,10 +970,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "simdega",
@@ -1180,10 +985,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "simdega",
@@ -1198,10 +1000,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "simdega",
@@ -1216,10 +1015,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "simdega",
@@ -1234,10 +1030,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "simdega",
@@ -1251,10 +1044,7 @@
     "slug": "simdega-to-bhubaneswar",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "simdega",
@@ -1269,10 +1059,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "simdega",
@@ -1286,10 +1073,7 @@
     "slug": "simdega-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "simdega",
@@ -1301,10 +1085,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "simdega-to-rourkela",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "simdega",
@@ -1316,10 +1097,7 @@
     "distance": 190,
     "duration": "3-5",
     "slug": "simdega-to-sambalpur",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "simdega",
@@ -1334,10 +1112,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "simdega",
@@ -1351,10 +1126,7 @@
     "slug": "simdega-to-balasore",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "simdega",
@@ -1369,10 +1141,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "simdega",
@@ -1387,10 +1156,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "simdega",
@@ -1404,10 +1170,7 @@
     "slug": "simdega-to-dhenkanal",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "simdega",
@@ -1419,10 +1182,7 @@
     "distance": 565,
     "duration": "10-12",
     "slug": "simdega-to-koraput",
-    "via": [],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    "via": []
   },
   {
     "from": "simdega",
@@ -1434,10 +1194,7 @@
     "distance": 510,
     "duration": "9-11",
     "slug": "simdega-to-rayagada",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    "via": []
   },
   {
     "from": "simdega",
@@ -1449,10 +1206,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "simdega-to-angul",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "simdega",
@@ -1464,10 +1218,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "simdega-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "simdega",
@@ -1481,10 +1232,7 @@
     "slug": "simdega-to-baripada",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "simdega",
@@ -1496,10 +1244,7 @@
     "distance": 565,
     "duration": "10-12",
     "slug": "simdega-to-jeypore",
-    "via": [],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    "via": []
   },
   {
     "from": "simdega",
@@ -1514,10 +1259,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "simdega",
@@ -1532,10 +1274,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "simdega",
@@ -1550,10 +1289,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "simdega",
@@ -1567,10 +1303,7 @@
     "slug": "simdega-to-hazaribagh",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "simdega",
@@ -1585,10 +1318,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "simdega",
@@ -1603,10 +1333,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "simdega",
@@ -1620,10 +1347,7 @@
     "slug": "simdega-to-ramgarh",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "simdega",
@@ -1635,10 +1359,7 @@
     "distance": 195,
     "duration": "3-5",
     "slug": "simdega-to-palamu",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    "via": []
   },
   {
     "from": "simdega",
@@ -1650,10 +1371,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "simdega-to-netarhat",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "simdega",
@@ -1665,10 +1383,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "simdega-to-betla",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "simdega",
@@ -1683,10 +1398,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "simdega",
@@ -1698,10 +1410,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "simdega-to-chaibasa",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "simdega",
@@ -1716,10 +1425,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "simdega",
@@ -1734,10 +1440,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "simdega",
@@ -1751,10 +1454,7 @@
     "slug": "simdega-to-tatanagar",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "simdega",
@@ -1766,10 +1466,7 @@
     "distance": 225,
     "duration": "4-5",
     "slug": "simdega-to-adityapur",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "simdega",
@@ -1781,10 +1478,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "simdega-to-khunti",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "simdega",
@@ -1796,10 +1490,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "simdega-to-gumla",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "simdega",
@@ -1814,10 +1505,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "simdega",
@@ -1829,10 +1517,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "simdega-to-lohardaga",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "simdega",
@@ -1847,10 +1532,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "simdega",
@@ -1865,10 +1547,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "simdega",
@@ -1883,10 +1562,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "simdega",
@@ -1898,10 +1574,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "simdega-to-seraikela",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "simdega",
@@ -1916,10 +1589,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "simdega",
@@ -1934,10 +1604,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "simdega",
@@ -1952,10 +1619,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "simdega",
@@ -1970,10 +1634,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "simdega",
@@ -1988,10 +1649,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "simdega",
@@ -2006,10 +1664,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "simdega",
@@ -2023,10 +1678,7 @@
     "slug": "simdega-to-varanasi",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "simdega",
@@ -2041,9 +1693,6 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   }
 ]

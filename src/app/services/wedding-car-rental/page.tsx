@@ -1,11 +1,17 @@
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
+import RelatedGuides from '@/components/RelatedGuides';
+import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
+import AioKeyTakeaways from '@/components/AioKeyTakeaways';
 import { BUSINESS } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, generateWeddingCarSchema } from '@/lib/seo';
+import { getGuidesForService } from '@/lib/topicalClusters';
+import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
+import { generateFaqSchema, generateBreadcrumbSchema, generateWeddingCarSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
 import { Heart, Phone, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -13,23 +19,22 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Wedding Car Rental Kolkata | Decorated Innova, Fortuner ₹3,500 | Baraat & Vidaai`,
-  description: `Premium wedding car rental in Kolkata with fresh flower decoration. Innova Crysta ₹5,000, Fortuner ₹8,000, Sedan ₹3,500. Baraat fleet, vidaai car, guest transport. Book 2 weeks early. Call ${BUSINESS.phone}.`.slice(0, 160),
-    // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
+  title: `Wedding Car Rental Kolkata | Decorated Innova & Fortuner`,
+  description: formatMetaDescription(`Flower-decorated wedding car rental in Kolkata — Innova Crysta, Fortuner & Sedan for baraat, vidaai & guest shuttles. Book ahead at ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/wedding-car-rental/` },
   openGraph: {
     title: `Wedding Car Rental Kolkata | Decorated Innova & Fortuner | ${BUSINESS.name}`,
-    description: `Flower-decorated wedding cars in Kolkata. Innova Crysta ₹5,000, Fortuner ₹8,000. Baraat fleet, vidaai arrangements. Professional chauffeur. Fixed fares. Call ${BUSINESS.phone}`,
+    description: `Fresh flower-decorated wedding cars in Kolkata for baraat, vidaai & family guest transfers. Call ${BUSINESS.phone}.`,
     type: 'website',
     siteName: BUSINESS.name,
-    url: `${BUSINESS.domain}/services/wedding-car-rental`,
+    url: `${BUSINESS.domain}/services/wedding-car-rental/`,
     locale: 'en_IN',
     images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Marriage Car Hire Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Wedding Car Rental Kolkata | Decorated Cars from ₹3,500`,
-    description: `Premium wedding cars in Kolkata. Innova, Fortuner with flower decoration. Baraat & vidaai service. Fixed fares. Call ${BUSINESS.phone}`,
+    title: `Wedding Car Rental Kolkata | Decorated Cars`,
+    description: `Premium wedding cars in Kolkata. Innova, Fortuner with flower decoration. Baraat & vidaai service. Personalised quotation on WhatsApp. Call ${BUSINESS.phone}`,
   },
 };
 
@@ -44,14 +49,15 @@ export default function WeddingCarPage() {
   ];
 
   const packages = [
-    { name: 'Sedan Wedding Package', vehicle: 'Decorated Swift Dzire / Amaze', capacity: '4', price: '₹3,500 – ₹5,000', includes: ['Flower decoration', 'Ribbon & bow', 'Professional driver', 'Fuel included'] },
-    { name: 'Innova Crysta Package', vehicle: 'Decorated Innova Crysta 7-Seater', capacity: '7', price: '₹5,000 – ₹8,000', includes: ['Full flower garland', 'Premium ribbon', 'Professional driver', 'Fuel included'] },
-    { name: 'Fortuner Package', vehicle: 'Decorated Toyota Fortuner', capacity: '6', price: '₹8,000 – ₹12,000', includes: ['Luxury flower decoration', 'Premium ribbon', 'Professional chauffeur', 'Red carpet'] },
-    { name: 'Luxury Car Package', vehicle: 'Mercedes / BMW (Luxury)', capacity: '4', price: '₹12,000 – ₹20,000', includes: ['Exotic flower decoration', 'Champagne interior', 'Uniformed chauffeur', 'Red carpet & roses'] },
+    { name: 'Sedan Wedding Package', vehicle: 'Decorated Swift Dzire / Amaze', capacity: '4', includes: ['Flower decoration', 'Ribbon & bow', 'Professional driver', 'Fuel included'] },
+    { name: 'Innova Crysta Package', vehicle: 'Decorated Innova Crysta 7-Seater', capacity: '7', includes: ['Full flower garland', 'Premium ribbon', 'Professional driver', 'Fuel included'] },
+    { name: 'Fortuner Package', vehicle: 'Decorated Toyota Fortuner', capacity: '6', includes: ['Luxury flower decoration', 'Premium ribbon', 'Professional chauffeur', 'Red carpet'] },
+    { name: 'Luxury Car Package', vehicle: 'Mercedes / BMW (Luxury)', capacity: '4', includes: ['Exotic flower decoration', 'Champagne interior', 'Uniformed chauffeur', 'Red carpet & roses'] },
   ];
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/services/wedding-car-rental/', 'Wedding Car Rental Kolkata')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWeddingCarSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
@@ -60,75 +66,104 @@ export default function WeddingCarPage() {
         { name: 'Wedding Car Rental', url: `${BUSINESS.domain}/services/wedding-car-rental` }
       ])) }} />
 
-      <section className="relative text-white py-16 overflow-hidden">
-        <HeroBanner hideDots />
+      <section className="relative text-white py-12 lg:py-16 overflow-hidden">
+        <HeroBanner />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: 'Services', href: '/services' }, { name: 'Wedding Car Rental', href: '/services/wedding-car-rental' }]} />
-          <h1 className="text-3xl md:text-4xl font-extrabold mt-4 mb-4">Wedding Car <span className="text-gradient">Rental in Kolkata</span> ₹3,500 | Decorated Cars</h1>
-          <p className="text-lg text-gray-300 max-w-3xl">Premium decorated cars for your big day in Kolkata — baraat, vidaai, wedding functions. Flower-decorated Innova Crysta, Fortuner and luxury sedans with professional chauffeurs.</p>
-          <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center gap-2 px-6 py-3 mt-6 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-full shadow-lg">
-            <Phone size={18} /> Book Wedding Car: {BUSINESS.phone}
-          </a>
+          <Breadcrumbs items={[{ name: 'Services', href: '/services' }, { name: 'Wedding Car Rental', href: '/services/wedding-car-rental' }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Baraat · Vidaai · Reception</span>
+          <h1 className="nk-display text-3xl sm:text-4xl lg:text-5xl mb-4 max-w-3xl">Wedding Car <span className="italic text-gradient-light">Rental in Kolkata</span> | Decorated Cars</h1>
+          <p className="text-base sm:text-lg text-white/80 max-w-2xl mb-6">Premium decorated cars for your big day in Kolkata — baraat, vidaai, wedding functions. Flower-decorated Innova Crysta, Fortuner and luxury sedans with professional chauffeurs.</p>
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-6 py-3.5 btn-primary text-xs sm:text-sm uppercase tracking-wider">
+              <Phone size={16} /> Book Wedding Car: {BUSINESS.phoneDisplay}
+            </a>
+            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a decorated wedding car.')}`} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
+              WhatsApp Quote
+            </a>
+          </div>
         </div>
       </section>
 
-      <section className="py-8 bg-white border-b border-gray-100">
+      <section className="py-4 bg-[#101c24] border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-wrap justify-center gap-6 text-sm">
-            {['Flower Decoration', 'Ribbon & Bow', 'Red Carpet', 'Professional Chauffeur', '4.9★ Wedding Rating', 'Baraat & Vidaai'].map((badge, i) => (
-              <div key={i} className="flex items-center gap-1.5 text-primary font-medium">
-                <Heart size={14} /> {badge}
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2.5 nk-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-[#fcd34d]">
+            {['Flower Decoration', 'Ribbon & Bow', 'Red Carpet', 'Uniformed Chauffeur', '4.9★ Rating', 'Baraat & Vidaai'].map((badge, i) => (
+              <div key={i} className="flex items-center gap-1.5 font-semibold">
+                <Heart size={12} className="text-[#fb7185]" /> {badge}
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
-            <div className="lg:col-span-2 space-y-8">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_420px] gap-10 lg:gap-12">
+            <div className="min-w-0 space-y-10">
+              <QuickAnswerBox
+                voiceQuery='Say: "Book a decorated wedding car in Kolkata"'
+                question="Which wedding cars can I hire in Kolkata and how far ahead should I book?"
+                answer={`NK Cab & Taxi supplies flower-decorated Innova Crysta, Toyota Fortuner, and luxury sedans in Kolkata for baraat, vidaai, and family guest shuttles with formally dressed chauffeurs and red-carpet service. Call ${BUSINESS.phone} at least 3 days in advance (or 2+ weeks during Nov–Feb wedding dates).`}
+                facts={[
+                  { label: 'Models', value: 'Crysta · Fortuner · Sedan' },
+                  { label: 'Decor', value: 'Fresh Flowers + Ribbon' },
+                  { label: 'Guest Fleet', value: 'Tempo 12S / 17S' },
+                  { label: 'Lead Time', value: '3+ Days Prior' },
+                ]}
+              />
               <div>
-                <h2 className="text-2xl font-bold text-secondary mb-4">Wedding Car Rental Service in Kolkata</h2>
-                <div className="space-y-4 text-gray-600">
+                <span className="nk-eyebrow mb-2">Overview</span>
+                <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-4">Wedding Car Rental Service in Kolkata</h2>
+                <div className="nk-rule mb-5" />
+                <AioKeyTakeaways
+                  title="Wedding car selection summary"
+                  items={[
+                    { label: 'Groom baraat & vidaai favorite', value: 'Fresh-flower decorated Toyota Innova Crysta, Fortuner, or luxury sedan with uniformed chauffeur.' },
+                    { label: 'Out-of-town guest shuttles', value: 'Coordinated multiple sedans/SUVs and 12–17 seater Tempo Travellers synced with CCU flights & Howrah trains.' },
+                    { label: 'Booking window', value: `Reserve at least 3 days ahead (2+ weeks for Nov–Feb peak dates) via ${BUSINESS.phoneDisplay}.` },
+                  ]}
+                />
+                <div className="space-y-4 text-[#14202b]/75 text-sm sm:text-base leading-relaxed">
                   <p>
                     Make your wedding day unforgettable with <strong>{BUSINESS.name}</strong>&apos;s premium wedding car rental service in Kolkata. We supply beautifully decorated vehicles for every wedding occasion — baraat (groom&apos;s procession), vidaai (bride&apos;s send-off), reception and family transport — across Salt Lake, New Town, Howrah, Park Street, Ballygunge, Behala, Dum Dum and all Kolkata suburbs.
                   </p>
                   <p>
-                    Our wedding fleet features elegantly decorated Innova Crysta (7-seater), Toyota Fortuner, luxury sedans and Mercedes/BMW for the most premium touch. Every car arrives with fresh flower garlands, ribbon-and-bow decoration, a red carpet and a formally dressed, experienced chauffeur so the bride and groom feel truly royal.
+                    Our wedding fleet features elegantly decorated Innova Crysta (7-seater), Toyota Fortuner, luxury sedans and Mercedes/BMW for the most premium touch. Every car arrives with fresh flower garlands, ribbon-and-bow decoration, a red carpet and a formally dressed, experienced chauffeur.
                   </p>
                   <p>
-                    We also run complete wedding transport — fleets of decorated cars for the baraat procession, Tempo Travellers for guests and airport/railway pickups for those arriving from out of town. Call {BUSINESS.phone} to plan your full wedding transport.
+                    We also run complete wedding transport — fleets of decorated cars for the baraat procession, Tempo Travellers for guests and airport/railway pickups for out-of-town attendees. Call {BUSINESS.phone} to plan your full wedding transport.
                   </p>
                 </div>
               </div>
 
               {/* Packages */}
               <div>
-                <h3 className="text-xl font-bold text-secondary mb-4">Wedding Car Packages in Kolkata</h3>
+                <span className="nk-eyebrow mb-2">Wedding Fleet</span>
+                <h3 className="nk-display text-xl md:text-2xl text-[#101c24] mb-4">Wedding Car Packages in Kolkata</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {packages.map((pkg, i) => (
-                    <div key={i} className="p-5 bg-white rounded-2xl border border-gray-200 shadow-sm hover:border-primary/30 transition-colors">
-                      <h4 className="font-bold text-secondary mb-1">{pkg.name}</h4>
-                      <p className="text-sm text-gray-500 mb-2">{pkg.vehicle} • {pkg.capacity} seater</p>
-                      <p className="text-xl font-bold text-primary mb-3">{pkg.price}</p>
-                      <div className="space-y-1">
+                    <div key={i} className="nk-ticket p-5" style={{ borderTop: '3px solid #b23a6b' }}>
+                      <h4 className="nk-display text-lg text-[#101c24] mb-1">{pkg.name}</h4>
+                      <p className="text-xs text-[#14202b]/60 mb-2">{pkg.vehicle} · {pkg.capacity} seater</p>
+                      <p className="nk-mono text-xs uppercase tracking-wider font-bold text-[#881337] mb-3">Request a Quote</p>
+                      <div className="space-y-1.5 pt-3 border-t border-dashed border-[rgba(16,28,36,0.16)]">
                         {pkg.includes.map((item, j) => (
-                          <div key={j} className="flex items-center gap-2 text-xs text-gray-600">
-                            <CheckCircle size={12} className="text-green-500" />
-                            {item}
+                          <div key={j} className="flex items-center gap-2 text-xs text-[#14202b]/75">
+                            <CheckCircle size={13} className="text-[#1f8a54] shrink-0" />
+                            <span>{item}</span>
                           </div>
                         ))}
                       </div>
                     </div>
                   ))}
                 </div>
-                <p className="text-xs text-gray-400 mt-3">* Prices vary by decoration type, date, and trip distance. Call for exact quote.</p>
+                <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mt-3">* Prices vary by decoration type, date, and trip distance.</p>
               </div>
 
               {/* Why choose */}
               <div>
-                <h3 className="text-xl font-bold text-secondary mb-4">Why Pick Us for Wedding Cars in Kolkata?</h3>
+                <span className="nk-eyebrow mb-2">Why Choose Us</span>
+                <h3 className="nk-display text-xl md:text-2xl text-[#101c24] mb-4">Why Pick Us for Wedding Cars in Kolkata?</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {[
                     'Fresh flower decoration set up on the morning of your wedding',
@@ -140,36 +175,37 @@ export default function WeddingCarPage() {
                     'Innova Crysta, Fortuner, BMW, Mercedes available',
                     '4.9★ rating from 428+ wedding customers in Kolkata',
                   ].map((point, i) => (
-                    <div key={i} className="flex items-start gap-2 text-sm text-gray-600">
-                      <Heart size={14} className="text-red-400 shrink-0 mt-0.5" />
-                      {point}
+                    <div key={i} className="flex items-start gap-2.5 text-sm text-[#14202b]/75 p-3 bg-[#fbf8f1] rounded-lg border border-[rgba(16,28,36,0.1)]">
+                      <Heart size={15} className="text-[#9f1239] shrink-0 mt-0.5" />
+                      <span>{point}</span>
                     </div>
                   ))}
                 </div>
               </div>
             </div>
 
-            <div className="lg:sticky lg:top-24 lg:self-start space-y-4">
+            <aside className="min-w-0 lg:sticky lg:top-24 self-start space-y-4">
               <BookingForm />
-              <div className="p-4 bg-secondary rounded-xl text-white text-center">
-                <p className="text-sm text-gray-300 mb-2">Reserve a Wedding Car</p>
-                <a href={`tel:${BUSINESS.phone}`} className="text-xl font-bold hover:text-primary transition-colors">📞 {BUSINESS.phone}</a>
+              <div className="p-4 bg-[#101c24] rounded-xl text-white text-center border border-white/10">
+                <p className="nk-mono text-[10px] uppercase tracking-wider text-white/60 mb-1.5">Reserve a Wedding Car</p>
+                <a href={`tel:${BUSINESS.phone}`} className="nk-mono text-lg font-bold text-[#fcd34d] hover:text-[#fb7185] transition-colors">{BUSINESS.phoneDisplay}</a>
               </div>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      <section className="py-12 bg-gray-50"><div className="max-w-7xl mx-auto px-4"><FAQSection faqs={faqs} title="Wedding Car Rental Kolkata — Common Questions" /></div></section>
+      <section className="py-12 bg-[#f4efe6] border-t border-[rgba(16,28,36,0.1)]"><div className="max-w-7xl mx-auto px-4"><FAQSection faqs={faqs} title="Wedding Car Rental Kolkata — Common Questions" /></div></section>
 
       {/* Multi-City Wedding Coverage */}
-      <section className="py-12 bg-white">
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Wedding Cars in <span className="text-primary">Other Cities</span></h2>
-          <p className="text-gray-600 mb-6">
-            Planning a wedding outside Kolkata? {BUSINESS.name} provides decorated wedding cars in <strong>Ranchi</strong>, <strong>Jamshedpur</strong>, <strong>Bhubaneswar</strong>, <strong>Dhanbad</strong> and other cities across East India — the same premium decoration, professional chauffeurs and on-time guarantee.
+          <span className="nk-eyebrow mb-2">Multi-City</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-3">Wedding Cars in <span className="text-gradient">Other Cities</span></h2>
+          <p className="text-[#14202b]/70 text-sm sm:text-base mb-6 max-w-3xl">
+            Planning a wedding outside Kolkata? {BUSINESS.name} provides decorated wedding cars in <strong>Ranchi</strong>, <strong>Jamshedpur</strong>, <strong>Bhubaneswar</strong>, <strong>Dhanbad</strong> and other cities across East India.
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {[
               { name: 'Ranchi', href: '/jharkhand/ranchi' },
               { name: 'Jamshedpur', href: '/jharkhand/jamshedpur' },
@@ -178,8 +214,8 @@ export default function WeddingCarPage() {
               { name: 'Siliguri', href: '/west-bengal/siliguri' },
               { name: 'Durgapur', href: '/west-bengal/durgapur' },
             ].map((city) => (
-              <Link key={city.name} href={city.href} className="group p-3 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary/30 transition-all text-center">
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">💒 {city.name}</p>
+              <Link key={city.name} href={city.href} className="route-card p-3.5 text-center">
+                <p className="font-semibold text-[#101c24] text-sm">{city.name}</p>
               </Link>
             ))}
           </div>
@@ -188,16 +224,25 @@ export default function WeddingCarPage() {
 
       <GoogleMapEmbed />
 
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500 text-white text-center">
+      <QuestionAnswersBlock
+        items={SERVICE_AEO_QUESTIONS['wedding-car-rental']}
+        eyebrow="Wedding car Q&A"
+        heading="Wedding decoration timing & fleet questions"
+      />
+
+      <RelatedGuides guides={getGuidesForService('wedding-car-rental')} heading="Wedding car & local booking guides" />
+
+      <section className="py-14 lg:py-20 bg-[#0b1216] text-white text-center">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Your Big Day Deserves a Perfect Car — Reserve Early!</h2>
-          <p className="text-white/90 mb-6">Wedding car bookings fill up fast between November and February. Lock in your decorated Innova Crysta or Fortuner now — no last-minute stress on the day.</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              <Phone size={22} /> {BUSINESS.phone}
+          <span className="nk-eyebrow nk-eyebrow-light mb-3">Wedding Season</span>
+          <h2 className="nk-display text-2xl sm:text-3xl md:text-4xl mb-3">Your Big Day Deserves a Perfect Car — Reserve Early!</h2>
+          <p className="text-white/60 mb-7 text-sm sm:text-base max-w-xl mx-auto">Wedding car bookings fill up fast between November and February. Lock in your decorated Innova Crysta or Fortuner now.</p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a decorated wedding car.')}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              💬 WhatsApp
+            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a decorated wedding car.')}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+              WhatsApp
             </a>
           </div>
         </div>

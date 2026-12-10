@@ -9,10 +9,7 @@
     "distance": 360,
     "duration": "7-9",
     "slug": "giridih-to-kolkata",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9500
+    "via": []
   },
   {
     "from": "giridih",
@@ -24,10 +21,7 @@
     "distance": 178,
     "duration": "3-5",
     "slug": "giridih-to-ranchi",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6200
+    "via": []
   },
   {
     "from": "giridih",
@@ -39,10 +33,7 @@
     "distance": 565,
     "duration": "11-13",
     "slug": "giridih-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    "via": []
   },
   {
     "from": "giridih",
@@ -54,10 +45,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "giridih-to-dhanbad",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3100,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "giridih",
@@ -69,10 +57,7 @@
     "distance": 90,
     "duration": "2-3",
     "slug": "giridih-to-hazaribagh",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "giridih",
@@ -84,10 +69,7 @@
     "distance": 100,
     "duration": "2-3",
     "slug": "giridih-to-deoghar",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "giridih",
@@ -101,10 +83,7 @@
     "slug": "giridih-to-bokaro",
     "via": [
       "Gomia Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "giridih",
@@ -118,10 +97,7 @@
     "slug": "giridih-to-koderma",
     "via": [
       "NH 2"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "giridih",
@@ -135,10 +111,7 @@
     "slug": "giridih-to-jamtara",
     "via": [
       "Dumka Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "giridih",
@@ -152,10 +125,7 @@
     "slug": "giridih-to-dumka",
     "via": [
       "Deoghar Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "giridih",
@@ -170,10 +140,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "giridih",
@@ -188,10 +155,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "giridih",
@@ -206,10 +170,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "giridih",
@@ -223,10 +184,7 @@
     "slug": "giridih-to-asansol",
     "via": [
       "Dhanbad"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "giridih",
@@ -241,10 +199,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "giridih",
@@ -259,10 +214,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "giridih",
@@ -277,10 +229,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "giridih",
@@ -295,10 +244,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "giridih",
@@ -313,10 +259,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "giridih",
@@ -331,10 +274,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "giridih",
@@ -349,10 +289,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "giridih",
@@ -367,10 +304,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "giridih",
@@ -385,10 +319,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "giridih",
@@ -403,10 +334,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "giridih",
@@ -421,10 +349,7 @@
     "via": [
       "Dhanbad",
       "Kharagpur"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "giridih",
@@ -439,10 +364,7 @@
     "via": [
       "Howrah",
       "Asansol"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "giridih",
@@ -457,10 +379,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "giridih",
@@ -475,10 +394,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "giridih",
@@ -493,10 +409,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "giridih",
@@ -511,10 +424,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "giridih",
@@ -529,10 +439,7 @@
     "via": [
       "Midnapore",
       "Dhanbad"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "giridih",
@@ -547,10 +454,7 @@
     "via": [
       "Midnapore",
       "Dhanbad"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "giridih",
@@ -565,10 +469,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "giridih",
@@ -583,10 +484,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "giridih",
@@ -601,10 +499,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "giridih",
@@ -619,10 +514,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "giridih",
@@ -637,10 +529,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "giridih",
@@ -655,10 +544,7 @@
     "via": [
       "Dhanbad",
       "Midnapore"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "giridih",
@@ -673,10 +559,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "giridih",
@@ -691,10 +574,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "giridih",
@@ -709,10 +589,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "giridih",
@@ -727,10 +604,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "giridih",
@@ -745,10 +619,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "giridih",
@@ -763,10 +634,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "giridih",
@@ -781,10 +649,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "giridih",
@@ -799,10 +664,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "giridih",
@@ -817,10 +679,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "giridih",
@@ -835,10 +694,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "giridih",
@@ -853,10 +709,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "giridih",
@@ -871,10 +724,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "giridih",
@@ -889,10 +739,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "giridih",
@@ -907,10 +754,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "giridih",
@@ -925,10 +769,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "giridih",
@@ -943,10 +784,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "giridih",
@@ -961,10 +799,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "giridih",
@@ -979,10 +814,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "giridih",
@@ -997,10 +829,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "giridih",
@@ -1015,10 +844,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "giridih",
@@ -1033,10 +859,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "giridih",
@@ -1051,10 +874,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "giridih",
@@ -1069,10 +889,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "giridih",
@@ -1087,10 +904,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "giridih",
@@ -1105,10 +919,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "giridih",
@@ -1123,10 +934,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "giridih",
@@ -1141,10 +949,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "giridih",
@@ -1159,10 +964,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "giridih",
@@ -1177,10 +979,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "giridih",
@@ -1195,10 +994,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "giridih",
@@ -1213,10 +1009,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "giridih",
@@ -1231,10 +1024,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "giridih",
@@ -1249,10 +1039,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "giridih",
@@ -1267,10 +1054,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "giridih",
@@ -1285,10 +1069,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "giridih",
@@ -1303,10 +1084,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "giridih",
@@ -1321,10 +1099,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "giridih",
@@ -1339,10 +1114,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "giridih",
@@ -1357,10 +1129,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "giridih",
@@ -1375,10 +1144,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "giridih",
@@ -1393,10 +1159,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "giridih",
@@ -1411,10 +1174,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "giridih",
@@ -1429,10 +1189,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "giridih",
@@ -1447,10 +1204,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "giridih",
@@ -1465,10 +1219,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "giridih",
@@ -1483,10 +1234,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "giridih",
@@ -1501,10 +1249,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "giridih",
@@ -1519,10 +1264,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "giridih",
@@ -1537,10 +1279,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "giridih",
@@ -1555,10 +1294,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "giridih",
@@ -1573,10 +1309,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "giridih",
@@ -1591,10 +1324,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "giridih",
@@ -1609,10 +1339,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16600
+    ]
   },
   {
     "from": "giridih",
@@ -1627,10 +1354,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "giridih",
@@ -1644,10 +1368,7 @@
     "slug": "giridih-to-ramgarh",
     "via": [
       "Bokaro"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "giridih",
@@ -1662,10 +1383,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "giridih",
@@ -1680,10 +1398,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "giridih",
@@ -1698,10 +1413,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "giridih",
@@ -1716,10 +1428,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "giridih",
@@ -1733,10 +1442,7 @@
     "slug": "giridih-to-sahebganj",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "giridih",
@@ -1750,10 +1456,7 @@
     "slug": "giridih-to-godda",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "giridih",
@@ -1768,10 +1471,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "giridih",
@@ -1786,10 +1486,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "giridih",
@@ -1804,10 +1501,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "giridih",
@@ -1822,10 +1516,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "giridih",
@@ -1840,10 +1531,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "giridih",
@@ -1858,10 +1546,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "giridih",
@@ -1875,10 +1560,7 @@
     "slug": "giridih-to-chatra",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "giridih",
@@ -1893,10 +1575,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "giridih",
@@ -1910,10 +1589,7 @@
     "slug": "giridih-to-pakur",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "giridih",
@@ -1928,10 +1604,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "giridih",
@@ -1946,10 +1619,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "giridih",
@@ -1961,10 +1631,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "giridih-to-gaya",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "giridih",
@@ -1978,10 +1645,7 @@
     "slug": "giridih-to-bodh-gaya",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "giridih",
@@ -1993,10 +1657,7 @@
     "distance": 190,
     "duration": "3-5",
     "slug": "giridih-to-nalanda",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "giridih",
@@ -2008,10 +1669,7 @@
     "distance": 180,
     "duration": "3-4",
     "slug": "giridih-to-rajgir",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    "via": []
   },
   {
     "from": "giridih",
@@ -2026,10 +1684,7 @@
     "via": [
       "Patna",
       "Deoghar"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "giridih",
@@ -2044,10 +1699,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "giridih",
@@ -2062,9 +1714,6 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   }
 ]

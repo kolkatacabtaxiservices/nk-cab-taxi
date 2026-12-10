@@ -12,10 +12,7 @@
     "via": [
       "Siliguri Road",
       "NH 31"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "islampur",
@@ -29,10 +26,7 @@
     "slug": "islampur-to-siliguri",
     "via": [
       "NH 31"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "islampur",
@@ -46,10 +40,7 @@
     "slug": "islampur-to-malda",
     "via": [
       "NH 31"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "islampur",
@@ -63,10 +54,7 @@
     "slug": "islampur-to-cooch-behar",
     "via": [
       "NH 31"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "islampur",
@@ -80,10 +68,7 @@
     "slug": "islampur-to-darjeeling",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "islampur",
@@ -98,10 +83,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "islampur",
@@ -116,10 +98,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "islampur",
@@ -134,10 +113,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "islampur",
@@ -152,10 +128,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "islampur",
@@ -170,10 +143,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "islampur",
@@ -187,10 +157,7 @@
     "slug": "islampur-to-murshidabad",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "islampur",
@@ -202,10 +169,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "islampur-to-jalpaiguri",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "islampur",
@@ -220,10 +184,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "islampur",
@@ -238,10 +199,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "islampur",
@@ -256,10 +214,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "islampur",
@@ -274,10 +229,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "islampur",
@@ -292,10 +244,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "islampur",
@@ -310,10 +259,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "islampur",
@@ -328,10 +274,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "islampur",
@@ -345,10 +288,7 @@
     "slug": "islampur-to-dooars",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "islampur",
@@ -363,10 +303,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "islampur",
@@ -381,10 +318,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "islampur",
@@ -399,10 +333,7 @@
     "via": [
       "Howrah",
       "Malda"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "islampur",
@@ -417,10 +348,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "islampur",
@@ -435,10 +363,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "islampur",
@@ -453,10 +378,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "islampur",
@@ -471,10 +393,7 @@
     "via": [
       "Howrah",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "islampur",
@@ -489,10 +408,7 @@
     "via": [
       "Howrah",
       "Malda"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "islampur",
@@ -507,10 +423,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "islampur",
@@ -525,10 +438,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "islampur",
@@ -542,10 +452,7 @@
     "slug": "islampur-to-alipurduar",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "islampur",
@@ -557,10 +464,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "islampur-to-raiganj",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "islampur",
@@ -572,10 +476,7 @@
     "distance": 180,
     "duration": "3-4",
     "slug": "islampur-to-balurghat",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    "via": []
   },
   {
     "from": "islampur",
@@ -589,10 +490,7 @@
     "slug": "islampur-to-baharampur",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "islampur",
@@ -607,10 +505,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "islampur",
@@ -625,10 +520,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "islampur",
@@ -643,10 +535,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "islampur",
@@ -661,10 +550,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "islampur",
@@ -679,10 +565,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "islampur",
@@ -697,10 +580,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "islampur",
@@ -715,10 +595,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "islampur",
@@ -733,10 +610,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "islampur",
@@ -751,10 +625,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "islampur",
@@ -769,10 +640,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "islampur",
@@ -787,10 +655,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "islampur",
@@ -805,10 +670,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "islampur",
@@ -823,10 +685,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "islampur",
@@ -841,10 +700,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "islampur",
@@ -859,10 +715,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "islampur",
@@ -877,10 +730,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "islampur",
@@ -895,10 +745,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "islampur",
@@ -913,10 +760,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "islampur",
@@ -931,10 +775,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "islampur",
@@ -949,10 +790,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "islampur",
@@ -967,10 +805,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "islampur",
@@ -985,10 +820,7 @@
     "via": [
       "Howrah",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "islampur",
@@ -1003,10 +835,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "islampur",
@@ -1021,10 +850,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "islampur",
@@ -1039,10 +865,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "islampur",
@@ -1057,10 +880,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "islampur",
@@ -1075,10 +895,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "islampur",
@@ -1090,10 +907,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "islampur-to-dalkhola",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "islampur",
@@ -1107,10 +921,7 @@
     "slug": "islampur-to-lalbagh",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "islampur",
@@ -1124,10 +935,7 @@
     "slug": "islampur-to-beldanga",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "islampur",
@@ -1141,10 +949,7 @@
     "slug": "islampur-to-karimpur",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "islampur",
@@ -1159,10 +964,7 @@
     "via": [
       "Cuttack",
       "Asansol"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "islampur",
@@ -1177,10 +979,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "islampur",
@@ -1195,10 +994,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "islampur",
@@ -1213,10 +1009,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "islampur",
@@ -1231,10 +1024,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "islampur",
@@ -1249,10 +1039,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "islampur",
@@ -1267,10 +1054,7 @@
     "via": [
       "Kharagpur",
       "Durgapur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "islampur",
@@ -1285,10 +1069,7 @@
     "via": [
       "Durgapur",
       "Kharagpur"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "islampur",
@@ -1303,10 +1084,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "islampur",
@@ -1321,10 +1099,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11200,
-    "priceSuv": 14400,
-    "priceTempo": 19200
+    ]
   },
   {
     "from": "islampur",
@@ -1339,10 +1114,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 16500,
-    "priceSuv": 21200,
-    "priceTempo": 28300
+    ]
   },
   {
     "from": "islampur",
@@ -1357,10 +1129,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 15300,
-    "priceSuv": 19700,
-    "priceTempo": 26300
+    ]
   },
   {
     "from": "islampur",
@@ -1375,10 +1144,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "islampur",
@@ -1393,10 +1159,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "islampur",
@@ -1411,10 +1174,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "islampur",
@@ -1429,10 +1189,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 16600,
-    "priceSuv": 21300,
-    "priceTempo": 28400
+    ]
   },
   {
     "from": "islampur",
@@ -1447,10 +1204,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "islampur",
@@ -1465,10 +1219,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "islampur",
@@ -1483,10 +1234,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "islampur",
@@ -1501,10 +1249,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "islampur",
@@ -1519,10 +1264,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "islampur",
@@ -1537,10 +1279,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "islampur",
@@ -1554,10 +1293,7 @@
     "slug": "islampur-to-deoghar",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "islampur",
@@ -1572,10 +1308,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "islampur",
@@ -1590,10 +1323,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "islampur",
@@ -1608,10 +1338,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "islampur",
@@ -1626,10 +1353,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "islampur",
@@ -1644,10 +1368,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "islampur",
@@ -1662,10 +1383,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "islampur",
@@ -1680,10 +1398,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "islampur",
@@ -1695,10 +1410,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "islampur-to-sahebganj",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "islampur",
@@ -1712,10 +1424,7 @@
     "slug": "islampur-to-godda",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "islampur",
@@ -1730,10 +1439,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "islampur",
@@ -1748,10 +1454,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "islampur",
@@ -1766,10 +1469,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "islampur",
@@ -1784,10 +1484,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "islampur",
@@ -1802,10 +1499,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "islampur",
@@ -1820,10 +1514,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "islampur",
@@ -1838,10 +1529,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "islampur",
@@ -1856,10 +1544,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "islampur",
@@ -1873,10 +1558,7 @@
     "slug": "islampur-to-pakur",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "islampur",
@@ -1891,10 +1573,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "islampur",
@@ -1909,10 +1588,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "islampur",
@@ -1927,10 +1603,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "islampur",
@@ -1944,10 +1617,7 @@
     "slug": "islampur-to-patna",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "islampur",
@@ -1962,10 +1632,7 @@
     "via": [
       "Patna",
       "Deoghar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "islampur",
@@ -1980,10 +1647,7 @@
     "via": [
       "Patna",
       "Deoghar"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "islampur",
@@ -1997,10 +1661,7 @@
     "slug": "islampur-to-nalanda",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "islampur",
@@ -2015,10 +1676,7 @@
     "via": [
       "Patna",
       "Deoghar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "islampur",
@@ -2032,10 +1690,7 @@
     "slug": "islampur-to-muzaffarpur",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "islampur",
@@ -2050,10 +1705,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "islampur",
@@ -2068,9 +1720,6 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   }
 ]

@@ -9,10 +9,7 @@
     "distance": 669,
     "duration": "13-15",
     "slug": "gopalpur-to-kolkata",
-    "via": [],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15000
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -24,10 +21,7 @@
     "distance": 593,
     "duration": "11-13",
     "slug": "gopalpur-to-ranchi",
-    "via": [],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -42,10 +36,7 @@
     "via": [
       "Berhampur",
       "NH 16"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "gopalpur",
@@ -57,10 +48,7 @@
     "distance": 16,
     "duration": "0-1",
     "slug": "gopalpur-to-berhampur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -75,10 +63,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 14900,
-    "priceSuv": 19200,
-    "priceTempo": 25600
+    ]
   },
   {
     "from": "gopalpur",
@@ -93,10 +78,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 15400,
-    "priceSuv": 19800,
-    "priceTempo": 26400
+    ]
   },
   {
     "from": "gopalpur",
@@ -111,10 +93,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "gopalpur",
@@ -129,10 +108,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "gopalpur",
@@ -147,10 +123,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "gopalpur",
@@ -165,10 +138,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "gopalpur",
@@ -183,10 +153,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "gopalpur",
@@ -201,10 +168,7 @@
     "via": [
       "Cuttack",
       "Durgapur"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "gopalpur",
@@ -219,10 +183,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "gopalpur",
@@ -237,10 +198,7 @@
     "via": [
       "Cuttack",
       "Durgapur"
-    ],
-    "priceSaloon": 15100,
-    "priceSuv": 19400,
-    "priceTempo": 25900
+    ]
   },
   {
     "from": "gopalpur",
@@ -255,10 +213,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 14800,
-    "priceSuv": 19100,
-    "priceTempo": 25400
+    ]
   },
   {
     "from": "gopalpur",
@@ -273,10 +228,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "gopalpur",
@@ -291,10 +243,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "gopalpur",
@@ -309,10 +258,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "gopalpur",
@@ -327,10 +273,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "gopalpur",
@@ -345,10 +288,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "gopalpur",
@@ -363,10 +303,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "gopalpur",
@@ -381,10 +318,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "gopalpur",
@@ -399,10 +333,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 15600,
-    "priceSuv": 20100,
-    "priceTempo": 26800
+    ]
   },
   {
     "from": "gopalpur",
@@ -417,10 +348,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "gopalpur",
@@ -435,10 +363,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "gopalpur",
@@ -453,10 +378,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "gopalpur",
@@ -471,10 +393,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "gopalpur",
@@ -489,10 +408,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "gopalpur",
@@ -507,10 +423,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "gopalpur",
@@ -525,10 +438,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "gopalpur",
@@ -543,10 +453,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "gopalpur",
@@ -561,10 +468,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "gopalpur",
@@ -579,10 +483,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "gopalpur",
@@ -597,10 +498,7 @@
     "via": [
       "Cuttack",
       "Durgapur"
-    ],
-    "priceSaloon": 15400,
-    "priceSuv": 19800,
-    "priceTempo": 26400
+    ]
   },
   {
     "from": "gopalpur",
@@ -615,10 +513,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "gopalpur",
@@ -633,10 +528,7 @@
     "via": [
       "Durgapur",
       "Cuttack"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16400,
-    "priceTempo": 21800
+    ]
   },
   {
     "from": "gopalpur",
@@ -651,10 +543,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "gopalpur",
@@ -669,10 +558,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "gopalpur",
@@ -687,10 +573,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "gopalpur",
@@ -705,10 +588,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "gopalpur",
@@ -723,10 +603,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "gopalpur",
@@ -741,10 +618,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "gopalpur",
@@ -759,10 +633,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "gopalpur",
@@ -777,10 +648,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "gopalpur",
@@ -795,10 +663,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "gopalpur",
@@ -813,10 +678,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "gopalpur",
@@ -831,10 +693,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "gopalpur",
@@ -849,10 +708,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "gopalpur",
@@ -867,10 +723,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "gopalpur",
@@ -885,10 +738,7 @@
     "via": [
       "Bhubaneswar",
       "Kolkata"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "gopalpur",
@@ -903,10 +753,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "gopalpur",
@@ -921,10 +768,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "gopalpur",
@@ -939,10 +783,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "gopalpur",
@@ -957,10 +798,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "gopalpur",
@@ -975,10 +813,7 @@
     "via": [
       "Howrah",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "gopalpur",
@@ -993,10 +828,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1011,10 +843,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "gopalpur",
@@ -1029,10 +858,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "gopalpur",
@@ -1047,10 +873,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1065,10 +888,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1083,10 +903,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "gopalpur",
@@ -1101,10 +918,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "gopalpur",
@@ -1119,10 +933,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "gopalpur",
@@ -1137,10 +948,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1155,10 +963,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "gopalpur",
@@ -1173,10 +978,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 16900,
-    "priceTempo": 22600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1191,10 +993,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1209,10 +1008,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1227,10 +1023,7 @@
     "via": [
       "Cuttack",
       "Midnapore"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1242,10 +1035,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "gopalpur-to-puri",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1260,10 +1050,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "gopalpur",
@@ -1278,10 +1065,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "gopalpur",
@@ -1293,10 +1077,7 @@
     "distance": 340,
     "duration": "6-8",
     "slug": "gopalpur-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1311,10 +1092,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1328,10 +1106,7 @@
     "slug": "gopalpur-to-konark",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "gopalpur",
@@ -1343,10 +1118,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "gopalpur-to-chilika",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1361,10 +1133,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1376,10 +1145,7 @@
     "distance": 310,
     "duration": "5-7",
     "slug": "gopalpur-to-koraput",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1391,10 +1157,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "gopalpur-to-rayagada",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1406,10 +1169,7 @@
     "distance": 235,
     "duration": "4-6",
     "slug": "gopalpur-to-angul",
-    "via": [],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1421,10 +1181,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "gopalpur-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1439,10 +1196,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "gopalpur",
@@ -1454,10 +1208,7 @@
     "distance": 330,
     "duration": "6-7",
     "slug": "gopalpur-to-jeypore",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1472,10 +1223,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "gopalpur",
@@ -1490,10 +1238,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "gopalpur",
@@ -1508,10 +1253,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "gopalpur",
@@ -1526,10 +1268,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "gopalpur",
@@ -1544,10 +1283,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "gopalpur",
@@ -1562,10 +1298,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1580,10 +1313,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1598,10 +1328,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1616,10 +1343,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "gopalpur",
@@ -1634,10 +1358,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1652,10 +1373,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "gopalpur",
@@ -1670,10 +1388,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1688,10 +1403,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "gopalpur",
@@ -1706,10 +1418,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "gopalpur",
@@ -1724,10 +1433,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1742,10 +1448,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1760,10 +1463,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1778,10 +1478,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "gopalpur",
@@ -1796,10 +1493,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1814,10 +1508,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "gopalpur",
@@ -1832,10 +1523,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "gopalpur",
@@ -1850,10 +1538,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "gopalpur",
@@ -1868,10 +1553,7 @@
     "via": [
       "Durgapur",
       "Cuttack"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "gopalpur",
@@ -1886,10 +1568,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "gopalpur",
@@ -1904,10 +1583,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "gopalpur",
@@ -1922,10 +1598,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "gopalpur",
@@ -1940,10 +1613,7 @@
     "via": [
       "Gaya",
       "Ranchi"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "gopalpur",
@@ -1958,10 +1628,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "gopalpur",
@@ -1976,10 +1643,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "gopalpur",
@@ -1994,10 +1658,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "gopalpur",
@@ -2012,10 +1673,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "gopalpur",
@@ -2030,10 +1688,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "gopalpur",
@@ -2048,10 +1703,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "gopalpur",
@@ -2066,9 +1718,6 @@
     "via": [
       "Varanasi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   }
 ]

@@ -1,20 +1,23 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { MapPin, Route, Phone, Clock, ArrowRight, CheckCircle, RotateCcw, Plane, Heart } from 'lucide-react';
+import { MapPin, Route, Phone, Clock, ArrowRight, CheckCircle, RotateCcw, Plane, Heart, Car, Users, Bus, Star } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
-import FareCalculator from '@/components/FareCalculator';
 import FleetSection from '@/components/FleetSection';
-import { getState, getCity, getAllCities, getVehicles, BUSINESS, getStatePriceLabels, getStateFares } from '@/lib/data';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
+import RelatedGuides from '@/components/RelatedGuides';
+import IntentCabMatcher from '@/components/IntentCabMatcher';
+import { getState, getCity, getAllCities, getVehicles, BUSINESS, type Route as RouteData } from '@/lib/data';
 import { getRoutesFrom, getRoutesTo, getPopularLocalRoutes } from '@/lib/routeData';
-import { generateCityMetadata, generateFaqSchema, generateBreadcrumbSchema, generateCityServiceSchema, getCityGeoMeta, generateCityGeoCircleSchema, generateCityOfferCatalogSchema } from '@/lib/seo';
+import { getIndexableRouteSlugSet } from '@/lib/routeDataStatic';
+import { generateFaqSchema, generateBreadcrumbSchema, generateCityServiceSchema, getCityGeoMeta, generateCityGeoCircleSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
 import { generateCityPageContent } from '@/lib/cityContent';
+import { getGuidesForCity } from '@/lib/topicalClusters';
 import { formatBoldText } from '@/lib/textHelper';
 
 // Only pre-built city pages served; unknown state/city combos → 404 (no on-demand ISR)
@@ -34,10 +37,33 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const state = getState(stateSlug);
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) return {};
-  const baseMetadata = generateCityMetadata(city.name, state.name);
+  const canonicalUrl = `${BUSINESS.domain}/${state.slug}/${city.slug}/`;
+  const title = city.name.length > 13
+    ? `${city.name} Cab, Taxi & Car Rental | Outstation & Local`
+    : `Cab, Taxi & Car Rental in ${city.name} | Outstation & Local`;
+  const description = formatMetaDescription(
+    `Book AC cab, taxi & car rental in & from ${city.name} — budget Sedan, Innova, local, one-way, outstation & wedding cars 24/7. Call ${BUSINESS.phone}.`
+  );
   return {
-    ...baseMetadata,
-    // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      type: 'website',
+      siteName: BUSINESS.name,
+      url: canonicalUrl,
+      locale: 'en_IN',
+      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Cab, taxi and car rental in ${city.name}` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [`${BUSINESS.domain}/herobanner.webp`],
+    },
+    alternates: { canonical: canonicalUrl },
+    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
   };
 }
 
@@ -47,32 +73,49 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) notFound();
 
-  const routesFrom = await getRoutesFrom(citySlug);
-  const routesTo = await getRoutesTo(citySlug);
-  // Show 24 local routes (was 12) — more internal links = more PageRank flow to route pages
-  const localRoutes = await getPopularLocalRoutes(citySlug, 24);
+  const routesFromAll = await getRoutesFrom(citySlug);
+  const routesToAll = await getRoutesTo(citySlug);
+  const localRoutesAll = await getPopularLocalRoutes(citySlug, 24);
+  const indexableSlugs = getIndexableRouteSlugSet();
+  const canonicalRouteOverrides: Record<string, string> = {
+    'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
+    'jamshedpur-to-kolkata': '/jamshedpur-to-kolkata-cab',
+  };
+  const isPreferredRoute = (r: RouteData) => indexableSlugs.has(r.slug) || Boolean(canonicalRouteOverrides[r.slug]);
+  const getRouteHref = (slug: string) => canonicalRouteOverrides[slug] || `/routes/${slug}`;
+
+  // Prioritize indexable corridors so Googlebot isn't funneled into thousands of noindex pages.
+  // Secondary towns with fewer indexable corridors gracefully fall back to up to 8 nearest hub links.
+  const pickCrawlingFriendlyRoutes = (list: RouteData[], maxItems: number) => {
+    const preferred = list.filter(isPreferredRoute);
+    if (preferred.length >= 4) return preferred.slice(0, maxItems);
+    const seen = new Set(preferred.map(r => r.slug));
+    const fallback = list.filter(r => !seen.has(r.slug)).slice(0, Math.max(0, 8 - preferred.length));
+    return [...preferred, ...fallback];
+  };
+
+  const routesFrom = pickCrawlingFriendlyRoutes(routesFromAll, 24);
+  const routesTo = pickCrawlingFriendlyRoutes(routesToAll, 24);
+  const localRoutes = pickCrawlingFriendlyRoutes(localRoutesAll, 16);
 
   const vehicles = getVehicles();
-  const prices = getStatePriceLabels(stateSlug);
-  const fares = getStateFares(stateSlug);
 
   // Generate rich, unique content for this city
-  // Pass up to 50 routes (was 20) — ensures all cities show full route lists
   const content = generateCityPageContent({
     city,
     stateName: state.name,
     stateSlug: state.slug,
-    routesFrom: routesFrom.slice(0, 50),
-    routesTo: routesTo.slice(0, 30),
+    routesFrom: routesFromAll.slice(0, 50),
+    routesTo: routesToAll.slice(0, 30),
   });
 
   const serviceTypes = [
-    { name: 'Local Taxi', slug: 'local', icon: <MapPin size={20} />, desc: `Hourly car hire for getting around ${city.name}`, price: `From ₹${prices.localPkgSedan}` },
-    { name: 'Outstation Taxi', slug: 'outstation', icon: <Route size={20} />, desc: `Intercity trips out of ${city.name}`, price: `From ${prices.sedanPerKm}` },
-    { name: 'One-Way Taxi', slug: 'one-way', icon: <ArrowRight size={20} />, desc: `Pay for the trip one way from ${city.name}`, price: `From ${prices.sedanPerKm}` },
-    { name: 'Round Trip', slug: 'round-trip', icon: <RotateCcw size={20} />, desc: `Multi-day trips with the same car and driver`, price: `From ${prices.sedanPerKm}` },
-    { name: 'Airport Taxi', slug: 'airport-transfer', icon: <Plane size={20} />, desc: `Airport pickups and drops in ${city.name}`, price: `From ${prices.airportSedan}` },
-    { name: 'Wedding Taxi', slug: 'wedding-car', icon: <Heart size={20} />, desc: `Decorated cars for your big day in ${city.name}`, price: 'From ₹5,000' },
+    { name: 'Local Taxi & Hourly', slug: 'local', icon: <MapPin size={20} />, desc: `4h/8h/10h local cab & car rental within ${city.name}`, price: 'Request a Quote' },
+    { name: 'Outstation Cab', slug: 'outstation', icon: <Route size={20} />, desc: `Intercity taxi & car rental from ${city.name}`, price: 'Request a Quote' },
+    { name: 'One-Way Drop', slug: 'one-way', icon: <ArrowRight size={20} />, desc: `Economical single-side cab from ${city.name} — no return fare`, price: 'Request a Quote' },
+    { name: 'Round Trip Rental', slug: 'round-trip', icon: <RotateCcw size={20} />, desc: `Multi-day car rental from ${city.name} with dedicated driver`, price: 'Request a Quote' },
+    { name: 'Airport Taxi', slug: 'airport-transfer', icon: <Plane size={20} />, desc: `24/7 flight-tracked airport pickup & drop in ${city.name}`, price: 'Request a Quote' },
+    { name: 'Wedding Car Rental', slug: 'wedding-car', icon: <Heart size={20} />, desc: `Decorated wedding cab, baraat & Innova guest fleet in ${city.name}`, price: 'Request a Quote' },
   ];
 
   // ItemList schema for routes
@@ -80,13 +123,13 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: `Cab Routes from ${city.name}`,
-    url: `${BUSINESS.domain}/${state.slug}/${city.slug}`,
+    url: `${BUSINESS.domain}/${state.slug}/${city.slug}/`,
     numberOfItems: routesFrom.length,
     itemListElement: routesFrom.map((r, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: `${r.fromName} to ${r.toName} Cab`,
-      url: `${BUSINESS.domain}/routes/${r.slug}`,
+      url: `${BUSINESS.domain}${getRouteHref(r.slug)}/`,
     })),
   };
 
@@ -105,21 +148,16 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         );
       })()}
 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${state.slug}/${city.slug}/`, `Cab Service in ${city.name}, ${state.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: state.name, url: `${BUSINESS.domain}/${state.slug}` },
-        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` },
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` },
+        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` },
       ])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCityServiceSchema(city.name, state.name, city.alternateNames)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCityGeoCircleSchema(city.name, state.name, city.lat, city.lng, city.alternateNames)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(routeItemListSchema) }} />
-      {/* CityOfferCatalog — vehicle/service price listings */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCityOfferCatalogSchema(
-        city.name, state.name, state.slug, city.slug,
-        prices.sedanRate, prices.suvRate, prices.innovaRate,
-        prices.airportSedanNum, prices.localPkgSedan
-      )) }} />
 
       {/* Hero */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
@@ -128,108 +166,111 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
           <Breadcrumbs items={[
             { name: state.name, href: `/${state.slug}` },
             { name: city.name, href: `/${state.slug}/${city.slug}` },
-          ]} />
-          <h1 className="text-3xl md:text-4xl font-extrabold mt-4 mb-3">
-            {city.slug === 'kolkata' ? (
-              <>Outstation Cab from <span className="text-gradient">Kolkata</span> {prices.displayRate} | One-Way Drop, Airport & Intercity Taxi 24/7</>
-            ) : (
-              <>Outstation Taxi in <span className="text-gradient">{city.name}</span> {prices.displayRate} | One-Way Drop & Round Trip Cabs</>
-            )}
+          ]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">{state.name} · Local, Outstation &amp; Car Rental</span>
+          <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-3xl">
+            {city.name} Cab, Taxi &amp; <span className="italic text-gradient-light">Car Rental</span>
+            <span className="block nk-mono text-sm md:text-base font-medium tracking-wider text-white/60 mt-3 uppercase">In &amp; from {city.name} · Local · One-Way · Outstation · Innova · Wedding</span>
           </h1>
           {city.alternateNames && city.alternateNames.length > 0 && (
-            <p className="text-xs text-gray-300 font-medium mb-3 italic">
-              Aliases: {city.alternateNames.join(', ')}
-            </p>          )}
-          <p className="text-gray-300 max-w-3xl mb-4">{city.description}</p>
-          <div className="flex flex-wrap gap-3 text-sm text-gray-300 mb-4">
-            {city.airport && <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full">✈️ {city.airport}</span>}
-            {city.railway && <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full">🚂 {city.railway}</span>}
-            <span className="flex items-center gap-1.5 bg-primary/30 px-3 py-1.5 rounded-full font-semibold">📞 {BUSINESS.phone}</span>
+            <p className="nk-mono text-[11px] text-white/40 mb-3 uppercase tracking-wider">
+              Also known as: {city.alternateNames.join(', ')}
+            </p>
+          )}
+          <p className="text-white/70 max-w-2xl mb-5">{city.description}</p>
+          <div className="flex flex-wrap gap-2 mb-6 nk-mono text-[11px] uppercase tracking-wider">
+            {city.airport && <span className="flex items-center gap-1.5 border border-white/20 bg-white/5 px-3 py-1.5 rounded">✈ {city.airport}</span>}
+            {city.railway && <span className="flex items-center gap-1.5 border border-white/20 bg-white/5 px-3 py-1.5 rounded">🚆 {city.railway}</span>}
+            <span className="flex items-center gap-1.5 border border-[#9f1239]/40 bg-[#9f1239]/15 px-3 py-1.5 rounded text-[#fcd34d]">☎ {BUSINESS.phone}</span>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-full shadow-lg">
-              <Phone size={18} /> Call Us
+            <a href="#booking-form" className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 btn-primary text-sm uppercase tracking-wider">
+              Book {city.name} cab <ArrowRight size={16} />
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="inline-flex items-center gap-2 px-6 py-3 bg-green-500 text-white font-bold rounded-full shadow-lg">
-              💬 WhatsApp
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/25 rounded-lg text-sm uppercase tracking-wider transition-colors">
+              <Phone size={16} /> Call {BUSINESS.phoneDisplay}
             </a>
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider">
+              WhatsApp
+            </a>
+            <Link href={`/${stateSlug}/${citySlug}/local`} className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-white/5 hover:bg-white/15 text-[#fcd34d] border border-[#f59e0b]/40 rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
+              8h / 80km Local Plan →
+            </Link>
           </div>
         </div>
       </section>
 
       {/* Rich About Content — SEO Core */}
-      <section className="py-12 bg-white">
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <article className="max-w-4xl" itemScope itemType="https://schema.org/Article">
-            <h2 className="text-2xl font-bold text-secondary mb-4">Taxi Service in {city.name}, {state.name} — Trusted Local Fleet | Reserve Online {prices.displayRate}</h2>
-            
+            <span className="nk-eyebrow mb-3">About our service</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">
+              Cab, taxi &amp; budget car rental in {city.name}, {state.name} — <span className="text-gradient">doorstep pickup near you</span>
+            </h2>
+
             {/* ── QUICK ANSWER BOX — targets AI Overviews / Featured Snippets ── */}
-            <div className="mb-6 p-5 bg-amber-50 border border-amber-200 rounded-2xl flex flex-col md:flex-row gap-4 items-center">
-              <div className="flex-1 w-full">
-                <h3 className="text-base font-bold text-secondary mb-3 flex items-center gap-2">
-                  ⚡ Fast Facts — {city.name} Taxi Service at a Glance
-                </h3>
-                <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
-                  <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                    <dt className="text-xs text-gray-400 mb-1">City Package</dt>
-                    <dd className="font-bold text-secondary">₹{prices.localPkgSedan}</dd>
-                  </div>
-                  <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                    <dt className="text-xs text-gray-400 mb-1">Outstation Fare</dt>
-                    <dd className="font-bold text-secondary">₹{prices.sedanRate}/km</dd>
-                  </div>
-                  <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                    <dt className="text-xs text-gray-400 mb-1">Airport Run</dt>
-                    <dd className="font-bold text-primary">{prices.airportSedan}</dd>
-                  </div>
-                  <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                    <dt className="text-xs text-gray-400 mb-1">Coverage</dt>
-                    <dd className="font-bold text-primary">Across the City</dd>
-                  </div>
-                </dl>
-                <p className="text-xs text-gray-500 mt-3">
-                  📍 Trip Options: City Hourly Plans (8h/80km), One-way Outstation, Round Trip, Airport Drops, and Luxury Wedding Cars.
-                </p>
-                <p className="text-xs text-gray-500 mt-1">
-                  📞 Reserve Anytime: <a href={`tel:${BUSINESS.phone}`} className="text-primary font-semibold hover:underline">{BUSINESS.phone}</a> | Every fare is fixed and disclosed upfront.
-                </p>
-              </div>
-              <div className="relative w-full md:w-48 h-32 rounded-xl overflow-hidden shrink-0 border border-amber-200 shadow-sm">
-                <Image
-                  src="/navbanner.webp"
-                  alt={`Taxi hire in ${city.name} - AC sedan and SUV fleet`}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 192px"
-                  priority
-                />
-              </div>
+            <div className="mb-6">
+              <QuickAnswerBox
+                asSubheading
+                voiceQuery={`Say: "Book a cab, taxi or car rental near me in ${city.name}"`}
+                question={`How do I book an economical local, Innova, wedding, or outstation cab in ${city.name}?`}
+                answer={`Call or WhatsApp ${BUSINESS.phone} for cab, taxi, and car rental in and from ${city.name}, ${state.name}. ${BUSINESS.name} offers budget-friendly AC Sedans, Ertiga SUVs, Innova Crystas, wedding cars, and Tempo Travellers with transparent zero-surge pricing across 4hr/40km–12hr/120km local packages, one-way drops, airport pickups, and intercity tours.`}
+              />
             </div>
-            {content.aboutContent.map((para, i) => (
-              <p key={i} className="text-gray-600 mb-4 leading-relaxed">{formatBoldText(para)}</p>
-            ))}
+
+            <div className="nk-ticket p-5 mb-6" style={{ borderTop: '3px solid #f59e0b' }}>
+              <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#881337] mb-4">
+                Fast facts — {city.name} at a glance
+              </h3>
+              <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                {[
+                  { dt: 'City package', dd: 'Custom quote' },
+                  { dt: 'Quotation', dd: 'On request' },
+                  { dt: 'Airport run', dd: 'Pickup & drop' },
+                  { dt: 'Coverage', dd: 'Across the city' },
+                ].map((f) => (
+                  <div key={f.dt} className="bg-[#f4efe6] rounded-lg p-3">
+                    <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/40 mb-1">{f.dt}</dt>
+                    <dd className="nk-display text-base text-[#101c24]">{f.dd}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50 mt-4">
+                Trip options: hourly city plans, one-way outstation, round trip, airport drops, wedding cars.
+              </p>
+              <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50 mt-1">
+                Reserve anytime: <a href={`tel:${BUSINESS.phone}`} className="text-[#881337] font-bold">{BUSINESS.phone}</a> — every trip quoted personally.
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              {content.aboutContent.map((para, i) => (
+                <p key={i} className="text-[#14202b]/75 leading-relaxed">{formatBoldText(para)}</p>
+              ))}
+            </div>
           </article>
         </div>
       </section>
 
       {/* Services Grid */}
-      <section className="py-12 bg-gray-50">
+      <section className="py-12 lg:py-16 bg-[#f4efe6]">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-2">What We Offer in <span className="text-primary">{city.name}</span></h2>
-          <p className="text-gray-500 text-sm mb-6">Full line-up of taxi and car rental services in {city.name}</p>
+          <span className="nk-eyebrow mb-3">What we offer</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-2">Services in <span className="text-gradient">{city.name}</span></h2>
+          <p className="text-[#14202b]/60 text-sm mb-6">Local hourly, one-way drop, outstation, Innova &amp; wedding car rental in and from {city.name} with zero-surge transparent quotes</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {serviceTypes.map((srv) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="group p-5 bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-                    {srv.icon}
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-secondary text-sm group-hover:text-primary transition-colors">{srv.name}</h3>
-                    <span className="text-xs text-primary font-medium">{srv.price}</span>
-                  </div>
+            {serviceTypes.map((srv, idx) => (
+              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-5 flex flex-col hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+                <div className="flex items-start justify-between mb-3">
+                  <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{srv.icon}</span>
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(idx + 1).padStart(2, '0')}</span>
                 </div>
-                <p className="text-gray-400 text-xs">{srv.desc}</p>
+                <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{srv.name}</h3>
+                <p className="text-[#14202b]/50 text-xs mt-1 flex-1">{srv.desc}</p>
+                <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)] group-hover:gap-2.5 transition-all">
+                  {srv.price} <ArrowRight size={12} />
+                </span>
               </Link>
             ))}
           </div>
@@ -237,68 +278,122 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
       </section>
 
       {/* Why Choose Us — City Specific */}
-      <section className="py-12 bg-white">
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6">Why Choose {BUSINESS.name} in <span className="text-primary">{city.name}</span>?</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <span className="nk-eyebrow mb-3">Why book with us</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">
+            Why choose {BUSINESS.name} in <span className="text-gradient">{city.name}</span>
+          </h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {content.whyChooseUs.map((item, i) => (
-              <div key={i} className="p-5 bg-gray-50 rounded-xl border border-gray-100">
-                <div className="flex items-center gap-2 mb-2">
-                  <CheckCircle size={18} className="text-green-500" />
-                  <h3 className="font-bold text-secondary text-sm">{item.title}</h3>
+              <div key={i} className="nk-ticket p-5 bg-[#fbf8f1]" style={{ borderTop: '3px solid #9f1239' }}>
+                <div className="flex items-center justify-between mb-3">
+                  <span className="w-9 h-9 bg-[#101c24] text-white rounded grid place-items-center"><CheckCircle size={17} /></span>
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 </div>
-                <p className="text-gray-500 text-xs leading-relaxed">{item.description}</p>
+                <h3 className="nk-display text-lg text-[#101c24] mb-1.5">{item.title}</h3>
+                <p className="text-[#14202b]/65 text-sm leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Areas We Serve */}
+      {/* Local Coverage & Pickup Zones */}
       {content.areas.length > 0 && (
-        <section className="py-12 bg-gray-50">
+        <section className="py-12 lg:py-16 bg-[#f4efe6]" id="local-coverage">
           <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Areas We Serve in <span className="text-primary">{city.name}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">Pickup and drop anywhere in {city.name}</p>            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {content.areas.map((area, i) => (
-                <div key={i} className="flex items-start gap-3 p-4 bg-white rounded-xl border border-gray-100 shadow-sm">
-                  <div className="w-8 h-8 bg-accent rounded-lg flex items-center justify-center shrink-0 mt-0.5">
-                    <MapPin size={16} className="text-primary" />
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-6">
+              <div>
+                <span className="nk-eyebrow mb-2">Local Coverage · Doorstep Pickup</span>
+                <h2 className="nk-display text-2xl md:text-3xl text-[#101c24]">
+                  Localities &amp; zones covered in <span className="text-gradient">{city.name}</span>
+                </h2>
+                <p className="text-[#14202b]/65 text-sm mt-1.5">
+                  Fast doorstep cab dispatch across {content.areas.length}+ major zones, stations and residential colonies in {city.name}.
+                </p>
+              </div>
+              <Link
+                href={`/${stateSlug}/${citySlug}/local`}
+                className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-dark text-xs uppercase tracking-wider shrink-0 self-start md:self-auto"
+              >
+                {city.name} local taxi plans <ArrowRight size={13} />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {content.areas.map((area, i) => {
+                const cardBody = (
+                  <>
+                    <div className="flex items-start justify-between gap-2 mb-2.5">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <span className="w-8 h-8 bg-[#9f1239] text-white rounded grid place-items-center shrink-0">
+                          <MapPin size={15} />
+                        </span>
+                        <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors leading-snug">
+                          {area.name}
+                        </p>
+                      </div>
+                      {area.zoneType && (
+                        <span className="nk-mono shrink-0 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded bg-[#f4efe6] border border-[rgba(16,28,36,0.12)] text-[#14202b]/70 font-semibold">
+                          {area.zoneType}
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-[#14202b]/65 text-xs leading-relaxed flex-1">{area.areas}</p>
+                    <div className="mt-3 pt-2.5 border-t border-dashed border-[rgba(16,28,36,0.14)] flex items-center justify-between nk-mono text-[10px] uppercase tracking-wider">
+                      <span className="text-[#1f8a54] font-semibold flex items-center gap-1">
+                        <Clock size={11} /> Pickup ~{area.eta || '15–20 min'}
+                      </span>
+                      <span className="text-[#881337] font-bold">
+                        {area.href ? 'Area guide →' : '24/7 pickup'}
+                      </span>
+                    </div>
+                  </>
+                );
+
+                return area.href ? (
+                  <Link
+                    key={i}
+                    href={area.href}
+                    className="nk-ticket group p-4 flex flex-col hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
+                    style={{ borderTop: '3px solid #9f1239' }}
+                  >
+                    {cardBody}
+                  </Link>
+                ) : (
+                  <div
+                    key={i}
+                    className="nk-ticket p-4 flex flex-col"
+                    style={{ borderTop: '3px solid #9f1239' }}
+                  >
+                    {cardBody}
                   </div>
-                  <div>
-                    <p className="font-semibold text-secondary text-sm">{area.name}</p>
-                    <p className="text-xs text-gray-400 mt-0.5">{area.areas}</p>
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </section>
       )}
 
-      {/* Popular Local Routes — Key SEO Section */}
+{/* Popular Local Routes — Key SEO Section */}
       {localRoutes.length > 0 && (
-        <section className="py-12 bg-white">
+        <section className="py-12 lg:py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Popular Outstation Routes from <span className="text-primary">{city.name}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">Plan an outstation trip from {city.name} at a fixed per-km fare. One-way and round-trip options on every route.</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <span className="nk-eyebrow mb-3">Popular routes</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-2">Outstation routes from <span className="text-gradient">{city.name}</span></h2>
+            <p className="text-[#14202b]/60 text-sm mb-6">Plan an outstation trip from {city.name} with a quote on WhatsApp. One-way and round-trip on every route.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
               {localRoutes.map((route) => (
-                <Link key={route.slug} href={`/routes/${route.slug}`} className="group bg-white rounded-xl border border-gray-100 p-4 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="w-9 h-9 bg-accent rounded-lg flex items-center justify-center shrink-0 group-hover:bg-primary/10 transition-colors">
-                      <ArrowRight size={16} className="text-primary" />
-                    </div>
-                    <div className="min-w-0">
-                      <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors truncate">{route.fromName} → {route.toName}</p>
-                    </div>
+                <Link key={route.slug} href={getRouteHref(route.slug)} className="route-card group p-4">
+                  <div className="flex items-center gap-2.5 mb-2">
+                    <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
+                    <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{route.fromName} → {route.toName}</p>
                   </div>
-                  <div className="flex items-center justify-between text-xs">
-                    <div className="flex gap-3 text-gray-500">
-                      <span className="flex items-center gap-1"><MapPin size={12} /> {route.distance} km</span>
-                      <span className="flex items-center gap-1"><Clock size={12} /> {route.duration} hrs</span>
-                    </div>
-                    <span className="text-primary font-bold">₹{route.priceSaloon}</span>
+                  <div className="flex items-center justify-between nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 pl-[2.6rem]">
+                    <span className="flex items-center gap-1"><MapPin size={10} /> {route.distance} km</span>
+                    <span className="flex items-center gap-1"><Clock size={10} /> {route.duration}</span>
+                    <span className="text-[#881337] font-bold">Quote</span>
                   </div>
                 </Link>
               ))}
@@ -307,17 +402,20 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         </section>
       )}
 
-      {/* All Routes From City — Always shown (removed >12 threshold), ensures all route pages get internal links */}
+      {/* All Routes From City */}
       {routesFrom.length > 0 && (
-        <section className="py-12 bg-gray-50">
+        <section className="py-12 lg:py-16 bg-[#f4efe6]">
           <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Full Route List from <span className="text-primary">{city.name}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">{routesFrom.length} outstation routes from {city.name} — one-way and round-trip available</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <span className="nk-eyebrow mb-3">Out of {city.name}</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-2">
+              Full route list from <span className="text-gradient">{city.name}</span>
+            </h2>
+            <p className="text-[#14202b]/60 text-sm mb-6">{routesFrom.length} outstation routes from {city.name} — one-way and round-trip available</p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {routesFrom.map((route) => (
-                <Link key={route.slug} href={`/routes/${route.slug}`} className="flex items-center justify-between p-3 bg-white rounded-lg border border-gray-100 hover:border-primary/30 transition-all text-sm">
-                  <span className="text-secondary font-medium truncate">{route.fromName} → {route.toName}</span>
-                  <span className="text-primary font-bold shrink-0 ml-2">₹{route.priceSaloon}</span>
+                <Link key={route.slug} href={getRouteHref(route.slug)} className="route-card group flex items-center justify-between gap-2 p-3.5">
+                  <span className="nk-mono text-xs font-semibold text-[#101c24] group-hover:text-[#881337] truncate">{route.fromName} → {route.toName}</span>
+                  <span className="nk-mono text-[9px] uppercase tracking-wider text-[#881337] font-bold shrink-0">Quote</span>
                 </Link>
               ))}
             </div>
@@ -327,15 +425,18 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
 
       {/* Routes To City */}
       {routesTo.length > 0 && (
-        <section className="py-12 bg-white">
+        <section className="py-12 lg:py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Taxi Routes to <span className="text-primary">{city.name}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">Reserve a ride from nearby cities to {city.name}</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <span className="nk-eyebrow mb-3">Into {city.name}</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-2">
+              Taxi routes to <span className="text-gradient">{city.name}</span>
+            </h2>
+            <p className="text-[#14202b]/60 text-sm mb-6">Reserve a ride from nearby cities to {city.name}</p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {routesTo.map((route) => (
-                <Link key={route.slug} href={`/routes/${route.slug}`} className="flex items-center justify-between p-3 bg-gray-50 rounded-lg border border-gray-100 hover:border-primary/30 transition-all text-sm">
-                  <span className="text-secondary font-medium truncate">{route.fromName} → {route.toName}</span>
-                  <span className="text-primary font-bold shrink-0 ml-2">₹{route.priceSaloon}</span>
+                <Link key={route.slug} href={getRouteHref(route.slug)} className="route-card group flex items-center justify-between gap-2 p-3.5">
+                  <span className="nk-mono text-xs font-semibold text-[#101c24] group-hover:text-[#881337] truncate">{route.fromName} → {route.toName}</span>
+                  <span className="nk-mono text-[9px] uppercase tracking-wider text-[#881337] font-bold shrink-0">Quote</span>
                 </Link>
               ))}
             </div>
@@ -343,41 +444,45 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         </section>
       )}
 
-      {/* Pricing */}
-      <section className="py-12 bg-gray-50">
+      {/* Vehicle Options */}
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6">Taxi Fare Table in <span className="text-primary">{city.name}</span></h2>
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+          <span className="nk-eyebrow mb-3">Fleet</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">
+            Vehicle options in <span className="text-gradient">{city.name}</span>
+          </h2>
+          <div className="overflow-x-auto nk-ticket">
+            <table className="w-full border-collapse">
               <thead>
-                <tr className="bg-secondary text-white">
-                  <th className="px-4 py-3 text-left text-sm">Vehicle</th>
-                  <th className="px-4 py-3 text-left text-sm">Models</th>
-                  <th className="px-4 py-3 text-center text-sm">Seats</th>
-                  <th className="px-4 py-3 text-right text-sm">Rate / km</th>
+                <tr className="bg-[#101c24] text-white">
+                  <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Vehicle</th>
+                  <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Models</th>
+                  <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Seats</th>
+                  <th className="px-4 py-3 text-right nk-mono text-[10px] uppercase tracking-wider font-semibold">Quotation</th>
                 </tr>
               </thead>
               <tbody>
                 {vehicles.slice(0, 5).map((v, i) => (
-                  <tr key={v.id} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                    <td className="px-4 py-3 font-semibold text-secondary text-sm">{v.name}</td>
-                    <td className="px-4 py-3 text-gray-500 text-sm">{v.models.slice(0, 2).join(', ')}</td>
-                    <td className="px-4 py-3 text-center text-sm">{v.capacity} seats</td>
-                    <td className="px-4 py-3 text-right font-bold text-primary text-sm">₹{i === 0 ? prices.sedanRate : i === 1 ? prices.suvRate : i === 2 ? prices.innovaRate : i === 3 ? prices.crystaRate : prices.tempoRate}/km</td>
+                  <tr key={v.id} className={i % 2 === 0 ? 'bg-white' : 'bg-[#fbf8f1]'}>
+                    <td className="px-4 py-3 nk-display text-base text-[#101c24] whitespace-nowrap">{v.name}</td>
+                    <td className="px-4 py-3 text-[#14202b]/65 text-sm">{v.models.slice(0, 2).join(', ')}</td>
+                    <td className="px-4 py-3 text-[#14202b]/65 text-sm whitespace-nowrap">{v.capacity} seats</td>
+                    <td className="px-4 py-3 text-right nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold whitespace-nowrap">Quote</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
 
-          <h3 className="text-xl font-bold text-secondary mt-8 mb-4">City Taxi Packages in {city.name}</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {fares.localPackages.map((pkg) => (
-              <div key={pkg.name} className="p-4 bg-white rounded-xl border border-primary/10 shadow-sm">
-                <h4 className="font-bold text-secondary mb-2">{pkg.name}</h4>
-                <p className="text-sm text-gray-500">Sedan: <span className="font-bold text-primary">₹{pkg.sedan}</span></p>
-                <p className="text-sm text-gray-500">SUV: <span className="font-bold text-primary">₹{pkg.suv}</span></p>
-                <p className="text-sm text-gray-500">Tempo: <span className="font-bold text-primary">₹{pkg.tempo}</span></p>
+          <h3 className="nk-display text-xl text-[#101c24] mt-8 mb-4">City taxi plans in {city.name}</h3>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {['Hourly City Plan', 'Half-Day City Plan', 'Full-Day City Plan', 'Custom City Plan'].map((plan, i) => (
+              <div key={plan} className="nk-ticket p-5" style={{ borderTop: '3px solid #9f1239' }}>
+                <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
+                <h4 className="nk-display text-lg text-[#101c24] mt-1 mb-2">{plan}</h4>
+                <p className="nk-mono text-[11px] text-[#14202b]/55 flex justify-between">Sedan <span className="text-[#881337] font-bold">On request</span></p>
+                <p className="nk-mono text-[11px] text-[#14202b]/55 flex justify-between">SUV <span className="text-[#881337] font-bold">On request</span></p>
+                <p className="nk-mono text-[11px] text-[#14202b]/55 flex justify-between">Tempo <span className="text-[#881337] font-bold">On request</span></p>
               </div>
             ))}
           </div>
@@ -389,25 +494,40 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
 
       {/* Landmarks */}
       {city.landmarks && city.landmarks.length > 0 && (
-        <section className="py-12 bg-white">
+        <section className="py-12 lg:py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Pickup and Drop Locations in <span className="text-primary">{city.name}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">We cover every major spot in {city.name}</p>
-            <div className="flex flex-wrap gap-3">
+            <span className="nk-eyebrow mb-3">Pickup &amp; drop</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-2">
+              Locations we cover in <span className="text-gradient">{city.name}</span>
+            </h2>
+            <p className="text-[#14202b]/60 text-sm mb-6">We cover every major spot in {city.name}</p>
+            <div className="flex flex-wrap gap-2.5">
               {city.landmarks.map((l) => (
-                <span key={l} className="px-4 py-2 bg-gray-50 rounded-full border border-gray-200 text-sm text-gray-700 shadow-sm">{l}</span>
+                <span key={l} className="px-4 py-2 bg-[#f4efe6] border border-[rgba(16,28,36,0.12)] rounded-full text-sm text-[#14202b]/75">{l}</span>
               ))}
-              {city.airport && <span className="px-4 py-2 bg-primary/10 border border-primary/20 rounded-full text-sm text-primary font-medium">✈️ {city.airport}</span>}
-              {city.railway && <span className="px-4 py-2 bg-primary/10 border border-primary/20 rounded-full text-sm text-primary font-medium">🚂 {city.railway}</span>}
+              {city.airport && <span className="px-4 py-2 bg-[#9f1239]/10 border border-[#9f1239]/25 rounded-full text-sm text-[#881337] font-semibold">✈ {city.airport}</span>}
+              {city.railway && <span className="px-4 py-2 bg-[#9f1239]/10 border border-[#9f1239]/25 rounded-full text-sm text-[#881337] font-semibold">🚆 {city.railway}</span>}
             </div>
           </div>
         </section>
       )}
 
       {/* Booking */}
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-2xl mx-auto px-4">
-          <BookingForm defaultFrom={city.name} />
+      <section className="py-12 lg:py-16 bg-[#f4efe6]">
+        <div className="max-w-5xl mx-auto px-4 space-y-8">
+          <IntentCabMatcher
+            contextLabel={city.name}
+            defaultFrom={city.name}
+            heading={`Choose your ride intent in ${city.name}`}
+            subheading={`One-way outstation drop, 8h/80km local city run, airport transfer, or multi-day tour from ${city.name}.`}
+          />
+          <div className="max-w-2xl mx-auto">
+            <span className="nk-eyebrow mb-3 justify-center w-full">Reserve</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6 text-center">
+              Book a cab in <span className="text-gradient">{city.name}</span>
+            </h2>
+            <BookingForm defaultFrom={city.name} />
+          </div>
         </div>
       </section>
 
@@ -419,36 +539,35 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
       </section>
 
       {/* Popular Searches — Real SEO Internal Links (crawlable by Google) */}
-      <section className="py-8 bg-gray-50">
+      <section className="py-8 bg-[#f4efe6] border-t border-[rgba(16,28,36,0.08)]">
         <div className="max-w-7xl mx-auto px-4">
-          <h3 className="text-sm font-semibold text-gray-400 mb-3">People Also Search For</h3>
+          <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/40 mb-3">People also search for</h3>
           <div className="flex flex-wrap gap-2">
-            {/* Route-based keywords → link to routes */}
             {routesFrom.slice(0, 8).map((route) => (
               <Link
                 key={route.slug}
-                href={`/routes/${route.slug}`}
-                className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-500 hover:border-primary/40 hover:text-primary transition-colors"
+                href={getRouteHref(route.slug)}
+                className="px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/60 hover:border-[#9f1239] hover:text-[#881337] transition-colors"
               >
                 {city.name} to {route.toName} cab
               </Link>
             ))}
-            {/* Service keywords → link to service subpages */}
             {[
-              { label: `${city.name} innova cab`, href: `/${stateSlug}/${citySlug}/outstation` },
-              { label: `outstation cab ${city.name}`, href: `/${stateSlug}/${citySlug}/outstation` },
+              { label: `${city.name} cab & taxi`, href: `/${stateSlug}/${citySlug}/local` },
+              { label: `${city.name} car rental`, href: `/${stateSlug}/${citySlug}/outstation` },
+              { label: `cab from ${city.name}`, href: `/${stateSlug}/${citySlug}/outstation` },
               { label: `one way cab ${city.name}`, href: `/${stateSlug}/${citySlug}/one-way` },
-              { label: `${city.name} airport cab`, href: `/${stateSlug}/${citySlug}/airport-transfer` },
               { label: `local taxi ${city.name}`, href: `/${stateSlug}/${citySlug}/local` },
+              { label: `${city.name} innova cab`, href: `/${stateSlug}/${citySlug}/outstation` },
+              { label: `wedding car rental ${city.name}`, href: `/${stateSlug}/${citySlug}/wedding-car` },
+              { label: `${city.name} airport taxi`, href: `/${stateSlug}/${citySlug}/airport-transfer` },
               { label: `round trip cab ${city.name}`, href: `/${stateSlug}/${citySlug}/round-trip` },
-              { label: `wedding car ${city.name}`, href: `/${stateSlug}/${citySlug}/wedding-car` },
-              { label: `${city.name} suv cab`, href: `/${stateSlug}/${citySlug}/outstation` },
-              { label: `corporate cab ${city.name}`, href: `/${stateSlug}/${citySlug}/local` },
+              { label: `budget sedan cab ${city.name}`, href: `/${stateSlug}/${citySlug}/one-way` },
             ].map((item) => (
               <Link
                 key={item.label}
                 href={item.href}
-                className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-500 hover:border-primary/40 hover:text-primary transition-colors"
+                className="px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/60 hover:border-[#9f1239] hover:text-[#881337] transition-colors"
               >
                 {item.label}
               </Link>
@@ -457,8 +576,6 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         </div>
       </section>
 
-      {/* Instant Fare Calculator */}
-      <FareCalculator defaultFrom={city.name} />
 
       {/* Google Maps — City Coverage */}
       <GoogleMapEmbed
@@ -469,30 +586,35 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
         subtitle={`We offer taxi pickup and drop across every area of ${city.name}, ${state.name}. See our full coverage zone.`}
       />
 
-      {/* Vehicle Type Internal Links — boosts crawl to city-vehicle sub-pages */}
-      <section className="py-10 bg-white" aria-label="Book by vehicle type">
+      {/* Vehicle Type Internal Links */}
+      <section className="py-10 lg:py-14 bg-white" aria-label="Book by vehicle type">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-xl font-bold text-secondary mb-5">
-            Book by Vehicle in <span className="text-primary">{city.name}</span>
+          <span className="nk-eyebrow mb-3">By vehicle</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">
+            Book by vehicle in <span className="text-gradient">{city.name}</span>
           </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { label: 'Sedan Cab', slug: 'sedan', icon: '🚗', price: prices.sedanPerKm, desc: 'Swift Dzire / Honda Amaze' },
-              { label: 'SUV Cab', slug: 'suv', icon: '🚙', price: prices.suvPerKm, desc: 'Ertiga / Innova' },
-              { label: 'Innova Crysta', slug: 'tempo', icon: '🚐', price: prices.tempoPerKm, desc: '12-Seater Group' },
-              { label: 'Luxury Cab', slug: 'luxury', icon: '⭐', price: '₹28/km', desc: 'Fortuner / BMW' },
-            ].map((v) => (
+              { label: 'Budget Sedan Cab', slug: 'sedan', icon: <Car size={20} />, price: 'Lowest Quote', desc: 'Economical Dzire / Amaze' },
+              { label: 'Innova & SUV Rental', slug: 'suv', icon: <Users size={20} />, price: 'Quote', desc: 'Ertiga / Innova Crysta' },
+              { label: 'Tempo Traveller', slug: 'tempo', icon: <Bus size={20} />, price: 'Quote', desc: '12-Seater AC Group Van' },
+              { label: 'Wedding & Luxury Car', slug: 'luxury', icon: <Star size={20} />, price: 'Quote', desc: 'Fortuner / BMW / Crysta' },
+            ].map((v, i) => (
               <Link
                 key={v.slug}
                 href={`/${state.slug}/${city.slug}/${v.slug}`}
-                className="block p-4 bg-accent rounded-2xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all group card-hover"
+                className="nk-ticket group p-5 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
+                style={{ borderTop: '3px solid #9f1239' }}
               >
-                <div className="text-2xl mb-2">{v.icon}</div>
-                <h3 className="font-bold text-secondary text-sm mb-0.5 group-hover:text-primary transition-colors">
-                  {v.label} in {city.name}
-                </h3>
-                <p className="text-xs text-gray-500 mb-1">{v.desc}</p>
-                <span className="text-xs font-bold text-primary">{v.price}</span>
+                <div className="flex items-center justify-between mb-3">
+                  <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{v.icon}</span>
+                  <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
+                </div>
+                <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{v.label}</h3>
+                <p className="text-[#14202b]/50 text-xs mt-1">{v.desc}</p>
+                <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
+                  {v.price} <ArrowRight size={12} />
+                </span>
               </Link>
             ))}
           </div>
@@ -500,16 +622,19 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
       </section>
 
       {/* CTA */}
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500">
-        <div className="max-w-4xl mx-auto px-4 text-center text-white">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Reserve Your Taxi in {city.name} Today!</h2>
-          <p className="text-white/90 mb-6">One call and you are set. We are available day and night in {city.name}!</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              <Phone size={22} /> {BUSINESS.phone}
+      <RelatedGuides guides={getGuidesForCity(city.slug, state.slug)} heading={`Travel guides for ${city.name} & ${state.name}`} />
+
+      <section className="py-16 lg:py-24 bg-[#0b1216]">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <span className="nk-eyebrow nk-eyebrow-light mb-4">Reserve today</span>
+          <h2 className="nk-display text-3xl md:text-5xl text-white mb-4">Taxi in {city.name} — <span className="italic text-gradient-light">book in minutes</span></h2>
+          <p className="text-white/50 mb-8 max-w-lg mx-auto">One call and you are set. Available day and night in {city.name}.</p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              💬 WhatsApp Us
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+              WhatsApp us
             </a>
           </div>
         </div>

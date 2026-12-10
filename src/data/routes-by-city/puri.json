@@ -12,10 +12,7 @@
     "via": [
       "Bhubaneswar",
       "NH 16"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "puri",
@@ -27,10 +24,7 @@
     "distance": 515,
     "duration": "10-12",
     "slug": "puri-to-ranchi",
-    "via": [],
-    "priceSaloon": 7200,
-    "priceSuv": 9200,
-    "priceTempo": 12300
+    "via": []
   },
   {
     "from": "puri",
@@ -44,10 +38,7 @@
     "slug": "puri-to-bhubaneswar",
     "via": [
       "NH 316"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "puri",
@@ -61,10 +52,7 @@
     "slug": "puri-to-konark",
     "via": [
       "Marine Drive"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "puri",
@@ -76,10 +64,7 @@
     "distance": 50,
     "duration": "1-2",
     "slug": "puri-to-chilika",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "puri",
@@ -93,10 +78,7 @@
     "slug": "puri-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3200,
-    "priceTempo": 4500
+    ]
   },
   {
     "from": "puri",
@@ -111,10 +93,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "puri",
@@ -129,10 +108,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 13900,
-    "priceSuv": 17800,
-    "priceTempo": 23800
+    ]
   },
   {
     "from": "puri",
@@ -147,10 +123,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "puri",
@@ -165,10 +138,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "puri",
@@ -183,10 +153,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "puri",
@@ -201,10 +168,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "puri",
@@ -219,10 +183,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "puri",
@@ -237,10 +198,7 @@
     "via": [
       "Kharagpur",
       "Durgapur"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "puri",
@@ -255,10 +213,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "puri",
@@ -273,10 +228,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "puri",
@@ -291,10 +243,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 13300,
-    "priceSuv": 17100,
-    "priceTempo": 22800
+    ]
   },
   {
     "from": "puri",
@@ -309,10 +258,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "puri",
@@ -327,10 +273,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "puri",
@@ -345,10 +288,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "puri",
@@ -363,10 +303,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "puri",
@@ -381,10 +318,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "puri",
@@ -399,10 +333,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "puri",
@@ -417,10 +348,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "puri",
@@ -435,10 +363,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "puri",
@@ -453,10 +378,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "puri",
@@ -471,10 +393,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "puri",
@@ -489,10 +408,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "puri",
@@ -507,10 +423,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "puri",
@@ -525,10 +438,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "puri",
@@ -543,10 +453,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "puri",
@@ -561,10 +468,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "puri",
@@ -579,10 +483,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "puri",
@@ -597,10 +498,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "puri",
@@ -615,10 +513,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "puri",
@@ -633,10 +528,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 13800,
-    "priceSuv": 17700,
-    "priceTempo": 23600
+    ]
   },
   {
     "from": "puri",
@@ -651,10 +543,7 @@
     "via": [
       "Cuttack",
       "Durgapur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "puri",
@@ -669,10 +558,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "puri",
@@ -687,10 +573,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "puri",
@@ -705,10 +588,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "puri",
@@ -723,10 +603,7 @@
     "via": [
       "Bhubaneswar",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "puri",
@@ -741,10 +618,7 @@
     "via": [
       "Bhubaneswar",
       "Howrah"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "puri",
@@ -759,10 +633,7 @@
     "via": [
       "Bhubaneswar",
       "Howrah"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "puri",
@@ -777,10 +648,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "puri",
@@ -795,10 +663,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "puri",
@@ -813,10 +678,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "puri",
@@ -831,10 +693,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "puri",
@@ -849,10 +708,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "puri",
@@ -867,10 +723,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "puri",
@@ -885,10 +738,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "puri",
@@ -903,10 +753,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "puri",
@@ -921,10 +768,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "puri",
@@ -939,10 +783,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "puri",
@@ -957,10 +798,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "puri",
@@ -975,10 +813,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "puri",
@@ -993,10 +828,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "puri",
@@ -1011,10 +843,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "puri",
@@ -1029,10 +858,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "puri",
@@ -1047,10 +873,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "puri",
@@ -1065,10 +888,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "puri",
@@ -1083,10 +903,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "puri",
@@ -1101,10 +918,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "puri",
@@ -1119,10 +933,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "puri",
@@ -1137,10 +948,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "puri",
@@ -1155,10 +963,7 @@
     "via": [
       "Midnapore",
       "Bardhaman"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "puri",
@@ -1173,10 +978,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "puri",
@@ -1191,10 +993,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "puri",
@@ -1209,10 +1008,7 @@
     "via": [
       "Cuttack",
       "Asansol"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "puri",
@@ -1227,10 +1023,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "puri",
@@ -1245,10 +1038,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "puri",
@@ -1263,10 +1053,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "puri",
@@ -1281,10 +1068,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "puri",
@@ -1299,10 +1083,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "puri",
@@ -1314,10 +1095,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "puri-to-berhampur",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "puri",
@@ -1332,10 +1110,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "puri",
@@ -1350,10 +1125,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "puri",
@@ -1367,10 +1139,7 @@
     "slug": "puri-to-koraput",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "puri",
@@ -1384,10 +1153,7 @@
     "slug": "puri-to-rayagada",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "puri",
@@ -1402,10 +1168,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "puri",
@@ -1420,10 +1183,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "puri",
@@ -1438,10 +1198,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "puri",
@@ -1456,10 +1213,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "puri",
@@ -1471,10 +1225,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "puri-to-gopalpur",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "puri",
@@ -1489,10 +1240,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "puri",
@@ -1507,10 +1255,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "puri",
@@ -1525,10 +1270,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "puri",
@@ -1543,10 +1285,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "puri",
@@ -1561,10 +1300,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "puri",
@@ -1579,10 +1315,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "puri",
@@ -1597,10 +1330,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "puri",
@@ -1615,10 +1345,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "puri",
@@ -1633,10 +1360,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "puri",
@@ -1651,10 +1375,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "puri",
@@ -1669,10 +1390,7 @@
     "via": [
       "Asansol",
       "Cuttack"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "puri",
@@ -1687,10 +1405,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "puri",
@@ -1705,10 +1420,7 @@
     "via": [
       "Asansol",
       "Cuttack"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "puri",
@@ -1723,10 +1435,7 @@
     "via": [
       "Asansol",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "puri",
@@ -1741,10 +1450,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "puri",
@@ -1759,10 +1465,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "puri",
@@ -1777,10 +1480,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "puri",
@@ -1795,10 +1495,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "puri",
@@ -1813,10 +1510,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "puri",
@@ -1831,10 +1525,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "puri",
@@ -1849,10 +1540,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "puri",
@@ -1867,10 +1555,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "puri",
@@ -1885,10 +1570,7 @@
     "via": [
       "Durgapur",
       "Cuttack"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "puri",
@@ -1903,10 +1585,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "puri",
@@ -1921,10 +1600,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "puri",
@@ -1939,10 +1615,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "puri",
@@ -1957,10 +1630,7 @@
     "via": [
       "Hazaribagh",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "puri",
@@ -1975,10 +1645,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "puri",
@@ -1993,10 +1660,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "puri",
@@ -2011,10 +1675,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "puri",
@@ -2029,10 +1690,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "puri",
@@ -2047,10 +1705,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "puri",
@@ -2065,10 +1720,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11200,
-    "priceSuv": 14400,
-    "priceTempo": 19200
+    ]
   },
   {
     "from": "puri",
@@ -2083,9 +1735,6 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   }
 ]

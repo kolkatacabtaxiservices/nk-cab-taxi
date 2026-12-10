@@ -9,10 +9,7 @@
     "distance": 950,
     "duration": "19-20",
     "slug": "jeypore-to-kolkata",
-    "via": [],
-    "priceSaloon": 12000,
-    "priceSuv": 15300,
-    "priceTempo": 20100
+    "via": []
   },
   {
     "from": "jeypore",
@@ -24,10 +21,7 @@
     "distance": 746,
     "duration": "14-16",
     "slug": "jeypore-to-ranchi",
-    "via": [],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16400
+    "via": []
   },
   {
     "from": "jeypore",
@@ -39,10 +33,7 @@
     "distance": 489,
     "duration": "9-11",
     "slug": "jeypore-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    "via": []
   },
   {
     "from": "jeypore",
@@ -54,10 +45,7 @@
     "distance": 30,
     "duration": "0-1",
     "slug": "jeypore-to-koraput",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "jeypore",
@@ -72,10 +60,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 17500,
-    "priceSuv": 22500,
-    "priceTempo": 30000
+    ]
   },
   {
     "from": "jeypore",
@@ -90,10 +75,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 17900,
-    "priceSuv": 23000,
-    "priceTempo": 30600
+    ]
   },
   {
     "from": "jeypore",
@@ -108,10 +90,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "jeypore",
@@ -126,10 +105,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "jeypore",
@@ -144,10 +120,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "jeypore",
@@ -162,10 +135,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "jeypore",
@@ -180,10 +150,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "jeypore",
@@ -198,10 +165,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 14800,
-    "priceSuv": 19000,
-    "priceTempo": 25300
+    ]
   },
   {
     "from": "jeypore",
@@ -216,10 +180,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 13800,
-    "priceSuv": 17700,
-    "priceTempo": 23600
+    ]
   },
   {
     "from": "jeypore",
@@ -234,10 +195,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 18000,
-    "priceSuv": 23100,
-    "priceTempo": 30800
+    ]
   },
   {
     "from": "jeypore",
@@ -252,10 +210,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 17600,
-    "priceSuv": 22600,
-    "priceTempo": 30100
+    ]
   },
   {
     "from": "jeypore",
@@ -270,10 +225,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "jeypore",
@@ -288,10 +240,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "jeypore",
@@ -306,10 +255,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "jeypore",
@@ -324,10 +270,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "jeypore",
@@ -342,10 +285,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "jeypore",
@@ -360,10 +300,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "jeypore",
@@ -378,10 +315,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "jeypore",
@@ -396,10 +330,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 18500,
-    "priceSuv": 23800,
-    "priceTempo": 31700
+    ]
   },
   {
     "from": "jeypore",
@@ -414,10 +345,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "jeypore",
@@ -432,10 +360,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "jeypore",
@@ -450,10 +375,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "jeypore",
@@ -468,10 +390,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22300
+    ]
   },
   {
     "from": "jeypore",
@@ -486,10 +405,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "jeypore",
@@ -504,10 +420,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 16900,
-    "priceTempo": 22600
+    ]
   },
   {
     "from": "jeypore",
@@ -522,10 +435,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11400,
-    "priceSuv": 14700,
-    "priceTempo": 19600
+    ]
   },
   {
     "from": "jeypore",
@@ -540,10 +450,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "jeypore",
@@ -558,10 +465,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "jeypore",
@@ -576,10 +480,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "jeypore",
@@ -594,10 +495,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 18300,
-    "priceSuv": 23600,
-    "priceTempo": 31400
+    ]
   },
   {
     "from": "jeypore",
@@ -612,10 +510,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 15600,
-    "priceSuv": 20100,
-    "priceTempo": 26800
+    ]
   },
   {
     "from": "jeypore",
@@ -630,10 +525,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 15800,
-    "priceSuv": 20300,
-    "priceTempo": 27000
+    ]
   },
   {
     "from": "jeypore",
@@ -648,10 +540,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 13700,
-    "priceSuv": 17600,
-    "priceTempo": 23400
+    ]
   },
   {
     "from": "jeypore",
@@ -666,10 +555,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "jeypore",
@@ -684,10 +570,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "jeypore",
@@ -702,10 +585,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "jeypore",
@@ -720,10 +600,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "jeypore",
@@ -738,10 +615,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "jeypore",
@@ -756,10 +630,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "jeypore",
@@ -774,10 +645,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "jeypore",
@@ -792,10 +660,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12400,
-    "priceSuv": 15900,
-    "priceTempo": 21200
+    ]
   },
   {
     "from": "jeypore",
@@ -810,10 +675,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "jeypore",
@@ -828,10 +690,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "jeypore",
@@ -846,10 +705,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "jeypore",
@@ -864,10 +720,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "jeypore",
@@ -882,10 +735,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 12400,
-    "priceSuv": 15900,
-    "priceTempo": 21200
+    ]
   },
   {
     "from": "jeypore",
@@ -900,10 +750,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "jeypore",
@@ -918,10 +765,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 17000,
-    "priceTempo": 22700
+    ]
   },
   {
     "from": "jeypore",
@@ -936,10 +780,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "jeypore",
@@ -954,10 +795,7 @@
     "via": [
       "Cuttack",
       "Kolkata"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "jeypore",
@@ -972,10 +810,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "jeypore",
@@ -990,10 +825,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "jeypore",
@@ -1008,10 +840,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16400,
-    "priceTempo": 21800
+    ]
   },
   {
     "from": "jeypore",
@@ -1026,10 +855,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "jeypore",
@@ -1044,10 +870,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "jeypore",
@@ -1062,10 +885,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "jeypore",
@@ -1080,10 +900,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "jeypore",
@@ -1098,10 +915,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16400,
-    "priceTempo": 21800
+    ]
   },
   {
     "from": "jeypore",
@@ -1116,10 +930,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "jeypore",
@@ -1134,10 +945,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "jeypore",
@@ -1152,10 +960,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 16600,
-    "priceSuv": 21300,
-    "priceTempo": 28400
+    ]
   },
   {
     "from": "jeypore",
@@ -1170,10 +975,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 15700,
-    "priceSuv": 20200,
-    "priceTempo": 26900
+    ]
   },
   {
     "from": "jeypore",
@@ -1188,10 +990,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 13800,
-    "priceSuv": 17700,
-    "priceTempo": 23600
+    ]
   },
   {
     "from": "jeypore",
@@ -1206,10 +1005,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "jeypore",
@@ -1224,10 +1020,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "jeypore",
@@ -1242,10 +1035,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "jeypore",
@@ -1260,10 +1050,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "jeypore",
@@ -1275,10 +1062,7 @@
     "distance": 540,
     "duration": "10-11",
     "slug": "jeypore-to-rourkela",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1290,10 +1074,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "jeypore-to-sambalpur",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1305,10 +1086,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "jeypore-to-berhampur",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1323,10 +1101,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "jeypore",
@@ -1341,10 +1116,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jeypore",
@@ -1356,10 +1128,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "jeypore-to-chilika",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1374,10 +1143,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "jeypore",
@@ -1389,10 +1155,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "jeypore-to-rayagada",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1404,10 +1167,7 @@
     "distance": 440,
     "duration": "8-9",
     "slug": "jeypore-to-angul",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1419,10 +1179,7 @@
     "distance": 470,
     "duration": "9-10",
     "slug": "jeypore-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1437,10 +1194,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "jeypore",
@@ -1452,10 +1206,7 @@
     "distance": 330,
     "duration": "6-7",
     "slug": "jeypore-to-gopalpur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1470,10 +1221,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "jeypore",
@@ -1488,10 +1236,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11200,
-    "priceSuv": 14400,
-    "priceTempo": 19200
+    ]
   },
   {
     "from": "jeypore",
@@ -1506,10 +1251,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "jeypore",
@@ -1524,10 +1266,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "jeypore",
@@ -1542,10 +1281,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "jeypore",
@@ -1560,10 +1296,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "jeypore",
@@ -1578,10 +1311,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "jeypore",
@@ -1595,10 +1325,7 @@
     "slug": "jeypore-to-palamu",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "jeypore",
@@ -1612,10 +1339,7 @@
     "slug": "jeypore-to-netarhat",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "jeypore",
@@ -1629,10 +1353,7 @@
     "slug": "jeypore-to-betla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "jeypore",
@@ -1647,10 +1368,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16400,
-    "priceTempo": 21800
+    ]
   },
   {
     "from": "jeypore",
@@ -1665,10 +1383,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "jeypore",
@@ -1683,10 +1398,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 14600,
-    "priceSuv": 18700,
-    "priceTempo": 25000
+    ]
   },
   {
     "from": "jeypore",
@@ -1701,10 +1413,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 13500,
-    "priceSuv": 17400,
-    "priceTempo": 23200
+    ]
   },
   {
     "from": "jeypore",
@@ -1719,10 +1428,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "jeypore",
@@ -1737,10 +1443,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "jeypore",
@@ -1755,10 +1458,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "jeypore",
@@ -1773,10 +1473,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "jeypore",
@@ -1790,10 +1487,7 @@
     "slug": "jeypore-to-gumla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "jeypore",
@@ -1805,10 +1499,7 @@
     "distance": 565,
     "duration": "10-12",
     "slug": "jeypore-to-simdega",
-    "via": [],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    "via": []
   },
   {
     "from": "jeypore",
@@ -1823,10 +1514,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "jeypore",
@@ -1840,10 +1528,7 @@
     "slug": "jeypore-to-lohardaga",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "jeypore",
@@ -1858,10 +1543,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 13900,
-    "priceSuv": 17900,
-    "priceTempo": 23900
+    ]
   },
   {
     "from": "jeypore",
@@ -1876,10 +1558,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "jeypore",
@@ -1894,10 +1573,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "jeypore",
@@ -1912,10 +1588,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "jeypore",
@@ -1930,10 +1603,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 13100,
-    "priceSuv": 16800,
-    "priceTempo": 22400
+    ]
   },
   {
     "from": "jeypore",
@@ -1948,10 +1618,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "jeypore",
@@ -1966,10 +1633,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "jeypore",
@@ -1984,10 +1648,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "jeypore",
@@ -2002,10 +1663,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "jeypore",
@@ -2020,10 +1678,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 14100,
-    "priceSuv": 18200,
-    "priceTempo": 24200
+    ]
   },
   {
     "from": "jeypore",
@@ -2038,10 +1693,7 @@
     "via": [
       "Ranchi",
       "Gaya"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "jeypore",
@@ -2055,9 +1707,6 @@
     "slug": "jeypore-to-prayagraj",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   }
 ]

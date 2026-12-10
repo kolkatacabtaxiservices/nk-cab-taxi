@@ -12,10 +12,7 @@
     "via": [
       "Serampore",
       "GT Road"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -29,10 +26,7 @@
     "slug": "tarkeshwar-to-howrah",
     "via": [
       "GT Road"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -46,10 +40,7 @@
     "slug": "tarkeshwar-to-hooghly",
     "via": [
       "Local Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -63,10 +54,7 @@
     "slug": "tarkeshwar-to-chandannagar",
     "via": [
       "Local Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -81,10 +69,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -99,10 +84,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -116,10 +98,7 @@
     "slug": "tarkeshwar-to-durgapur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -134,10 +113,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -149,10 +125,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "tarkeshwar-to-kharagpur",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -164,10 +137,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "tarkeshwar-to-bardhaman",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -182,10 +152,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -200,10 +167,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -218,10 +182,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -236,10 +197,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -253,10 +211,7 @@
     "slug": "tarkeshwar-to-bankura",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -271,10 +226,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -286,10 +238,7 @@
     "distance": 125,
     "duration": "2-3",
     "slug": "tarkeshwar-to-midnapore",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -304,10 +253,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -322,10 +268,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -337,10 +280,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "tarkeshwar-to-bishnupur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -354,10 +294,7 @@
     "slug": "tarkeshwar-to-bolpur-shantiniketan",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -372,10 +309,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -390,10 +324,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -408,10 +339,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -426,10 +354,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -441,10 +366,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "tarkeshwar-to-mayapur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -456,10 +378,7 @@
     "distance": 100,
     "duration": "1-3",
     "slug": "tarkeshwar-to-nabadwip",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -471,10 +390,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "tarkeshwar-to-krishnanagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -489,10 +405,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -507,10 +420,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -525,10 +435,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -542,10 +449,7 @@
     "slug": "tarkeshwar-to-tamluk",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -560,10 +464,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -578,10 +479,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -596,10 +494,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -614,10 +509,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -631,10 +523,7 @@
     "slug": "tarkeshwar-to-kolkata-airport",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -649,10 +538,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -667,10 +553,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -682,10 +565,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "tarkeshwar-to-satragachhi",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -697,10 +577,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "tarkeshwar-to-uluberia",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -712,10 +589,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "tarkeshwar-to-serampore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -727,10 +601,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "tarkeshwar-to-kolaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -742,10 +613,7 @@
     "distance": 70,
     "duration": "1-2",
     "slug": "tarkeshwar-to-bagnan",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -757,10 +625,7 @@
     "distance": 40,
     "duration": "0-2",
     "slug": "tarkeshwar-to-arambagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -772,10 +637,7 @@
     "distance": 80,
     "duration": "1-3",
     "slug": "tarkeshwar-to-barasat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -787,10 +649,7 @@
     "distance": 70,
     "duration": "1-2",
     "slug": "tarkeshwar-to-kalyani",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -804,10 +663,7 @@
     "slug": "tarkeshwar-to-bongaon",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -819,10 +675,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "tarkeshwar-to-ranaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -837,10 +690,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -852,10 +702,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "tarkeshwar-to-barrackpore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -867,10 +714,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "tarkeshwar-to-dum-dum",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -884,10 +728,7 @@
     "slug": "tarkeshwar-to-habra",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -899,10 +740,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "tarkeshwar-to-naihati",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -917,10 +755,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -935,10 +770,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -953,10 +785,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -968,10 +797,7 @@
     "distance": 80,
     "duration": "1-3",
     "slug": "tarkeshwar-to-kalna",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -985,10 +811,7 @@
     "slug": "tarkeshwar-to-katwa",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1000,10 +823,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "tarkeshwar-to-chakdah",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "tarkeshwar",
@@ -1018,10 +838,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1036,10 +853,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1054,10 +868,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1072,10 +883,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1090,10 +898,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1108,10 +913,7 @@
     "via": [
       "Cuttack",
       "Midnapore"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1126,10 +928,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1144,10 +943,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1162,10 +958,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1180,10 +973,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1198,10 +988,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1216,10 +1003,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1234,10 +1018,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1252,10 +1033,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1270,10 +1048,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1288,10 +1063,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1306,10 +1078,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1324,10 +1093,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1342,10 +1108,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1360,10 +1123,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1378,10 +1138,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1396,10 +1153,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1414,10 +1168,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1432,10 +1183,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1450,10 +1198,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1468,10 +1213,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1486,10 +1228,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1504,10 +1243,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1522,10 +1258,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1540,10 +1273,7 @@
     "via": [
       "Bokaro",
       "Durgapur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1558,10 +1288,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1576,10 +1303,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1594,10 +1318,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1612,10 +1333,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1630,10 +1348,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1648,10 +1363,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1666,10 +1378,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1684,10 +1393,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1702,10 +1408,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1720,10 +1423,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1738,10 +1438,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1756,10 +1453,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1774,10 +1468,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1792,10 +1483,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1810,10 +1498,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1828,10 +1513,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1846,10 +1528,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1864,10 +1543,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1882,10 +1558,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1900,10 +1573,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1918,10 +1588,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1936,10 +1603,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1954,10 +1618,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1972,10 +1633,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -1990,10 +1648,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -2008,10 +1663,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "tarkeshwar",
@@ -2026,9 +1678,6 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   }
 ]

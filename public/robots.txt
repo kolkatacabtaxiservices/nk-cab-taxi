@@ -1,18 +1,31 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-# Allow JS/CSS chunks for full rendering (Core Web Vitals, mobile-usability) -- v2
+Disallow: /admin
+# Allow JS/CSS chunks — Googlebot needs them for rendering, CWV and
+# mobile-usability evaluation. Blocking all of /_next/ degrades page
+# experience signals. Only /_next/data/ (RSC payloads, unused in static
+# export) and non-static /_next/ paths stay disallowed.
 Allow: /_next/static/
-# Block car-type query parameter variants (internal UI filters, not indexable)
+Disallow: /_next/
+# Block Next.js App Router RSC payload fetches stripped from static export (26.8K 404s in GSC)
+Disallow: /*?_rsc=
+Disallow: /*/index.txt
+Disallow: /index.txt
+# Block car-type query parameter variants — these caused 13,103 GSC redirect errors
+# ?car=sedan/suv/tempo/luxury are internal UI filters, NOT indexable pages
 Disallow: /*?car=sedan
 Disallow: /*?car=suv
 Disallow: /*?car=tempo
 Disallow: /*?car=luxury
 Disallow: /*?car=innova
-# Block all other query string variants (prevent crawl budget waste)
-Disallow: /*?*
+# Block path-based car type variants (returned 403/404 for 8,149 pages in GSC)
+Disallow: /routes/*/sedan
+Disallow: /routes/*/suv
+Disallow: /routes/*/tempo
+Disallow: /routes/*/luxury
+Disallow: /routes/*/innova
 
-# ── AI / scraper bots — disallow training crawls ──────────────────────────────
 User-agent: Amazonbot
 Disallow: /
 
@@ -28,14 +41,14 @@ Disallow: /
 User-agent: ClaudeBot
 Disallow: /
 
-User-agent: Claude-User
-Disallow: /
-
-User-agent: ChatGPT-User
-Disallow: /
-
 User-agent: FacebookBot
 Disallow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
 
 User-agent: GPTBot
 Disallow: /
@@ -46,13 +59,7 @@ Disallow: /
 User-agent: Meta-ExternalFetcher
 Disallow: /
 
-User-agent: MistralAI-User
-Disallow: /
-
 User-agent: Manus Bot
-Disallow: /
-
-User-agent: Perplexity-User
 Disallow: /
 
 User-agent: PetalBot
@@ -73,50 +80,12 @@ Disallow: /
 User-agent: Anchor Browser
 Disallow: /
 
-# ── Search engine crawlers — full access ──────────────────────────────────────
-User-agent: Googlebot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Google-CloudVertexBot
-Allow: /
-
-User-agent: BingBot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Baidu
-Allow: /
-
-User-agent: archive.org_bot
-Allow: /
-
-User-agent: DuckAssistBot
-Allow: /
+# NOTE: Googlebot, BingBot, Applebot, OAI-SearchBot, PerplexityBot, Claude-SearchBot,
+# ChatGPT-User, Claude-User, and DuckAssistBot intentionally inherit all rules from
+# User-agent: * above (including Disallow rules for /_next/, /admin, /api/,
+# /*?car=*, and /routes/*/sedan|suv|tempo|luxury|innova). Defining separate
+# Allow: / blocks per search engine would cause RFC 9309 parsers to ignore User-agent: *.
 
 # Primary sitemap index — Googlebot fetches this first
 Sitemap: https://www.nkcabtaxi.com/sitemap_index.xml
-# Sub-sitemaps — listed explicitly for faster discovery
-Sitemap: https://www.nkcabtaxi.com/sitemap/0.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/1.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/2.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/2_1.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/2_2.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/2_3.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/3.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/4.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/5.xml
-Sitemap: https://www.nkcabtaxi.com/sitemap/6.xml
+Sitemap: https://www.nkcabtaxi.com/sitemap.xml

@@ -9,10 +9,7 @@
     "distance": 13,
     "duration": "1-2",
     "slug": "gaya-to-bodh-gaya",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bodh-gaya",
@@ -24,10 +21,7 @@
     "distance": 13,
     "duration": "1-2",
     "slug": "bodh-gaya-to-gaya",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "patna",
@@ -41,10 +35,7 @@
     "slug": "patna-to-gaya",
     "via": [
       "NH 83"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "gaya",
@@ -58,10 +49,7 @@
     "slug": "gaya-to-patna",
     "via": [
       "NH 83"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "patna",
@@ -75,10 +63,7 @@
     "slug": "patna-to-nalanda",
     "via": [
       "NH 20"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "nalanda",
@@ -92,10 +77,7 @@
     "slug": "nalanda-to-patna",
     "via": [
       "NH 20"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "gaya",
@@ -109,10 +91,7 @@
     "slug": "gaya-to-nalanda",
     "via": [
       "Rajgir"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "nalanda",
@@ -126,10 +105,7 @@
     "slug": "nalanda-to-gaya",
     "via": [
       "Rajgir"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "gaya",
@@ -141,10 +117,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "gaya-to-rajgir",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "rajgir",
@@ -156,10 +129,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "rajgir-to-gaya",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "patna",
@@ -174,10 +144,7 @@
     "via": [
       "Nalanda",
       "Bihar Sharif"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "rajgir",
@@ -192,10 +159,7 @@
     "via": [
       "Bihar Sharif",
       "Nalanda"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "patna",
@@ -209,10 +173,7 @@
     "slug": "patna-to-muzaffarpur",
     "via": [
       "NH 57"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -226,10 +187,7 @@
     "slug": "muzaffarpur-to-patna",
     "via": [
       "NH 57"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "patna",
@@ -243,10 +201,7 @@
     "slug": "patna-to-bodh-gaya",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bodh-gaya",
@@ -260,10 +215,7 @@
     "slug": "bodh-gaya-to-patna",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bodh-gaya",
@@ -277,10 +229,7 @@
     "slug": "bodh-gaya-to-rajgir",
     "via": [
       "Gaya Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "rajgir",
@@ -294,10 +243,7 @@
     "slug": "rajgir-to-bodh-gaya",
     "via": [
       "Gaya Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bodh-gaya",
@@ -311,10 +257,7 @@
     "slug": "bodh-gaya-to-nalanda",
     "via": [
       "Rajgir Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nalanda",
@@ -328,10 +271,7 @@
     "slug": "nalanda-to-bodh-gaya",
     "via": [
       "Rajgir Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "rajgir",
@@ -345,10 +285,7 @@
     "slug": "rajgir-to-nalanda",
     "via": [
       "Local Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nalanda",
@@ -362,10 +299,7 @@
     "slug": "nalanda-to-rajgir",
     "via": [
       "Local Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "rajgir",
@@ -379,10 +313,7 @@
     "slug": "rajgir-to-muzaffarpur",
     "via": [
       "Patna Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -396,10 +327,7 @@
     "slug": "muzaffarpur-to-rajgir",
     "via": [
       "Patna Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "gaya",
@@ -413,10 +341,7 @@
     "slug": "gaya-to-muzaffarpur",
     "via": [
       "Patna Road"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -430,10 +355,7 @@
     "slug": "muzaffarpur-to-gaya",
     "via": [
       "Patna Road"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bodh-gaya",
@@ -447,10 +369,7 @@
     "slug": "bodh-gaya-to-muzaffarpur",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -464,10 +383,7 @@
     "slug": "muzaffarpur-to-bodh-gaya",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "nalanda",
@@ -481,10 +397,7 @@
     "slug": "nalanda-to-muzaffarpur",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -498,9 +411,6 @@
     "slug": "muzaffarpur-to-nalanda",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   }
 ]

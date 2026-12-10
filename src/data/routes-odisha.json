@@ -11,10 +11,7 @@
     "slug": "bhubaneswar-to-puri",
     "via": [
       "NH 316"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "puri",
@@ -28,10 +25,7 @@
     "slug": "puri-to-bhubaneswar",
     "via": [
       "NH 316"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -45,10 +39,7 @@
     "slug": "bhubaneswar-to-cuttack",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "cuttack",
@@ -62,10 +53,7 @@
     "slug": "cuttack-to-bhubaneswar",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -79,10 +67,7 @@
     "slug": "bhubaneswar-to-rourkela",
     "via": [
       "NH 49"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9300
+    ]
   },
   {
     "from": "rourkela",
@@ -96,10 +81,7 @@
     "slug": "rourkela-to-bhubaneswar",
     "via": [
       "NH 49"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9300
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -111,10 +93,7 @@
     "distance": 302,
     "duration": "6-8",
     "slug": "bhubaneswar-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -126,10 +105,7 @@
     "distance": 302,
     "duration": "6-8",
     "slug": "sambalpur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -141,10 +117,7 @@
     "distance": 199,
     "duration": "3-5",
     "slug": "bhubaneswar-to-berhampur",
-    "via": [],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "berhampur",
@@ -156,10 +129,7 @@
     "distance": 199,
     "duration": "3-5",
     "slug": "berhampur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -171,10 +141,7 @@
     "distance": 229,
     "duration": "4-6",
     "slug": "bhubaneswar-to-balasore",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5200,
-    "priceTempo": 7100
+    "via": []
   },
   {
     "from": "balasore",
@@ -186,10 +153,7 @@
     "distance": 229,
     "duration": "4-6",
     "slug": "balasore-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5200,
-    "priceTempo": 7100
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -203,10 +167,7 @@
     "slug": "bhubaneswar-to-konark",
     "via": [
       "Marine Drive Road"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "konark",
@@ -220,10 +181,7 @@
     "slug": "konark-to-bhubaneswar",
     "via": [
       "Marine Drive Road"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -235,10 +193,7 @@
     "distance": 108,
     "duration": "2-4",
     "slug": "bhubaneswar-to-chilika",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "chilika",
@@ -250,10 +205,7 @@
     "distance": 108,
     "duration": "2-4",
     "slug": "chilika-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -265,10 +217,7 @@
     "distance": 60,
     "duration": "1-3",
     "slug": "bhubaneswar-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "dhenkanal",
@@ -280,10 +229,7 @@
     "distance": 60,
     "duration": "1-3",
     "slug": "dhenkanal-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -295,10 +241,7 @@
     "distance": 475,
     "duration": "9-11",
     "slug": "bhubaneswar-to-koraput",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    "via": []
   },
   {
     "from": "koraput",
@@ -310,10 +253,7 @@
     "distance": 475,
     "duration": "9-11",
     "slug": "koraput-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -325,10 +265,7 @@
     "distance": 367,
     "duration": "7-9",
     "slug": "bhubaneswar-to-rayagada",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9600
+    "via": []
   },
   {
     "from": "rayagada",
@@ -340,10 +277,7 @@
     "distance": 367,
     "duration": "7-9",
     "slug": "rayagada-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9600
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -357,10 +291,7 @@
     "slug": "bhubaneswar-to-angul",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5700
+    ]
   },
   {
     "from": "angul",
@@ -374,10 +305,7 @@
     "slug": "angul-to-bhubaneswar",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5700
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -389,10 +317,7 @@
     "distance": 333,
     "duration": "6-8",
     "slug": "bhubaneswar-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -404,10 +329,7 @@
     "distance": 333,
     "duration": "6-8",
     "slug": "jharsuguda-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -421,10 +343,7 @@
     "slug": "bhubaneswar-to-baripada",
     "via": [
       "NH 49"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5900,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "baripada",
@@ -438,10 +357,7 @@
     "slug": "baripada-to-bhubaneswar",
     "via": [
       "NH 49"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5900,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -453,10 +369,7 @@
     "distance": 489,
     "duration": "9-11",
     "slug": "bhubaneswar-to-jeypore",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    "via": []
   },
   {
     "from": "jeypore",
@@ -468,10 +381,7 @@
     "distance": 489,
     "duration": "9-11",
     "slug": "jeypore-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -486,10 +396,7 @@
     "via": [
       "NH 16",
       "Berhampur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "gopalpur",
@@ -504,10 +411,7 @@
     "via": [
       "Berhampur",
       "NH 16"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "puri",
@@ -521,10 +425,7 @@
     "slug": "puri-to-konark",
     "via": [
       "Marine Drive"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "konark",
@@ -538,10 +439,7 @@
     "slug": "konark-to-puri",
     "via": [
       "Marine Drive"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "puri",
@@ -553,10 +451,7 @@
     "distance": 50,
     "duration": "1-2",
     "slug": "puri-to-chilika",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "chilika",
@@ -568,10 +463,7 @@
     "distance": 50,
     "duration": "1-2",
     "slug": "chilika-to-puri",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "cuttack",
@@ -585,10 +477,7 @@
     "slug": "cuttack-to-puri",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3200,
-    "priceTempo": 4500
+    ]
   },
   {
     "from": "puri",
@@ -602,10 +491,7 @@
     "slug": "puri-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3200,
-    "priceTempo": 4500
+    ]
   },
   {
     "from": "cuttack",
@@ -619,10 +505,7 @@
     "slug": "cuttack-to-konark",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "konark",
@@ -636,10 +519,7 @@
     "slug": "konark-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "berhampur",
@@ -651,10 +531,7 @@
     "distance": 16,
     "duration": "0-1",
     "slug": "berhampur-to-gopalpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -666,10 +543,7 @@
     "distance": 16,
     "duration": "0-1",
     "slug": "gopalpur-to-berhampur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -681,10 +555,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "sambalpur-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -696,10 +567,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "jharsuguda-to-sambalpur",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "balasore",
@@ -711,10 +579,7 @@
     "distance": 100,
     "duration": "2-3",
     "slug": "balasore-to-baripada",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "baripada",
@@ -726,10 +591,7 @@
     "distance": 100,
     "duration": "2-3",
     "slug": "baripada-to-balasore",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "rourkela",
@@ -741,10 +603,7 @@
     "distance": 155,
     "duration": "3-4",
     "slug": "rourkela-to-sambalpur",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -756,10 +615,7 @@
     "distance": 155,
     "duration": "3-4",
     "slug": "sambalpur-to-rourkela",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    "via": []
   },
   {
     "from": "rourkela",
@@ -771,10 +627,7 @@
     "distance": 135,
     "duration": "2-3",
     "slug": "rourkela-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -786,10 +639,7 @@
     "distance": 135,
     "duration": "2-3",
     "slug": "jharsuguda-to-rourkela",
-    "via": [],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "koraput",
@@ -801,10 +651,7 @@
     "distance": 30,
     "duration": "0-1",
     "slug": "koraput-to-jeypore",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "jeypore",
@@ -816,10 +663,7 @@
     "distance": 30,
     "duration": "0-1",
     "slug": "jeypore-to-koraput",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "cuttack",
@@ -833,10 +677,7 @@
     "slug": "cuttack-to-dhenkanal",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "dhenkanal",
@@ -850,10 +691,7 @@
     "slug": "dhenkanal-to-cuttack",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "cuttack",
@@ -867,10 +705,7 @@
     "slug": "cuttack-to-angul",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "angul",
@@ -884,10 +719,7 @@
     "slug": "angul-to-cuttack",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "cuttack",
@@ -901,10 +733,7 @@
     "slug": "cuttack-to-balasore",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "balasore",
@@ -918,10 +747,7 @@
     "slug": "balasore-to-cuttack",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "cuttack",
@@ -935,10 +761,7 @@
     "slug": "cuttack-to-sambalpur",
     "via": [
       "NH 53"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 5000,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "sambalpur",
@@ -952,10 +775,7 @@
     "slug": "sambalpur-to-cuttack",
     "via": [
       "NH 53"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 5000,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "sambalpur",
@@ -969,10 +789,7 @@
     "slug": "sambalpur-to-angul",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "angul",
@@ -986,10 +803,7 @@
     "slug": "angul-to-sambalpur",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "sambalpur",
@@ -1003,10 +817,7 @@
     "slug": "sambalpur-to-dhenkanal",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "dhenkanal",
@@ -1020,10 +831,7 @@
     "slug": "dhenkanal-to-sambalpur",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "balasore",
@@ -1037,10 +845,7 @@
     "slug": "balasore-to-bhadrak",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bhadrak",
@@ -1054,10 +859,7 @@
     "slug": "bhadrak-to-balasore",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "baripada",
@@ -1071,10 +873,7 @@
     "slug": "baripada-to-cuttack",
     "via": [
       "NH 18"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "cuttack",
@@ -1088,10 +887,7 @@
     "slug": "cuttack-to-baripada",
     "via": [
       "NH 18"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "konark",
@@ -1105,10 +901,7 @@
     "slug": "konark-to-chilika",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chilika",
@@ -1122,10 +915,7 @@
     "slug": "chilika-to-konark",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chilika",
@@ -1139,10 +929,7 @@
     "slug": "chilika-to-berhampur",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "berhampur",
@@ -1156,10 +943,7 @@
     "slug": "berhampur-to-chilika",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "puri",
@@ -1174,10 +958,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "rourkela",
@@ -1192,10 +973,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "puri",
@@ -1210,10 +988,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "sambalpur",
@@ -1228,10 +1003,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "puri",
@@ -1243,10 +1015,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "puri-to-berhampur",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1258,10 +1027,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "berhampur-to-puri",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "puri",
@@ -1276,10 +1042,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "balasore",
@@ -1294,10 +1057,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "puri",
@@ -1312,10 +1072,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "dhenkanal",
@@ -1330,10 +1087,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "puri",
@@ -1347,10 +1101,7 @@
     "slug": "puri-to-koraput",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "koraput",
@@ -1364,10 +1115,7 @@
     "slug": "koraput-to-puri",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "puri",
@@ -1381,10 +1129,7 @@
     "slug": "puri-to-rayagada",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "rayagada",
@@ -1398,10 +1143,7 @@
     "slug": "rayagada-to-puri",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "puri",
@@ -1416,10 +1158,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "angul",
@@ -1434,10 +1173,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "puri",
@@ -1452,10 +1188,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "jharsuguda",
@@ -1470,10 +1203,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "puri",
@@ -1488,10 +1218,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "baripada",
@@ -1506,10 +1233,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "puri",
@@ -1524,10 +1248,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "jeypore",
@@ -1542,10 +1263,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "puri",
@@ -1557,10 +1275,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "puri-to-gopalpur",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -1572,10 +1287,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "gopalpur-to-puri",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "cuttack",
@@ -1589,10 +1301,7 @@
     "slug": "cuttack-to-rourkela",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "rourkela",
@@ -1606,10 +1315,7 @@
     "slug": "rourkela-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "cuttack",
@@ -1624,10 +1330,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "berhampur",
@@ -1642,10 +1345,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "cuttack",
@@ -1660,10 +1360,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "chilika",
@@ -1678,10 +1375,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "cuttack",
@@ -1696,10 +1390,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "koraput",
@@ -1714,10 +1405,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "cuttack",
@@ -1732,10 +1420,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "rayagada",
@@ -1750,10 +1435,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "cuttack",
@@ -1767,10 +1449,7 @@
     "slug": "cuttack-to-jharsuguda",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "jharsuguda",
@@ -1784,10 +1463,7 @@
     "slug": "jharsuguda-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "cuttack",
@@ -1802,10 +1478,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "jeypore",
@@ -1820,10 +1493,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "cuttack",
@@ -1838,10 +1508,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "gopalpur",
@@ -1856,10 +1523,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "rourkela",
@@ -1874,10 +1538,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "berhampur",
@@ -1892,10 +1553,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "rourkela",
@@ -1907,10 +1565,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "rourkela-to-balasore",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "balasore",
@@ -1922,10 +1577,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "balasore-to-rourkela",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "rourkela",
@@ -1940,10 +1592,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "konark",
@@ -1958,10 +1607,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "rourkela",
@@ -1976,10 +1622,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "chilika",
@@ -1994,10 +1637,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "rourkela",
@@ -2009,10 +1649,7 @@
     "distance": 250,
     "duration": "4-6",
     "slug": "rourkela-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    "via": []
   },
   {
     "from": "dhenkanal",
@@ -2024,10 +1661,7 @@
     "distance": 250,
     "duration": "4-6",
     "slug": "dhenkanal-to-rourkela",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    "via": []
   },
   {
     "from": "rourkela",
@@ -2039,10 +1673,7 @@
     "distance": 540,
     "duration": "10-11",
     "slug": "rourkela-to-koraput",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    "via": []
   },
   {
     "from": "koraput",
@@ -2054,10 +1685,7 @@
     "distance": 540,
     "duration": "10-11",
     "slug": "koraput-to-rourkela",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    "via": []
   },
   {
     "from": "rourkela",
@@ -2069,10 +1697,7 @@
     "distance": 475,
     "duration": "9-10",
     "slug": "rourkela-to-rayagada",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    "via": []
   },
   {
     "from": "rayagada",
@@ -2084,10 +1709,7 @@
     "distance": 475,
     "duration": "9-10",
     "slug": "rayagada-to-rourkela",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    "via": []
   },
   {
     "from": "rourkela",
@@ -2099,10 +1721,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "rourkela-to-angul",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "angul",
@@ -2114,10 +1733,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "angul-to-rourkela",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "rourkela",
@@ -2129,10 +1745,7 @@
     "distance": 255,
     "duration": "4-6",
     "slug": "rourkela-to-baripada",
-    "via": [],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    "via": []
   },
   {
     "from": "baripada",
@@ -2144,10 +1757,7 @@
     "distance": 255,
     "duration": "4-6",
     "slug": "baripada-to-rourkela",
-    "via": [],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    "via": []
   },
   {
     "from": "rourkela",
@@ -2159,10 +1769,7 @@
     "distance": 540,
     "duration": "10-11",
     "slug": "rourkela-to-jeypore",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    "via": []
   },
   {
     "from": "jeypore",
@@ -2174,10 +1781,7 @@
     "distance": 540,
     "duration": "10-11",
     "slug": "jeypore-to-rourkela",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    "via": []
   },
   {
     "from": "rourkela",
@@ -2192,10 +1796,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "gopalpur",
@@ -2210,10 +1811,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "sambalpur",
@@ -2225,10 +1823,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "sambalpur-to-berhampur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "berhampur",
@@ -2240,10 +1835,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "berhampur-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2257,10 +1849,7 @@
     "slug": "sambalpur-to-balasore",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "balasore",
@@ -2274,10 +1863,7 @@
     "slug": "balasore-to-sambalpur",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "sambalpur",
@@ -2292,10 +1878,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "konark",
@@ -2310,10 +1893,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "sambalpur",
@@ -2325,10 +1905,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "sambalpur-to-chilika",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "chilika",
@@ -2340,10 +1917,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "chilika-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2355,10 +1929,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "sambalpur-to-koraput",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "koraput",
@@ -2370,10 +1941,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "koraput-to-sambalpur",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2385,10 +1953,7 @@
     "distance": 335,
     "duration": "6-7",
     "slug": "sambalpur-to-rayagada",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "rayagada",
@@ -2400,10 +1965,7 @@
     "distance": 335,
     "duration": "6-7",
     "slug": "rayagada-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2415,10 +1977,7 @@
     "distance": 370,
     "duration": "7-8",
     "slug": "sambalpur-to-baripada",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    "via": []
   },
   {
     "from": "baripada",
@@ -2430,10 +1989,7 @@
     "distance": 370,
     "duration": "7-8",
     "slug": "baripada-to-sambalpur",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2445,10 +2001,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "sambalpur-to-jeypore",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "jeypore",
@@ -2460,10 +2013,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "jeypore-to-sambalpur",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2475,10 +2025,7 @@
     "distance": 340,
     "duration": "6-8",
     "slug": "sambalpur-to-gopalpur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -2490,10 +2037,7 @@
     "distance": 340,
     "duration": "6-8",
     "slug": "gopalpur-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    "via": []
   },
   {
     "from": "berhampur",
@@ -2508,10 +2052,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "balasore",
@@ -2526,10 +2067,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "berhampur",
@@ -2543,10 +2081,7 @@
     "slug": "berhampur-to-konark",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "konark",
@@ -2560,10 +2095,7 @@
     "slug": "konark-to-berhampur",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "berhampur",
@@ -2578,10 +2110,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "dhenkanal",
@@ -2596,10 +2125,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "berhampur",
@@ -2611,10 +2137,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "berhampur-to-koraput",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "koraput",
@@ -2626,10 +2149,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "koraput-to-berhampur",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "berhampur",
@@ -2641,10 +2161,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "berhampur-to-rayagada",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "rayagada",
@@ -2656,10 +2173,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "rayagada-to-berhampur",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "berhampur",
@@ -2671,10 +2185,7 @@
     "distance": 225,
     "duration": "4-5",
     "slug": "berhampur-to-angul",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "angul",
@@ -2686,10 +2197,7 @@
     "distance": 225,
     "duration": "4-5",
     "slug": "angul-to-berhampur",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "berhampur",
@@ -2701,10 +2209,7 @@
     "distance": 375,
     "duration": "7-8",
     "slug": "berhampur-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -2716,10 +2221,7 @@
     "distance": 375,
     "duration": "7-8",
     "slug": "jharsuguda-to-berhampur",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "berhampur",
@@ -2734,10 +2236,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "baripada",
@@ -2752,10 +2251,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "berhampur",
@@ -2767,10 +2263,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "berhampur-to-jeypore",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "jeypore",
@@ -2782,10 +2275,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "jeypore-to-berhampur",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "balasore",
@@ -2800,10 +2290,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "konark",
@@ -2818,10 +2305,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "balasore",
@@ -2836,10 +2320,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "chilika",
@@ -2854,10 +2335,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "balasore",
@@ -2871,10 +2349,7 @@
     "slug": "balasore-to-dhenkanal",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "dhenkanal",
@@ -2888,10 +2363,7 @@
     "slug": "dhenkanal-to-balasore",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "balasore",
@@ -2906,10 +2378,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "koraput",
@@ -2924,10 +2393,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "balasore",
@@ -2942,10 +2408,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "rayagada",
@@ -2960,10 +2423,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "balasore",
@@ -2977,10 +2437,7 @@
     "slug": "balasore-to-angul",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "angul",
@@ -2994,10 +2451,7 @@
     "slug": "angul-to-balasore",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "balasore",
@@ -3009,10 +2463,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "balasore-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -3024,10 +2475,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "jharsuguda-to-balasore",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "balasore",
@@ -3042,10 +2490,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "jeypore",
@@ -3060,10 +2505,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "balasore",
@@ -3078,10 +2520,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "gopalpur",
@@ -3096,10 +2535,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "konark",
@@ -3114,10 +2550,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "dhenkanal",
@@ -3132,10 +2565,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "konark",
@@ -3150,10 +2580,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "koraput",
@@ -3168,10 +2595,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "konark",
@@ -3186,10 +2610,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "rayagada",
@@ -3204,10 +2625,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "konark",
@@ -3222,10 +2640,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "angul",
@@ -3240,10 +2655,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "konark",
@@ -3258,10 +2670,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "jharsuguda",
@@ -3276,10 +2685,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "konark",
@@ -3294,10 +2700,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "baripada",
@@ -3312,10 +2715,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "konark",
@@ -3330,10 +2730,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jeypore",
@@ -3348,10 +2745,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "konark",
@@ -3365,10 +2759,7 @@
     "slug": "konark-to-gopalpur",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "gopalpur",
@@ -3382,10 +2773,7 @@
     "slug": "gopalpur-to-konark",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "chilika",
@@ -3400,10 +2788,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "dhenkanal",
@@ -3418,10 +2803,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "chilika",
@@ -3433,10 +2815,7 @@
     "distance": 375,
     "duration": "7-8",
     "slug": "chilika-to-koraput",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "koraput",
@@ -3448,10 +2827,7 @@
     "distance": 375,
     "duration": "7-8",
     "slug": "koraput-to-chilika",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "chilika",
@@ -3463,10 +2839,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "chilika-to-rayagada",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "rayagada",
@@ -3478,10 +2851,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "rayagada-to-chilika",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "chilika",
@@ -3493,10 +2863,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "chilika-to-angul",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "angul",
@@ -3508,10 +2875,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "angul-to-chilika",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "chilika",
@@ -3526,10 +2890,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "jharsuguda",
@@ -3544,10 +2905,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "chilika",
@@ -3562,10 +2920,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "baripada",
@@ -3580,10 +2935,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "chilika",
@@ -3595,10 +2947,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "chilika-to-jeypore",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "jeypore",
@@ -3610,10 +2959,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "jeypore-to-chilika",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "chilika",
@@ -3625,10 +2971,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "chilika-to-gopalpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -3640,10 +2983,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "gopalpur-to-chilika",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "dhenkanal",
@@ -3658,10 +2998,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "koraput",
@@ -3676,10 +3013,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "dhenkanal",
@@ -3694,10 +3028,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "rayagada",
@@ -3712,10 +3043,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "dhenkanal",
@@ -3727,10 +3055,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "dhenkanal-to-angul",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "angul",
@@ -3742,10 +3067,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "angul-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "dhenkanal",
@@ -3757,10 +3079,7 @@
     "distance": 280,
     "duration": "5-6",
     "slug": "dhenkanal-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -3772,10 +3091,7 @@
     "distance": 280,
     "duration": "5-6",
     "slug": "jharsuguda-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    "via": []
   },
   {
     "from": "dhenkanal",
@@ -3789,10 +3105,7 @@
     "slug": "dhenkanal-to-baripada",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "baripada",
@@ -3806,10 +3119,7 @@
     "slug": "baripada-to-dhenkanal",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "dhenkanal",
@@ -3824,10 +3134,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "jeypore",
@@ -3842,10 +3149,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "dhenkanal",
@@ -3860,10 +3164,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "gopalpur",
@@ -3878,10 +3179,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "koraput",
@@ -3893,10 +3191,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "koraput-to-rayagada",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "rayagada",
@@ -3908,10 +3203,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "rayagada-to-koraput",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "koraput",
@@ -3923,10 +3215,7 @@
     "distance": 430,
     "duration": "8-9",
     "slug": "koraput-to-angul",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "angul",
@@ -3938,10 +3227,7 @@
     "distance": 430,
     "duration": "8-9",
     "slug": "angul-to-koraput",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "koraput",
@@ -3953,10 +3239,7 @@
     "distance": 465,
     "duration": "8-10",
     "slug": "koraput-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -3968,10 +3251,7 @@
     "distance": 465,
     "duration": "8-10",
     "slug": "jharsuguda-to-koraput",
-    "via": [],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    "via": []
   },
   {
     "from": "koraput",
@@ -3986,10 +3266,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "baripada",
@@ -4004,10 +3281,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "koraput",
@@ -4019,10 +3293,7 @@
     "distance": 310,
     "duration": "5-7",
     "slug": "koraput-to-gopalpur",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -4034,10 +3305,7 @@
     "distance": 310,
     "duration": "5-7",
     "slug": "gopalpur-to-koraput",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    "via": []
   },
   {
     "from": "rayagada",
@@ -4049,10 +3317,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "rayagada-to-angul",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "angul",
@@ -4064,10 +3329,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "angul-to-rayagada",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "rayagada",
@@ -4079,10 +3341,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "rayagada-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -4094,10 +3353,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "jharsuguda-to-rayagada",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "rayagada",
@@ -4112,10 +3368,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "baripada",
@@ -4130,10 +3383,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "rayagada",
@@ -4145,10 +3395,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "rayagada-to-jeypore",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "jeypore",
@@ -4160,10 +3407,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "jeypore-to-rayagada",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "rayagada",
@@ -4175,10 +3419,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "rayagada-to-gopalpur",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -4190,10 +3431,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "gopalpur-to-rayagada",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "angul",
@@ -4205,10 +3443,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "angul-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -4220,10 +3455,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "jharsuguda-to-angul",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "angul",
@@ -4235,10 +3467,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "angul-to-baripada",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "baripada",
@@ -4250,10 +3479,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "baripada-to-angul",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "angul",
@@ -4265,10 +3491,7 @@
     "distance": 440,
     "duration": "8-9",
     "slug": "angul-to-jeypore",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    "via": []
   },
   {
     "from": "jeypore",
@@ -4280,10 +3503,7 @@
     "distance": 440,
     "duration": "8-9",
     "slug": "jeypore-to-angul",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    "via": []
   },
   {
     "from": "angul",
@@ -4295,10 +3515,7 @@
     "distance": 235,
     "duration": "4-6",
     "slug": "angul-to-gopalpur",
-    "via": [],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -4310,10 +3527,7 @@
     "distance": 235,
     "duration": "4-6",
     "slug": "gopalpur-to-angul",
-    "via": [],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -4327,10 +3541,7 @@
     "slug": "jharsuguda-to-baripada",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "baripada",
@@ -4344,10 +3555,7 @@
     "slug": "baripada-to-jharsuguda",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "jharsuguda",
@@ -4359,10 +3567,7 @@
     "distance": 470,
     "duration": "9-10",
     "slug": "jharsuguda-to-jeypore",
-    "via": [],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    "via": []
   },
   {
     "from": "jeypore",
@@ -4374,10 +3579,7 @@
     "distance": 470,
     "duration": "9-10",
     "slug": "jeypore-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    "via": []
   },
   {
     "from": "jharsuguda",
@@ -4389,10 +3591,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "jharsuguda-to-gopalpur",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -4404,10 +3603,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "gopalpur-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "baripada",
@@ -4422,10 +3618,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "jeypore",
@@ -4440,10 +3633,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "baripada",
@@ -4458,10 +3648,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "gopalpur",
@@ -4476,10 +3663,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "jeypore",
@@ -4491,10 +3675,7 @@
     "distance": 330,
     "duration": "6-7",
     "slug": "jeypore-to-gopalpur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    "via": []
   },
   {
     "from": "gopalpur",
@@ -4506,9 +3687,6 @@
     "distance": 330,
     "duration": "6-7",
     "slug": "gopalpur-to-jeypore",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    "via": []
   }
 ]

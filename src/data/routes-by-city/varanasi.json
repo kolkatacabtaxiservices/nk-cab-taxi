@@ -13,10 +13,7 @@
       "Gaya",
       "Dhanbad",
       "NH 19"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15300
+    ]
   },
   {
     "from": "varanasi",
@@ -30,10 +27,7 @@
     "slug": "varanasi-to-gaya",
     "via": [
       "NH 2"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "varanasi",
@@ -47,10 +41,7 @@
     "slug": "varanasi-to-prayagraj",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "varanasi",
@@ -64,10 +55,7 @@
     "slug": "varanasi-to-patna",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "varanasi",
@@ -83,10 +71,7 @@
       "Gaya",
       "Kolkata",
       "NH 16"
-    ],
-    "priceSaloon": 14200,
-    "priceSuv": 18200,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "varanasi",
@@ -101,10 +86,7 @@
     "via": [
       "Gaya",
       "NH 19"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "varanasi",
@@ -118,10 +100,7 @@
     "slug": "varanasi-to-muzaffarpur",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5800,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "varanasi",
@@ -136,10 +115,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16600
+    ]
   },
   {
     "from": "varanasi",
@@ -154,10 +130,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "varanasi",
@@ -172,10 +145,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "varanasi",
@@ -190,10 +160,7 @@
     "via": [
       "Gaya",
       "Dhanbad"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "varanasi",
@@ -208,10 +175,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "varanasi",
@@ -226,10 +190,7 @@
     "via": [
       "Jamshedpur",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "varanasi",
@@ -244,10 +205,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "varanasi",
@@ -262,10 +220,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "varanasi",
@@ -280,10 +235,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "varanasi",
@@ -298,10 +250,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "varanasi",
@@ -316,10 +265,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -334,10 +280,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "varanasi",
@@ -352,10 +295,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "varanasi",
@@ -370,10 +310,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "varanasi",
@@ -388,10 +325,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "varanasi",
@@ -406,10 +340,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "varanasi",
@@ -424,10 +355,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "varanasi",
@@ -442,10 +370,7 @@
     "via": [
       "Asansol",
       "Gaya"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "varanasi",
@@ -460,10 +385,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "varanasi",
@@ -478,10 +400,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "varanasi",
@@ -496,10 +415,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "varanasi",
@@ -514,10 +430,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18700
+    ]
   },
   {
     "from": "varanasi",
@@ -532,10 +445,7 @@
     "via": [
       "Asansol",
       "Gaya"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "varanasi",
@@ -550,10 +460,7 @@
     "via": [
       "Asansol",
       "Gaya"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "varanasi",
@@ -568,10 +475,7 @@
     "via": [
       "Asansol",
       "Gaya"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "varanasi",
@@ -586,10 +490,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "varanasi",
@@ -604,10 +505,7 @@
     "via": [
       "Midnapore",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "varanasi",
@@ -622,10 +520,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "varanasi",
@@ -640,10 +535,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -658,10 +550,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "varanasi",
@@ -676,10 +565,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "varanasi",
@@ -694,10 +580,7 @@
     "via": [
       "Malda",
       "Patna"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "varanasi",
@@ -712,10 +595,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "varanasi",
@@ -730,10 +610,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -748,10 +625,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "varanasi",
@@ -766,10 +640,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "varanasi",
@@ -784,10 +655,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "varanasi",
@@ -802,10 +670,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -820,10 +685,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -838,10 +700,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -856,10 +715,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -874,10 +730,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "varanasi",
@@ -892,10 +745,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -910,10 +760,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "varanasi",
@@ -928,10 +775,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "varanasi",
@@ -946,10 +790,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "varanasi",
@@ -964,10 +805,7 @@
     "via": [
       "Asansol",
       "Bardhaman"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -982,10 +820,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "varanasi",
@@ -1000,10 +835,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -1018,10 +850,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "varanasi",
@@ -1036,10 +865,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "varanasi",
@@ -1054,10 +880,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "varanasi",
@@ -1072,10 +895,7 @@
     "via": [
       "Dhanbad",
       "Bardhaman"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "varanasi",
@@ -1090,10 +910,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -1108,10 +925,7 @@
     "via": [
       "Hazaribagh",
       "Midnapore"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "varanasi",
@@ -1126,10 +940,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "varanasi",
@@ -1144,10 +955,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "varanasi",
@@ -1162,10 +970,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -1180,10 +985,7 @@
     "via": [
       "Deoghar",
       "Gaya"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "varanasi",
@@ -1198,10 +1000,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "varanasi",
@@ -1216,10 +1015,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "varanasi",
@@ -1234,10 +1030,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "varanasi",
@@ -1252,10 +1045,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "varanasi",
@@ -1270,10 +1060,7 @@
     "via": [
       "Deoghar",
       "Gaya"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "varanasi",
@@ -1288,10 +1075,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "varanasi",
@@ -1306,10 +1090,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11200,
-    "priceSuv": 14400,
-    "priceTempo": 19200
+    ]
   },
   {
     "from": "varanasi",
@@ -1324,10 +1105,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "varanasi",
@@ -1342,10 +1120,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "varanasi",
@@ -1357,10 +1132,7 @@
     "distance": 535,
     "duration": "10-11",
     "slug": "varanasi-to-sambalpur",
-    "via": [],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1375,10 +1147,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "varanasi",
@@ -1393,10 +1162,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "varanasi",
@@ -1411,10 +1177,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "varanasi",
@@ -1429,10 +1192,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "varanasi",
@@ -1447,10 +1207,7 @@
     "via": [
       "Cuttack",
       "Ranchi"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "varanasi",
@@ -1465,10 +1222,7 @@
     "via": [
       "Gaya",
       "Ranchi"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "varanasi",
@@ -1483,10 +1237,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "varanasi",
@@ -1501,10 +1252,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "varanasi",
@@ -1516,10 +1264,7 @@
     "distance": 510,
     "duration": "9-11",
     "slug": "varanasi-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1534,10 +1279,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "varanasi",
@@ -1552,10 +1294,7 @@
     "via": [
       "Gaya",
       "Ranchi"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "varanasi",
@@ -1570,10 +1309,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "varanasi",
@@ -1588,10 +1324,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "varanasi",
@@ -1606,10 +1339,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "varanasi",
@@ -1624,10 +1354,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "varanasi",
@@ -1642,10 +1369,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "varanasi",
@@ -1659,10 +1383,7 @@
     "slug": "varanasi-to-hazaribagh",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "varanasi",
@@ -1677,10 +1398,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "varanasi",
@@ -1695,10 +1413,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "varanasi",
@@ -1713,10 +1428,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "varanasi",
@@ -1728,10 +1440,7 @@
     "distance": 265,
     "duration": "5-6",
     "slug": "varanasi-to-palamu",
-    "via": [],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1743,10 +1452,7 @@
     "distance": 320,
     "duration": "6-7",
     "slug": "varanasi-to-netarhat",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1758,10 +1464,7 @@
     "distance": 255,
     "duration": "4-6",
     "slug": "varanasi-to-betla",
-    "via": [],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1776,10 +1479,7 @@
     "via": [
       "Deoghar",
       "Gaya"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "varanasi",
@@ -1794,10 +1494,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "varanasi",
@@ -1812,10 +1509,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "varanasi",
@@ -1830,10 +1524,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "varanasi",
@@ -1845,10 +1536,7 @@
     "distance": 310,
     "duration": "5-7",
     "slug": "varanasi-to-latehar",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1863,10 +1551,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "varanasi",
@@ -1881,10 +1566,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "varanasi",
@@ -1899,10 +1581,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "varanasi",
@@ -1914,10 +1593,7 @@
     "distance": 380,
     "duration": "7-8",
     "slug": "varanasi-to-gumla",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1931,10 +1607,7 @@
     "slug": "varanasi-to-simdega",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "varanasi",
@@ -1948,10 +1621,7 @@
     "slug": "varanasi-to-chatra",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "varanasi",
@@ -1963,10 +1633,7 @@
     "distance": 350,
     "duration": "6-8",
     "slug": "varanasi-to-lohardaga",
-    "via": [],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "varanasi",
@@ -1981,10 +1648,7 @@
     "via": [
       "Deoghar",
       "Gaya"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "varanasi",
@@ -1999,10 +1663,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "varanasi",
@@ -2017,10 +1678,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "varanasi",
@@ -2035,10 +1693,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "varanasi",
@@ -2053,10 +1708,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "varanasi",
@@ -2071,9 +1723,6 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   }
 ]

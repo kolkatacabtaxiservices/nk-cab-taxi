@@ -9,10 +9,7 @@
     "distance": 609,
     "duration": "12-14",
     "slug": "sambalpur-to-kolkata",
-    "via": [],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -24,10 +21,7 @@
     "distance": 325,
     "duration": "6-8",
     "slug": "sambalpur-to-ranchi",
-    "via": [],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8900
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -39,10 +33,7 @@
     "distance": 302,
     "duration": "6-8",
     "slug": "sambalpur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -54,10 +45,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "sambalpur-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -69,10 +57,7 @@
     "distance": 155,
     "duration": "3-4",
     "slug": "sambalpur-to-rourkela",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -86,10 +71,7 @@
     "slug": "sambalpur-to-cuttack",
     "via": [
       "NH 53"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 5000,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "sambalpur",
@@ -103,10 +85,7 @@
     "slug": "sambalpur-to-angul",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "sambalpur",
@@ -120,10 +99,7 @@
     "slug": "sambalpur-to-dhenkanal",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "sambalpur",
@@ -138,10 +114,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "sambalpur",
@@ -156,10 +129,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "sambalpur",
@@ -174,10 +144,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "sambalpur",
@@ -192,10 +159,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "sambalpur",
@@ -210,10 +174,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "sambalpur",
@@ -227,10 +188,7 @@
     "slug": "sambalpur-to-kharagpur",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "sambalpur",
@@ -245,10 +203,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "sambalpur",
@@ -263,10 +218,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "sambalpur",
@@ -281,10 +233,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "sambalpur",
@@ -299,10 +248,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "sambalpur",
@@ -317,10 +263,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "sambalpur",
@@ -335,10 +278,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "sambalpur",
@@ -353,10 +293,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "sambalpur",
@@ -370,10 +307,7 @@
     "slug": "sambalpur-to-midnapore",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "sambalpur",
@@ -388,10 +322,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "sambalpur",
@@ -406,10 +337,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "sambalpur",
@@ -424,10 +352,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "sambalpur",
@@ -442,10 +367,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "sambalpur",
@@ -460,10 +382,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 17000,
-    "priceTempo": 22700
+    ]
   },
   {
     "from": "sambalpur",
@@ -478,10 +397,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "sambalpur",
@@ -496,10 +412,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "sambalpur",
@@ -514,10 +427,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "sambalpur",
@@ -532,10 +442,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "sambalpur",
@@ -550,10 +457,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "sambalpur",
@@ -568,10 +472,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "sambalpur",
@@ -586,10 +487,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "sambalpur",
@@ -604,10 +502,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "sambalpur",
@@ -622,10 +517,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "sambalpur",
@@ -640,10 +532,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "sambalpur",
@@ -658,10 +547,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 13100,
-    "priceSuv": 16800,
-    "priceTempo": 22400
+    ]
   },
   {
     "from": "sambalpur",
@@ -676,10 +562,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "sambalpur",
@@ -694,10 +577,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "sambalpur",
@@ -712,10 +592,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "sambalpur",
@@ -730,10 +607,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "sambalpur",
@@ -748,10 +622,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "sambalpur",
@@ -766,10 +637,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "sambalpur",
@@ -784,10 +652,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "sambalpur",
@@ -802,10 +667,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "sambalpur",
@@ -820,10 +682,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "sambalpur",
@@ -838,10 +697,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "sambalpur",
@@ -856,10 +712,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "sambalpur",
@@ -874,10 +727,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "sambalpur",
@@ -892,10 +742,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "sambalpur",
@@ -910,10 +757,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "sambalpur",
@@ -928,10 +772,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "sambalpur",
@@ -946,10 +787,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "sambalpur",
@@ -964,10 +802,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "sambalpur",
@@ -982,10 +817,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "sambalpur",
@@ -1000,10 +832,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "sambalpur",
@@ -1018,10 +847,7 @@
     "via": [
       "Kharagpur",
       "Kolkata"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "sambalpur",
@@ -1036,10 +862,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "sambalpur",
@@ -1054,10 +877,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "sambalpur",
@@ -1072,10 +892,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1090,10 +907,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "sambalpur",
@@ -1108,10 +922,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1126,10 +937,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "sambalpur",
@@ -1144,10 +952,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1162,10 +967,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1180,10 +982,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1198,10 +997,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "sambalpur",
@@ -1216,10 +1012,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1234,10 +1027,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1252,10 +1042,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "sambalpur",
@@ -1270,10 +1057,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "sambalpur",
@@ -1288,10 +1072,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "sambalpur",
@@ -1306,10 +1087,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "sambalpur",
@@ -1321,10 +1099,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "sambalpur-to-berhampur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1338,10 +1113,7 @@
     "slug": "sambalpur-to-balasore",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1356,10 +1128,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "sambalpur",
@@ -1371,10 +1140,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "sambalpur-to-chilika",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1386,10 +1152,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "sambalpur-to-koraput",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1401,10 +1164,7 @@
     "distance": 335,
     "duration": "6-7",
     "slug": "sambalpur-to-rayagada",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1416,10 +1176,7 @@
     "distance": 370,
     "duration": "7-8",
     "slug": "sambalpur-to-baripada",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1431,10 +1188,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "sambalpur-to-jeypore",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1446,10 +1200,7 @@
     "distance": 340,
     "duration": "6-8",
     "slug": "sambalpur-to-gopalpur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1461,10 +1212,7 @@
     "distance": 350,
     "duration": "6-8",
     "slug": "sambalpur-to-jamshedpur",
-    "via": [],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1479,10 +1227,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "sambalpur",
@@ -1497,10 +1242,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "sambalpur",
@@ -1514,10 +1256,7 @@
     "slug": "sambalpur-to-hazaribagh",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "sambalpur",
@@ -1532,10 +1271,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "sambalpur",
@@ -1550,10 +1286,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1568,10 +1301,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "sambalpur",
@@ -1583,10 +1313,7 @@
     "distance": 335,
     "duration": "6-7",
     "slug": "sambalpur-to-palamu",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1598,10 +1325,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "sambalpur-to-netarhat",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1613,10 +1337,7 @@
     "distance": 350,
     "duration": "6-8",
     "slug": "sambalpur-to-betla",
-    "via": [],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1631,10 +1352,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1646,10 +1364,7 @@
     "distance": 295,
     "duration": "5-7",
     "slug": "sambalpur-to-chaibasa",
-    "via": [],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1664,10 +1379,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1682,10 +1394,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "sambalpur",
@@ -1697,10 +1406,7 @@
     "distance": 330,
     "duration": "6-7",
     "slug": "sambalpur-to-latehar",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1712,10 +1418,7 @@
     "distance": 345,
     "duration": "6-8",
     "slug": "sambalpur-to-tatanagar",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1727,10 +1430,7 @@
     "distance": 345,
     "duration": "6-8",
     "slug": "sambalpur-to-adityapur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1744,10 +1444,7 @@
     "slug": "sambalpur-to-khunti",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "sambalpur",
@@ -1759,10 +1456,7 @@
     "distance": 245,
     "duration": "4-6",
     "slug": "sambalpur-to-gumla",
-    "via": [],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1774,10 +1468,7 @@
     "distance": 190,
     "duration": "3-5",
     "slug": "sambalpur-to-simdega",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1792,10 +1483,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "sambalpur",
@@ -1807,10 +1495,7 @@
     "distance": 305,
     "duration": "5-7",
     "slug": "sambalpur-to-lohardaga",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -1825,10 +1510,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "sambalpur",
@@ -1843,10 +1525,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1861,10 +1540,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1878,10 +1554,7 @@
     "slug": "sambalpur-to-seraikela",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "sambalpur",
@@ -1896,10 +1569,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "sambalpur",
@@ -1914,10 +1584,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "sambalpur",
@@ -1932,10 +1599,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "sambalpur",
@@ -1950,10 +1614,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "sambalpur",
@@ -1968,10 +1629,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "sambalpur",
@@ -1986,10 +1644,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "sambalpur",
@@ -2001,10 +1656,7 @@
     "distance": 535,
     "duration": "10-11",
     "slug": "sambalpur-to-varanasi",
-    "via": [],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    "via": []
   },
   {
     "from": "sambalpur",
@@ -2018,9 +1670,6 @@
     "slug": "sambalpur-to-prayagraj",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   }
 ]

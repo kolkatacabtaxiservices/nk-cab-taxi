@@ -1,13 +1,13 @@
-﻿{
+{
   "id": "/",
   "name": "NK Cab & Taxi — East India One-Way Specialist",
   "short_name": "NK Cab Taxi",
-  "description": "NK Cab & Taxi (Est. 2019) — Kolkata's one-way drop taxi specialist. Police-verified drivers, AC fleet. Outstation ₹12/km, Airport ₹1,800. Call +919883619471.",
+  "description": "NK Cab & Taxi (Est. 2019) — Kolkata's one-way drop taxi specialist. Police-verified drivers, AC fleet. Outstation cabs, airport transfers and local hire. Call +919883619471.",
   "start_url": "/?source=pwa",
   "display": "standalone",
   "display_override": ["standalone", "browser"],
   "background_color": "#0D1B2A",
-  "theme_color": "#FF6B00",
+  "theme_color": "#9f1239",
   "orientation": "portrait",
   "scope": "/",
   "lang": "en-IN",

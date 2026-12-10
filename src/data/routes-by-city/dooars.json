@@ -9,10 +9,7 @@
     "distance": 613,
     "duration": "12-14",
     "slug": "dooars-to-kolkata",
-    "via": [],
-    "priceSaloon": 8200,
-    "priceSuv": 10600,
-    "priceTempo": 14000
+    "via": []
   },
   {
     "from": "dooars",
@@ -24,10 +21,7 @@
     "distance": 721,
     "duration": "14-16",
     "slug": "dooars-to-ranchi",
-    "via": [],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16000
+    "via": []
   },
   {
     "from": "dooars",
@@ -39,10 +33,7 @@
     "distance": 1040,
     "duration": "20-22",
     "slug": "dooars-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 21700
+    "via": []
   },
   {
     "from": "dooars",
@@ -56,10 +47,7 @@
     "slug": "dooars-to-siliguri",
     "via": [
       "Malbazar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "dooars",
@@ -74,10 +62,7 @@
     "via": [
       "NH 31C",
       "Siliguri"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "dooars",
@@ -91,10 +76,7 @@
     "slug": "dooars-to-jalpaiguri",
     "via": [
       "NH 27"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "dooars",
@@ -108,10 +90,7 @@
     "slug": "dooars-to-alipurduar",
     "via": [
       "Forest Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "dooars",
@@ -126,10 +105,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "dooars",
@@ -144,10 +120,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "dooars",
@@ -162,10 +135,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "dooars",
@@ -180,10 +150,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "dooars",
@@ -198,10 +165,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "dooars",
@@ -215,10 +179,7 @@
     "slug": "dooars-to-malda",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "dooars",
@@ -233,10 +194,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "dooars",
@@ -248,10 +206,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "dooars-to-cooch-behar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "dooars",
@@ -266,10 +221,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "dooars",
@@ -284,10 +236,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "dooars",
@@ -302,10 +251,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "dooars",
@@ -320,10 +266,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "dooars",
@@ -338,10 +281,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "dooars",
@@ -356,10 +296,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "dooars",
@@ -374,10 +311,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "dooars",
@@ -392,10 +326,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "dooars",
@@ -410,10 +341,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "dooars",
@@ -428,10 +356,7 @@
     "via": [
       "Krishnanagar",
       "Kolkata"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "dooars",
@@ -446,10 +371,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "dooars",
@@ -464,10 +386,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "dooars",
@@ -482,10 +401,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "dooars",
@@ -500,10 +416,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "dooars",
@@ -518,10 +431,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "dooars",
@@ -536,10 +446,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "dooars",
@@ -554,10 +461,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "dooars",
@@ -571,10 +475,7 @@
     "slug": "dooars-to-raiganj",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "dooars",
@@ -586,10 +487,7 @@
     "distance": 235,
     "duration": "4-6",
     "slug": "dooars-to-balurghat",
-    "via": [],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "dooars",
@@ -604,10 +502,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "dooars",
@@ -622,10 +517,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "dooars",
@@ -640,10 +532,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "dooars",
@@ -658,10 +547,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "dooars",
@@ -676,10 +562,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "dooars",
@@ -694,10 +577,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "dooars",
@@ -712,10 +592,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "dooars",
@@ -730,10 +607,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "dooars",
@@ -748,10 +622,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "dooars",
@@ -766,10 +637,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "dooars",
@@ -784,10 +652,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "dooars",
@@ -802,10 +667,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "dooars",
@@ -820,10 +682,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "dooars",
@@ -838,10 +697,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "dooars",
@@ -856,10 +712,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "dooars",
@@ -874,10 +727,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "dooars",
@@ -892,10 +742,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "dooars",
@@ -910,10 +757,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "dooars",
@@ -928,10 +772,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "dooars",
@@ -946,10 +787,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "dooars",
@@ -964,10 +802,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "dooars",
@@ -982,10 +817,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "dooars",
@@ -1000,10 +832,7 @@
     "via": [
       "Kolkata",
       "Krishnanagar"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "dooars",
@@ -1018,10 +847,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "dooars",
@@ -1036,10 +862,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "dooars",
@@ -1054,10 +877,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "dooars",
@@ -1072,10 +892,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "dooars",
@@ -1090,10 +907,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "dooars",
@@ -1107,10 +921,7 @@
     "slug": "dooars-to-islampur",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "dooars",
@@ -1124,10 +935,7 @@
     "slug": "dooars-to-dalkhola",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "dooars",
@@ -1142,10 +950,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "dooars",
@@ -1160,10 +965,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "dooars",
@@ -1178,10 +980,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "dooars",
@@ -1196,10 +995,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "dooars",
@@ -1214,10 +1010,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "dooars",
@@ -1232,10 +1025,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "dooars",
@@ -1250,10 +1040,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 17000,
-    "priceTempo": 22700
+    ]
   },
   {
     "from": "dooars",
@@ -1268,10 +1055,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 15600,
-    "priceSuv": 20100,
-    "priceTempo": 26800
+    ]
   },
   {
     "from": "dooars",
@@ -1286,10 +1070,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "dooars",
@@ -1304,10 +1085,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 13700,
-    "priceSuv": 17600,
-    "priceTempo": 23500
+    ]
   },
   {
     "from": "dooars",
@@ -1322,10 +1100,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 14600,
-    "priceSuv": 18700,
-    "priceTempo": 25000
+    ]
   },
   {
     "from": "dooars",
@@ -1340,10 +1115,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "dooars",
@@ -1358,10 +1130,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 18300,
-    "priceSuv": 23600,
-    "priceTempo": 31400
+    ]
   },
   {
     "from": "dooars",
@@ -1376,10 +1145,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 17200,
-    "priceSuv": 22100,
-    "priceTempo": 29400
+    ]
   },
   {
     "from": "dooars",
@@ -1394,10 +1160,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "dooars",
@@ -1412,10 +1175,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16300,
-    "priceTempo": 21700
+    ]
   },
   {
     "from": "dooars",
@@ -1430,10 +1190,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "dooars",
@@ -1448,10 +1205,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 18500,
-    "priceSuv": 23800,
-    "priceTempo": 31700
+    ]
   },
   {
     "from": "dooars",
@@ -1466,10 +1220,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 15600,
-    "priceSuv": 20100,
-    "priceTempo": 26800
+    ]
   },
   {
     "from": "dooars",
@@ -1484,10 +1235,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "dooars",
@@ -1502,10 +1250,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "dooars",
@@ -1520,10 +1265,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "dooars",
@@ -1538,10 +1280,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "dooars",
@@ -1556,10 +1295,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "dooars",
@@ -1574,10 +1310,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "dooars",
@@ -1592,10 +1325,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "dooars",
@@ -1610,10 +1340,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "dooars",
@@ -1628,10 +1355,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "dooars",
@@ -1646,10 +1370,7 @@
     "via": [
       "Gaya",
       "Siliguri"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "dooars",
@@ -1664,10 +1385,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "dooars",
@@ -1682,10 +1400,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "dooars",
@@ -1700,10 +1415,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "dooars",
@@ -1718,10 +1430,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "dooars",
@@ -1736,10 +1445,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "dooars",
@@ -1754,10 +1460,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "dooars",
@@ -1772,10 +1475,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "dooars",
@@ -1790,10 +1490,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "dooars",
@@ -1808,10 +1505,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "dooars",
@@ -1826,10 +1520,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "dooars",
@@ -1844,10 +1535,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "dooars",
@@ -1862,10 +1550,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "dooars",
@@ -1880,10 +1565,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "dooars",
@@ -1898,10 +1580,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "dooars",
@@ -1916,10 +1595,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "dooars",
@@ -1934,10 +1610,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "dooars",
@@ -1952,10 +1625,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "dooars",
@@ -1970,10 +1640,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "dooars",
@@ -1988,10 +1655,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "dooars",
@@ -2006,10 +1670,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "dooars",
@@ -2024,10 +1685,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "dooars",
@@ -2042,10 +1700,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "dooars",
@@ -2060,10 +1715,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "dooars",
@@ -2078,9 +1730,6 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   }
 ]

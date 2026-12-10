@@ -12,10 +12,7 @@
     "via": [
       "Ranaghat",
       "NH 12"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -30,10 +27,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "chakdah",
@@ -48,10 +42,7 @@
     "via": [
       "Siliguri",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "chakdah",
@@ -66,10 +57,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "chakdah",
@@ -84,10 +72,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "chakdah",
@@ -101,10 +86,7 @@
     "slug": "chakdah-to-howrah",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -119,10 +101,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "chakdah",
@@ -134,10 +113,7 @@
     "distance": 100,
     "duration": "1-3",
     "slug": "chakdah-to-bardhaman",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -152,10 +128,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "chakdah",
@@ -169,10 +142,7 @@
     "slug": "chakdah-to-murshidabad",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "chakdah",
@@ -187,10 +157,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "chakdah",
@@ -205,10 +172,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "chakdah",
@@ -223,10 +187,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "chakdah",
@@ -241,10 +202,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "chakdah",
@@ -259,10 +217,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "chakdah",
@@ -277,10 +232,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "chakdah",
@@ -295,10 +247,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "chakdah",
@@ -312,10 +261,7 @@
     "slug": "chakdah-to-bishnupur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "chakdah",
@@ -330,10 +276,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "chakdah",
@@ -348,10 +291,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "chakdah",
@@ -366,10 +306,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "chakdah",
@@ -384,10 +321,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "chakdah",
@@ -402,10 +336,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "chakdah",
@@ -417,10 +348,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "chakdah-to-mayapur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -432,10 +360,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "chakdah-to-nabadwip",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -447,10 +372,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "chakdah-to-krishnanagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -465,10 +387,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "chakdah",
@@ -483,10 +402,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "chakdah",
@@ -501,10 +417,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "chakdah",
@@ -519,10 +432,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "chakdah",
@@ -537,10 +447,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "chakdah",
@@ -555,10 +462,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "chakdah",
@@ -573,10 +477,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "chakdah",
@@ -590,10 +491,7 @@
     "slug": "chakdah-to-baharampur",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "chakdah",
@@ -605,10 +503,7 @@
     "distance": 40,
     "duration": "0-2",
     "slug": "chakdah-to-hooghly",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -620,10 +515,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "chakdah-to-kolkata-airport",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -637,10 +529,7 @@
     "slug": "chakdah-to-salt-lake-kolkata",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -654,10 +543,7 @@
     "slug": "chakdah-to-new-town-kolkata",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -671,10 +557,7 @@
     "slug": "chakdah-to-satragachhi",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -689,10 +572,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -704,10 +584,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "chakdah-to-serampore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -719,10 +596,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "chakdah-to-chandannagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -734,10 +608,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "chakdah-to-tarkeshwar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -752,10 +623,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "chakdah",
@@ -770,10 +638,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -785,10 +650,7 @@
     "distance": 115,
     "duration": "2-3",
     "slug": "chakdah-to-arambagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -800,10 +662,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "chakdah-to-barasat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -815,10 +674,7 @@
     "distance": 25,
     "duration": "0-1",
     "slug": "chakdah-to-kalyani",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -830,10 +686,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "chakdah-to-bongaon",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -845,10 +698,7 @@
     "distance": 20,
     "duration": "0-1",
     "slug": "chakdah-to-ranaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -860,10 +710,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "chakdah-to-basirhat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -875,10 +722,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "chakdah-to-barrackpore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -890,10 +734,7 @@
     "distance": 75,
     "duration": "1-2",
     "slug": "chakdah-to-dum-dum",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -905,10 +746,7 @@
     "distance": 45,
     "duration": "0-2",
     "slug": "chakdah-to-habra",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -920,10 +758,7 @@
     "distance": 40,
     "duration": "0-2",
     "slug": "chakdah-to-naihati",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -938,10 +773,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "chakdah",
@@ -956,10 +788,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "chakdah",
@@ -974,10 +803,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "chakdah",
@@ -989,10 +815,7 @@
     "distance": 35,
     "duration": "0-2",
     "slug": "chakdah-to-kalna",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "chakdah",
@@ -1006,10 +829,7 @@
     "slug": "chakdah-to-katwa",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "chakdah",
@@ -1024,10 +844,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "chakdah",
@@ -1042,10 +859,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "chakdah",
@@ -1059,10 +873,7 @@
     "slug": "chakdah-to-lalbagh",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "chakdah",
@@ -1076,10 +887,7 @@
     "slug": "chakdah-to-beldanga",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "chakdah",
@@ -1093,10 +901,7 @@
     "slug": "chakdah-to-karimpur",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "chakdah",
@@ -1111,10 +916,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "chakdah",
@@ -1129,10 +931,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "chakdah",
@@ -1147,10 +946,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "chakdah",
@@ -1165,10 +961,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "chakdah",
@@ -1183,10 +976,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "chakdah",
@@ -1201,10 +991,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "chakdah",
@@ -1219,10 +1006,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "chakdah",
@@ -1237,10 +1021,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "chakdah",
@@ -1255,10 +1036,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "chakdah",
@@ -1273,10 +1051,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "chakdah",
@@ -1291,10 +1066,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16300,
-    "priceTempo": 21700
+    ]
   },
   {
     "from": "chakdah",
@@ -1309,10 +1081,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "chakdah",
@@ -1327,10 +1096,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "chakdah",
@@ -1345,10 +1111,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "chakdah",
@@ -1363,10 +1126,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "chakdah",
@@ -1381,10 +1141,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "chakdah",
@@ -1399,10 +1156,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16600
+    ]
   },
   {
     "from": "chakdah",
@@ -1417,10 +1171,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "chakdah",
@@ -1435,10 +1186,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "chakdah",
@@ -1453,10 +1201,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "chakdah",
@@ -1471,10 +1216,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "chakdah",
@@ -1489,10 +1231,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "chakdah",
@@ -1507,10 +1246,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "chakdah",
@@ -1525,10 +1261,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "chakdah",
@@ -1543,10 +1276,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "chakdah",
@@ -1561,10 +1291,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "chakdah",
@@ -1579,10 +1306,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "chakdah",
@@ -1597,10 +1321,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "chakdah",
@@ -1615,10 +1336,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "chakdah",
@@ -1633,10 +1351,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "chakdah",
@@ -1651,10 +1366,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "chakdah",
@@ -1669,10 +1381,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "chakdah",
@@ -1687,10 +1396,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "chakdah",
@@ -1705,10 +1411,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "chakdah",
@@ -1723,10 +1426,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "chakdah",
@@ -1741,10 +1441,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "chakdah",
@@ -1759,10 +1456,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "chakdah",
@@ -1777,10 +1471,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "chakdah",
@@ -1795,10 +1486,7 @@
     "via": [
       "Durgapur",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "chakdah",
@@ -1813,10 +1501,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "chakdah",
@@ -1831,10 +1516,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "chakdah",
@@ -1849,10 +1531,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "chakdah",
@@ -1867,10 +1546,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "chakdah",
@@ -1885,10 +1561,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "chakdah",
@@ -1903,10 +1576,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "chakdah",
@@ -1921,10 +1591,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "chakdah",
@@ -1939,10 +1606,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "chakdah",
@@ -1957,10 +1621,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "chakdah",
@@ -1975,10 +1636,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "chakdah",
@@ -1993,10 +1651,7 @@
     "via": [
       "Deoghar",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "chakdah",
@@ -2011,10 +1666,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "chakdah",
@@ -2029,9 +1681,6 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   }
 ]

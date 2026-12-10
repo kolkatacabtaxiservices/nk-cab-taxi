@@ -11,10 +11,7 @@
     "slug": "bagnan-to-kolkata",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "bagnan",
@@ -29,10 +26,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "bagnan",
@@ -47,10 +41,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "bagnan",
@@ -65,10 +56,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "bagnan",
@@ -83,10 +71,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "bagnan",
@@ -98,10 +83,7 @@
     "distance": 45,
     "duration": "0-2",
     "slug": "bagnan-to-howrah",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -113,10 +95,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "bagnan-to-kharagpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -130,10 +109,7 @@
     "slug": "bagnan-to-bardhaman",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -148,10 +124,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "bagnan",
@@ -166,10 +139,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bagnan",
@@ -184,10 +154,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "bagnan",
@@ -202,10 +169,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "bagnan",
@@ -220,10 +184,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "bagnan",
@@ -238,10 +199,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "bagnan",
@@ -253,10 +211,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "bagnan-to-midnapore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -268,10 +223,7 @@
     "distance": 150,
     "duration": "2-4",
     "slug": "bagnan-to-digha",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    "via": []
   },
   {
     "from": "bagnan",
@@ -286,10 +238,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "bagnan",
@@ -301,10 +250,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "bagnan-to-bishnupur",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "bagnan",
@@ -319,10 +265,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "bagnan",
@@ -337,10 +280,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "bagnan",
@@ -352,10 +292,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "bagnan-to-mandarmani",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "bagnan",
@@ -367,10 +304,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "bagnan-to-bakkhali",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "bagnan",
@@ -382,10 +316,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "bagnan-to-gangasagar",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -400,10 +331,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bagnan",
@@ -418,10 +346,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "bagnan",
@@ -436,10 +361,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bagnan",
@@ -451,10 +373,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "bagnan-to-diamond-harbour",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -466,10 +385,7 @@
     "distance": 70,
     "duration": "1-2",
     "slug": "bagnan-to-haldia",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -481,10 +397,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "bagnan-to-contai",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -496,10 +409,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "bagnan-to-tamluk",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -514,10 +424,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "bagnan",
@@ -532,10 +439,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "bagnan",
@@ -550,10 +454,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bagnan",
@@ -568,10 +469,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "bagnan",
@@ -586,10 +484,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -603,10 +498,7 @@
     "slug": "bagnan-to-kolkata-airport",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -620,10 +512,7 @@
     "slug": "bagnan-to-salt-lake-kolkata",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -637,10 +526,7 @@
     "slug": "bagnan-to-new-town-kolkata",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -652,10 +538,7 @@
     "distance": 40,
     "duration": "0-2",
     "slug": "bagnan-to-satragachhi",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -667,10 +550,7 @@
     "distance": 15,
     "duration": "0-1",
     "slug": "bagnan-to-uluberia",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -685,10 +565,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -703,10 +580,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -718,10 +592,7 @@
     "distance": 70,
     "duration": "1-2",
     "slug": "bagnan-to-tarkeshwar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -733,10 +604,7 @@
     "distance": 40,
     "duration": "0-2",
     "slug": "bagnan-to-kolaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -748,10 +616,7 @@
     "distance": 80,
     "duration": "1-3",
     "slug": "bagnan-to-arambagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -766,10 +631,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -784,10 +646,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -802,10 +661,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "bagnan",
@@ -820,10 +676,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "bagnan",
@@ -838,10 +691,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -856,10 +706,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -871,10 +718,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "bagnan-to-dum-dum",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -889,10 +733,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -907,10 +748,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -922,10 +760,7 @@
     "distance": 100,
     "duration": "1-3",
     "slug": "bagnan-to-kakdwip",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bagnan",
@@ -940,10 +775,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "bagnan",
@@ -958,10 +790,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bagnan",
@@ -976,10 +805,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -994,10 +820,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "bagnan",
@@ -1012,10 +835,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bagnan",
@@ -1030,10 +850,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "bagnan",
@@ -1048,10 +865,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "bagnan",
@@ -1066,10 +880,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bagnan",
@@ -1084,10 +895,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "bagnan",
@@ -1102,10 +910,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "bagnan",
@@ -1120,10 +925,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "bagnan",
@@ -1138,10 +940,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "bagnan",
@@ -1156,10 +955,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bagnan",
@@ -1174,10 +970,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "bagnan",
@@ -1192,10 +985,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "bagnan",
@@ -1210,10 +1000,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "bagnan",
@@ -1228,10 +1015,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bagnan",
@@ -1246,10 +1030,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "bagnan",
@@ -1264,10 +1045,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "bagnan",
@@ -1282,10 +1060,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "bagnan",
@@ -1300,10 +1075,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "bagnan",
@@ -1318,10 +1090,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "bagnan",
@@ -1336,10 +1105,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "bagnan",
@@ -1354,10 +1120,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "bagnan",
@@ -1372,10 +1135,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bagnan",
@@ -1390,10 +1150,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "bagnan",
@@ -1408,10 +1165,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "bagnan",
@@ -1426,10 +1180,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "bagnan",
@@ -1444,10 +1195,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bagnan",
@@ -1462,10 +1210,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "bagnan",
@@ -1480,10 +1225,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "bagnan",
@@ -1498,10 +1240,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "bagnan",
@@ -1516,10 +1255,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "bagnan",
@@ -1534,10 +1270,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "bagnan",
@@ -1552,10 +1285,7 @@
     "via": [
       "Bokaro",
       "Midnapore"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "bagnan",
@@ -1570,10 +1300,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "bagnan",
@@ -1588,10 +1315,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "bagnan",
@@ -1606,10 +1330,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "bagnan",
@@ -1624,10 +1345,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "bagnan",
@@ -1642,10 +1360,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "bagnan",
@@ -1660,10 +1375,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "bagnan",
@@ -1678,10 +1390,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "bagnan",
@@ -1696,10 +1405,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "bagnan",
@@ -1714,10 +1420,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bagnan",
@@ -1732,10 +1435,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "bagnan",
@@ -1750,10 +1450,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "bagnan",
@@ -1768,10 +1465,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "bagnan",
@@ -1786,10 +1480,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "bagnan",
@@ -1804,10 +1495,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "bagnan",
@@ -1822,10 +1510,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "bagnan",
@@ -1840,10 +1525,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "bagnan",
@@ -1858,10 +1540,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "bagnan",
@@ -1876,10 +1555,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "bagnan",
@@ -1894,10 +1570,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "bagnan",
@@ -1912,10 +1585,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "bagnan",
@@ -1930,10 +1600,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "bagnan",
@@ -1948,10 +1615,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "bagnan",
@@ -1966,10 +1630,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "bagnan",
@@ -1984,10 +1645,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "bagnan",
@@ -2002,10 +1660,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "bagnan",
@@ -2020,10 +1675,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "bagnan",
@@ -2038,9 +1690,6 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   }
 ]

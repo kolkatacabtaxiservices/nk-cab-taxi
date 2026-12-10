@@ -9,10 +9,7 @@
     "distance": 576,
     "duration": "11-13",
     "slug": "jalpaiguri-to-kolkata",
-    "via": [],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    "via": []
   },
   {
     "from": "jalpaiguri",
@@ -24,10 +21,7 @@
     "distance": 643,
     "duration": "12-14",
     "slug": "jalpaiguri-to-ranchi",
-    "via": [],
-    "priceSaloon": 8600,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    "via": []
   },
   {
     "from": "jalpaiguri",
@@ -39,10 +33,7 @@
     "distance": 981,
     "duration": "19-21",
     "slug": "jalpaiguri-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 12300,
-    "priceSuv": 15700,
-    "priceTempo": 20700
+    "via": []
   },
   {
     "from": "jalpaiguri",
@@ -56,10 +47,7 @@
     "slug": "jalpaiguri-to-siliguri",
     "via": [
       "NH 31"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -74,10 +62,7 @@
     "via": [
       "Siliguri",
       "Hill Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -91,10 +76,7 @@
     "slug": "jalpaiguri-to-alipurduar",
     "via": [
       "NH 27"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -108,10 +90,7 @@
     "slug": "jalpaiguri-to-cooch-behar",
     "via": [
       "NH 27"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -125,10 +104,7 @@
     "slug": "jalpaiguri-to-dooars",
     "via": [
       "NH 27"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -143,10 +119,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -161,10 +134,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -179,10 +149,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -197,10 +164,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -215,10 +179,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -232,10 +193,7 @@
     "slug": "jalpaiguri-to-malda",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -250,10 +208,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -268,10 +223,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -286,10 +238,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -304,10 +253,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -322,10 +268,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -340,10 +283,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -358,10 +298,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -376,10 +313,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -394,10 +328,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -412,10 +343,7 @@
     "via": [
       "Kolkata",
       "Krishnanagar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -430,10 +358,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -448,10 +373,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -466,10 +388,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -484,10 +403,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -502,10 +418,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -520,10 +433,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -538,10 +448,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -556,10 +463,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -571,10 +475,7 @@
     "distance": 165,
     "duration": "3-4",
     "slug": "jalpaiguri-to-raiganj",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "jalpaiguri",
@@ -586,10 +487,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "jalpaiguri-to-balurghat",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "jalpaiguri",
@@ -604,10 +502,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -622,10 +517,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -640,10 +532,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -658,10 +547,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -676,10 +562,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -694,10 +577,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -712,10 +592,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -730,10 +607,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -748,10 +622,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -766,10 +637,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -784,10 +652,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -802,10 +667,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -820,10 +682,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -838,10 +697,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -856,10 +712,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -874,10 +727,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -892,10 +742,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -910,10 +757,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -928,10 +772,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -946,10 +787,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -964,10 +802,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -982,10 +817,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1000,10 +832,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1018,10 +847,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1036,10 +862,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1054,10 +877,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1072,10 +892,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1090,10 +907,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1105,10 +919,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "jalpaiguri-to-islampur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "jalpaiguri",
@@ -1122,10 +933,7 @@
     "slug": "jalpaiguri-to-dalkhola",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1140,10 +948,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1158,10 +963,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1176,10 +978,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1194,10 +993,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 13300,
-    "priceSuv": 17100,
-    "priceTempo": 22800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1212,10 +1008,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1230,10 +1023,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1248,10 +1038,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1266,10 +1053,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 14800,
-    "priceSuv": 19100,
-    "priceTempo": 25400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1284,10 +1068,7 @@
     "via": [
       "Kharagpur",
       "Malda"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1302,10 +1083,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1320,10 +1098,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 13800,
-    "priceSuv": 17700,
-    "priceTempo": 23600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1338,10 +1113,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1356,10 +1128,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 17400,
-    "priceSuv": 22400,
-    "priceTempo": 29900
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1374,10 +1143,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 16200,
-    "priceSuv": 20900,
-    "priceTempo": 27800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1392,10 +1158,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1410,10 +1173,7 @@
     "via": [
       "Deoghar",
       "Ranchi"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1428,10 +1188,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1446,10 +1203,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 17600,
-    "priceSuv": 22600,
-    "priceTempo": 30100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1464,10 +1218,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 14800,
-    "priceSuv": 19100,
-    "priceTempo": 25400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1482,10 +1233,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1500,10 +1248,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1518,10 +1263,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1536,10 +1278,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1554,10 +1293,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1572,10 +1308,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1590,10 +1323,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1608,10 +1338,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1626,10 +1353,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1644,10 +1368,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1662,10 +1383,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1680,10 +1398,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1697,10 +1412,7 @@
     "slug": "jalpaiguri-to-sahebganj",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1715,10 +1427,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1733,10 +1442,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1751,10 +1457,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1769,10 +1472,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1787,10 +1487,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1805,10 +1502,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1823,10 +1517,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1841,10 +1532,7 @@
     "via": [
       "Gaya",
       "Siliguri"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1859,10 +1547,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1877,10 +1562,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1895,10 +1577,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1913,10 +1592,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1931,10 +1607,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1948,10 +1621,7 @@
     "slug": "jalpaiguri-to-patna",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1966,10 +1636,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -1984,10 +1651,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -2002,10 +1666,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -2020,10 +1681,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -2037,10 +1695,7 @@
     "slug": "jalpaiguri-to-muzaffarpur",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -2055,10 +1710,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "jalpaiguri",
@@ -2073,9 +1725,6 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   }
 ]

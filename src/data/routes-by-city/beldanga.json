@@ -12,10 +12,7 @@
     "via": [
       "Baharampur",
       "NH 12"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "beldanga",
@@ -29,10 +26,7 @@
     "slug": "beldanga-to-murshidabad",
     "via": [
       "NH 12"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "beldanga",
@@ -46,10 +40,7 @@
     "slug": "beldanga-to-siliguri",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "beldanga",
@@ -64,10 +55,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "beldanga",
@@ -79,10 +67,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "beldanga-to-durgapur",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "beldanga",
@@ -96,10 +81,7 @@
     "slug": "beldanga-to-asansol",
     "via": [
       "Durgapur"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "beldanga",
@@ -114,10 +96,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "beldanga",
@@ -132,10 +111,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "beldanga",
@@ -147,10 +123,7 @@
     "distance": 125,
     "duration": "2-3",
     "slug": "beldanga-to-bardhaman",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -162,10 +135,7 @@
     "distance": 165,
     "duration": "3-4",
     "slug": "beldanga-to-malda",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "beldanga",
@@ -179,10 +149,7 @@
     "slug": "beldanga-to-cooch-behar",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "beldanga",
@@ -197,10 +164,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "beldanga",
@@ -215,10 +179,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "beldanga",
@@ -233,10 +194,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "beldanga",
@@ -251,10 +209,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "beldanga",
@@ -269,10 +224,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "beldanga",
@@ -287,10 +239,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "beldanga",
@@ -305,10 +254,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "beldanga",
@@ -320,10 +266,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "beldanga-to-bolpur-shantiniketan",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -338,10 +281,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "beldanga",
@@ -356,10 +296,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "beldanga",
@@ -374,10 +311,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "beldanga",
@@ -392,10 +326,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "beldanga",
@@ -407,10 +338,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "beldanga-to-mayapur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -422,10 +350,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "beldanga-to-nabadwip",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -437,10 +362,7 @@
     "distance": 95,
     "duration": "1-3",
     "slug": "beldanga-to-krishnanagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -455,10 +377,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "beldanga",
@@ -473,10 +392,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "beldanga",
@@ -491,10 +407,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "beldanga",
@@ -509,10 +422,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "beldanga",
@@ -526,10 +436,7 @@
     "slug": "beldanga-to-alipurduar",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "beldanga",
@@ -543,10 +450,7 @@
     "slug": "beldanga-to-raiganj",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "beldanga",
@@ -560,10 +464,7 @@
     "slug": "beldanga-to-balurghat",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "beldanga",
@@ -575,10 +476,7 @@
     "distance": 35,
     "duration": "0-2",
     "slug": "beldanga-to-baharampur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -592,10 +490,7 @@
     "slug": "beldanga-to-hooghly",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "beldanga",
@@ -610,10 +505,7 @@
     "via": [
       "Howrah",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "beldanga",
@@ -628,10 +520,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "beldanga",
@@ -646,10 +535,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "beldanga",
@@ -664,10 +550,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "beldanga",
@@ -682,10 +565,7 @@
     "via": [
       "Krishnanagar",
       "Howrah"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "beldanga",
@@ -700,10 +580,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "beldanga",
@@ -718,10 +595,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "beldanga",
@@ -736,10 +610,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "beldanga",
@@ -754,10 +625,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "beldanga",
@@ -772,10 +640,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "beldanga",
@@ -790,10 +655,7 @@
     "via": [
       "Krishnanagar",
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "beldanga",
@@ -808,10 +670,7 @@
     "via": [
       "Kolkata",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "beldanga",
@@ -825,10 +684,7 @@
     "slug": "beldanga-to-kalyani",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "beldanga",
@@ -842,10 +698,7 @@
     "slug": "beldanga-to-bongaon",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "beldanga",
@@ -859,10 +712,7 @@
     "slug": "beldanga-to-ranaghat",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "beldanga",
@@ -877,10 +727,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "beldanga",
@@ -895,10 +742,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "beldanga",
@@ -913,10 +757,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "beldanga",
@@ -931,10 +772,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "beldanga",
@@ -948,10 +786,7 @@
     "slug": "beldanga-to-naihati",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "beldanga",
@@ -966,10 +801,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "beldanga",
@@ -984,10 +816,7 @@
     "via": [
       "Midnapore",
       "Bardhaman"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "beldanga",
@@ -1001,10 +830,7 @@
     "slug": "beldanga-to-raniganj",
     "via": [
       "Durgapur"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "beldanga",
@@ -1018,10 +844,7 @@
     "slug": "beldanga-to-kalna",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "beldanga",
@@ -1033,10 +856,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "beldanga-to-katwa",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1050,10 +870,7 @@
     "slug": "beldanga-to-chakdah",
     "via": [
       "Krishnanagar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "beldanga",
@@ -1067,10 +884,7 @@
     "slug": "beldanga-to-islampur",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "beldanga",
@@ -1084,10 +898,7 @@
     "slug": "beldanga-to-dalkhola",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "beldanga",
@@ -1099,10 +910,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "beldanga-to-lalbagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1114,10 +922,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "beldanga-to-karimpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1132,10 +937,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "beldanga",
@@ -1150,10 +952,7 @@
     "via": [
       "Midnapore",
       "Bardhaman"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "beldanga",
@@ -1168,10 +967,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "beldanga",
@@ -1186,10 +982,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "beldanga",
@@ -1204,10 +997,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "beldanga",
@@ -1222,10 +1012,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "beldanga",
@@ -1240,10 +1027,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "beldanga",
@@ -1258,10 +1042,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "beldanga",
@@ -1276,10 +1057,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "beldanga",
@@ -1294,10 +1072,7 @@
     "via": [
       "Bardhaman",
       "Kharagpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "beldanga",
@@ -1312,10 +1087,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17200,
-    "priceTempo": 22900
+    ]
   },
   {
     "from": "beldanga",
@@ -1330,10 +1102,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "beldanga",
@@ -1348,10 +1117,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "beldanga",
@@ -1366,10 +1132,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "beldanga",
@@ -1384,10 +1147,7 @@
     "via": [
       "Bardhaman",
       "Kharagpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "beldanga",
@@ -1402,10 +1162,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "beldanga",
@@ -1420,10 +1177,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "beldanga",
@@ -1438,10 +1192,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "beldanga",
@@ -1456,10 +1207,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "beldanga",
@@ -1474,10 +1222,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "beldanga",
@@ -1492,10 +1237,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "beldanga",
@@ -1510,10 +1252,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "beldanga",
@@ -1525,10 +1264,7 @@
     "distance": 225,
     "duration": "4-5",
     "slug": "beldanga-to-deoghar",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1543,10 +1279,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "beldanga",
@@ -1561,10 +1294,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "beldanga",
@@ -1579,10 +1309,7 @@
     "via": [
       "Dhanbad",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "beldanga",
@@ -1597,10 +1324,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "beldanga",
@@ -1615,10 +1339,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "beldanga",
@@ -1630,10 +1351,7 @@
     "distance": 150,
     "duration": "2-4",
     "slug": "beldanga-to-dumka",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1648,10 +1366,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "beldanga",
@@ -1665,10 +1380,7 @@
     "slug": "beldanga-to-sahebganj",
     "via": [
       "Malda"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "beldanga",
@@ -1680,10 +1392,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "beldanga-to-godda",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1698,10 +1407,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "beldanga",
@@ -1716,10 +1422,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "beldanga",
@@ -1734,10 +1437,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "beldanga",
@@ -1752,10 +1452,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "beldanga",
@@ -1770,10 +1467,7 @@
     "via": [
       "Asansol",
       "Ranchi"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "beldanga",
@@ -1788,10 +1482,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "beldanga",
@@ -1806,10 +1497,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "beldanga",
@@ -1824,10 +1512,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "beldanga",
@@ -1839,10 +1524,7 @@
     "distance": 130,
     "duration": "2-3",
     "slug": "beldanga-to-pakur",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "beldanga",
@@ -1857,10 +1539,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "beldanga",
@@ -1875,10 +1554,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "beldanga",
@@ -1893,10 +1569,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "beldanga",
@@ -1911,10 +1584,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "beldanga",
@@ -1929,10 +1599,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "beldanga",
@@ -1947,10 +1614,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "beldanga",
@@ -1965,10 +1629,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "beldanga",
@@ -1983,10 +1644,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "beldanga",
@@ -2001,10 +1659,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "beldanga",
@@ -2019,10 +1674,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "beldanga",
@@ -2037,9 +1689,6 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   }
 ]

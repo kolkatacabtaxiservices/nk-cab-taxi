@@ -12,10 +12,7 @@
     "via": [
       "Kakdwip",
       "Diamond Harbour Road"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3800,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "bakkhali",
@@ -27,10 +24,7 @@
     "distance": 470,
     "duration": "9-11",
     "slug": "bakkhali-to-ranchi",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -42,10 +36,7 @@
     "distance": 375,
     "duration": "7-9",
     "slug": "bakkhali-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 5600,
-    "priceSuv": 7300,
-    "priceTempo": 9800
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -60,10 +51,7 @@
     "via": [
       "Namkhana",
       "Ferry"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3100,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "bakkhali",
@@ -77,10 +65,7 @@
     "slug": "bakkhali-to-howrah",
     "via": [
       "Diamond Harbour Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bakkhali",
@@ -94,10 +79,7 @@
     "slug": "bakkhali-to-diamond-harbour",
     "via": [
       "South 24 Pgs Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bakkhali",
@@ -112,10 +94,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "bakkhali",
@@ -130,10 +109,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "bakkhali",
@@ -148,10 +124,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "bakkhali",
@@ -166,10 +139,7 @@
     "via": [
       "Midnapore",
       "Durgapur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "bakkhali",
@@ -181,10 +151,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "bakkhali-to-kharagpur",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -199,10 +166,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "bakkhali",
@@ -217,10 +181,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "bakkhali",
@@ -235,10 +196,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "bakkhali",
@@ -253,10 +211,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "bakkhali",
@@ -271,10 +226,7 @@
     "via": [
       "Krishnanagar",
       "Kolkata"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "bakkhali",
@@ -289,10 +241,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "bakkhali",
@@ -307,10 +256,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "bakkhali",
@@ -322,10 +268,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "bakkhali-to-midnapore",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -337,10 +280,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "bakkhali-to-digha",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -352,10 +292,7 @@
     "distance": 115,
     "duration": "2-3",
     "slug": "bakkhali-to-sundarbans",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -370,10 +307,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bakkhali",
@@ -388,10 +322,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "bakkhali",
@@ -406,10 +337,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "bakkhali",
@@ -421,10 +349,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "bakkhali-to-mandarmani",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -439,10 +364,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "bakkhali",
@@ -457,10 +379,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "bakkhali",
@@ -475,10 +394,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "bakkhali",
@@ -490,10 +406,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "bakkhali-to-haldia",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -505,10 +418,7 @@
     "distance": 90,
     "duration": "1-3",
     "slug": "bakkhali-to-contai",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -520,10 +430,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "bakkhali-to-tamluk",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -538,10 +445,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "bakkhali",
@@ -556,10 +460,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "bakkhali",
@@ -574,10 +475,7 @@
     "via": [
       "Krishnanagar",
       "Kolkata"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "bakkhali",
@@ -592,10 +490,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "bakkhali",
@@ -610,10 +505,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "bakkhali",
@@ -627,10 +519,7 @@
     "slug": "bakkhali-to-kolkata-airport",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "bakkhali",
@@ -645,10 +534,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bakkhali",
@@ -663,10 +549,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bakkhali",
@@ -678,10 +561,7 @@
     "distance": 155,
     "duration": "2-4",
     "slug": "bakkhali-to-satragachhi",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -693,10 +573,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "bakkhali-to-uluberia",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -711,10 +588,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "bakkhali",
@@ -729,10 +603,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "bakkhali",
@@ -747,10 +618,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bakkhali",
@@ -762,10 +630,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "bakkhali-to-kolaghat",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -777,10 +642,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "bakkhali-to-bagnan",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -795,10 +657,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "bakkhali",
@@ -813,10 +672,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "bakkhali",
@@ -831,10 +687,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "bakkhali",
@@ -849,10 +702,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "bakkhali",
@@ -867,10 +717,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "bakkhali",
@@ -885,10 +732,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "bakkhali",
@@ -903,10 +747,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "bakkhali",
@@ -918,10 +759,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "bakkhali-to-dum-dum",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -936,10 +774,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bakkhali",
@@ -954,10 +789,7 @@
     "via": [
       "Kolkata",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bakkhali",
@@ -969,10 +801,7 @@
     "distance": 55,
     "duration": "1-2",
     "slug": "bakkhali-to-kakdwip",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -987,10 +816,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1005,10 +831,7 @@
     "via": [
       "Durgapur",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1023,10 +846,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "bakkhali",
@@ -1041,10 +861,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1059,10 +876,7 @@
     "via": [
       "Barasat",
       "Kolkata"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1077,10 +891,7 @@
     "via": [
       "Howrah",
       "Malda"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1095,10 +906,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "bakkhali",
@@ -1113,10 +921,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "bakkhali",
@@ -1131,10 +936,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "bakkhali",
@@ -1149,10 +951,7 @@
     "via": [
       "Krishnanagar",
       "Kolkata"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1167,10 +966,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1184,10 +980,7 @@
     "slug": "bakkhali-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1202,10 +995,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "bakkhali",
@@ -1220,10 +1010,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "bakkhali",
@@ -1238,10 +1025,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1253,10 +1037,7 @@
     "distance": 190,
     "duration": "3-5",
     "slug": "bakkhali-to-balasore",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "bakkhali",
@@ -1271,10 +1052,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "bakkhali",
@@ -1289,10 +1067,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1307,10 +1082,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "bakkhali",
@@ -1325,10 +1097,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "bakkhali",
@@ -1343,10 +1112,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1361,10 +1127,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1379,10 +1142,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1396,10 +1156,7 @@
     "slug": "bakkhali-to-baripada",
     "via": [
       "Kharagpur"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1414,10 +1171,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1432,10 +1186,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1450,10 +1201,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1468,10 +1216,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "bakkhali",
@@ -1486,10 +1231,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1504,10 +1246,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1522,10 +1261,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1540,10 +1276,7 @@
     "via": [
       "Dhanbad",
       "Midnapore"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "bakkhali",
@@ -1558,10 +1291,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1576,10 +1306,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "bakkhali",
@@ -1594,10 +1321,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "bakkhali",
@@ -1612,10 +1336,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "bakkhali",
@@ -1630,10 +1351,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1648,10 +1366,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "bakkhali",
@@ -1666,10 +1381,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "bakkhali",
@@ -1684,10 +1396,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "bakkhali",
@@ -1702,10 +1411,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1720,10 +1426,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1738,10 +1441,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1756,10 +1456,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "bakkhali",
@@ -1774,10 +1471,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1792,10 +1486,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "bakkhali",
@@ -1810,10 +1501,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1828,10 +1516,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1846,10 +1531,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "bakkhali",
@@ -1864,10 +1546,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1882,10 +1561,7 @@
     "via": [
       "Midnapore",
       "Bokaro"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1900,10 +1576,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1918,10 +1591,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "bakkhali",
@@ -1936,10 +1606,7 @@
     "via": [
       "Bokaro",
       "Midnapore"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "bakkhali",
@@ -1954,10 +1621,7 @@
     "via": [
       "Midnapore",
       "Bokaro"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "bakkhali",
@@ -1972,10 +1636,7 @@
     "via": [
       "Dhanbad",
       "Midnapore"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "bakkhali",
@@ -1990,10 +1651,7 @@
     "via": [
       "Dhanbad",
       "Midnapore"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "bakkhali",
@@ -2008,10 +1666,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "bakkhali",
@@ -2026,10 +1681,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "bakkhali",
@@ -2044,9 +1696,6 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   }
 ]

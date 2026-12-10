@@ -13,10 +13,7 @@
       "Rajgir",
       "Dhanbad",
       "NH 19"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nalanda",
@@ -30,10 +27,7 @@
     "slug": "nalanda-to-patna",
     "via": [
       "NH 20"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "nalanda",
@@ -47,10 +41,7 @@
     "slug": "nalanda-to-gaya",
     "via": [
       "Rajgir"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "nalanda",
@@ -64,10 +55,7 @@
     "slug": "nalanda-to-bodh-gaya",
     "via": [
       "Rajgir Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nalanda",
@@ -81,10 +69,7 @@
     "slug": "nalanda-to-rajgir",
     "via": [
       "Local Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "nalanda",
@@ -98,10 +83,7 @@
     "slug": "nalanda-to-siliguri",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "nalanda",
@@ -116,10 +98,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "nalanda",
@@ -134,10 +113,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "nalanda",
@@ -152,10 +128,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "nalanda",
@@ -170,10 +143,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "nalanda",
@@ -188,10 +158,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "nalanda",
@@ -206,10 +173,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "nalanda",
@@ -223,10 +187,7 @@
     "slug": "nalanda-to-malda",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "nalanda",
@@ -241,10 +202,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "nalanda",
@@ -259,10 +217,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "nalanda",
@@ -277,10 +232,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "nalanda",
@@ -295,10 +247,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "nalanda",
@@ -313,10 +262,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "nalanda",
@@ -331,10 +277,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "nalanda",
@@ -349,10 +292,7 @@
     "via": [
       "Dhanbad",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "nalanda",
@@ -367,10 +307,7 @@
     "via": [
       "Durgapur",
       "Howrah"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "nalanda",
@@ -385,10 +322,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "nalanda",
@@ -403,10 +337,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "nalanda",
@@ -421,10 +352,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "nalanda",
@@ -439,10 +367,7 @@
     "via": [
       "Dhanbad",
       "Kharagpur"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "nalanda",
@@ -457,10 +382,7 @@
     "via": [
       "Midnapore",
       "Dhanbad"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "nalanda",
@@ -475,10 +397,7 @@
     "via": [
       "Midnapore",
       "Dhanbad"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "nalanda",
@@ -493,10 +412,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "nalanda",
@@ -511,10 +427,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "nalanda",
@@ -529,10 +442,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "nalanda",
@@ -547,10 +457,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "nalanda",
@@ -565,10 +472,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "nalanda",
@@ -583,10 +487,7 @@
     "via": [
       "Dhanbad",
       "Midnapore"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "nalanda",
@@ -601,10 +502,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -619,10 +517,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "nalanda",
@@ -637,10 +532,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "nalanda",
@@ -655,10 +547,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "nalanda",
@@ -673,10 +562,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "nalanda",
@@ -691,10 +577,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -709,10 +592,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -727,10 +607,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nalanda",
@@ -745,10 +622,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "nalanda",
@@ -763,10 +637,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "nalanda",
@@ -781,10 +652,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "nalanda",
@@ -799,10 +667,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "nalanda",
@@ -817,10 +682,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -835,10 +697,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "nalanda",
@@ -853,10 +712,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nalanda",
@@ -871,10 +727,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "nalanda",
@@ -889,10 +742,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "nalanda",
@@ -907,10 +757,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -925,10 +772,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "nalanda",
@@ -943,10 +787,7 @@
     "via": [
       "Krishnanagar",
       "Deoghar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nalanda",
@@ -961,10 +802,7 @@
     "via": [
       "Krishnanagar",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "nalanda",
@@ -979,10 +817,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "nalanda",
@@ -997,10 +832,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "nalanda",
@@ -1015,10 +847,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -1033,10 +862,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nalanda",
@@ -1051,10 +877,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "nalanda",
@@ -1069,10 +892,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "nalanda",
@@ -1087,10 +907,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "nalanda",
@@ -1105,10 +922,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "nalanda",
@@ -1123,10 +937,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "nalanda",
@@ -1141,10 +952,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "nalanda",
@@ -1159,10 +967,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "nalanda",
@@ -1176,10 +981,7 @@
     "slug": "nalanda-to-islampur",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "nalanda",
@@ -1191,10 +993,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "nalanda-to-dalkhola",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "nalanda",
@@ -1209,10 +1008,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "nalanda",
@@ -1227,10 +1023,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "nalanda",
@@ -1245,10 +1038,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "nalanda",
@@ -1263,10 +1053,7 @@
     "via": [
       "Hazaribagh",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "nalanda",
@@ -1281,10 +1068,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "nalanda",
@@ -1299,10 +1083,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "nalanda",
@@ -1317,10 +1098,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "nalanda",
@@ -1335,10 +1113,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "nalanda",
@@ -1353,10 +1128,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "nalanda",
@@ -1371,10 +1143,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "nalanda",
@@ -1389,10 +1158,7 @@
     "via": [
       "Hazaribagh",
       "Cuttack"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "nalanda",
@@ -1407,10 +1173,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "nalanda",
@@ -1425,10 +1188,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "nalanda",
@@ -1443,10 +1203,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "nalanda",
@@ -1461,10 +1218,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "nalanda",
@@ -1479,10 +1233,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "nalanda",
@@ -1497,10 +1248,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "nalanda",
@@ -1515,10 +1263,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "nalanda",
@@ -1533,10 +1278,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "nalanda",
@@ -1551,10 +1293,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "nalanda",
@@ -1569,10 +1308,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "nalanda",
@@ -1587,10 +1323,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "nalanda",
@@ -1605,10 +1338,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "nalanda",
@@ -1623,10 +1353,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "nalanda",
@@ -1640,10 +1367,7 @@
     "slug": "nalanda-to-hazaribagh",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "nalanda",
@@ -1655,10 +1379,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "nalanda-to-deoghar",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "nalanda",
@@ -1670,10 +1391,7 @@
     "distance": 190,
     "duration": "3-5",
     "slug": "nalanda-to-giridih",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "nalanda",
@@ -1688,10 +1406,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "nalanda",
@@ -1706,10 +1421,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nalanda",
@@ -1724,10 +1436,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "nalanda",
@@ -1741,10 +1450,7 @@
     "slug": "nalanda-to-betla",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "nalanda",
@@ -1758,10 +1464,7 @@
     "slug": "nalanda-to-dumka",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nalanda",
@@ -1776,10 +1479,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "nalanda",
@@ -1793,10 +1493,7 @@
     "slug": "nalanda-to-sahebganj",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "nalanda",
@@ -1810,10 +1507,7 @@
     "slug": "nalanda-to-godda",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "nalanda",
@@ -1828,10 +1522,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "nalanda",
@@ -1846,10 +1537,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "nalanda",
@@ -1864,10 +1552,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "nalanda",
@@ -1882,10 +1567,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "nalanda",
@@ -1900,10 +1582,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "nalanda",
@@ -1918,10 +1597,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "nalanda",
@@ -1935,10 +1611,7 @@
     "slug": "nalanda-to-chatra",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "nalanda",
@@ -1953,10 +1626,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "nalanda",
@@ -1970,10 +1640,7 @@
     "slug": "nalanda-to-pakur",
     "via": [
       "Deoghar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "nalanda",
@@ -1988,10 +1655,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "nalanda",
@@ -2003,10 +1667,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "nalanda-to-koderma",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "nalanda",
@@ -2021,10 +1682,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "nalanda",
@@ -2038,10 +1696,7 @@
     "slug": "nalanda-to-muzaffarpur",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "nalanda",
@@ -2056,10 +1711,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "nalanda",
@@ -2074,9 +1726,6 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   }
 ]

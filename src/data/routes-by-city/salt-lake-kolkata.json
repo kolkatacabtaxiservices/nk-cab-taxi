@@ -9,10 +9,7 @@
     "distance": 7,
     "duration": "1-2",
     "slug": "salt-lake-kolkata-to-kolkata",
-    "via": [],
-    "priceSaloon": 1600,
-    "priceSuv": 2100,
-    "priceTempo": 3100
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -24,10 +21,7 @@
     "distance": 427,
     "duration": "8-10",
     "slug": "salt-lake-kolkata-to-ranchi",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -39,10 +33,7 @@
     "distance": 480,
     "duration": "9-11",
     "slug": "salt-lake-kolkata-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -57,10 +48,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -75,10 +63,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -93,10 +78,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -111,10 +93,7 @@
     "via": [
       "Howrah",
       "Durgapur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -126,10 +105,7 @@
     "distance": 25,
     "duration": "0-1",
     "slug": "salt-lake-kolkata-to-howrah",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -144,10 +120,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -162,10 +135,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -180,10 +150,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -198,10 +165,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -216,10 +180,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -234,10 +195,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -252,10 +210,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -270,10 +225,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -288,10 +240,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -306,10 +255,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -323,10 +269,7 @@
     "slug": "salt-lake-kolkata-to-sundarbans",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -341,10 +284,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -359,10 +299,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -377,10 +314,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -395,10 +329,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -413,10 +344,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -431,10 +359,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -449,10 +374,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -467,10 +389,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -485,10 +404,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -502,10 +418,7 @@
     "slug": "salt-lake-kolkata-to-diamond-harbour",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -519,10 +432,7 @@
     "slug": "salt-lake-kolkata-to-haldia",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -537,10 +447,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -554,10 +461,7 @@
     "slug": "salt-lake-kolkata-to-tamluk",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -572,10 +476,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -590,10 +491,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -608,10 +506,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -626,10 +521,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -643,10 +535,7 @@
     "slug": "salt-lake-kolkata-to-hooghly",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -658,10 +547,7 @@
     "distance": 15,
     "duration": "0-1",
     "slug": "salt-lake-kolkata-to-kolkata-airport",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -673,10 +559,7 @@
     "distance": 10,
     "duration": "0-1",
     "slug": "salt-lake-kolkata-to-new-town-kolkata",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -688,10 +571,7 @@
     "distance": 30,
     "duration": "0-2",
     "slug": "salt-lake-kolkata-to-satragachhi",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -703,10 +583,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "salt-lake-kolkata-to-uluberia",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -718,10 +595,7 @@
     "distance": 35,
     "duration": "0-2",
     "slug": "salt-lake-kolkata-to-serampore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -733,10 +607,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "salt-lake-kolkata-to-chandannagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -751,10 +622,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -768,10 +636,7 @@
     "slug": "salt-lake-kolkata-to-kolaghat",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -785,10 +650,7 @@
     "slug": "salt-lake-kolkata-to-bagnan",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -803,10 +665,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -818,10 +677,7 @@
     "distance": 30,
     "duration": "0-2",
     "slug": "salt-lake-kolkata-to-barasat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -835,10 +691,7 @@
     "slug": "salt-lake-kolkata-to-kalyani",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -852,10 +705,7 @@
     "slug": "salt-lake-kolkata-to-bongaon",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -870,10 +720,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -887,10 +734,7 @@
     "slug": "salt-lake-kolkata-to-basirhat",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -902,10 +746,7 @@
     "distance": 35,
     "duration": "0-2",
     "slug": "salt-lake-kolkata-to-barrackpore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -917,10 +758,7 @@
     "distance": 15,
     "duration": "0-1",
     "slug": "salt-lake-kolkata-to-dum-dum",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "salt-lake-kolkata",
@@ -934,10 +772,7 @@
     "slug": "salt-lake-kolkata-to-habra",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -951,10 +786,7 @@
     "slug": "salt-lake-kolkata-to-naihati",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -968,10 +800,7 @@
     "slug": "salt-lake-kolkata-to-kakdwip",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -986,10 +815,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1004,10 +830,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1022,10 +845,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1040,10 +860,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1057,10 +874,7 @@
     "slug": "salt-lake-kolkata-to-chakdah",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1075,10 +889,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1093,10 +904,7 @@
     "via": [
       "Malda",
       "Barasat"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1111,10 +919,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1129,10 +934,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1147,10 +949,7 @@
     "via": [
       "Krishnanagar",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1165,10 +964,7 @@
     "via": [
       "Howrah",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1183,10 +979,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1201,10 +994,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1219,10 +1009,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1237,10 +1024,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1255,10 +1039,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1273,10 +1054,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1291,10 +1069,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1309,10 +1084,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1327,10 +1099,7 @@
     "via": [
       "Howrah",
       "Cuttack"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1345,10 +1114,7 @@
     "via": [
       "Howrah",
       "Cuttack"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1363,10 +1129,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1381,10 +1144,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1399,10 +1159,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1417,10 +1174,7 @@
     "via": [
       "Howrah",
       "Cuttack"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1435,10 +1189,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1453,10 +1204,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1471,10 +1219,7 @@
     "via": [
       "Howrah",
       "Asansol"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1489,10 +1234,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1507,10 +1249,7 @@
     "via": [
       "Bokaro",
       "Howrah"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1525,10 +1264,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1543,10 +1279,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1561,10 +1294,7 @@
     "via": [
       "Howrah",
       "Bokaro"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1579,10 +1309,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1597,10 +1324,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1615,10 +1339,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1633,10 +1354,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1651,10 +1369,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1669,10 +1384,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1687,10 +1399,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1705,10 +1414,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1723,10 +1429,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1741,10 +1444,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1759,10 +1459,7 @@
     "via": [
       "Howrah",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1777,10 +1474,7 @@
     "via": [
       "Howrah",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1795,10 +1489,7 @@
     "via": [
       "Howrah",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1813,10 +1504,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1831,10 +1519,7 @@
     "via": [
       "Ranchi",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1849,10 +1534,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1867,10 +1549,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1885,10 +1564,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1903,10 +1579,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1921,10 +1594,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1939,10 +1609,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1957,10 +1624,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1975,10 +1639,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -1993,10 +1654,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -2011,10 +1669,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -2029,10 +1684,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "salt-lake-kolkata",
@@ -2047,9 +1699,6 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   }
 ]

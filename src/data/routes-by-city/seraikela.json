@@ -12,10 +12,7 @@
     "via": [
       "Jamshedpur",
       "NH 6"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "seraikela",
@@ -29,10 +26,7 @@
     "slug": "seraikela-to-ranchi",
     "via": [
       "Jamshedpur Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "seraikela",
@@ -46,10 +40,7 @@
     "slug": "seraikela-to-jamshedpur",
     "via": [
       "Local Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "seraikela",
@@ -64,10 +55,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "seraikela",
@@ -82,10 +70,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "seraikela",
@@ -100,10 +85,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "seraikela",
@@ -118,10 +100,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "seraikela",
@@ -136,10 +115,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "seraikela",
@@ -153,10 +129,7 @@
     "slug": "seraikela-to-kharagpur",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "seraikela",
@@ -171,10 +144,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "seraikela",
@@ -189,10 +159,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "seraikela",
@@ -207,10 +174,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "seraikela",
@@ -225,10 +189,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "seraikela",
@@ -243,10 +204,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "seraikela",
@@ -260,10 +218,7 @@
     "slug": "seraikela-to-bankura",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "seraikela",
@@ -277,10 +232,7 @@
     "slug": "seraikela-to-purulia",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "seraikela",
@@ -294,10 +246,7 @@
     "slug": "seraikela-to-midnapore",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "seraikela",
@@ -312,10 +261,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "seraikela",
@@ -330,10 +276,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "seraikela",
@@ -347,10 +290,7 @@
     "slug": "seraikela-to-bishnupur",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "seraikela",
@@ -365,10 +305,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "seraikela",
@@ -383,10 +320,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "seraikela",
@@ -401,10 +335,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "seraikela",
@@ -419,10 +350,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "seraikela",
@@ -437,10 +365,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -455,10 +380,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "seraikela",
@@ -473,10 +395,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "seraikela",
@@ -491,10 +410,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "seraikela",
@@ -509,10 +425,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "seraikela",
@@ -527,10 +440,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "seraikela",
@@ -545,10 +455,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "seraikela",
@@ -563,10 +470,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "seraikela",
@@ -581,10 +485,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16600
+    ]
   },
   {
     "from": "seraikela",
@@ -599,10 +500,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "seraikela",
@@ -617,10 +515,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "seraikela",
@@ -635,10 +530,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "seraikela",
@@ -653,10 +545,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -671,10 +560,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "seraikela",
@@ -689,10 +575,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -707,10 +590,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "seraikela",
@@ -725,10 +605,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "seraikela",
@@ -743,10 +620,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "seraikela",
@@ -761,10 +635,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -779,10 +650,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "seraikela",
@@ -797,10 +665,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "seraikela",
@@ -815,10 +680,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "seraikela",
@@ -833,10 +695,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "seraikela",
@@ -851,10 +710,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "seraikela",
@@ -869,10 +725,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "seraikela",
@@ -887,10 +740,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "seraikela",
@@ -905,10 +755,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "seraikela",
@@ -923,10 +770,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "seraikela",
@@ -941,10 +785,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "seraikela",
@@ -959,10 +800,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "seraikela",
@@ -977,10 +815,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -995,10 +830,7 @@
     "via": [
       "Jamshedpur",
       "Barasat"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "seraikela",
@@ -1013,10 +845,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "seraikela",
@@ -1031,10 +860,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "seraikela",
@@ -1048,10 +874,7 @@
     "slug": "seraikela-to-jhargram",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "seraikela",
@@ -1066,10 +889,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "seraikela",
@@ -1084,10 +904,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "seraikela",
@@ -1102,10 +919,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -1120,10 +934,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "seraikela",
@@ -1138,10 +949,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "seraikela",
@@ -1156,10 +964,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "seraikela",
@@ -1174,10 +979,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "seraikela",
@@ -1192,10 +994,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "seraikela",
@@ -1210,10 +1009,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "seraikela",
@@ -1228,10 +1024,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "seraikela",
@@ -1246,10 +1039,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "seraikela",
@@ -1264,10 +1054,7 @@
     "via": [
       "Jamshedpur",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "seraikela",
@@ -1279,10 +1066,7 @@
     "distance": 165,
     "duration": "3-4",
     "slug": "seraikela-to-rourkela",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1296,10 +1080,7 @@
     "slug": "seraikela-to-sambalpur",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "seraikela",
@@ -1314,10 +1095,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "seraikela",
@@ -1331,10 +1109,7 @@
     "slug": "seraikela-to-balasore",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "seraikela",
@@ -1349,10 +1124,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "seraikela",
@@ -1367,10 +1139,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "seraikela",
@@ -1385,10 +1154,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "seraikela",
@@ -1403,10 +1169,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "seraikela",
@@ -1421,10 +1184,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "seraikela",
@@ -1436,10 +1196,7 @@
     "distance": 285,
     "duration": "5-6",
     "slug": "seraikela-to-angul",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1451,10 +1208,7 @@
     "distance": 285,
     "duration": "5-6",
     "slug": "seraikela-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1466,10 +1220,7 @@
     "distance": 150,
     "duration": "2-4",
     "slug": "seraikela-to-baripada",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1484,10 +1235,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "seraikela",
@@ -1502,10 +1250,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "seraikela",
@@ -1520,10 +1265,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "seraikela",
@@ -1537,10 +1279,7 @@
     "slug": "seraikela-to-bokaro",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "seraikela",
@@ -1555,10 +1294,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "seraikela",
@@ -1573,10 +1309,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "seraikela",
@@ -1591,10 +1324,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "seraikela",
@@ -1609,10 +1339,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "seraikela",
@@ -1627,10 +1354,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "seraikela",
@@ -1645,10 +1369,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "seraikela",
@@ -1663,10 +1384,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "seraikela",
@@ -1681,10 +1399,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "seraikela",
@@ -1696,10 +1411,7 @@
     "distance": 25,
     "duration": "0-1",
     "slug": "seraikela-to-chaibasa",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1714,10 +1426,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "seraikela",
@@ -1732,10 +1441,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "seraikela",
@@ -1750,10 +1456,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "seraikela",
@@ -1765,10 +1468,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "seraikela-to-tatanagar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1780,10 +1480,7 @@
     "distance": 50,
     "duration": "0-2",
     "slug": "seraikela-to-adityapur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1795,10 +1492,7 @@
     "distance": 125,
     "duration": "2-3",
     "slug": "seraikela-to-khunti",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1812,10 +1506,7 @@
     "slug": "seraikela-to-gumla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "seraikela",
@@ -1827,10 +1518,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "seraikela-to-simdega",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "seraikela",
@@ -1845,10 +1533,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "seraikela",
@@ -1862,10 +1547,7 @@
     "slug": "seraikela-to-lohardaga",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "seraikela",
@@ -1880,10 +1562,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "seraikela",
@@ -1898,10 +1577,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "seraikela",
@@ -1916,10 +1592,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "seraikela",
@@ -1934,10 +1607,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "seraikela",
@@ -1952,10 +1622,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "seraikela",
@@ -1970,10 +1637,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "seraikela",
@@ -1988,10 +1652,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "seraikela",
@@ -2006,10 +1667,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "seraikela",
@@ -2024,10 +1682,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "seraikela",
@@ -2042,10 +1697,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "seraikela",
@@ -2060,9 +1712,6 @@
     "via": [
       "Ranchi",
       "Varanasi"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   }
 ]

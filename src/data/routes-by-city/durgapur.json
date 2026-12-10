@@ -11,10 +11,7 @@
     "slug": "durgapur-to-kolkata",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "durgapur",
@@ -26,10 +23,7 @@
     "distance": 267,
     "duration": "5-7",
     "slug": "durgapur-to-ranchi",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "durgapur",
@@ -41,10 +35,7 @@
     "distance": 507,
     "duration": "10-12",
     "slug": "durgapur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    "via": []
   },
   {
     "from": "durgapur",
@@ -58,10 +49,7 @@
     "slug": "durgapur-to-asansol",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    ]
   },
   {
     "from": "durgapur",
@@ -75,10 +63,7 @@
     "slug": "durgapur-to-bardhaman",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "durgapur",
@@ -92,10 +77,7 @@
     "slug": "durgapur-to-bolpur-shantiniketan",
     "via": [
       "SH 14"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "durgapur",
@@ -109,10 +91,7 @@
     "slug": "durgapur-to-bankura",
     "via": [
       "Raniganj Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "durgapur",
@@ -126,10 +105,7 @@
     "slug": "durgapur-to-purulia",
     "via": [
       "Bankura"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "durgapur",
@@ -143,10 +119,7 @@
     "slug": "durgapur-to-bishnupur",
     "via": [
       "Bankura"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "durgapur",
@@ -160,10 +133,7 @@
     "slug": "durgapur-to-raniganj",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "durgapur",
@@ -178,10 +148,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "durgapur",
@@ -196,10 +163,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "durgapur",
@@ -214,10 +178,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "durgapur",
@@ -229,10 +190,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "durgapur-to-kharagpur",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "durgapur",
@@ -246,10 +204,7 @@
     "slug": "durgapur-to-malda",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "durgapur",
@@ -261,10 +216,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "durgapur-to-murshidabad",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "durgapur",
@@ -279,10 +231,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "durgapur",
@@ -297,10 +246,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "durgapur",
@@ -312,10 +258,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "durgapur-to-midnapore",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "durgapur",
@@ -330,10 +273,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "durgapur",
@@ -348,10 +288,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "durgapur",
@@ -366,10 +303,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "durgapur",
@@ -384,10 +318,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "durgapur",
@@ -402,10 +333,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "durgapur",
@@ -420,10 +348,7 @@
     "via": [
       "Midnapore",
       "Bardhaman"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "durgapur",
@@ -437,10 +362,7 @@
     "slug": "durgapur-to-mayapur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "durgapur",
@@ -454,10 +376,7 @@
     "slug": "durgapur-to-nabadwip",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "durgapur",
@@ -471,10 +390,7 @@
     "slug": "durgapur-to-krishnanagar",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "durgapur",
@@ -489,10 +405,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "durgapur",
@@ -507,10 +420,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "durgapur",
@@ -525,10 +435,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "durgapur",
@@ -543,10 +450,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "durgapur",
@@ -561,10 +465,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "durgapur",
@@ -579,10 +480,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "durgapur",
@@ -597,10 +495,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "durgapur",
@@ -612,10 +507,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "durgapur-to-baharampur",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "durgapur",
@@ -629,10 +521,7 @@
     "slug": "durgapur-to-hooghly",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "durgapur",
@@ -647,10 +536,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "durgapur",
@@ -665,10 +551,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "durgapur",
@@ -683,10 +566,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "durgapur",
@@ -701,10 +581,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "durgapur",
@@ -719,10 +596,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "durgapur",
@@ -737,10 +611,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "durgapur",
@@ -754,10 +625,7 @@
     "slug": "durgapur-to-chandannagar",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "durgapur",
@@ -771,10 +639,7 @@
     "slug": "durgapur-to-tarkeshwar",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "durgapur",
@@ -789,10 +654,7 @@
     "via": [
       "Bardhaman",
       "Midnapore"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "durgapur",
@@ -807,10 +669,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "durgapur",
@@ -824,10 +683,7 @@
     "slug": "durgapur-to-arambagh",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "durgapur",
@@ -842,10 +698,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "durgapur",
@@ -859,10 +712,7 @@
     "slug": "durgapur-to-kalyani",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "durgapur",
@@ -877,10 +727,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "durgapur",
@@ -895,10 +742,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "durgapur",
@@ -913,10 +757,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "durgapur",
@@ -931,10 +772,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "durgapur",
@@ -948,10 +786,7 @@
     "slug": "durgapur-to-dum-dum",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "durgapur",
@@ -966,10 +801,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "durgapur",
@@ -984,10 +816,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "durgapur",
@@ -1002,10 +831,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "durgapur",
@@ -1020,10 +846,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "durgapur",
@@ -1038,10 +861,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "durgapur",
@@ -1053,10 +873,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "durgapur-to-katwa",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "durgapur",
@@ -1071,10 +888,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "durgapur",
@@ -1089,10 +903,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "durgapur",
@@ -1107,10 +918,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "durgapur",
@@ -1122,10 +930,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "durgapur-to-lalbagh",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "durgapur",
@@ -1137,10 +942,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "durgapur-to-beldanga",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "durgapur",
@@ -1154,10 +956,7 @@
     "slug": "durgapur-to-karimpur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "durgapur",
@@ -1172,10 +971,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "durgapur",
@@ -1190,10 +986,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "durgapur",
@@ -1208,10 +1001,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "durgapur",
@@ -1226,10 +1016,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "durgapur",
@@ -1244,10 +1031,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "durgapur",
@@ -1262,10 +1046,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "durgapur",
@@ -1280,10 +1061,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "durgapur",
@@ -1298,10 +1076,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "durgapur",
@@ -1316,10 +1091,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "durgapur",
@@ -1334,10 +1106,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "durgapur",
@@ -1352,10 +1121,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "durgapur",
@@ -1370,10 +1136,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "durgapur",
@@ -1388,10 +1151,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "durgapur",
@@ -1406,10 +1166,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "durgapur",
@@ -1424,10 +1181,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "durgapur",
@@ -1442,10 +1196,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "durgapur",
@@ -1459,10 +1210,7 @@
     "slug": "durgapur-to-jamshedpur",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "durgapur",
@@ -1476,10 +1224,7 @@
     "slug": "durgapur-to-dhanbad",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "durgapur",
@@ -1494,10 +1239,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "durgapur",
@@ -1512,10 +1254,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "durgapur",
@@ -1529,10 +1268,7 @@
     "slug": "durgapur-to-deoghar",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "durgapur",
@@ -1547,10 +1283,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "durgapur",
@@ -1565,10 +1298,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "durgapur",
@@ -1583,10 +1313,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "durgapur",
@@ -1601,10 +1328,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "durgapur",
@@ -1619,10 +1343,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "durgapur",
@@ -1634,10 +1355,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "durgapur-to-dumka",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "durgapur",
@@ -1652,10 +1370,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "durgapur",
@@ -1670,10 +1385,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "durgapur",
@@ -1688,10 +1400,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "durgapur",
@@ -1706,10 +1415,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "durgapur",
@@ -1723,10 +1429,7 @@
     "slug": "durgapur-to-tatanagar",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "durgapur",
@@ -1740,10 +1443,7 @@
     "slug": "durgapur-to-adityapur",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "durgapur",
@@ -1758,10 +1458,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "durgapur",
@@ -1776,10 +1473,7 @@
     "via": [
       "Ranchi",
       "Asansol"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "durgapur",
@@ -1794,10 +1488,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "durgapur",
@@ -1812,10 +1503,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "durgapur",
@@ -1830,10 +1518,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "durgapur",
@@ -1845,10 +1530,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "durgapur-to-pakur",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "durgapur",
@@ -1862,10 +1544,7 @@
     "slug": "durgapur-to-jamtara",
     "via": [
       "Asansol"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "durgapur",
@@ -1880,10 +1559,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "durgapur",
@@ -1898,10 +1574,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "durgapur",
@@ -1916,10 +1589,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "durgapur",
@@ -1934,10 +1604,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "durgapur",
@@ -1952,10 +1619,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "durgapur",
@@ -1970,10 +1634,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "durgapur",
@@ -1988,10 +1649,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "durgapur",
@@ -2006,10 +1664,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "durgapur",
@@ -2024,10 +1679,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "durgapur",
@@ -2042,9 +1694,6 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   }
 ]

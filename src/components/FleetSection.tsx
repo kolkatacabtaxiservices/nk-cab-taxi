@@ -1,5 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { ArrowRight, Users, Luggage, Snowflake } from 'lucide-react';
+import FleetPrefillLink from '@/components/FleetPrefillLink';
 import { getVehicles } from '@/lib/data';
 import { isHubRoute } from '@/lib/routeData';
 
@@ -10,58 +12,47 @@ interface FleetSectionProps {
   cityName?: string;
   citySlug?: string;    // e.g. 'kolkata'
   stateSlug?: string;   // e.g. 'west-bengal'
-  priceSaloon?: number;
-  priceSuv?: number;
-  priceTempo?: number;
   distance?: number;
 }
 
-// Hub cities jinke liye dedicated vehicle pages pre-built hain
 const HUB_CITY_SLUGS = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);
+
+const RAIL: Record<string, string> = {
+  sedan: '#9f1239',
+  suv: '#f59e0b',
+  tempo: '#1f8a54',
+  luxury: '#14312c',
+  wedding: '#b23a6b',
+};
 
 export default function FleetSection({
   fromName, toName, routeSlug,
   cityName, citySlug, stateSlug,
-  priceSaloon, priceSuv, priceTempo, distance,
+  distance,
 }: FleetSectionProps) {
   const vehicles = getVehicles().filter(v => v.id !== 'wedding');
   const isRoute = !!fromName && !!toName && !!routeSlug;
   const context = isRoute ? `${fromName} to ${toName}` : cityName ? `in ${cityName}` : 'in Kolkata';
 
-  function getPrice(vehicleId: string): string {
-    if (!isRoute || !distance) return '';
-    if (vehicleId === 'sedan' && priceSaloon) return `₹${priceSaloon}`;
-    if (vehicleId === 'suv'   && priceSuv)    return `₹${priceSuv}`;
-    if (vehicleId === 'tempo' && priceTempo)  return `₹${priceTempo}`;
-    const v = vehicles.find(x => x.id === vehicleId);
-    return v ? `₹${Math.round(distance * v.pricePerKm)}` : '';
-  }
-
   return (
-    <section className="py-12 lg:py-16 bg-white" id="fleet">
+    <section className="py-12 lg:py-16 bg-[#f4efe6]" id="fleet">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="text-center mb-10">
-          <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-3">
+        <div className="mb-10 max-w-2xl">
+          <span className="nk-eyebrow mb-3">Our Fleet</span>
+          <h2 className="nk-display text-2xl md:text-4xl text-[#101c24]">
             {isRoute
-              ? <>Select Your Car — <span className="text-gradient">{fromName} to {toName}</span></>
-              : <>Our <span className="text-gradient">Fleet</span> — Vehicles Ready {context}</>}
+              ? <>Select your car — <span className="text-gradient">{fromName} to {toName}</span></>
+              : <>Our fleet — vehicles ready <span className="text-gradient">{context}</span></>}
           </h2>
-          <p className="text-gray-500 max-w-2xl mx-auto text-sm">
+          <p className="text-[#14202b]/60 text-sm mt-3">
             {isRoute
-              ? `Pick from our air-conditioned, GPS-monitored cars for your ${distance} km trip. Every fare covers fuel and driver.`
-              : `Clean, air-conditioned cars ready around the clock ${context}. Choose from Sedan, SUV, Innova, Crysta and Tempo.`}
+              ? `Air-conditioned, GPS-monitored cars for your ${distance} km trip. Pick the one that fits your group and luggage.`
+              : `Clean, air-conditioned cars ready around the clock ${context}. Sedan, SUV, Innova Crysta and Tempo Traveller.`}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
           {vehicles.map((vehicle) => {
-            const price = getPrice(vehicle.id);
-
-            // Linking rules:
-            //  • Hub-origin route page → /routes/[slug]/[vehicle]          ("View Details")
-            //  • Non-hub route page    → /routes/[slug]#booking-form        ("Book Now")
-            //  • Hub city page         → /[state]/[city]/[vehicle]          ("View Details")
-            //  • Non-hub city page     → #booking-form                      ("Book Now")
             const isHubOriginRoute = isRoute && !!routeSlug && isHubRoute(routeSlug);
             const isHubCity = !isRoute && !!citySlug && !!stateSlug && HUB_CITY_SLUGS.has(citySlug);
 
@@ -76,12 +67,15 @@ export default function FleetSection({
             const btnLabel = (isHubOriginRoute || isHubCity) ? 'See Options' : 'Reserve Now';
 
             return (
-              <Link
+              <FleetPrefillLink
                 key={vehicle.id}
                 href={linkHref}
-                className="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl hover:border-primary/30 transition-all"
+                vehicleId={vehicle.id}
+                contextLabel={context}
+                className="nk-ticket group flex flex-col overflow-hidden hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
+                style={{ borderTop: `3px solid ${RAIL[vehicle.id] || '#9f1239'}` }}
               >
-                <div className="relative h-44 bg-gradient-to-br from-accent to-orange-50">
+                <div className="relative h-40 bg-gradient-to-br from-[#f7f1e6] to-[#ece5d6] flex items-center justify-between px-4">
                   <Image
                     src={vehicle.image}
                     alt={`${vehicle.name} - ${vehicle.models.slice(0, 2).join(', ')} ${isRoute ? `for ${fromName} to ${toName}` : context}`}
@@ -89,47 +83,38 @@ export default function FleetSection({
                     className="object-contain p-4 group-hover:scale-105 transition-transform duration-300"
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
-                  {price && (
-                    <div className="absolute top-3 right-3 px-3 py-1.5 bg-primary text-white text-sm font-bold rounded-full shadow-lg">
-                      {price}
-                    </div>
-                  )}
                 </div>
-                <div className="p-5">
-                  <h3 className="text-lg font-bold text-secondary mb-1 group-hover:text-primary transition-colors">
-                    {vehicle.name}
-                  </h3>
-                  <p className="text-xs text-gray-500 mb-3">{vehicle.models.slice(0, 2).join(', ')}</p>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    <span className="px-2.5 py-1 bg-amber-100 text-amber-800 text-xs font-medium rounded-full">👥 {vehicle.capacity} Seats</span>
-                    <span className="px-2.5 py-1 bg-amber-100 text-amber-800 text-xs font-medium rounded-full">🧳 {vehicle.luggage} Bags</span>
-                    <span className="px-2.5 py-1 bg-amber-100 text-amber-800 text-xs font-medium rounded-full">❄️ AC</span>
-                  </div>
-                  <div className="flex items-end justify-between">
-                    <div>
-                      <span className="text-xs text-gray-500">{isRoute ? 'One-Way Rate' : 'Starting at'}</span>
-                      <p className="text-xl font-bold text-primary">
-                        {price || `₹${vehicle.pricePerKm}`}
-                        <span className="text-sm text-gray-500 font-normal">{price ? '' : '/km'}</span>
-                      </p>
-                    </div>
-                    <span className="px-4 py-2 bg-primary text-white rounded-lg font-semibold text-sm group-hover:bg-primary/90 transition-colors">
-                      {btnLabel}
+                <div className="p-4 flex flex-col flex-1">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">
+                      {vehicle.name}
+                    </h3>
+                    <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40">
+                      {vehicle.capacity} pax
                     </span>
                   </div>
+                  <p className="nk-mono text-[10px] text-[#14202b]/45 mt-1 mb-3 uppercase tracking-wider">
+                    {vehicle.models.slice(0, 2).join(' · ')}
+                  </p>
+                  <div className="flex flex-wrap gap-1.5 mb-4 mt-auto">
+                    <span className="nk-mono inline-flex items-center gap-1 px-2 py-1 bg-[#f4efe6] border border-[rgba(16,28,36,0.14)] rounded text-[10px] uppercase tracking-wider text-[#14202b]/75"><Users size={11} className="text-[#9f1239]" /> {vehicle.capacity}</span>
+                    <span className="nk-mono inline-flex items-center gap-1 px-2 py-1 bg-[#f4efe6] border border-[rgba(16,28,36,0.14)] rounded text-[10px] uppercase tracking-wider text-[#14202b]/75"><Luggage size={11} className="text-[#9f1239]" /> {vehicle.luggage}</span>
+                    <span className="nk-mono inline-flex items-center gap-1 px-2 py-1 bg-[#14312c]/10 border border-[#14312c]/20 rounded text-[10px] uppercase tracking-wider text-[#14312c]"><Snowflake size={11} /> AC</span>
+                  </div>
+                  <span className="nk-mono inline-flex items-center justify-between text-[11px] uppercase tracking-wider font-bold text-[#881337] pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
+                    {btnLabel}
+                    <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                  </span>
                 </div>
-              </Link>
+              </FleetPrefillLink>
             );
           })}
         </div>
 
         {!isRoute && (
           <div className="text-center mt-8">
-            <Link
-              href="/fleet"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-white font-semibold rounded-full hover:bg-secondary/90 transition-colors"
-            >
-              Browse Full Fleet →
+            <Link href="/fleet" className="inline-flex items-center gap-2 px-6 py-3 btn-dark text-sm">
+              Browse the full fleet <ArrowRight size={15} />
             </Link>
           </div>
         )}

@@ -12,10 +12,7 @@
     "via": [
       "NH 12",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "kolkata",
@@ -30,10 +27,7 @@
     "via": [
       "NH 12",
       "Siliguri"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "kolkata",
@@ -47,10 +41,7 @@
     "slug": "kolkata-to-durgapur",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "kolkata",
@@ -65,10 +56,7 @@
     "via": [
       "NH 19",
       "Durgapur"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "kolkata",
@@ -80,10 +68,7 @@
     "distance": 14,
     "duration": "1-2",
     "slug": "kolkata-to-howrah",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kolkata",
@@ -95,10 +80,7 @@
     "distance": 143,
     "duration": "2-4",
     "slug": "kolkata-to-kharagpur",
-    "via": [],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "kolkata",
@@ -110,10 +92,7 @@
     "distance": 116,
     "duration": "2-4",
     "slug": "kolkata-to-bardhaman",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 5100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -125,10 +104,7 @@
     "distance": 354,
     "duration": "7-9",
     "slug": "kolkata-to-malda",
-    "via": [],
-    "priceSaloon": 5400,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "kolkata",
@@ -140,10 +116,7 @@
     "distance": 233,
     "duration": "4-6",
     "slug": "kolkata-to-murshidabad",
-    "via": [],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "kolkata",
@@ -155,10 +128,7 @@
     "distance": 563,
     "duration": "11-13",
     "slug": "kolkata-to-cooch-behar",
-    "via": [],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -170,10 +140,7 @@
     "distance": 576,
     "duration": "11-13",
     "slug": "kolkata-to-jalpaiguri",
-    "via": [],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    "via": []
   },
   {
     "from": "kolkata",
@@ -185,10 +152,7 @@
     "distance": 197,
     "duration": "3-5",
     "slug": "kolkata-to-bankura",
-    "via": [],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6500
+    "via": []
   },
   {
     "from": "kolkata",
@@ -200,10 +164,7 @@
     "distance": 288,
     "duration": "5-7",
     "slug": "kolkata-to-purulia",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8200
+    "via": []
   },
   {
     "from": "kolkata",
@@ -215,10 +176,7 @@
     "distance": 141,
     "duration": "2-4",
     "slug": "kolkata-to-midnapore",
-    "via": [],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5500
+    "via": []
   },
   {
     "from": "kolkata",
@@ -233,10 +191,7 @@
     "via": [
       "NH 116B",
       "Kolaghat"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4600,
-    "priceTempo": 6300
+    ]
   },
   {
     "from": "kolkata",
@@ -248,10 +203,7 @@
     "distance": 114,
     "duration": "2-4",
     "slug": "kolkata-to-sundarbans",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 5100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -263,10 +215,7 @@
     "distance": 157,
     "duration": "3-5",
     "slug": "kolkata-to-bishnupur",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    "via": []
   },
   {
     "from": "kolkata",
@@ -281,10 +230,7 @@
     "via": [
       "NH 19",
       "Bardhaman"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4600,
-    "priceTempo": 6300
+    ]
   },
   {
     "from": "kolkata",
@@ -296,10 +242,7 @@
     "distance": 613,
     "duration": "12-14",
     "slug": "kolkata-to-dooars",
-    "via": [],
-    "priceSaloon": 8200,
-    "priceSuv": 10600,
-    "priceTempo": 14000
+    "via": []
   },
   {
     "from": "kolkata",
@@ -315,10 +258,7 @@
       "NH 116B",
       "Kolaghat",
       "Contai"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "kolkata",
@@ -333,10 +273,7 @@
     "via": [
       "Diamond Harbour Road",
       "Kakdwip"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3800,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "kolkata",
@@ -352,10 +289,7 @@
       "Diamond Harbour Road",
       "Kakdwip",
       "Kachuberia Ghat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "kolkata",
@@ -370,10 +304,7 @@
     "via": [
       "NH 12",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "kolkata",
@@ -388,10 +319,7 @@
     "via": [
       "NH 12",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3700,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "kolkata",
@@ -405,10 +333,7 @@
     "slug": "kolkata-to-krishnanagar",
     "via": [
       "NH 12"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kolkata",
@@ -422,10 +347,7 @@
     "slug": "kolkata-to-diamond-harbour",
     "via": [
       "Diamond Harbour Road"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    ]
   },
   {
     "from": "kolkata",
@@ -440,10 +362,7 @@
     "via": [
       "NH 116",
       "Kolaghat"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "kolkata",
@@ -458,10 +377,7 @@
     "via": [
       "NH 116B",
       "Kolaghat"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4300,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "kolkata",
@@ -475,10 +391,7 @@
     "slug": "kolkata-to-tamluk",
     "via": [
       "NH 116"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "kolkata",
@@ -493,10 +406,7 @@
     "via": [
       "NH 12",
       "Siliguri"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11100,
-    "priceTempo": 14700
+    ]
   },
   {
     "from": "kolkata",
@@ -511,10 +421,7 @@
     "via": [
       "NH 12",
       "Malda"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "kolkata",
@@ -526,10 +433,7 @@
     "distance": 387,
     "duration": "7-9",
     "slug": "kolkata-to-balurghat",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7400,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "kolkata",
@@ -543,10 +447,7 @@
     "slug": "kolkata-to-baharampur",
     "via": [
       "NH 12"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "kolkata",
@@ -560,10 +461,7 @@
     "slug": "kolkata-to-hooghly",
     "via": [
       "GT Road"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "kolkata",
@@ -575,10 +473,7 @@
     "distance": 16,
     "duration": "1-2",
     "slug": "kolkata-to-kolkata-airport",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kolkata",
@@ -590,10 +485,7 @@
     "distance": 7,
     "duration": "1-2",
     "slug": "kolkata-to-salt-lake-kolkata",
-    "via": [],
-    "priceSaloon": 1600,
-    "priceSuv": 2100,
-    "priceTempo": 3100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -605,10 +497,7 @@
     "distance": 12,
     "duration": "1-2",
     "slug": "kolkata-to-new-town-kolkata",
-    "via": [],
-    "priceSaloon": 1600,
-    "priceSuv": 2200,
-    "priceTempo": 3200
+    "via": []
   },
   {
     "from": "kolkata",
@@ -624,10 +513,7 @@
       "NH 16",
       "Kharagpur",
       "Balasore"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "kolkata",
@@ -642,10 +528,7 @@
     "via": [
       "NH 16",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "kolkata",
@@ -657,10 +540,7 @@
     "distance": 452,
     "duration": "9-11",
     "slug": "kolkata-to-cuttack",
-    "via": [],
-    "priceSaloon": 6500,
-    "priceSuv": 8300,
-    "priceTempo": 11100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -672,10 +552,7 @@
     "distance": 470,
     "duration": "9-11",
     "slug": "kolkata-to-rourkela",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    "via": []
   },
   {
     "from": "kolkata",
@@ -687,10 +564,7 @@
     "distance": 609,
     "duration": "12-14",
     "slug": "kolkata-to-sambalpur",
-    "via": [],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    "via": []
   },
   {
     "from": "kolkata",
@@ -702,10 +576,7 @@
     "distance": 674,
     "duration": "13-15",
     "slug": "kolkata-to-berhampur",
-    "via": [],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -717,10 +588,7 @@
     "distance": 247,
     "duration": "4-6",
     "slug": "kolkata-to-balasore",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5500,
-    "priceTempo": 7400
+    "via": []
   },
   {
     "from": "kolkata",
@@ -732,10 +600,7 @@
     "distance": 494,
     "duration": "9-11",
     "slug": "kolkata-to-konark",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    "via": []
   },
   {
     "from": "kolkata",
@@ -747,10 +612,7 @@
     "distance": 582,
     "duration": "11-13",
     "slug": "kolkata-to-chilika",
-    "via": [],
-    "priceSaloon": 7900,
-    "priceSuv": 10100,
-    "priceTempo": 13500
+    "via": []
   },
   {
     "from": "kolkata",
@@ -762,10 +624,7 @@
     "distance": 464,
     "duration": "9-11",
     "slug": "kolkata-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11400
+    "via": []
   },
   {
     "from": "kolkata",
@@ -777,10 +636,7 @@
     "distance": 938,
     "duration": "18-20",
     "slug": "kolkata-to-koraput",
-    "via": [],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 19900
+    "via": []
   },
   {
     "from": "kolkata",
@@ -792,10 +648,7 @@
     "distance": 830,
     "duration": "16-18",
     "slug": "kolkata-to-rayagada",
-    "via": [],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 17900
+    "via": []
   },
   {
     "from": "kolkata",
@@ -807,10 +660,7 @@
     "distance": 505,
     "duration": "10-12",
     "slug": "kolkata-to-angul",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -822,10 +672,7 @@
     "distance": 592,
     "duration": "11-13",
     "slug": "kolkata-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    "via": []
   },
   {
     "from": "kolkata",
@@ -837,10 +684,7 @@
     "distance": 238,
     "duration": "4-6",
     "slug": "kolkata-to-baripada",
-    "via": [],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7300
+    "via": []
   },
   {
     "from": "kolkata",
@@ -852,10 +696,7 @@
     "distance": 950,
     "duration": "19-20",
     "slug": "kolkata-to-jeypore",
-    "via": [],
-    "priceSaloon": 12000,
-    "priceSuv": 15300,
-    "priceTempo": 20100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -867,10 +708,7 @@
     "distance": 669,
     "duration": "13-15",
     "slug": "kolkata-to-gopalpur",
-    "via": [],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15000
+    "via": []
   },
   {
     "from": "kolkata",
@@ -886,10 +724,7 @@
       "NH 16",
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "kolkata",
@@ -904,10 +739,7 @@
     "via": [
       "NH 16",
       "Kharagpur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "kolkata",
@@ -922,10 +754,7 @@
     "via": [
       "NH 19",
       "Asansol"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "kolkata",
@@ -937,10 +766,7 @@
     "distance": 334,
     "duration": "6-8",
     "slug": "kolkata-to-bokaro",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "kolkata",
@@ -952,10 +778,7 @@
     "distance": 448,
     "duration": "8-10",
     "slug": "kolkata-to-hazaribagh",
-    "via": [],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -970,10 +793,7 @@
     "via": [
       "NH 19",
       "Dhanbad"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "kolkata",
@@ -985,10 +805,7 @@
     "distance": 360,
     "duration": "7-9",
     "slug": "kolkata-to-giridih",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9500
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1000,10 +817,7 @@
     "distance": 408,
     "duration": "8-10",
     "slug": "kolkata-to-ramgarh",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1015,10 +829,7 @@
     "distance": 601,
     "duration": "12-14",
     "slug": "kolkata-to-palamu",
-    "via": [],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1030,10 +841,7 @@
     "distance": 561,
     "duration": "11-13",
     "slug": "kolkata-to-netarhat",
-    "via": [],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1045,10 +853,7 @@
     "distance": 597,
     "duration": "11-13",
     "slug": "kolkata-to-betla",
-    "via": [],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13700
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1060,10 +865,7 @@
     "distance": 286,
     "duration": "5-7",
     "slug": "kolkata-to-dumka",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 6000,
-    "priceTempo": 8100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1075,10 +877,7 @@
     "distance": 342,
     "duration": "6-8",
     "slug": "kolkata-to-chaibasa",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9200
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1090,10 +889,7 @@
     "distance": 399,
     "duration": "7-9",
     "slug": "kolkata-to-sahebganj",
-    "via": [],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10200
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1105,10 +901,7 @@
     "distance": 360,
     "duration": "7-9",
     "slug": "kolkata-to-godda",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9500
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1120,10 +913,7 @@
     "distance": 540,
     "duration": "10-12",
     "slug": "kolkata-to-latehar",
-    "via": [],
-    "priceSaloon": 7400,
-    "priceSuv": 9600,
-    "priceTempo": 12700
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1135,10 +925,7 @@
     "distance": 291,
     "duration": "5-7",
     "slug": "kolkata-to-tatanagar",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1150,10 +937,7 @@
     "distance": 296,
     "duration": "5-7",
     "slug": "kolkata-to-adityapur",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8300
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1165,10 +949,7 @@
     "distance": 8,
     "duration": "1-2",
     "slug": "kolkata-to-satragachhi",
-    "via": [],
-    "priceSaloon": 1600,
-    "priceSuv": 2100,
-    "priceTempo": 3100
+    "via": []
   },
   {
     "from": "kolkata",
@@ -1182,10 +963,7 @@
     "slug": "kolkata-to-uluberia",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "kolkata",
@@ -1199,10 +977,7 @@
     "slug": "kolkata-to-serampore",
     "via": [
       "GT Road"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "kolkata",
@@ -1216,10 +991,7 @@
     "slug": "kolkata-to-chandannagar",
     "via": [
       "GT Road"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "kolkata",
@@ -1234,10 +1006,7 @@
     "via": [
       "GT Road",
       "Serampore"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    ]
   },
   {
     "from": "kolkata",
@@ -1251,10 +1020,7 @@
     "slug": "kolkata-to-kolaghat",
     "via": [
       "NH 116"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "kolkata",
@@ -1268,10 +1034,7 @@
     "slug": "kolkata-to-bagnan",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "kolkata",
@@ -1286,10 +1049,7 @@
     "via": [
       "Hooghly",
       "Tarkeshwar"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "kolkata",
@@ -1305,10 +1065,7 @@
       "NH 19",
       "Dhanbad",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "kolkata",
@@ -1324,10 +1081,7 @@
       "NH 19",
       "Dhanbad",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8800,
-    "priceTempo": 11700
+    ]
   },
   {
     "from": "kolkata",
@@ -1343,10 +1097,7 @@
       "NH 19",
       "Dhanbad",
       "Gaya"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "kolkata",
@@ -1362,10 +1113,7 @@
       "NH 19",
       "Dhanbad",
       "Rajgir"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "kolkata",
@@ -1381,10 +1129,7 @@
       "NH 19",
       "Dhanbad",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "kolkata",
@@ -1399,10 +1144,7 @@
     "via": [
       "NH 19",
       "Patna"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "kolkata",
@@ -1418,10 +1160,7 @@
       "NH 19",
       "Dhanbad",
       "Gaya"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15300
+    ]
   },
   {
     "from": "kolkata",
@@ -1436,10 +1175,7 @@
     "via": [
       "NH 19",
       "Varanasi"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "kolkata",
@@ -1453,10 +1189,7 @@
     "slug": "kolkata-to-barasat",
     "via": [
       "NH 12"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1471,10 +1204,7 @@
     "via": [
       "NH 12",
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1489,10 +1219,7 @@
     "via": [
       "NH 12",
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1507,10 +1234,7 @@
     "via": [
       "NH 12",
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1524,10 +1248,7 @@
     "slug": "kolkata-to-basirhat",
     "via": [
       "Barasat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1541,10 +1262,7 @@
     "slug": "kolkata-to-barrackpore",
     "via": [
       "Dunlop"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1558,10 +1276,7 @@
     "slug": "kolkata-to-dum-dum",
     "via": [
       "VIP Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1576,10 +1291,7 @@
     "via": [
       "Barasat",
       "NH 12"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1594,10 +1306,7 @@
     "via": [
       "Dunlop",
       "Barrackpore"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1612,10 +1321,7 @@
     "via": [
       "Diamond Harbour Road",
       "Namkhana"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1630,10 +1336,7 @@
     "via": [
       "NH 6",
       "Kharagpur"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "kolkata",
@@ -1648,10 +1351,7 @@
     "via": [
       "NH 19",
       "Durgapur"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "kolkata",
@@ -1666,10 +1366,7 @@
     "via": [
       "NH 2",
       "Hooghly"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1684,10 +1381,7 @@
     "via": [
       "NH 19",
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "kolkata",
@@ -1702,10 +1396,7 @@
     "via": [
       "NH 12",
       "Ranaghat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kolkata",
@@ -1720,10 +1411,7 @@
     "via": [
       "NH 31",
       "Siliguri Road"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "kolkata",
@@ -1739,10 +1427,7 @@
       "NH 31",
       "Malda",
       "Islampur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "kolkata",
@@ -1757,10 +1442,7 @@
     "via": [
       "NH 12",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "kolkata",
@@ -1775,10 +1457,7 @@
     "via": [
       "NH 12",
       "Baharampur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "kolkata",
@@ -1793,10 +1472,7 @@
     "via": [
       "NH 12",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "kolkata",
@@ -1812,10 +1488,7 @@
       "NH 6",
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "kolkata",
@@ -1830,10 +1503,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "kolkata",
@@ -1848,10 +1518,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "kolkata",
@@ -1866,10 +1533,7 @@
     "via": [
       "Dhanbad",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "kolkata",
@@ -1884,10 +1548,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "kolkata",
@@ -1902,10 +1563,7 @@
     "via": [
       "Asansol",
       "Jharkhand Border"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "kolkata",
@@ -1920,10 +1578,7 @@
     "via": [
       "Asansol",
       "NH 19"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "kolkata",
@@ -1938,10 +1593,7 @@
     "via": [
       "Dhanbad",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "kolkata",
@@ -1956,9 +1608,6 @@
     "via": [
       "NH 6",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   }
 ]

@@ -11,10 +11,7 @@
     "slug": "varanasi-to-prayagraj",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "prayagraj",
@@ -28,9 +25,6 @@
     "slug": "prayagraj-to-varanasi",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   }
 ]

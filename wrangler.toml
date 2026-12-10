@@ -20,5 +20,12 @@ compatibility_flags = ["nodejs_compat"]
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://www.nkcabtaxi.com"
 
+# Secrets (set with `wrangler pages secret put <NAME> --project-name=nk-cab-taxi`, never commit real values):
+#   RESEND_API_KEY       — Resend API key for booking email notifications
+#   BOOKING_NOTIFY_EMAIL — Destination email (defaults to nkcabtaxi@gmail.com)
+#   RESEND_FROM_EMAIL    — Sender address (onboarding@resend.dev or verified domain)
+#   GOOGLE_SCRIPT_URL    — Optional Google Apps Script Web App URL (/api/booking)
+#   ADMIN_API_TOKEN      — shared secret for /admin + /api/admin-bookings
+
 [observability]
 enabled = true

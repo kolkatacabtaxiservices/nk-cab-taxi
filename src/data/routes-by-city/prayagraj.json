@@ -12,10 +12,7 @@
     "via": [
       "Varanasi",
       "NH 19"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "prayagraj",
@@ -29,10 +26,7 @@
     "slug": "prayagraj-to-varanasi",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "prayagraj",
@@ -46,10 +40,7 @@
     "slug": "prayagraj-to-patna",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5100,
-    "priceTempo": 6900
+    ]
   },
   {
     "from": "prayagraj",
@@ -63,10 +54,7 @@
     "slug": "prayagraj-to-gaya",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "prayagraj",
@@ -81,10 +69,7 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "prayagraj",
@@ -99,10 +84,7 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "prayagraj",
@@ -117,10 +99,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "prayagraj",
@@ -135,10 +114,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "prayagraj",
@@ -153,10 +129,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -171,10 +144,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "prayagraj",
@@ -189,10 +159,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "prayagraj",
@@ -207,10 +174,7 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "prayagraj",
@@ -225,10 +189,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "prayagraj",
@@ -243,10 +204,7 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16300,
-    "priceTempo": 21700
+    ]
   },
   {
     "from": "prayagraj",
@@ -261,10 +219,7 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "prayagraj",
@@ -279,10 +234,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "prayagraj",
@@ -297,10 +249,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "prayagraj",
@@ -315,10 +264,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "prayagraj",
@@ -333,10 +279,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "prayagraj",
@@ -351,10 +294,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "prayagraj",
@@ -369,10 +309,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "prayagraj",
@@ -387,10 +324,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "prayagraj",
@@ -405,10 +339,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "prayagraj",
@@ -423,10 +354,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "prayagraj",
@@ -441,10 +369,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "prayagraj",
@@ -459,10 +384,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "prayagraj",
@@ -477,10 +399,7 @@
     "via": [
       "Varanasi",
       "Asansol"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "prayagraj",
@@ -495,10 +414,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "prayagraj",
@@ -513,10 +429,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "prayagraj",
@@ -531,10 +444,7 @@
     "via": [
       "Midnapore",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "prayagraj",
@@ -549,10 +459,7 @@
     "via": [
       "Ranchi",
       "Midnapore"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "prayagraj",
@@ -567,10 +474,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -585,10 +489,7 @@
     "via": [
       "Ranchi",
       "Midnapore"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "prayagraj",
@@ -603,10 +504,7 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "prayagraj",
@@ -621,10 +519,7 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "prayagraj",
@@ -639,10 +534,7 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "prayagraj",
@@ -657,10 +549,7 @@
     "via": [
       "Deoghar",
       "Gaya"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "prayagraj",
@@ -675,10 +564,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "prayagraj",
@@ -693,10 +579,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "prayagraj",
@@ -711,10 +594,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "prayagraj",
@@ -729,10 +609,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "prayagraj",
@@ -747,10 +624,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "prayagraj",
@@ -765,10 +639,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "prayagraj",
@@ -783,10 +654,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -801,10 +669,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "prayagraj",
@@ -819,10 +684,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "prayagraj",
@@ -837,10 +699,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "prayagraj",
@@ -855,10 +714,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "prayagraj",
@@ -873,10 +729,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "prayagraj",
@@ -891,10 +744,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "prayagraj",
@@ -909,10 +759,7 @@
     "via": [
       "Bardhaman",
       "Dhanbad"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "prayagraj",
@@ -927,10 +774,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "prayagraj",
@@ -945,10 +789,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -963,10 +804,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "prayagraj",
@@ -981,10 +819,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -999,10 +834,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1017,10 +849,7 @@
     "via": [
       "Bardhaman",
       "Dhanbad"
-    ],
-    "priceSaloon": 12400,
-    "priceSuv": 15900,
-    "priceTempo": 21200
+    ]
   },
   {
     "from": "prayagraj",
@@ -1035,10 +864,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -1053,10 +879,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1071,10 +894,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "prayagraj",
@@ -1089,10 +909,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1107,10 +924,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "prayagraj",
@@ -1125,10 +939,7 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1143,10 +954,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "prayagraj",
@@ -1161,10 +969,7 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "prayagraj",
@@ -1179,10 +984,7 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1197,10 +999,7 @@
     "via": [
       "Gaya",
       "Deoghar"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1215,10 +1014,7 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1233,10 +1029,7 @@
     "via": [
       "Deoghar",
       "Gaya"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "prayagraj",
@@ -1251,10 +1044,7 @@
     "via": [
       "Varanasi",
       "Cuttack"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "prayagraj",
@@ -1269,10 +1059,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "prayagraj",
@@ -1287,10 +1074,7 @@
     "via": [
       "Varanasi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11400,
-    "priceSuv": 14700,
-    "priceTempo": 19600
+    ]
   },
   {
     "from": "prayagraj",
@@ -1305,10 +1089,7 @@
     "via": [
       "Ranchi",
       "Varanasi"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1322,10 +1103,7 @@
     "slug": "prayagraj-to-sambalpur",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1340,10 +1118,7 @@
     "via": [
       "Bhubaneswar",
       "Varanasi"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "prayagraj",
@@ -1358,10 +1133,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 11200,
-    "priceSuv": 14400,
-    "priceTempo": 19200
+    ]
   },
   {
     "from": "prayagraj",
@@ -1376,10 +1148,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1394,10 +1163,7 @@
     "via": [
       "Bhubaneswar",
       "Varanasi"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "prayagraj",
@@ -1412,10 +1178,7 @@
     "via": [
       "Ranchi",
       "Varanasi"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "prayagraj",
@@ -1429,10 +1192,7 @@
     "slug": "prayagraj-to-koraput",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1447,10 +1207,7 @@
     "via": [
       "Ranchi",
       "Varanasi"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "prayagraj",
@@ -1465,10 +1222,7 @@
     "via": [
       "Ranchi",
       "Varanasi"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "prayagraj",
@@ -1482,10 +1236,7 @@
     "slug": "prayagraj-to-jharsuguda",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "prayagraj",
@@ -1500,10 +1251,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "prayagraj",
@@ -1517,10 +1265,7 @@
     "slug": "prayagraj-to-jeypore",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "prayagraj",
@@ -1535,10 +1280,7 @@
     "via": [
       "Bhubaneswar",
       "Varanasi"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1553,10 +1295,7 @@
     "via": [
       "Hazaribagh",
       "Varanasi"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1571,10 +1310,7 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "prayagraj",
@@ -1589,10 +1325,7 @@
     "via": [
       "Varanasi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "prayagraj",
@@ -1607,10 +1340,7 @@
     "via": [
       "Varanasi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1625,10 +1355,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1643,10 +1370,7 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "prayagraj",
@@ -1661,10 +1385,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1679,10 +1400,7 @@
     "via": [
       "Hazaribagh",
       "Varanasi"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1696,10 +1414,7 @@
     "slug": "prayagraj-to-palamu",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1713,10 +1428,7 @@
     "slug": "prayagraj-to-netarhat",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "prayagraj",
@@ -1730,10 +1442,7 @@
     "slug": "prayagraj-to-betla",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1748,10 +1457,7 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "prayagraj",
@@ -1766,10 +1472,7 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1784,10 +1487,7 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1802,10 +1502,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "prayagraj",
@@ -1819,10 +1516,7 @@
     "slug": "prayagraj-to-latehar",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "prayagraj",
@@ -1837,10 +1531,7 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "prayagraj",
@@ -1855,10 +1546,7 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "prayagraj",
@@ -1873,10 +1561,7 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "prayagraj",
@@ -1890,10 +1575,7 @@
     "slug": "prayagraj-to-gumla",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "prayagraj",
@@ -1908,10 +1590,7 @@
     "via": [
       "Ranchi",
       "Varanasi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "prayagraj",
@@ -1926,10 +1605,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "prayagraj",
@@ -1943,10 +1619,7 @@
     "slug": "prayagraj-to-lohardaga",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "prayagraj",
@@ -1961,10 +1634,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "prayagraj",
@@ -1979,10 +1649,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "prayagraj",
@@ -1997,10 +1664,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "prayagraj",
@@ -2015,10 +1679,7 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "prayagraj",
@@ -2032,10 +1693,7 @@
     "slug": "prayagraj-to-bodh-gaya",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "prayagraj",
@@ -2050,10 +1708,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "prayagraj",
@@ -2068,10 +1723,7 @@
     "via": [
       "Gaya",
       "Varanasi"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "prayagraj",
@@ -2086,9 +1738,6 @@
     "via": [
       "Patna",
       "Varanasi"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   }
 ]

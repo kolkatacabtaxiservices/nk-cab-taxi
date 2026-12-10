@@ -1,9 +1,79 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { BUSINESS } from './data';
 
 const DOMAIN = BUSINESS.domain;
 const LOGO_URL = `${DOMAIN}/logo.png`;
 const OG_IMAGE_URL = `${DOMAIN}/herobanner.webp`;
+
+export const BUSINESS_ENTITY_ID = `${DOMAIN}/#nk-cab-taxi`;
+export const ORG_ENTITY_ID = `${DOMAIN}/#organization`;
+export const BRAND_ENTITY_ID = `${DOMAIN}/#brand`;
+export const WEBSITE_ENTITY_ID = `${DOMAIN}/#website`;
+export const TAXI_SERVICE_ENTITY_ID = `${DOMAIN}/#taxi-service`;
+
+const TAXICAB_WIKIDATA = 'https://www.wikidata.org/wiki/Q82650';
+const CCU_AIRPORT_WIKIDATA = 'https://www.wikidata.org/wiki/Q388535';
+
+const WIKIDATA_STATES: Record<string, string> = {
+  'west bengal': 'https://www.wikidata.org/wiki/Q1356',
+  jharkhand: 'https://www.wikidata.org/wiki/Q1184',
+  odisha: 'https://www.wikidata.org/wiki/Q22048',
+  bihar: 'https://www.wikidata.org/wiki/Q1165',
+  'uttar pradesh': 'https://www.wikidata.org/wiki/Q1498',
+};
+
+const WIKIDATA_CITIES: Record<string, string> = {
+  kolkata: 'https://www.wikidata.org/wiki/Q1348',
+  ranchi: 'https://www.wikidata.org/wiki/Q174461',
+  jamshedpur: 'https://www.wikidata.org/wiki/Q200054',
+  bhubaneswar: 'https://www.wikidata.org/wiki/Q171771',
+  patna: 'https://www.wikidata.org/wiki/Q80484',
+  darjeeling: 'https://www.wikidata.org/wiki/Q18659',
+  siliguri: 'https://www.wikidata.org/wiki/Q334547',
+  howrah: 'https://www.wikidata.org/wiki/Q200234',
+  varanasi: 'https://www.wikidata.org/wiki/Q79980',
+  durgapur: 'https://www.wikidata.org/wiki/Q5088',
+  dhanbad: 'https://www.wikidata.org/wiki/Q244159',
+  cuttack: 'https://www.wikidata.org/wiki/Q207324',
+};
+
+const EAST_INDIA_AIRPORTS = [
+  { name: 'Netaji Subhas Chandra Bose International Airport', iataCode: 'CCU', sameAs: CCU_AIRPORT_WIKIDATA },
+  { name: 'Birsa Munda Airport', iataCode: 'IXR', sameAs: 'https://www.wikidata.org/wiki/Q2900826' },
+  { name: 'Biju Patnaik Airport', iataCode: 'BBI', sameAs: 'https://www.wikidata.org/wiki/Q615370' },
+  { name: 'Jay Prakash Narayan Airport', iataCode: 'PAT', sameAs: 'https://www.wikidata.org/wiki/Q2673010' },
+  { name: 'Bagdogra Airport', iataCode: 'IXB', sameAs: 'https://www.wikidata.org/wiki/Q2900847' },
+];
+
+function getStateEntity(stateName: string) {
+  const wikidata = WIKIDATA_STATES[stateName.toLowerCase().trim()];
+  return {
+    '@type': 'AdministrativeArea',
+    name: stateName,
+    ...(wikidata ? { sameAs: wikidata } : {}),
+  };
+}
+
+function getCityEntity(cityName: string, stateName?: string, alternateNames?: string[]) {
+  const wikidata = WIKIDATA_CITIES[cityName.toLowerCase().trim()];
+  return {
+    '@type': 'City',
+    name: cityName,
+    ...(wikidata ? { sameAs: wikidata } : {}),
+    ...(alternateNames && alternateNames.length > 0 ? { alternateName: alternateNames } : {}),
+    ...(stateName ? { containedInPlace: getStateEntity(stateName) } : {}),
+  };
+}
+
+/** Trim meta descriptions at a clean word boundary so SERP snippets never break mid-word. */
+export function formatMetaDescription(text: string, maxLength = 158): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLength) return clean;
+  const sliced = clean.slice(0, maxLength);
+  const lastSpace = sliced.lastIndexOf(' ');
+  const trimmed = lastSpace > 90 ? sliced.slice(0, lastSpace) : sliced;
+  return `${trimmed.replace(/[,:;.\-–—]+$/, '').trim()}.`;
+}
 
 // ═══════════════════════════════════════════════════
 // GEO META HELPERS
@@ -32,22 +102,28 @@ export function getCityGeoMeta(cityName: string, stateSlug: string, lat?: number
 export function generateHomePageMetadata(): Metadata {
   return {
     // `absolute` prevents layout template from appending again
-    title: { absolute: 'NK Cab & Taxi Kolkata | One-Way Drop ₹12/km | Outstation & Airport Taxi Since 2019' },
-    description: `NK Cab & Taxi — East India's trusted one-way drop specialist since 2019. Kolkata outstation ₹12/km | CCU airport ₹1,800 | Local 4hr ₹1,800. Police-verified drivers, AC fleet, no surge ever. 5,000+ trips, 4.8★. Call ${BUSINESS.phone}`,
-    alternates: { canonical: `${DOMAIN}/` },
+    title: { absolute: 'NK Cab & Taxi Kolkata | One-Way Drop Specialist | Outstation & Airport Taxi Since 2019' },
+    description: `NK Cab & Taxi provides one-way and round-trip cabs from Kolkata across East India. CCU airport transfers, local hourly hire, AC fleet and driver details shared before booking. Call ${BUSINESS.phone}`,
+    alternates: {
+      canonical: `${DOMAIN}/`,
+      languages: {
+        'en-IN': `${DOMAIN}/`,
+        'x-default': `${DOMAIN}/`,
+      },
+    },
     openGraph: {
       type: 'website',
       locale: 'en_IN',
       siteName: 'NK Cab & Taxi',
       title: 'NK Cab & Taxi | East India One-Way Drop Taxi Specialist Since 2019',
-      description: `Trusted cab & taxi service across East India since 2019. One-way outstation from ₹12/km | Airport ₹1,800 | Local packages. WB, Jharkhand, Odisha, Bihar. No surge pricing. Police-verified drivers. Call ${BUSINESS.phone}.`,
+      description: `Cab and taxi service from Kolkata across West Bengal, Jharkhand, Odisha and Bihar. One-way trips, airport transfers, local packages and route-specific quotations. Call ${BUSINESS.phone}.`,
       images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: 'NK Cab & Taxi — Premium Cab Service in Kolkata with Howrah Bridge in background' }],
       url: `${DOMAIN}/`,
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'NK Cab & Taxi | One-Way Drop from ₹12/km | East India Since 2019',
-      description: `East India's one-way drop specialist. Outstation ₹12/km | Airport ₹1,800. AC Innova, Ertiga, Dzire. No surge. Call ${BUSINESS.phone}.`,
+      title: 'NK Cab & Taxi | One-Way Drop Specialist | East India Since 2019',
+      description: `One-way and round-trip cab service from Kolkata with AC Sedan, SUV and Innova options. Share your route and travel date for a quotation. Call ${BUSINESS.phone}.`,
       images: [OG_IMAGE_URL],
     },
     other: {
@@ -106,12 +182,10 @@ export function generateRouteKeywords(
 }
 
 export function generateRouteMetadata(
-  fromName: string, toName: string, distance: number, priceSaloon: number, slug?: string,
-  fromAlternateNames?: string[], toAlternateNames?: string[],
-  priceSuvActual?: number
+  fromName: string, toName: string, distance: number, slug?: string,
+  fromAlternateNames?: string[], toAlternateNames?: string[]
 ): Metadata {
   const routeSlug = slug || `${fromName.toLowerCase().replace(/\s+/g, '-')}-to-${toName.toLowerCase().replace(/\s+/g, '-')}`;
-  const priceSuv = priceSuvActual ?? Math.round(priceSaloon * 1.27);
 
   // Deterministic hash → selects different template per route pair
   const nameHash = (fromName + toName).split('').reduce((a, c) => a + c.charCodeAt(0), 0);
@@ -127,23 +201,23 @@ export function generateRouteMetadata(
   // POSITIONING: this site is the OUTSTATION / ONE-WAY DROP specialist brand.
   // Title phrasing is deliberately distinct from generic "cab service" patterns
   // so search engines see two clearly differentiated sites, not mirrors.
+  const pairLen = fromName.length + toName.length;
   const titles = [
-    `${fromName} to ${toName} One-Way Taxi ₹${priceSaloon} | Fixed Drop Fare, No Return Charge`,
-    `${fromName} → ${toName} Outstation Drop Taxi ₹${priceSaloon} | Pay One Side Only`,
-    `${fromName}–${toName} One Way Cab ₹${priceSaloon} | ${distance}km Door-to-Door Drop`,
-    `${fromName} to ${toName} Drop Taxi ₹${priceSaloon} Fixed | Sedan, SUV & Innova | One-Way Specialist`,
+    pairLen <= 22 ? `${fromName} to ${toName} Cab, Taxi & Car Rental | One-Way` : `${fromName} to ${toName} Cab, Taxi & Car Rental`,
+    `${fromName} to ${toName} One-Way Cab & Taxi | Drop Car Rental`,
+    `Cab, Taxi & Car Rental from ${fromName} to ${toName} | ${distance} km`,
+    `${fromName}–${toName} Cab & Car Rental | Sedan, Innova & SUV 24/7`,
   ];
   const title = titles[tv];
 
   // 6 structurally different description templates — uniquifies meta across route pages.
-  // All lead with one-way / drop-trip value props instead of generic cab booking copy.
   const descs = [
-    `One-way taxi from ${fromName} to ${toName} — ₹${priceSaloon} all-inclusive.${altSuffix} ${distance} km door-to-door drop. Pay one side only, no return fare. AC cab, verified driver. Call ${BUSINESS.phone}`.slice(0, 160),
-    `${fromName} to ${toName} drop service: fixed ₹${priceSaloon} sedan fare.${altSuffix} Fuel + driver included, toll told upfront. No surge at any hour. WhatsApp booking: ${BUSINESS.phone}`.slice(0, 160),
-    `Save 40% vs round trip — book one-way ${fromName}–${toName} cab at ₹${priceSaloon}.${altSuffix} ${distance} km door-to-door. Sedan, SUV, Innova available. Call ${BUSINESS.phone}`.slice(0, 160),
-    `Outstation drop taxi ${fromName} → ${toName} from ₹${priceSaloon}.${altSuffix} Door pickup, highway-experienced driver, GPS-tracked AC cab. Instant confirm: ${BUSINESS.phone}`.slice(0, 160),
-    `${fromName} to ${toName} one-way fare just ₹${priceSaloon} (Sedan) / ₹${priceSuv} (SUV).${altSuffix} No return charge, no night halt fee. 24/7 drops. Book: ${BUSINESS.phone}`.slice(0, 160),
-    `Intercity drop cab ${fromName}–${toName} (${distance} km) at flat ₹${priceSaloon}.${altSuffix} Pay only for the drop — driver returns empty, you don't pay for it. Call ${BUSINESS.phone}`.slice(0, 160),
+    formatMetaDescription(`Book an AC cab, taxi or car rental from ${fromName} to ${toName} (${distance} km).${altSuffix} Pay one side only on drops — budget Sedan & Innova 24/7. Call ${BUSINESS.phone}.`),
+    formatMetaDescription(`${fromName} to ${toName} drop cab, taxi & car rental — get an upfront WhatsApp quote.${altSuffix} Fuel + driver included, zero surge. Call ${BUSINESS.phone}.`),
+    formatMetaDescription(`Economical one-way cab & car rental from ${fromName} to ${toName} (${distance} km).${altSuffix} Sedan, Ertiga SUV & Innova Crysta available 24/7. Call ${BUSINESS.phone}.`),
+    formatMetaDescription(`Outstation cab & taxi from ${fromName} to ${toName}.${altSuffix} Doorstep pickup, highway driver & AC car rental for drops or round trips. Call ${BUSINESS.phone}.`),
+    formatMetaDescription(`${fromName} to ${toName} cab, taxi & Innova rental — one-way or round trip.${altSuffix} Transparent fare, zero night halt on drops. Call ${BUSINESS.phone}.`),
+    formatMetaDescription(`Intercity cab & car rental from ${fromName} to ${toName} (${distance} km).${altSuffix} Pay single-direction fare on one-way drops with verified drivers. Call ${BUSINESS.phone}.`),
   ];
   const desc = descs[dv];
 
@@ -152,8 +226,8 @@ export function generateRouteMetadata(
     title,
     description: desc,
     openGraph: {
-      title: `${fromName} to ${toName} One-Way Taxi ₹${priceSaloon} | ${BUSINESS.name}`,
-      description: `One-way drop cab ${fromName} to ${toName}. ${distance} km, Sedan ₹${priceSaloon}, SUV ₹${priceSuv}. Pay one side only. Call ${BUSINESS.phone}`,
+      title: `${fromName} to ${toName} One-Way Taxi | ${BUSINESS.name}`,
+      description: `One-way drop cab ${fromName} to ${toName}. ${distance} km, Sedan & SUV options. Pay one side only. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
       url: `${DOMAIN}/routes/${routeSlug}/`,
@@ -162,8 +236,8 @@ export function generateRouteMetadata(
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${fromName} to ${toName} One-Way Taxi ₹${priceSaloon} | Drop 24/7`,
-      description: `One-way outstation taxi ${fromName}–${toName}. ${distance} km. Fixed fare, no return charge. Call ${BUSINESS.phone}`,
+      title: `${fromName} to ${toName} One-Way Taxi | Drop 24/7`,
+      description: `One-way outstation taxi ${fromName}–${toName}. ${distance} km. No return charge. Call ${BUSINESS.phone}`,
       images: [OG_IMAGE_URL],
     },
     alternates: { canonical: `${DOMAIN}/routes/${routeSlug}/` },
@@ -332,131 +406,113 @@ export function generateCityMetadata(cityName: string, stateName: string): Metad
   const citySlug = cityName.toLowerCase().replace(/\s+/g, '-');
   const isKolkata = citySlug === 'kolkata';
 
-  // Unified rate for all states
-  const STATE_RATES: Record<string, string> = {
-    'west-bengal': '₹12/km',
-    'jharkhand':   '₹12/km',
-    'odisha':      '₹12/km',
-    'bihar':       '₹14/km',
-    'uttar-pradesh': '₹14/km',
-  };
-  const AIRPORT_RATES: Record<string, string> = {
-    'west-bengal': '1200',
-    'jharkhand':   '1200',
-    'odisha':      '1200',
-    'bihar':       '1500',
-    'uttar-pradesh': '1500',
-  };
-  const baseRate    = STATE_RATES[stateSlug]    ?? '₹12/km';
-  const airportRate = AIRPORT_RATES[stateSlug]  ?? '1200';
 
   // City-specific meta descriptions — 30+ individual city entries + 4 type-specific fallbacks
   // This eliminates the single generic template that was applied to 109/119 cities
   const cityDescs: Record<string, string> = {
     // ── Major Hubs (hand-crafted, all ≤155 chars) ──
-    'kolkata':             `★4.8 cab in Kolkata. Outstation ₹12/km | Airport ₹1,200 | Local ₹1,800. Dzire, Ertiga, Innova. Salt Lake, Howrah. No surge. Call ${BUSINESS.phone}`,
-    'ranchi':              `★4.8 cab in Ranchi ₹12/km. Birsa Munda Airport ₹1,200 | Kolkata, Jamshedpur routes. Innova, SUV, Sedan 24/7. Call ${BUSINESS.phone}`,
-    'jamshedpur':          `★4.8 cab in Jamshedpur ₹12/km. Kolkata ₹4,500, Ranchi ₹1,800. Tatanagar taxi — AC Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
-    'bhubaneswar':         `★4.8 cab in Bhubaneswar ₹12/km. Airport ₹1,200 | Puri ₹1,000, Konark ₹1,100. Dzire, Ertiga, Innova 24/7. Call ${BUSINESS.phone}`,
-    'siliguri':            `★4.8 cab in Siliguri ₹12/km. Bagdogra Airport ₹1,200. Darjeeling (90km), Gangtok (120km). Dzire, Ertiga, Innova. 24/7. Call ${BUSINESS.phone}`,
-    'darjeeling':          `★4.8 cab in Darjeeling ₹12/km. Local ₹1,800 | Tiger Hill, Toy Train, Tea Garden tours. Siliguri route. Innova certified. Call ${BUSINESS.phone}`,
-    'dhanbad':             `★4.8 cab in Dhanbad ₹12/km. Kolkata (175km ₹2,200), Ranchi (150km ₹2,000), Deoghar ₹1,600. AC Sedan, Innova. 24/7. Call ${BUSINESS.phone}`,
-    'bokaro':              `★4.8 cab in Bokaro ₹12/km. Ranchi ₹1,600, Dhanbad ₹1,200, Kolkata ₹3,400. Bokaro Steel City taxi. AC Sedan & SUV. Call ${BUSINESS.phone}`,
-    'deoghar':             `★4.8 cab in Deoghar ₹12/km. Baidyanath Dham taxi. Ranchi ₹2,200, Kolkata ₹4,500. No surge during Shravan. Innova & Sedan. Call ${BUSINESS.phone}`,
-    'puri':                `★4.8 cab in Puri ₹12/km. Jagannath Temple & Konark taxi. Bhubaneswar (60km ₹1,000). Dzire, Ertiga, Innova Crysta. 24/7. Call ${BUSINESS.phone}`,
+    'kolkata':             `★4.8 cab in Kolkata. Outstation best rates | Airport transfer | Local hire. Dzire, Ertiga, Innova. Salt Lake, Howrah. No surge. Call ${BUSINESS.phone}`,
+    'ranchi':              `★4.8 cab in Ranchi. Birsa Munda Airport transfer | Kolkata, Jamshedpur routes. Innova, SUV, Sedan 24/7. Call ${BUSINESS.phone}`,
+    'jamshedpur':          `★4.8 cab in Jamshedpur. Kolkata & Ranchi routes. Tatanagar taxi — AC Sedan & Innova. 24/7. WhatsApp pe fare mangiye. Call ${BUSINESS.phone}`,
+    'bhubaneswar':         `★4.8 cab in Bhubaneswar. Airport transfer | Puri & Konark drops. Dzire, Ertiga, Innova 24/7. Call ${BUSINESS.phone}`,
+    'siliguri':            `★4.8 cab in Siliguri. Bagdogra Airport transfer. Darjeeling (90km), Gangtok (120km). Dzire, Ertiga, Innova. 24/7. Call ${BUSINESS.phone}`,
+    'darjeeling':          `★4.8 cab in Darjeeling. Local hire | Tiger Hill, Toy Train, Tea Garden tours. Siliguri route. Innova certified. Call ${BUSINESS.phone}`,
+    'dhanbad':             `★4.8 cab in Dhanbad. Kolkata, Ranchi, Deoghar routes. AC Sedan, Innova. 24/7. WhatsApp pe fare mangiye. Call ${BUSINESS.phone}`,
+    'bokaro':              `★4.8 cab in Bokaro. Ranchi, Dhanbad, Kolkata routes. Bokaro Steel City taxi. AC Sedan & SUV. Call ${BUSINESS.phone}`,
+    'deoghar':             `★4.8 cab in Deoghar. Baidyanath Dham taxi. Ranchi & Kolkata routes. No surge during Shravan. Innova & Sedan. Call ${BUSINESS.phone}`,
+    'puri':                `★4.8 cab in Puri. Jagannath Temple & Konark taxi. Bhubaneswar drop. Dzire, Ertiga, Innova Crysta. 24/7. Call ${BUSINESS.phone}`,
     // ── West Bengal Cities ──
-    'durgapur':            `★4.8 cab in Durgapur ₹12/km. Kolkata ₹2,200, Asansol ₹800. Steel city taxi — DPL, City Centre, Benachity. Sedan, SUV, Innova. Call ${BUSINESS.phone}`,
-    'asansol':             `★4.8 cab in Asansol ₹12/km. Kolkata ₹2,600, Durgapur ₹800, Dhanbad ₹1,100. AC Sedan, SUV. Burnpur, Kulti, Raniganj. 24/7. Call ${BUSINESS.phone}`,
-    'howrah':              `★4.8 cab in Howrah ₹12/km. Howrah Station taxi, Kolkata ₹800, Airport ₹1,200. Sibpur, Belur Math, Shalimar. AC Dzire, Innova. Call ${BUSINESS.phone}`,
-    'kharagpur':           `★4.8 cab in Kharagpur ₹12/km. Kolkata ₹1,800, Bhubaneswar ₹4,500. IIT Kharagpur area. Sedan, SUV 24/7. Digha, Odisha route. Call ${BUSINESS.phone}`,
-    'bardhaman':           `★4.8 cab in Bardhaman ₹12/km. Kolkata ₹1,600, Durgapur ₹1,000. Bardhaman University area. Sedan & SUV. 24/7 taxi. Call ${BUSINESS.phone}`,
-    'haldia':              `★4.8 cab in Haldia ₹12/km. Kolkata (130km ₹1,900), Digha (100km ₹1,600). Haldia Port, HOC, IOCL plant area taxi. Sedan, SUV. 24/7. Call ${BUSINESS.phone}`,
-    'midnapore':           `★4.8 cab in Midnapore ₹12/km. Kolkata ₹1,800, Digha ₹1,800. Medical College area. Outstation, local taxi. Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
-    'digha':               `★4.8 cab in Digha ₹12/km. Kolkata (185km ₹2,500), Mandarmani (45km ₹900). Beach resort taxi — hotel pickup, sightseeing. Dzire, Ertiga. Call ${BUSINESS.phone}`,
-    'mandarmani':          `★4.8 cab in Mandarmani ₹12/km. Kolkata ₹2,400, Digha ₹900. Resort pickup, Tajpur & Shankarpur sightseeing. AC Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
-    'bolpur-shantiniketan':`★4.8 cab in Shantiniketan ₹12/km. Kolkata (155km ₹2,100). Visva-Bharati, Baul Mela. Heritage sightseeing taxi. Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
-    'sundarbans':          `★4.8 cab to Sundarbans ₹12/km. Godkhali ghat (120km from Kolkata ₹1,800). Tiger reserve, Sajnekhali WLS. Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
-    'mayapur':             `★4.8 cab to Mayapur ₹12/km. Kolkata (130km ₹1,900). ISKCON temple complex taxi. Nabadwip ferry ghat route. Dzire, Ertiga. Call ${BUSINESS.phone}`,
-    'gangasagar':          `★4.8 cab to Gangasagar ₹12/km. Kolkata (135km ₹2,000) to Kachuberia ghat. Makar Sankranti cab. No surge. Sedan & SUV. Call ${BUSINESS.phone}`,
-    'bishnupur':           `★4.8 cab to Bishnupur ₹12/km. Kolkata (200km ₹2,600). Terracotta temples, Baluchari saree market. Heritage tour. Sedan, Innova. Call ${BUSINESS.phone}`,
-    'kolkata-airport':     `★4.8 Kolkata Airport cab from ₹1,200. Flight tracking, meet & greet. Salt Lake ₹900, Howrah ₹1,100, New Town ₹850. AC Sedan & Innova. Call ${BUSINESS.phone}`,
-    'salt-lake-kolkata':   `★4.8 cab in Salt Lake (Bidhannagar) ₹12/km. Sector V IT hub, City Centre. CCU airport ₹900. Kolkata outstation, local. Dzire, Innova. Call ${BUSINESS.phone}`,
-    'new-town-kolkata':    `★4.8 cab in New Town (Rajarhat) ₹12/km. Eco Park, Biswa Bangla. IT sector, Action Area I-III. Airport ₹850. Sedan, SUV. 24/7. Call ${BUSINESS.phone}`,
-    'barasat':             `★4.8 cab in Barasat ₹12/km. Kolkata ₹800, Basirhat ₹1,000, Bongaon ₹900. NH35 corridor. Barasat court, Jagaddal. AC Sedan. 24/7. Call ${BUSINESS.phone}`,
+    'durgapur':            `★4.8 cab in Durgapur. Kolkata & Asansol routes. Steel city taxi — DPL, City Centre, Benachity. Sedan, SUV, Innova. Call ${BUSINESS.phone}`,
+    'asansol':             `★4.8 cab in Asansol. Kolkata, Durgapur, Dhanbad routes. AC Sedan, SUV. Burnpur, Kulti, Raniganj. 24/7. Call ${BUSINESS.phone}`,
+    'howrah':              `★4.8 cab in Howrah. Howrah Station taxi, Kolkata & Airport transfer. Sibpur, Belur Math, Shalimar. AC Dzire, Innova. Call ${BUSINESS.phone}`,
+    'kharagpur':           `★4.8 cab in Kharagpur. Kolkata & Bhubaneswar routes. IIT Kharagpur area. Sedan, SUV 24/7. Digha, Odisha route. Call ${BUSINESS.phone}`,
+    'bardhaman':           `★4.8 cab in Bardhaman. Kolkata & Durgapur routes. Bardhaman University area. Sedan & SUV. 24/7 taxi. Call ${BUSINESS.phone}`,
+    'haldia':              `★4.8 cab in Haldia. Kolkata (130km) & Digha (100km) drops. Haldia Port, HOC, IOCL plant area taxi. Sedan, SUV. 24/7. Call ${BUSINESS.phone}`,
+    'midnapore':           `★4.8 cab in Midnapore. Kolkata & Digha routes. Medical College area. Outstation, local taxi. Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
+    'digha':               `★4.8 cab in Digha. Kolkata (185km) & Mandarmani (45km) drops. Beach resort taxi — hotel pickup, sightseeing. Dzire, Ertiga. Call ${BUSINESS.phone}`,
+    'mandarmani':          `★4.8 cab in Mandarmani. Kolkata & Digha routes. Resort pickup, Tajpur & Shankarpur sightseeing. AC Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
+    'bolpur-shantiniketan':`★4.8 cab in Shantiniketan. Kolkata (155km) drop. Visva-Bharati, Baul Mela. Heritage sightseeing taxi. Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
+    'sundarbans':          `★4.8 cab to Sundarbans. Godkhali ghat (120km from Kolkata). Tiger reserve, Sajnekhali WLS. Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
+    'mayapur':             `★4.8 cab to Mayapur. Kolkata (130km) drop. ISKCON temple complex taxi. Nabadwip ferry ghat route. Dzire, Ertiga. Call ${BUSINESS.phone}`,
+    'gangasagar':          `★4.8 cab to Gangasagar. Kolkata (135km) to Kachuberia ghat. Makar Sankranti cab. No surge. Sedan & SUV. Call ${BUSINESS.phone}`,
+    'bishnupur':           `★4.8 cab to Bishnupur. Kolkata (200km) drop. Terracotta temples, Baluchari saree market. Heritage tour. Sedan, Innova. Call ${BUSINESS.phone}`,
+    'kolkata-airport':     `★4.8 Kolkata Airport cab. Flight tracking, meet & greet. Salt Lake, Howrah, New Town area pickups. AC Sedan & Innova. Call ${BUSINESS.phone}`,
+    'salt-lake-kolkata':   `★4.8 cab in Salt Lake (Bidhannagar). Sector V IT hub, City Centre. CCU airport transfer. Kolkata outstation, local. Dzire, Innova. Call ${BUSINESS.phone}`,
+    'new-town-kolkata':    `★4.8 cab in New Town (Rajarhat). Eco Park, Biswa Bangla. IT sector, Action Area I-III. Airport transfer. Sedan, SUV. 24/7. Call ${BUSINESS.phone}`,
+    'barasat':             `★4.8 cab in Barasat. Kolkata, Basirhat, Bongaon routes. NH35 corridor. Barasat court, Jagaddal. AC Sedan. 24/7. Call ${BUSINESS.phone}`,
     // ── Odisha Cities ──
-    'cuttack':             `★4.8 cab in Cuttack ₹12/km. Bhubaneswar ₹700, Puri ₹1,400. Barabati Fort, Cuttack Chandi temple taxi. AC Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
-    'rourkela':            `★4.8 cab in Rourkela ₹12/km. Bhubaneswar ₹4,800, Ranchi ₹2,000. SAIL plant, RSP colony, Bondamunda. Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
-    'berhampur':           `★4.8 cab in Berhampur ₹12/km. Bhubaneswar ₹2,500, Puri ₹2,500. Gopalpur beach, Silk market. Thakurani temple taxi. AC Sedan. 24/7. Call ${BUSINESS.phone}`,
-    'konark':              `★4.8 cab to Konark ₹12/km. Puri ₹700, Bhubaneswar ₹1,100, Kolkata (535km). UNESCO Sun Temple taxi. Chandrabhaga beach. Dzire, Innova. Call ${BUSINESS.phone}`,
+    'cuttack':             `★4.8 cab in Cuttack. Bhubaneswar & Puri drops. Barabati Fort, Cuttack Chandi temple taxi. AC Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
+    'rourkela':            `★4.8 cab in Rourkela. Bhubaneswar & Ranchi routes. SAIL plant, RSP colony, Bondamunda. Sedan & Innova. 24/7. Call ${BUSINESS.phone}`,
+    'berhampur':           `★4.8 cab in Berhampur. Bhubaneswar & Puri routes. Gopalpur beach, Silk market. Thakurani temple taxi. AC Sedan. 24/7. Call ${BUSINESS.phone}`,
+    'konark':              `★4.8 cab to Konark. Puri, Bhubaneswar & Kolkata drops. UNESCO Sun Temple taxi. Chandrabhaga beach. Dzire, Innova. Call ${BUSINESS.phone}`,
     // ── Jharkhand Cities ──
-    'hazaribagh':          `★4.8 cab in Hazaribagh ₹12/km. Ranchi ₹1,500, Dhanbad ₹1,600. Hazaribagh National Park, Canary Hill. Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
-    'giridih':             `★4.8 cab in Giridih ₹12/km. Ranchi (160km ₹2,200), Dhanbad (90km ₹1,400). Parasnath pilgrimage, Usri Falls. Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
-    'netarhat':            `★4.8 cab to Netarhat ₹12/km. Ranchi (156km ₹2,200). Sunrise point, Lodh Falls, Betla NP. Hill station cab. Innova certified. Call ${BUSINESS.phone}`,
+    'hazaribagh':          `★4.8 cab in Hazaribagh. Ranchi & Dhanbad routes. Hazaribagh National Park, Canary Hill. Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
+    'giridih':             `★4.8 cab in Giridih. Ranchi (160km) & Dhanbad (90km) drops. Parasnath pilgrimage, Usri Falls. Sedan & SUV. 24/7. Call ${BUSINESS.phone}`,
+    'netarhat':            `★4.8 cab to Netarhat. Ranchi (156km) drop. Sunrise point, Lodh Falls, Betla NP. Hill station cab. Innova certified. Call ${BUSINESS.phone}`,
     // ── Bihar Cities ──
-    'patna':               `★4.8 cab in Patna ₹14/km. Gaya ₹1,500, Varanasi ₹3,800. Patna Sahib, Gandhi Maidan, AIIMS area. AC Sedan, Innova. 24/7. Call ${BUSINESS.phone}`,
-    'gaya':                `★4.8 cab in Gaya ₹14/km. Bodh Gaya ₹400, Patna ₹1,500, Rajgir ₹1,200. Gaya Airport (GAY) transfers. Vishnupad temple. Sedan & SUV. Call ${BUSINESS.phone}`,
-    'bodh-gaya':           `★4.8 cab in Bodh Gaya ₹14/km. Gaya Airport ₹400, Rajgir ₹1,000, Nalanda ₹1,400. Mahabodhi Temple, Buddhist circuit. Sedan & Innova. Call ${BUSINESS.phone}`,
-    'nalanda':             `★4.8 cab to Nalanda ₹14/km. Patna ₹1,400, Rajgir ₹400, Bodh Gaya ₹1,400. University ruins, Bihar Sharif. Buddhist circuit cab. Sedan. Call ${BUSINESS.phone}`,
-    'rajgir':              `★4.8 cab to Rajgir ₹14/km. Patna ₹1,500, Bodh Gaya ₹1,000, Nalanda ₹400. Vishwa Shanti Stupa, hot springs. Buddhist tour. Sedan & SUV. Call ${BUSINESS.phone}`,
+    'patna':               `★4.8 cab in Patna. Gaya, Varanasi, Bodh Gaya routes. Patna Sahib, Gandhi Maidan, AIIMS area. AC Sedan, Innova. 24/7. Call ${BUSINESS.phone}`,
+    'gaya':                `★4.8 cab in Gaya. Bodh Gaya, Patna, Rajgir routes. Gaya Airport (GAY) transfers. Vishnupad temple. Sedan & SUV. Call ${BUSINESS.phone}`,
+    'bodh-gaya':           `★4.8 cab in Bodh Gaya. Gaya Airport, Rajgir, Nalanda routes. Mahabodhi Temple, Buddhist circuit. Sedan & Innova. Call ${BUSINESS.phone}`,
+    'nalanda':             `★4.8 cab to Nalanda. Patna, Rajgir, Bodh Gaya routes. University ruins, Bihar Sharif. Buddhist circuit cab. Sedan. Call ${BUSINESS.phone}`,
+    'rajgir':              `★4.8 cab to Rajgir. Patna, Bodh Gaya, Nalanda routes. Vishwa Shanti Stupa, hot springs. Buddhist tour. Sedan & SUV. Call ${BUSINESS.phone}`,
     // ── Uttar Pradesh Cities ──
-    'varanasi':            `★4.8 cab in Varanasi ₹14/km. Kolkata ₹8,000, Patna ₹3,800. Kashi Vishwanath, Ganga Aarti, Sarnath (10km). Ghats taxi. 24/7. Call ${BUSINESS.phone}`,
-    'prayagraj':           `★4.8 cab in Prayagraj ₹14/km. Varanasi ₹1,900, Lucknow ₹3,000. Triveni Sangam, Anand Bhavan. Maha Kumbh taxi. Book early. Call ${BUSINESS.phone}`,
+    'varanasi':            `★4.8 cab in Varanasi. Kolkata, Patna, Sarnath (10km) routes. Kashi Vishwanath, Ganga Aarti. Ghats taxi. 24/7. Call ${BUSINESS.phone}`,
+    'prayagraj':           `★4.8 cab in Prayagraj. Varanasi, Lucknow routes. Triveni Sangam, Anand Bhavan. Maha Kumbh taxi. Book early. Call ${BUSINESS.phone}`,
   };
 
   // 4 type-specific fallback templates — for remaining cities not in the map above
   // OUTSTATION/DROP positioning — distinct from generic city-service copy
-  function getCityFallbackDesc(slug: string, name: string, rate: string, airRate: string): string {
+  function getCityFallbackDesc(slug: string, name: string): string {
     const hash = slug.split('').reduce((a, c) => a + c.charCodeAt(0), 0) % 4;
     const templates = [
-      `One-way drop taxi in ${name} from ${rate}. Intercity & airport drops ₹${airRate}. Pay one side only — driver returns empty, you don't pay. AC Sedan, SUV, Innova. Call ${BUSINESS.phone}`,
-      `Outstation cab service in ${name} from ${rate}. One-way drops, round trips & airport transfer ₹${airRate}. Fixed fare, no surge, no return charge. 24/7. Call ${BUSINESS.phone}`,
-      `Book intercity drop taxi in ${name} from ${rate}. Door pickup, highway-experienced drivers, GPS-tracked AC cabs. Airport ₹${airRate}. Instant WhatsApp confirm: ${BUSINESS.phone}`,
-      `${name} one-way taxi from ${rate}. Drop to any city — fuel & driver included, toll told upfront. No night halt fee, no hidden charges. Available 24/7. Call ${BUSINESS.phone}`,
+      `One-way drop taxi in ${name}. Intercity & airport drops at competitive rates. Pay one side only — driver returns empty, you don't pay. AC Sedan, SUV, Innova. Call ${BUSINESS.phone}`,
+      `Outstation cab service in ${name}. One-way drops, round trips & airport transfers at competitive rates. Fixed fare, no surge, no return charge. 24/7. Call ${BUSINESS.phone}`,
+      `Book intercity drop taxi in ${name}. Door pickup, highway-experienced drivers, GPS-tracked AC cabs. Instant WhatsApp confirm: ${BUSINESS.phone}`,
+      `${name} one-way taxi. Drop to any city — fuel & driver included, toll told upfront. No hidden charges. Available 24/7. Call ${BUSINESS.phone}`,
     ];
     return templates[hash];
   }
 
-  const desc = cityDescs[citySlug] || getCityFallbackDesc(citySlug, cityName, baseRate, airportRate);
+  const desc = cityDescs[citySlug] || getCityFallbackDesc(citySlug, cityName);
 
   // City-specific titles — OUTSTATION/DROP positioning to differentiate this brand
   // from generic "Cab Service in {city}" patterns used by other regional sites.
   const cityTitles: Record<string, string> = {
-    'kolkata':             `Outstation Cab from Kolkata ₹12/km | One-Way Drop Taxi 24/7`,
-    'ranchi':              `Outstation Cab from Ranchi ₹12/km | One-Way Drop & Airport Taxi`,
-    'jamshedpur':          `Jamshedpur Outstation Taxi ₹12/km | One-Way Drop, Tatanagar Pickup`,
-    'bhubaneswar':         `Bhubaneswar Outstation Cab ₹12/km | Puri-Konark Drop Taxi`,
-    'siliguri':            `Siliguri Drop Taxi ₹12/km | Bagdogra Pickup, Hill Route Drops`,
-    'darjeeling':          `Darjeeling Taxi Drop ₹12/km | Hill-Route Specialist Driver`,
-    'dhanbad':             `Dhanbad Outstation Drop Taxi ₹12/km | Coal-Belt Route Expert`,
-    'puri':                `Puri Drop Taxi ₹12/km | Jagannath Temple Route, Konark Trip`,
-    'deoghar':             `Deoghar One-Way Taxi ₹12/km | Jasidih Station & Temple Drop`,
-    'bokaro':              `Bokaro Outstation Cab ₹12/km | Steel City One-Way Drop`,
-    'durgapur':            `Durgapur Drop Taxi ₹12/km | Industrial Belt Intercity Drop`,
-    'asansol':             `Asansol One-Way Taxi ₹12/km | Coalfield Corridor Drop Service`,
-    'howrah':              `Howrah Station Drop Taxi ₹12/km | One-Way Intercity Cab`,
-    'cuttack':             `Cuttack Outstation Taxi ₹12/km | Silver City One-Way Drop`,
-    'rourkela':            `Rourkela Drop Cab ₹12/km | RSP Town One-Way Outstation Taxi`,
-    'patna':               `Patna Outstation Taxi ₹14/km | One-Way Drop, Gandhi Maidan Pickup`,
-    'varanasi':            `Varanasi Drop Taxi ₹14/km | Ghats Pickup, Kashi Route Drop`,
-    'prayagraj':           `Prayagraj One-Way Cab ₹14/km | Sangam Pickup, Kumbh Route Drop`,
-    'gaya':                `Gaya Outstation Taxi ₹14/km | Airport & Vishnupad Drop Service`,
-    'bodh-gaya':           `Bodh Gaya Drop Taxi ₹14/km | Buddhist Circuit One-Way Drop`,
-    'hazaribagh':          `Hazaribagh One-Way Taxi ₹12/km | Ranchi-Dhanbad Corridor Drop`,
-    'haldia':              `Haldia Port Drop Taxi ₹12/km | Industrial Zone One-Way Cab`,
-    'konark':              `Konark Sun Temple Drop Taxi ₹12/km | Coastal Route One-Way`,
+    'kolkata':             `Cab, Taxi & Car Rental in Kolkata | Local & Outstation`,
+    'ranchi':              `Cab, Taxi & Car Rental in Ranchi | One-Way & Airport`,
+    'jamshedpur':          `Jamshedpur Cab, Taxi & Car Rental | Outstation & Local`,
+    'bhubaneswar':         `Cab, Taxi & Car Rental in Bhubaneswar | Local & Drops`,
+    'siliguri':            `Cab, Taxi & Car Rental in Siliguri | Bagdogra & Hills`,
+    'darjeeling':          `Darjeeling Cab, Taxi & Car Rental | Hills & Siliguri`,
+    'dhanbad':             `Cab, Taxi & Car Rental in Dhanbad | Outstation & Local`,
+    'puri':                `Puri Cab, Taxi & Car Rental | Temple & Konark Trips`,
+    'deoghar':             `Deoghar Cab, Taxi & Car Rental | One-Way & Station`,
+    'bokaro':              `Bokaro Cab, Taxi & Car Rental | Local & Outstation`,
+    'durgapur':            `Durgapur Cab, Taxi & Car Rental | Outstation & Local`,
+    'asansol':             `Asansol Cab, Taxi & Car Rental | One-Way & Local`,
+    'howrah':              `Howrah Cab, Taxi & Car Rental | Station & Airport`,
+    'cuttack':             `Cuttack Cab, Taxi & Car Rental | Outstation & Local`,
+    'rourkela':            `Rourkela Cab, Taxi & Car Rental | Outstation & Local`,
+    'patna':               `Cab, Taxi & Car Rental in Patna | Airport & Outstation`,
+    'varanasi':            `Varanasi Cab, Taxi & Car Rental | Ghats & Outstation`,
+    'prayagraj':           `Prayagraj Cab, Taxi & Car Rental | Sangam & Drops`,
+    'gaya':                `Gaya Cab, Taxi & Car Rental | Airport & Bodh Gaya`,
+    'bodh-gaya':           `Bodh Gaya Cab, Taxi & Car Rental | Circuit & Drops`,
+    'hazaribagh':          `Hazaribagh Cab, Taxi & Car Rental | Ranchi Corridor`,
+    'haldia':              `Haldia Cab, Taxi & Car Rental | Kolkata & Port Drops`,
+    'konark':              `Konark Cab, Taxi & Car Rental | Puri & Coastal Route`,
   };
-  // 4 title variants for cities not in the map — outstation/drop positioning
-  function getCityFallbackTitle(slug: string, name: string, rate: string): string {
+  function getCityFallbackTitle(slug: string, name: string): string {
     const hash = slug.split('').reduce((a, c) => a + c.charCodeAt(0), 0) % 4;
     const variants = [
-      `${name} Outstation Cab ${rate} | One-Way & Round Trip Drop Taxi`,
-      `${name} One-Way Drop Taxi ${rate} | Pay One Side Only | ★4.8`,
-      `Book Outstation Taxi in ${name} ${rate} | Intercity & Airport Drop`,
-      `${name} Drop Taxi Service ${rate} | One-Way Specialist, 24/7`,
+      name.length > 13 ? `${name} Cab, Taxi & Car Rental | Local` : `Cab, Taxi & Car Rental in ${name} | Outstation`,
+      `${name} Cab, Taxi & Car Rental | One-Way & Local`,
+      `Book Cab, Taxi & Car Rental in ${name} | 24/7`,
+      `${name} Car Rental, Cab & Taxi | Local & Drops`,
     ];
     return variants[hash];
   }
-  const title = cityTitles[citySlug] || getCityFallbackTitle(citySlug, cityName, baseRate);
+  const title = cityTitles[citySlug] || getCityFallbackTitle(citySlug, cityName);
 
   // Keywords for Bing/DDG — use hub keyword bank if available
   const hubKeywords = HUB_CITY_KEYWORDS[citySlug] || [
@@ -526,25 +582,25 @@ export function generateCityMetadata(cityName: string, stateName: string): Metad
 
   return {
     title,
-    description: desc.slice(0, 160),
+    description: formatMetaDescription(desc),
     keywords: hubKeywords,
     openGraph: {
       title: isKolkata
-        ? `Cab Service in Kolkata ★4.8 | Outstation ₹12/km | Airport ₹1200`
-        : `★4.8 Cab Service in ${cityName} | ${BUSINESS.name}`,
+        ? `Cab Service in Kolkata | Outstation & CCU Airport Taxi`
+        : `Cab Service in ${cityName}, ${stateName} | ${BUSINESS.name}`,
       description: isKolkata
-        ? `★4.8 rated. Outstation ₹12/km | Airport ₹1200 | Local 4hr ₹1800. Dzire, Ertiga, Innova Crysta. Salt Lake, Howrah, New Town. No surge. Call ${BUSINESS.phone}`
-        : `★4.8 trusted cab & taxi in ${cityName}, ${stateName}. Airport, outstation, local, one-way. Innova, SUV. Call ${BUSINESS.phone}`,
+        ? `Rated 4.8 for Kolkata outstation cabs, CCU airport transfers, and 4hr/8hr local hire. AC Dzire, Ertiga & Innova Crysta. Call ${BUSINESS.phone}.`
+        : `Trusted cab and taxi service in ${cityName}, ${stateName} for airport, outstation, one-way, and local trips. Call ${BUSINESS.phone}.`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/${stateSlug}/${citySlug}`,
+      url: `${DOMAIN}/${stateSlug}/${citySlug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `★4.8 Cab Service in ${cityName}, ${stateName} - ${BUSINESS.name}` }],
+      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Cab Service in ${cityName}, ${stateName} — ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `★4.8 Cab in ${cityName} ${baseRate} | ${BUSINESS.name}`,
-      description: `Book cab in ${cityName}. Airport ₹${airportRate} | Outstation ${baseRate} | Local ₹1,800. No surge pricing. Call ${BUSINESS.phone}`,
+      title: `Cab Service in ${cityName} | ${BUSINESS.name}`,
+      description: `Book an AC cab in ${cityName} for airport transfers, outstation, and local packages. No surge pricing. Call ${BUSINESS.phone}.`,
       images: [OG_IMAGE_URL],
     },
     alternates: { canonical: `${DOMAIN}/${stateSlug}/${citySlug}/` },
@@ -559,49 +615,49 @@ export function generateStateMetadata(stateName: string): Metadata {
 
   const stateConfig: Record<string, { title: string; desc: string }> = {
     'west-bengal': {
-      title: `Cab Service in West Bengal ₹12/km | Kolkata Taxi 24/7`,
-      desc: `Cab service in West Bengal — outstation ₹12/km (Dzire), ₹16/km (Ertiga), ₹18/km (Innova). Airport taxi Kolkata ₹1200. Darjeeling, Siliguri, Durgapur, Asansol & 35+ cities. 24/7.`,
+      title: `Cab Service in West Bengal | Kolkata Taxi 24/7`,
+      desc: `Cab service in West Bengal — outstation best rates (Dzire, Ertiga, Innova). Airport taxi Kolkata. Darjeeling, Siliguri, Durgapur, Asansol & 35+ cities. 24/7.`,
     },
     'jharkhand': {
-      title: `Cab Service in Jharkhand ₹12/km | Ranchi Taxi 24/7`,
-      desc: `Cab service in Jharkhand — outstation ₹12/km. Ranchi, Jamshedpur, Dhanbad, Bokaro, Deoghar & 15+ cities. AC sedan, SUV. 24/7. No surge pricing.`,
+      title: `Cab Service in Jharkhand | Ranchi Taxi 24/7`,
+      desc: `Cab service in Jharkhand — outstation best rates. Ranchi, Jamshedpur, Dhanbad, Bokaro, Deoghar & 15+ cities. AC sedan, SUV. 24/7. No surge pricing.`,
     },
     'odisha': {
-      title: `Cab Service in Odisha ₹12/km | Bhubaneswar Taxi 24/7`,
-      desc: `Cab service in Odisha — Dzire from ₹12/km, Ertiga ₹16/km, Innova ₹18/km. Bhubaneswar Airport taxi ₹1200. Puri, Cuttack, Rourkela & 15+ cities. 24/7.`,
+      title: `Cab Service in Odisha | Bhubaneswar Taxi 24/7`,
+      desc: `Cab service in Odisha — Dzire, Ertiga and Innova at competitive rates. Bhubaneswar Airport taxi. Puri, Cuttack, Rourkela & 15+ cities. 24/7.`,
     },
     'bihar': {
-      title: `Cab Service in Bihar ₹14/km | Patna Taxi 24/7`,
-      desc: `Cab service in Bihar — outstation ₹14/km. Patna, Gaya, Bodh Gaya, Nalanda, Rajgir & 10+ cities. AC sedan, SUV. 24/7. No surge pricing.`,
+      title: `Cab Service in Bihar | Patna Taxi 24/7`,
+      desc: `Cab service in Bihar — outstation best rates. Patna, Gaya, Bodh Gaya, Nalanda, Rajgir & 10+ cities. AC sedan, SUV. 24/7. No surge pricing.`,
     },
     'uttar-pradesh': {
-      title: `Cab Service in Uttar Pradesh ₹14/km | Varanasi Taxi 24/7`,
-      desc: `Cab service in Uttar Pradesh — outstation ₹14/km. Varanasi, Prayagraj & major cities. AC sedan, SUV. 24/7. No surge pricing.`,
+      title: `Cab Service in Uttar Pradesh | Varanasi Taxi 24/7`,
+      desc: `Cab service in Uttar Pradesh — outstation best rates. Varanasi, Prayagraj & major cities. AC sedan, SUV. 24/7. No surge pricing.`,
     },
   };
 
   const config = stateConfig[stateSlug] || {
-    title: `Cab Service in ${stateName} ₹12/km | Taxi Service 24/7`,
+    title: `Cab Service in ${stateName} | Taxi Service 24/7`,
     desc: `Best cab service across ${stateName}. Local taxi, outstation, one-way, airport transfer. AC sedan/SUV. 24/7. Call ${BUSINESS.phone}`,
   };
 
   return {
     title: config.title,
-    description: config.desc.slice(0, 160),
+    description: formatMetaDescription(config.desc),
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
-      title: `Cab Service in ${stateName} | ${BUSINESS.name} ★4.8`,
-      description: `Trusted taxi service across all cities in ${stateName}. Outstation ₹12/km. Local, one-way, airport. Call ${BUSINESS.phone}`,
+      title: `Cab Service in ${stateName} | ${BUSINESS.name}`,
+      description: `Trusted taxi service across cities in ${stateName}. Outstation, local, one-way, and airport cabs 24/7. Call ${BUSINESS.phone}.`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/${stateSlug}`,
+      url: `${DOMAIN}/${stateSlug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Cab Service in ${stateName} - ${BUSINESS.name}` }],
+      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Cab Service in ${stateName} — ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `Cab Service in ${stateName} | ${BUSINESS.name}`,
-      description: `Book cab across ${stateName}. All cities covered. ₹12/km. Call ${BUSINESS.phone}`,
+      description: `Book AC cabs across ${stateName} for local, one-way, and outstation routes 24/7. Call ${BUSINESS.phone}.`,
       images: [OG_IMAGE_URL],
     },
     alternates: { canonical: `${DOMAIN}/${stateSlug}/` },
@@ -613,22 +669,22 @@ export function generateStateMetadata(stateName: string): Metadata {
 
 export function generateAboutMetadata(): Metadata {
   return {
-    title: `About NK Cab & Taxi | Est. ${BUSINESS.foundYear} | Verified Fleet | 80+ Cities East India`,
-    description: `NK Cab & Taxi — established ${BUSINESS.foundYear} in Kolkata. One-way outstation specialist, 5000+ trips, rated 4.8/5. Verified drivers, AC fleet (Sedan/SUV/Innova), transparent fares. 80+ cities. Call ${BUSINESS.phone}.`.slice(0, 160),
+    title: `About Us | Verified Fleet & 80+ Cities Since ${BUSINESS.foundYear}`,
+    description: formatMetaDescription(`Established ${BUSINESS.foundYear} in Kolkata, ${BUSINESS.name} runs one-way outstation, airport, and local cabs across 80+ East India cities with verified drivers. Call ${BUSINESS.phone}.`),
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
-      title: `About ${BUSINESS.name} | Trusted Since ${BUSINESS.foundYear}`,
-      description: `${BUSINESS.name} — trusted cab service across East India since ${BUSINESS.foundYear}. 80+ cities, 500+ routes. Call ${BUSINESS.phone}`,
+      title: `About ${BUSINESS.name} | Trusted Cab Service Since ${BUSINESS.foundYear}`,
+      description: `${BUSINESS.name} — trusted cab service across East India since ${BUSINESS.foundYear}. 80+ cities, 500+ routes. Call ${BUSINESS.phone}.`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/about`,
+      url: `${DOMAIN}/about/`,
       locale: 'en_IN',
       images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `About ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `About ${BUSINESS.name}`,
-      description: `Trusted cab service since ${BUSINESS.foundYear}. 80+ cities. Call ${BUSINESS.phone}`,
+      description: `Trusted cab service since ${BUSINESS.foundYear}. 80+ cities across East India. Call ${BUSINESS.phone}.`,
       images: [OG_IMAGE_URL],
     },
     alternates: { canonical: `${DOMAIN}/about/` },
@@ -640,22 +696,22 @@ export function generateAboutMetadata(): Metadata {
 
 export function generateContactMetadata(): Metadata {
   return {
-    title: `Book Cab Now | Call ${BUSINESS.phoneDisplay} | NK Cab & Taxi Kolkata 24/7`,
-    description: `Book your cab instantly — call or WhatsApp ${BUSINESS.phone}. NK Cab & Taxi serves 80+ cities 24/7. Outstation ₹12/km, airport ₹1,800, local ₹1,800/4hr. Instant confirmation.`.slice(0, 160),
+    title: `Book Cab Now — Call or WhatsApp 24/7`,
+    description: formatMetaDescription(`Book your cab instantly — call or WhatsApp ${BUSINESS.phone}. ${BUSINESS.name} serves 80+ East India cities 24/7 for airport, outstation & local rides.`),
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
-      title: `Contact ${BUSINESS.name} | Book Cab Now`,
-      description: `Book cab instantly. Call ${BUSINESS.phone}, WhatsApp, or fill online form. 24/7 service.`,
+      title: `Contact ${BUSINESS.name} | Book Cab Now 24/7`,
+      description: `Book your cab in minutes. Call ${BUSINESS.phone}, WhatsApp, or submit the online form for 24/7 dispatch.`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/contact`,
+      url: `${DOMAIN}/contact/`,
       locale: 'en_IN',
       images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Contact ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `Contact ${BUSINESS.name}`,
-      description: `Book cab. Call ${BUSINESS.phone} or WhatsApp. 24/7 service across East India.`,
+      description: `Call ${BUSINESS.phone} or WhatsApp for instant 24/7 cab confirmation across East India.`,
       images: [OG_IMAGE_URL],
     },
     alternates: { canonical: `${DOMAIN}/contact/` },
@@ -667,8 +723,8 @@ export function generateContactMetadata(): Metadata {
 
 export function generateFleetMetadata(): Metadata {
   return {
-    title: `Innova Crysta Rent Kolkata ₹18/km | Sedan ₹12/km | SUV Ertiga | NK Cab`,
-    description: `Car rental Kolkata: Sedan (Dzire ₹12/km), SUV Ertiga (₹16/km), Innova Crysta (₹18/km), Tempo Traveller (12-seater). AC, GPS, verified drivers. 80+ cities. Call ${BUSINESS.phone}.`.slice(0, 160),
+    title: `Car Rental Kolkata With Driver | Innova, Sedan & SUV`,
+    description: formatMetaDescription(`Car rental in Kolkata with driver: AC Sedan (Dzire), SUV Ertiga, Innova Crysta & Tempo Traveller for airport and outstation across 80+ cities. Call ${BUSINESS.phone}.`),
     keywords: [
       'car rental kolkata', 'car hire kolkata', 'cab rental kolkata',
       'innova on rent kolkata', 'innova crysta kolkata', 'innova cab kolkata',
@@ -683,7 +739,7 @@ export function generateFleetMetadata(): Metadata {
     ],
     openGraph: {
       title: `Car Rental Kolkata — Innova, Sedan, SUV, Tempo | ${BUSINESS.name}`,
-      description: `Car rental from ₹12/km. Sedan, SUV, Innova Crysta, Tempo Traveller. AC, verified drivers. Kolkata, Ranchi, Jamshedpur & 80+ cities. Call ${BUSINESS.phone}`,
+      description: `Car rental at competitive rates. Sedan, SUV, Innova Crysta, Tempo Traveller. AC, verified drivers. Kolkata, Ranchi, Jamshedpur & 80+ cities. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
       url: `${DOMAIN}/fleet`,
@@ -692,7 +748,7 @@ export function generateFleetMetadata(): Metadata {
     },
     twitter: {
       card: 'summary_large_image',
-      title: `Car Rental Kolkata | Innova Crysta ₹18/km | Sedan ₹12/km`,
+      title: `Car Rental Kolkata | Innova Crysta | Sedan`,
       description: `Sedan, SUV, Innova Crysta, Tempo for rent. AC, GPS tracked. Kolkata & 80+ cities. Call ${BUSINESS.phone}`,
       images: [OG_IMAGE_URL],
     },
@@ -737,16 +793,16 @@ export function generateToursListingMetadata(): Metadata {
   };
 }
 
-export function generateTourMetadata(tourName: string, destination: string, duration: string, priceSaloon: number): Metadata {
+export function generateTourMetadata(tourName: string, destination: string, duration: string): Metadata {
   const tourSlug = tourName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-  const desc = `${tourName} — ${duration}, AC cab, driver, sightseeing. Sedan ₹${priceSaloon.toLocaleString('en-IN')}, SUV available. Pickup from Kolkata/Ranchi/Bhubaneswar. Book now`.slice(0, 160);
+  const desc = `${tourName} — ${duration}, AC cab, driver, sightseeing. Sedan & SUV available. Pickup from Kolkata/Ranchi/Bhubaneswar. Book now`.slice(0, 160);
   return {
-    title: `${tourName} | ${duration} From ₹${priceSaloon.toLocaleString('en-IN')} | ${BUSINESS.name}`,
+    title: `${tourName} | ${duration} | ${BUSINESS.name}`,
     description: desc,
     // NOTE: Google ignores meta keywords since 2009. Removed to avoid spam signals.
     openGraph: {
-      title: `${tourName} | From ₹${priceSaloon.toLocaleString('en-IN')} | ${BUSINESS.name}`,
-      description: `${tourName} — ${duration}. AC cab + driver + sightseeing. Starting ₹${priceSaloon.toLocaleString('en-IN')}. Call ${BUSINESS.phone}`,
+      title: `${tourName} | ${BUSINESS.name}`,
+      description: `${tourName} — ${duration}. AC cab + driver + sightseeing. Contact us for pricing. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
       url: `${DOMAIN}/tours/${tourSlug}`,
@@ -755,7 +811,7 @@ export function generateTourMetadata(tourName: string, destination: string, dura
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${tourName} | ₹${priceSaloon.toLocaleString('en-IN')} | ${BUSINESS.name}`,
+      title: `${tourName} | ${BUSINESS.name}`,
       description: desc,
       images: [OG_IMAGE_URL],
     },
@@ -856,32 +912,32 @@ const SERVICE_SEO: Record<string, { keywords: string[]; slug: string }> = {
 
 // Strong per-service SEO titles — keyword-first format
 const SERVICE_STRONG_TITLES: Record<string, string> = {
-  'Local Taxi Service':        `Local Taxi in Kolkata | Hourly Cab ₹1800/4hr | Book 24/7`,
-  'Outstation Cab Service':    `Outstation Cab Kolkata ₹12/km | Intercity Taxi | Book 24/7`,
-  'One Way Taxi Service':      `One Way Cab Kolkata ₹12/km | Drop Taxi | Pay One Side`,
+  'Local Taxi Service':        `Local Taxi in Kolkata | Hourly Cab | Book 24/7`,
+  'Outstation Cab Service':    `Outstation Cab Kolkata | Intercity Taxi | Book 24/7`,
+  'One Way Taxi Service':      `One Way Cab Kolkata | Drop Taxi | Pay One Side`,
 
-  'Round Trip Cab Service':    `Round Trip Cab Kolkata ₹12/km | Multi-Day Tour Taxi 24/7`,
-  'Airport Transfer Service':  `Airport Cab Kolkata ₹1200 | CCU Taxi Pickup & Drop 24/7`,
+  'Round Trip Cab Service':    `Round Trip Cab Kolkata | Multi-Day Tour Taxi 24/7`,
+  'Airport Transfer Service':  `Airport Cab Kolkata | CCU Taxi Pickup & Drop 24/7`,
   'Wedding Car Rental':        `Wedding Car Rental Kolkata | Decorated Innova, Fortuner`,
   'Corporate Car Rental':      `Corporate Cab Kolkata | Office Car Rental | GST Invoice`,
 };
 
 // Strong per-service descriptions
 const SERVICE_STRONG_DESCS: Record<string, string> = {
-  'Local Taxi Service':        `Local taxi service in Kolkata. 4hr/40km ₹1,800, 8hr/80km ₹3,200. Sedan ₹12/km, SUV ₹16/km, Innova Crysta ₹18/km. Hospital visits, shopping, city tours. 24/7. Call ${BUSINESS.phone}`,
-  'Outstation Cab Service':    `Outstation cab from Kolkata from ₹12/km. Ranchi, Jamshedpur, Bhubaneswar, Siliguri, Puri & 80+ routes. AC Sedan, SUV, Innova Crysta. One-way & round trip. 24/7. Call ${BUSINESS.phone}`,
-  'One Way Taxi Service':      `One way cab from Kolkata ₹12/km. Pay only for one side — no return charges. All major routes: Kolkata→Ranchi, Kolkata→Jamshedpur, Kolkata→Bhubaneswar. AC, 24/7. Call ${BUSINESS.phone}`,
+  'Local Taxi Service':        `Local taxi service in Kolkata. Hourly city packages, hospital visits, shopping, city tours. Sedan, SUV, Innova Crysta. 24/7. Call ${BUSINESS.phone}`,
+  'Outstation Cab Service':    `Outstation cab from Kolkata at competitive rates. Ranchi, Jamshedpur, Bhubaneswar, Siliguri, Puri & 80+ routes. AC Sedan, SUV, Innova Crysta. One-way & round trip. 24/7. Call ${BUSINESS.phone}`,
+  'One Way Taxi Service':      `One way cab from Kolkata. Pay only for one side — no return charges. All major routes: Kolkata→Ranchi, Kolkata→Jamshedpur, Kolkata→Bhubaneswar. AC, 24/7. Call ${BUSINESS.phone}`,
 
-  'Round Trip Cab Service':    `Round trip cab from Kolkata ₹12/km. Multi-day trips with driver: Darjeeling, Puri, Varanasi & more. Sedan, SUV, Innova Crysta. 24/7. Book online. Call ${BUSINESS.phone}`,
-  'Airport Transfer Service':  `Airport cab Kolkata from ₹1,200. CCU (Netaji Subhash Airport) pickup & drop. Flight tracking, meet & greet, 24/7. Sedan ₹1200, SUV ₹1800, Innova ₹2200. No surge. Call ${BUSINESS.phone}`,
-  'Wedding Car Rental':        `Wedding car rental in Kolkata. Decorated Innova Crysta, Fortuner & luxury sedans. Baraat, vidaai, wedding functions. From ₹3,500. Professional chauffeur. Book via ${BUSINESS.phone}`,
-  'Corporate Car Rental':      `Corporate cab in Kolkata for office transport, employee pickup, business travel. Monthly packages, GST invoice, outstation. Sedan from ₹12/km. 24/7. Call ${BUSINESS.phone}`,
+  'Round Trip Cab Service':    `Round trip cab from Kolkata. Multi-day trips with driver: Darjeeling, Puri, Varanasi & more. Sedan, SUV, Innova Crysta. 24/7. Book online. Call ${BUSINESS.phone}`,
+  'Airport Transfer Service':  `Airport cab Kolkata. CCU (Netaji Subhash Airport) pickup & drop. Flight tracking, meet & greet, 24/7. Sedan, SUV, Innova. No surge. Call ${BUSINESS.phone}`,
+  'Wedding Car Rental':        `Wedding car rental in Kolkata. Decorated Innova Crysta, Fortuner & luxury sedans. Baraat, vidaai, wedding functions. Professional chauffeur. Book via ${BUSINESS.phone}`,
+  'Corporate Car Rental':      `Corporate cab in Kolkata for office transport, employee pickup, business travel. Monthly packages, GST invoice, outstation. 24/7. Call ${BUSINESS.phone}`,
 };
 
 export function generateServicePageMetadata(serviceName: string, description: string): Metadata {
   const serviceConfig = SERVICE_SEO[serviceName] || { slug: serviceName.toLowerCase().replace(/\s+/g, '-'), keywords: [] };
   const strongTitle = SERVICE_STRONG_TITLES[serviceName] || `${serviceName} in Kolkata | ★4.8 Rated | Book 24/7 | ${BUSINESS.name}`;
-  const strongDesc = (SERVICE_STRONG_DESCS[serviceName] || `${description}. Book online 24/7. Sedan ₹12/km, SUV ₹16/km, Innova Crysta ₹18/km. No surge pricing. Call ${BUSINESS.phone}.`).slice(0, 160);
+  const strongDesc = (SERVICE_STRONG_DESCS[serviceName] || `${description}. Book online 24/7. Sedan, SUV, Innova Crysta. No surge pricing. Call ${BUSINESS.phone}.`).slice(0, 160);
   return {
     title: strongTitle,
     description: strongDesc,
@@ -916,7 +972,7 @@ export function generateServiceCityMetadata(
 ): Metadata {
   const citySlug = cityName.toLowerCase().replace(/\s+/g, '-');
   const canonicalUrl = `${DOMAIN}/services/${serviceSlug}/${citySlug}/`;
-  const title = `${serviceName} in ${cityName} ₹12/km | Book 24/7 | ${BUSINESS.name}`;
+  const title = `${serviceName} in ${cityName} | Book 24/7 | ${BUSINESS.name}`;
   const desc = `${serviceName} service in ${cityName}, ${stateName}. AC Sedan, SUV, Innova Crysta. Verified drivers, no surge pricing. 24/7. Call ${BUSINESS.phone}`.slice(0, 160);
 
   const keywords = [
@@ -979,14 +1035,14 @@ const VEHICLE_DISPLAY: Record<string, { name: string; models: string; emoji: str
 
 export function generateVehicleRouteMetadata(
   fromName: string, toName: string, distance: number, 
-  vehicleSlug: string, fare: number, routeSlug: string
+  vehicleSlug: string, routeSlug: string
 ): Metadata {
   const v = VEHICLE_DISPLAY[vehicleSlug] || VEHICLE_DISPLAY.sedan;
   const canonicalUrl = `${DOMAIN}/routes/${routeSlug}/${vehicleSlug}/`;
   
   // Short title — under 60 chars
-  const title = `${fromName} to ${toName} ${v.name} ₹${fare} | Book 24/7`;
-  const desc = `${fromName} to ${toName} ${v.name} cab ₹${fare}. Book ${v.models} for ${distance} km trip. ${v.cap}, AC, GPS. One-way & round trip. 24/7.`.slice(0, 160);
+  const title = `${fromName} to ${toName} ${v.name} | Book 24/7`;
+  const desc = `${fromName} to ${toName} ${v.name} cab. Book ${v.models} for ${distance} km trip. ${v.cap}, AC, GPS. One-way & round trip. 24/7.`.slice(0, 160);
   
   // Vehicle-specific keywords for Bing/DDG
   const baseKeywords = generateRouteKeywords(fromName, toName);
@@ -1002,8 +1058,8 @@ export function generateVehicleRouteMetadata(
     description: desc,
     keywords: [...vehicleKeywords, ...baseKeywords.slice(0, 10)],
     openGraph: {
-      title: `${fromName} to ${toName} ${v.name} ₹${fare} | ${BUSINESS.name}`,
-      description: `Book ${v.name} (${v.models}) from ${fromName} to ${toName}. ${distance} km, ₹${fare}. AC, GPS. Call ${BUSINESS.phone}`,
+      title: `${fromName} to ${toName} ${v.name} | ${BUSINESS.name}`,
+      description: `Book ${v.name} (${v.models}) from ${fromName} to ${toName}. ${distance} km. AC, GPS. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
       url: canonicalUrl,
@@ -1012,48 +1068,13 @@ export function generateVehicleRouteMetadata(
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${fromName} to ${toName} ${v.name} ₹${fare}`,
+      title: `${fromName} to ${toName} ${v.name}`,
       description: desc,
       images: [OG_IMAGE_URL],
     },
     alternates: { canonical: canonicalUrl },
     other: {
       thumbnail: OG_IMAGE_URL,
-    },
-  };
-}
-
-export function generateVehicleRouteSchema(
-  fromName: string, toName: string, vehicleSlug: string,
-  fare: number, distance: number, duration: string, routeSlug: string
-) {
-  const v = VEHICLE_DISPLAY[vehicleSlug] || VEHICLE_DISPLAY.sedan;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    serviceType: 'Taxi Service',
-    name: `${fromName} to ${toName} ${v.name} Cab`,
-    description: `${v.name} (${v.models}) cab service from ${fromName} to ${toName}. ${distance} km, ${duration} hours. ${v.cap}. AC, GPS tracked.`,
-    image: OG_IMAGE_URL,
-    // aggregateRating is defined ONCE on the global LocalBusiness schema (layout.tsx).
-    // We reference it here by @id only — no duplicate aggregateRating.
-    provider: {
-      '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-    },
-    areaServed: [
-      { '@type': 'City', name: fromName },
-      { '@type': 'City', name: toName },
-    ],
-    offers: {
-      '@type': 'Offer',
-      url: `${DOMAIN}/routes/${routeSlug}/${vehicleSlug}`,
-      priceCurrency: 'INR',
-      price: fare,
-      priceValidUntil: '2027-12-31',
-      availability: 'https://schema.org/InStock',
     },
   };
 }
@@ -1069,16 +1090,20 @@ export function generateFleetPageMetadata(): Metadata {
 export function generateLocalBusinessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    // @id ties this entity to nkcabtaxi.com ONLY — unique identifier per website
-    '@id': `${DOMAIN}/#nk-cab-taxi`,
+    '@type': ['TaxiService', 'LocalBusiness'],
+    // @id ties this entity to nkcabtaxi.com ONLY — unique canonical entity across all pages
+    '@id': BUSINESS_ENTITY_ID,
+    additionalType: TAXICAB_WIKIDATA,
     name: BUSINESS.name,
     legalName: 'NK Cab & Taxi',
     // Genuine alternate names only — schema validators flag long arrays as keyword spam
     alternateName: ['NK Cab Taxi', 'NK Cab Service', 'NK Taxi Kolkata', 'nkcabtaxi'],
     telephone: BUSINESS.phone,
     email: BUSINESS.email,
-    url: DOMAIN,
+    url: `${DOMAIN}/`,
+    mainEntityOfPage: { '@id': WEBSITE_ENTITY_ID },
+    parentOrganization: { '@id': ORG_ENTITY_ID },
+    brand: { '@id': BRAND_ENTITY_ID },
     image: OG_IMAGE_URL,
     primaryImageOfPage: {
       '@type': 'ImageObject',
@@ -1091,7 +1116,8 @@ export function generateLocalBusinessSchema() {
       height: 1024,
     },
     // Unique description — clearly distinct from Kolkata Cab Service website
-    description: `NK Cab & Taxi (nkcabtaxi.com) is a premium cab and taxi operator based in Kolkata with a dedicated fleet serving East India since 2019. We specialize in outstation cabs from ₹12/km, airport pickups from ₹1,800, local taxi packages, one-way intercity travel, and wedding car rentals across West Bengal, Jharkhand, Odisha, and Bihar.`,
+    description: `NK Cab & Taxi (nkcabtaxi.com) is a premium cab and taxi operator based in Kolkata with a dedicated fleet serving East India since 2019. We specialize in outstation cabs, airport pickups, local taxi packages, one-way intercity travel, and wedding car rentals across West Bengal, Jharkhand, Odisha, and Bihar.`,
+    disambiguatingDescription: 'NK Cab & Taxi (nkcabtaxi.com) is a direct, operator-run cab service based in Salt Lake Kolkata since 2019 — distinct from algorithm-priced ride-hailing apps such as Ola, Uber, and Rapido, with zero surge pricing and directional one-way billing.',
     foundingDate: `${BUSINESS.foundYear}`,
     address: {
       '@type': 'PostalAddress',
@@ -1107,11 +1133,11 @@ export function generateLocalBusinessSchema() {
       longitude: 88.3639,
     },
     areaServed: [
-      { '@type': 'AdministrativeArea', name: 'West Bengal' },
-      { '@type': 'AdministrativeArea', name: 'Jharkhand' },
-      { '@type': 'AdministrativeArea', name: 'Odisha' },
-      { '@type': 'AdministrativeArea', name: 'Bihar' },
-      { '@type': 'AdministrativeArea', name: 'Uttar Pradesh' },
+      getStateEntity('West Bengal'),
+      getStateEntity('Jharkhand'),
+      getStateEntity('Odisha'),
+      getStateEntity('Bihar'),
+      getStateEntity('Uttar Pradesh'),
       {
         '@type': 'GeoCircle',
         geoMidpoint: { '@type': 'GeoCoordinates', latitude: 22.5726, longitude: 88.3639 },
@@ -1122,7 +1148,6 @@ export function generateLocalBusinessSchema() {
       '@type': 'GeoShape',
       box: '20.5 85.0 27.5 89.0',
     },
-    priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Bank Transfer',
     openingHours: 'Mo-Su 00:00-24:00',
@@ -1151,24 +1176,48 @@ export function generateLocalBusinessSchema() {
     ],
     // gbpLink and gbpReviewLink are the same URL — keep one to avoid duplicate sameAs
     // DOMAIN included: explicitly maps this entity to nkcabtaxi.com
-    sameAs: [
-      DOMAIN,
+    sameAs: Array.from(new Set([
+      `${DOMAIN}/`,
       `https://wa.me/${BUSINESS.whatsapp}`,
       BUSINESS.gbpLink,
-    ],
+      ...BUSINESS.externalSameAs,
+    ])),
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Cab & Taxi Services',
+      name: 'NK Cab & Taxi Services',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Local Taxi Service in Kolkata' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Outstation Cab Service from Kolkata' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'One-Way Taxi Service from Kolkata' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Round Trip Cab Service' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kolkata Airport Transfer Service' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wedding Car Rental in Kolkata' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Corporate Car Rental in Kolkata' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'One-Way Drop Taxi', url: `${DOMAIN}/services/one-way/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Outstation Cab Service', url: `${DOMAIN}/services/outstation/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kolkata Airport Transfer (CCU)', url: `${DOMAIN}/services/airport-transfer/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Local Hourly Taxi Packages (4hr/8hr/10hr)', url: `${DOMAIN}/services/local-taxi/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Round-Trip Tour Cabs', url: `${DOMAIN}/services/round-trip/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wedding Car Rental', url: `${DOMAIN}/services/wedding-car-rental/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Corporate Car Rental (GST Billing)', url: `${DOMAIN}/services/corporate-car-rental/` } },
       ],
     },
+    potentialAction: [
+      {
+        '@type': 'ReserveAction',
+        name: 'Reserve a cab by booking form or phone',
+        target: {
+          '@type': 'EntryPoint',
+          urlTemplate: `${DOMAIN}/#booking-form`,
+          actionPlatform: [
+            'http://schema.org/DesktopWebPlatform',
+            'http://schema.org/MobileWebPlatform',
+          ],
+        },
+        result: {
+          '@type': 'Reservation',
+          name: 'Taxi Booking Confirmation',
+        },
+      },
+      {
+        '@type': 'CommunicateAction',
+        name: 'Call 24/7 cab dispatch',
+        target: `tel:${BUSINESS.phone}`,
+      },
+    ],
     // AggregateRating — enables Google star display in organic & local results
     aggregateRating: {
       '@type': 'AggregateRating',
@@ -1230,10 +1279,10 @@ export function generateOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${DOMAIN}/#organization`,
+    '@id': ORG_ENTITY_ID,
     name: BUSINESS.name,
     alternateName: ['NK Cab Taxi', 'NK Cab', 'NK Taxi', 'nkcabtaxi', 'NK Cab & Taxi Kolkata'],
-    url: DOMAIN,
+    url: `${DOMAIN}/`,
     logo: {
       '@type': 'ImageObject',
       url: LOGO_URL,
@@ -1241,13 +1290,22 @@ export function generateOrganizationSchema() {
       height: 1024,
     },
     foundingDate: `${BUSINESS.foundYear}`,
-    foundingLocation: { '@type': 'Place', name: 'Kolkata, West Bengal, India' },
+    foundingLocation: {
+      '@type': 'Place',
+      name: 'Kolkata, West Bengal, India',
+      sameAs: WIKIDATA_CITIES.kolkata,
+    },
     numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50, maxValue: 200 },
     knowsAbout: [
-      'Taxi Service', 'Cab Booking', 'Airport Transfer', 'Outstation Travel',
-      'Car Rental', 'Wedding Car Rental', 'Corporate Transportation',
-      'Local Taxi Service', 'One-Way Cab Service', 'Tour Packages',
-      'Outstation Taxi Kolkata', 'One-Way Drop Cab East India', 'Airport Transfer Kolkata',
+      { '@type': 'Thing', name: 'Taxi Service', sameAs: TAXICAB_WIKIDATA },
+      { '@type': 'Thing', name: 'One-Way Intercity Cab Service' },
+      { '@type': 'Thing', name: 'Airport Transfer', sameAs: CCU_AIRPORT_WIKIDATA },
+      { '@type': 'Thing', name: 'Kolkata Intercity Mobility', sameAs: WIKIDATA_CITIES.kolkata },
+      { '@type': 'Thing', name: 'Ranchi Cab Corridors', sameAs: WIKIDATA_CITIES.ranchi },
+      { '@type': 'Thing', name: 'Jamshedpur Cab Corridors', sameAs: WIKIDATA_CITIES.jamshedpur },
+      { '@type': 'Thing', name: 'Bhubaneswar Cab Corridors', sameAs: WIKIDATA_CITIES.bhubaneswar },
+      { '@type': 'Thing', name: 'Patna Cab Corridors', sameAs: WIKIDATA_CITIES.patna },
+      'Wedding Car Rental', 'Corporate Transportation', 'Local Taxi Service', 'Outstation Travel',
     ],
     hasCredential: {
       '@type': 'EducationalOccupationalCredential',
@@ -1269,14 +1327,49 @@ export function generateOrganizationSchema() {
         availableLanguage: ['English', 'Hindi', 'Bengali'],
       },
     ],
-    // gbpLink and gbpReviewLink are the same URL — keep one to avoid duplicate sameAs
-    sameAs: [
+    sameAs: Array.from(new Set([
       `https://wa.me/${BUSINESS.whatsapp}`,
       BUSINESS.gbpLink,
-    ],
+      ...BUSINESS.externalSameAs,
+    ])),
     slogan: 'East India One-Way Drop Taxi Specialist Since 2019',
-    ethicsPolicy: `${DOMAIN}/about`,
-    award: '★4.8/5 Customer Rating · 5000+ Trips Completed',
+    disambiguatingDescription: 'Direct East India outstation, airport transfer, and local cab operator in Kolkata operating on zero-surge pre-confirmed quotations since 2019.',
+    ethicsPolicy: `${DOMAIN}/about/`,
+    publishingPrinciples: `${DOMAIN}/about/#editorial-standards`,
+    correctionsPolicy: `${DOMAIN}/contact/`,
+    mainEntityOfPage: `${DOMAIN}/about/`,
+    brand: { '@id': BRAND_ENTITY_ID },
+    award: '4.8/5 Customer Rating · 5000+ Trips Completed',
+  };
+}
+
+export function generateBrandSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Brand',
+    '@id': BRAND_ENTITY_ID,
+    name: BUSINESS.name,
+    alternateName: ['NK Cab', 'NK Taxi', 'NK Cab Taxi', 'NK Cab Kolkata', 'nkcabtaxi', 'nkcabtaxi.com'],
+    slogan: 'East India One-Way Drop Taxi Specialist Since 2019',
+    description: `${BUSINESS.name} (nkcabtaxi.com) is an independent East India cab operator based in Kolkata since 2019, recognized for zero-surge fares, directional one-way drops, CCU airport pickups, and police-verified chauffeurs across 119 cities in 5 states.`,
+    url: `${DOMAIN}/`,
+    logo: {
+      '@type': 'ImageObject',
+      url: LOGO_URL,
+      width: 1024,
+      height: 1024,
+    },
+    sameAs: Array.from(new Set([
+      `https://wa.me/${BUSINESS.whatsapp}`,
+      BUSINESS.gbpLink,
+      ...BUSINESS.externalSameAs,
+    ])),
+    subjectOf: [
+      `${DOMAIN}/about/#brand-profile`,
+      `${DOMAIN}/kolkata-cab-vs-ola-uber/`,
+      `${DOMAIN}/facts.json`,
+      `${DOMAIN}/llms.txt`,
+    ],
   };
 }
 
@@ -1284,7 +1377,7 @@ export function generateWebsiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': `${DOMAIN}/#website`,
+    '@id': WEBSITE_ENTITY_ID,
     name: BUSINESS.name,
     alternateName: [
       'NK Cab & Taxi',
@@ -1295,23 +1388,23 @@ export function generateWebsiteSchema() {
       'nkcabtaxi.com',
       'NK Cab & Taxi Kolkata',
     ],
-    url: DOMAIN,
-    description: 'NK Cab & Taxi (nkcabtaxi.com) — East India outstation one-way drop taxi specialist. Sedan from ₹12/km. Airport, intercity, local & wedding car. 80+ cities across West Bengal, Jharkhand, Odisha, Bihar.',
-    publisher: { '@id': `${DOMAIN}/#organization` },
+    url: `${DOMAIN}/`,
+    description: 'NK Cab & Taxi (nkcabtaxi.com) — East India outstation one-way drop taxi specialist. Airport, intercity, local & wedding car across 80+ cities in West Bengal, Jharkhand, Odisha, Bihar & UP.',
+    publisher: { '@id': ORG_ENTITY_ID },
     inLanguage: 'en-IN',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `${DOMAIN}/routes/{search_term_string}`,
+        urlTemplate: `${DOMAIN}/routes/{search_term_string}/`,
       },
       'query-input': 'required name=search_term_string',
     },
-    // AI/LLM SEO: helps ChatGPT, Gemini, Perplexity cite this page accurately
     about: {
       '@type': 'Thing',
       name: 'Outstation Cab Booking Service Kolkata',
-      description: 'One-way drop taxi from Kolkata and East India cities. Fixed fare, no surge pricing, AC vehicles.',
+      sameAs: TAXICAB_WIKIDATA,
+      description: 'One-way drop taxi from Kolkata and East India cities. Personalised quotes, no surge pricing, AC vehicles.',
     },
     keywords: 'cab service kolkata, outstation taxi kolkata, one way cab kolkata, airport taxi kolkata, nkcabtaxi, NK Cab Taxi',
   };
@@ -1320,138 +1413,92 @@ export function generateWebsiteSchema() {
 export function generateRouteSchema(
   fromName: string,
   toName: string,
-  priceSaloon: number,
-  priceSuv?: number,
-  priceTempo?: number,
   distance?: number,
   duration?: string,
   routeSlug?: string,
   via?: string[]
 ) {
   const slug = routeSlug || `${fromName.toLowerCase().replace(/\s+/g, '-')}-to-${toName.toLowerCase().replace(/\s+/g, '-')}`;
-  const suvPrice = priceSuv ?? Math.round(priceSaloon * 1.27);
-  const tempoPrice = priceTempo ?? Math.round(priceSaloon * 1.8);
-  const priceValidUntil = '2027-12-31';
 
   return {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'Service',
     name: `${fromName} to ${toName} Cab Service`,
-    description: `Book ${fromName} to ${toName} cab with NK Cab & Taxi. ${distance ? `${distance} km, ~${duration} hours.` : ''} Sedan from ₹${priceSaloon}, SUV ₹${suvPrice}, Tempo ₹${tempoPrice}. AC, GPS-tracked, verified driver. No surge pricing. 24/7 available.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
+    serviceType: 'Outstation Taxi Service',
+    description: `Book ${fromName} to ${toName} cab with NK Cab & Taxi. ${distance ? `${distance} km, ~${duration} hours.` : ''} Sedan, SUV and Tempo Traveller options. AC, GPS-tracked, verified driver. Share your travel details for a personalised quotation. 24/7 available.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
     image: OG_IMAGE_URL,
     brand: {
-      '@type': 'Brand',
-      name: BUSINESS.name,
+      '@id': BRAND_ENTITY_ID,
     },
-    offers: [
-      {
-        '@type': 'Offer',
-        name: `${fromName} to ${toName} Sedan Cab`,
-        description: `Sedan (Swift Dzire / Honda Amaze) — 4 passengers. ${distance ? `${distance} km.` : ''}`,
-        price: String(priceSaloon),
-        priceCurrency: 'INR',
-        priceValidUntil,
-        availability: 'https://schema.org/InStock',
-        url: `${DOMAIN}/routes/${slug}`,
-        seller: {
-          '@type': 'Organization',
-          name: BUSINESS.name,
-          telephone: BUSINESS.phone,
-        },
-      },
-      {
-        '@type': 'Offer',
-        name: `${fromName} to ${toName} SUV Cab`,
-        description: `SUV (Ertiga / Innova Crysta) — 6-7 passengers. ${distance ? `${distance} km.` : ''}`,
-        price: String(suvPrice),
-        priceCurrency: 'INR',
-        priceValidUntil,
-        availability: 'https://schema.org/InStock',
-        url: `${DOMAIN}/routes/${slug}/suv`,
-        seller: {
-          '@type': 'Organization',
-          name: BUSINESS.name,
-          telephone: BUSINESS.phone,
-        },
-      },
-      {
-        '@type': 'Offer',
-        name: `${fromName} to ${toName} Tempo Traveller`,
-        description: `Tempo Traveller 12-seater — group travel. ${distance ? `${distance} km.` : ''}`,
-        price: String(tempoPrice),
-        priceCurrency: 'INR',
-        priceValidUntil,
-        availability: 'https://schema.org/InStock',
-        url: `${DOMAIN}/routes/${slug}/tempo`,
-        seller: {
-          '@type': 'Organization',
-          name: BUSINESS.name,
-          telephone: BUSINESS.phone,
-        },
-      },
-    ],
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
     },
     areaServed: [
-      { '@type': 'City', name: fromName },
-      { '@type': 'City', name: toName },
+      getCityEntity(fromName),
+      getCityEntity(toName),
     ],
+    url: `${DOMAIN}/routes/${slug}/`,
   };
 }
 
 
 
 export function generateCityServiceSchema(cityName: string, stateName: string, alternateNames?: string[]) {
+  const mergedAlternateNames = Array.from(new Set([
+    ...(alternateNames || []),
+    `${cityName} Cab Service`,
+    `${cityName} Taxi Service`,
+    `${cityName} Car Rental`,
+    `Cab in ${cityName}`,
+    `Outstation Cab from ${cityName}`,
+  ]));
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: `Cab Service in ${cityName} — ${BUSINESS.name}`,
-    serviceType: 'Taxi Service',
+    name: `Cab, Taxi & Car Rental in ${cityName} — ${BUSINESS.name}`,
+    serviceType: ['Taxi Service', 'Car Rental', 'Local Cab', 'Outstation Cab', 'One-Way Taxi', 'Wedding Car Rental'],
+    brand: { '@id': BRAND_ENTITY_ID },
     image: OG_IMAGE_URL,
     primaryImageOfPage: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
     },
-    description: `Reliable cab and taxi service in ${cityName}, ${stateName}. Local taxi, outstation, airport transfer, one-way, wedding car. 24/7. No surge pricing.`,
-    ...(alternateNames && alternateNames.length > 0 ? { alternateName: alternateNames } : {}),
-    // aggregateRating lives on the global LocalBusiness schema (layout.tsx @id: /#business)
-    // Do NOT duplicate per-city — Google flags fabricated per-city review counts
+    description: `AC cab, taxi and car rental in and from ${cityName}, ${stateName}. Local hourly packages (4hr/40km, 8hr/80km, 10hr/100km), one-way drops, outstation tours, Innova Crysta & wedding cars 24/7 with transparent upfront pricing.`,
+    alternateName: mergedAlternateNames,
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       image: OG_IMAGE_URL,
       logo: LOGO_URL,
-      // aggregateRating is on the global LocalBusiness schema (layout.tsx) — no duplicate here
     },
     areaServed: [
-      { 
-        '@type': 'City', 
-        name: cityName, 
-        containedInPlace: { '@type': 'AdministrativeArea', name: stateName },
-        ...(alternateNames && alternateNames.length > 0 ? { alternateName: alternateNames } : {})
-      },
+      getCityEntity(cityName, stateName, alternateNames),
     ],
-    offers: {
-      '@type': 'AggregateOffer',
-      lowPrice: '12',
-      highPrice: '25',
-      priceCurrency: 'INR',
-      offerCount: '5',
-      image: OG_IMAGE_URL,
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: `Cab, Taxi & Car Rental Services in ${cityName}`,
+      itemListElement: [
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: `Local Hourly Cab & Car Rental in ${cityName} (4hr/40km, 8hr/80km, 10hr/100km)` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: `One-Way Intercity Cab from ${cityName}` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: `Outstation Cab & Taxi from ${cityName}` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: `Budget AC Sedan & Innova Crysta Rental in ${cityName}` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: `Wedding Car Rental in ${cityName}` } },
+      ],
     },
     availableChannel: [
-      { '@type': 'ServiceChannel', serviceUrl: DOMAIN, name: 'Website Booking' },
+      { '@type': 'ServiceChannel', serviceUrl: `${DOMAIN}/`, name: 'Website Booking' },
       { '@type': 'ServiceChannel', servicePhone: BUSINESS.phone, name: 'Phone / WhatsApp Booking' },
     ],
-    // review is NOT valid on @type Service for Google Rich Results.
-    // It lives on the global LocalBusiness schema (layout.tsx @id: /#business).
   };
+}
+
+function sanitizeFaqText(text: string): string {
+  return text.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim();
 }
 
 export function generateFaqSchema(faqs: { question: string; answer: string; lang?: string }[]) {
@@ -1460,11 +1507,11 @@ export function generateFaqSchema(faqs: { question: string; answer: string; lang
     '@type': 'FAQPage',
     mainEntity: faqs.map(faq => ({
       '@type': 'Question',
-      name: faq.question,
+      name: sanitizeFaqText(faq.question),
       ...(faq.lang === 'hi' ? { inLanguage: 'hi-IN' } : {}),
       acceptedAnswer: {
         '@type': 'Answer',
-        text: faq.answer,
+        text: sanitizeFaqText(faq.answer),
         ...(faq.lang === 'hi' ? { inLanguage: 'hi-IN' } : {}),
       },
     })),
@@ -1489,9 +1536,9 @@ export function generateAboutPageSchema() {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
     name: `About ${BUSINESS.name}`,
-    url: `${DOMAIN}/about`,
+    url: `${DOMAIN}/about/`,
     description: `About ${BUSINESS.name} — trusted cab service since ${BUSINESS.foundYear}. Serving 80+ cities across East India.`,
-    mainEntity: { '@id': `${DOMAIN}/#business` },
+    mainEntity: { '@id': BUSINESS_ENTITY_ID },
   };
 }
 
@@ -1504,7 +1551,7 @@ export function generateContactPageSchema() {
     description: `Contact ${BUSINESS.name} for cab booking. Call ${BUSINESS.phone}, WhatsApp, or email ${BUSINESS.email}.`,
     mainEntity: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       email: BUSINESS.email,
@@ -1519,16 +1566,16 @@ export function generateContactPageSchema() {
   };
 }
 
-export function generateFleetOfferCatalogSchema(vehicles: { name: string; models: string[]; pricePerKm: number; capacity: string | number; image: string }[]) {
-  const offerCatalog = {
-    '@type': 'OfferCatalog',
+export function generateFleetSchema(vehicles: { name: string; models: string[]; capacity: string | number; image: string }[]) {
+  const serviceList = {
+    '@type': 'ItemList',
     name: `${BUSINESS.name} — Vehicle Fleet`,
     url: `${DOMAIN}/fleet`,
     numberOfItems: vehicles.length,
     itemListElement: vehicles.map((v, i) => ({
-      '@type': 'Offer',
+      '@type': 'ListItem',
       position: i + 1,
-      itemOffered: {
+      item: {
         '@type': 'Service',
         serviceType: 'Taxi Service',
         name: v.name,
@@ -1536,17 +1583,9 @@ export function generateFleetOfferCatalogSchema(vehicles: { name: string; models
         description: `${v.name} — ${v.models.join(', ')}. ${v.capacity} passengers. AC, well-maintained.`,
         provider: {
           '@type': 'LocalBusiness',
-          '@id': `${DOMAIN}/#business`,
+          '@id': BUSINESS_ENTITY_ID,
           name: BUSINESS.name,
           telephone: BUSINESS.phone,
-        },
-        offers: {
-          '@type': 'Offer',
-          price: String(v.pricePerKm),
-          priceCurrency: 'INR',
-          unitText: 'per km',
-          availability: 'https://schema.org/InStock',
-          image: `${DOMAIN}${v.image}`,
         },
       },
     })),
@@ -1559,20 +1598,23 @@ export function generateFleetOfferCatalogSchema(vehicles: { name: string; models
     serviceType: 'Car Rental Service',
     description: 'Check out our extensive fleet of AC Sedans, SUVs, Premium Innova Crysta, and Tempo Travellers available for local rental and outstation journeys.',
     url: `${DOMAIN}/fleet`,
-    image: OG_IMAGE_URL,
+    image: [
+      OG_IMAGE_URL,
+      ...vehicles.map((v) => `${DOMAIN}${v.image}`),
+    ],
+    brand: { '@id': BRAND_ENTITY_ID },
+    serviceOutput: 'Chauffeur-driven AC vehicles spanning 4-seater Sedans through 17-seater Tempo Travellers',
     primaryImageOfPage: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
     },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
     },
-    // review is NOT valid on @type Service for Google Rich Results.
-    // It lives on the global LocalBusiness schema (layout.tsx @id: /#business).
-    hasOfferCatalog: offerCatalog,
+    hasPart: serviceList,
   };
 }
 
@@ -1585,30 +1627,32 @@ export function generateServiceTypeSchema(serviceName: string, serviceSlug: stri
     url: `${DOMAIN}/services/${serviceSlug}`,
     description,
     image: OG_IMAGE_URL,
+    brand: { '@id': BRAND_ENTITY_ID },
+    serviceOutput: 'Confirmed chauffeur-driven AC cab quotation with driver and vehicle details shared upfront',
+    audience: {
+      '@type': 'Audience',
+      audienceType: serviceSlug === 'corporate-car-rental'
+        ? 'Business Travelers, IT Teams & Corporate Procurement'
+        : 'Outstation Travelers, Families & Daily City Commuters',
+    },
     primaryImageOfPage: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
     },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       image: OG_IMAGE_URL,
     },
     areaServed: [
-      { '@type': 'AdministrativeArea', name: 'West Bengal' },
-      { '@type': 'AdministrativeArea', name: 'Jharkhand' },
-      { '@type': 'AdministrativeArea', name: 'Odisha' },
-      { '@type': 'AdministrativeArea', name: 'Bihar' },
-      { '@type': 'AdministrativeArea', name: 'Uttar Pradesh' },
+      getStateEntity('West Bengal'),
+      getStateEntity('Jharkhand'),
+      getStateEntity('Odisha'),
+      getStateEntity('Bihar'),
+      getStateEntity('Uttar Pradesh'),
     ],
-    offers: {
-      '@type': 'AggregateOffer',
-      lowPrice: '11',
-      priceCurrency: 'INR',
-      availability: 'https://schema.org/InStock',
-    },
     // aggregateRating and review are NOT valid on @type Service for Google Rich Results.
     // They live on the global LocalBusiness schema (layout.tsx @id: /#business).
   };
@@ -1621,30 +1665,34 @@ export function generateAirportTransferSchema() {
     name: 'Airport Transfer Service Kolkata — Netaji Subhash Chandra Bose Airport',
     serviceType: 'Airport Shuttle Service',
     url: `${DOMAIN}/services/airport-transfer`,
-    description: 'Professional airport pickup and drop at Netaji Subhash Chandra Bose International Airport (CCU), Kolkata. Flight tracking, meet & greet, 24/7. Sedan from ₹1200.',
+    description: 'Professional airport pickup and drop at Netaji Subhash Chandra Bose International Airport (CCU), Kolkata, plus Ranchi (IXR), Bhubaneswar (BBI), Patna (PAT) & Bagdogra (IXB). Flight tracking, meet & greet, 24/7.',
     image: OG_IMAGE_URL,
+    brand: { '@id': BRAND_ENTITY_ID },
+    serviceOutput: 'Flight-tracked airport transfer with name-board welcome and 45 minutes free delay waiting',
+    audience: {
+      '@type': 'Audience',
+      audienceType: 'Domestic & International Air Passengers arriving or departing East India',
+    },
     primaryImageOfPage: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
     },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       image: OG_IMAGE_URL,
     },
     areaServed: [
-      { '@type': 'Airport', name: 'Netaji Subhash Chandra Bose International Airport', iataCode: 'CCU' },
-      { '@type': 'City', name: 'Kolkata', containedInPlace: { '@type': 'AdministrativeArea', name: 'West Bengal' } },
+      ...EAST_INDIA_AIRPORTS.map((airport) => ({
+        '@type': 'Airport',
+        name: airport.name,
+        iataCode: airport.iataCode,
+        sameAs: airport.sameAs,
+      })),
+      getCityEntity('Kolkata', 'West Bengal'),
     ],
-    offers: {
-      '@type': 'AggregateOffer',
-      lowPrice: '800',
-      highPrice: '3000',
-      priceCurrency: 'INR',
-      availability: 'https://schema.org/InStock',
-    },
     // aggregateRating and review are NOT valid on @type Service for Google Rich Results.
     // They live on the global LocalBusiness schema (layout.tsx @id: /#business).
   };
@@ -1659,27 +1707,29 @@ export function generateWeddingCarSchema() {
     url: `${DOMAIN}/services/wedding-car-rental`,
     description: 'Premium wedding car rental in Kolkata with flower decoration, ribbon, and professional chauffeurs. Decorated Innova Crysta, Fortuner, and luxury sedans for baraat, vidaai, and wedding functions.',
     image: OG_IMAGE_URL,
+    brand: { '@id': BRAND_ENTITY_ID },
+    serviceOutput: 'Fresh-flower decorated wedding car with red carpet and formally dressed chauffeur',
+    audience: {
+      '@type': 'Audience',
+      audienceType: 'Wedding Families, Baraat Processions & VIP Event Guests',
+    },
     primaryImageOfPage: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
     },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       image: OG_IMAGE_URL,
     },
     areaServed: [
-      { '@type': 'City', name: 'Kolkata', containedInPlace: { '@type': 'AdministrativeArea', name: 'West Bengal' } },
+      getCityEntity('Kolkata', 'West Bengal'),
+      getCityEntity('Howrah', 'West Bengal'),
+      getCityEntity('Jamshedpur', 'Jharkhand'),
+      getCityEntity('Ranchi', 'Jharkhand'),
     ],
-    offers: {
-      '@type': 'AggregateOffer',
-      lowPrice: '3500',
-      highPrice: '15000',
-      priceCurrency: 'INR',
-      availability: 'https://schema.org/InStock',
-    },
     // aggregateRating and review are NOT valid on @type Service for Google Rich Results.
     // They live on the global LocalBusiness schema (layout.tsx @id: /#business).
   };
@@ -1692,9 +1742,7 @@ export function generateCitySubServiceSchema(
   citySlug: string,
   serviceName: string,
   serviceSlug: string,
-  description: string,
-  lowPrice: string,
-  highPrice: string
+  description: string
 ) {
   return {
     '@context': 'https://schema.org',
@@ -1708,29 +1756,22 @@ export function generateCitySubServiceSchema(
       url: OG_IMAGE_URL,
     },
     url: `${DOMAIN}/${stateSlug}/${citySlug}/${serviceSlug}`,
+    brand: { '@id': BRAND_ENTITY_ID },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
     },
     areaServed: {
-      '@type': 'City',
-      name: cityName,
-      containedInPlace: { '@type': 'AdministrativeArea', name: stateName },
-    },
-    offers: {
-      '@type': 'AggregateOffer',
-      lowPrice,
-      highPrice,
-      priceCurrency: 'INR',
+      ...getCityEntity(cityName, stateName),
     },
     // aggregateRating and review are NOT valid on @type Service for Google Rich Results.
     // They live on the global LocalBusiness schema (layout.tsx @id: /#business).
   };
 }
 
-export function generateToursItemListSchema(tours: { name: string; slug: string; pricing: { sedan: number }; duration: string; destination: string }[]) {
+export function generateToursItemListSchema(tours: { name: string; slug: string; duration: string; destination: string }[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
@@ -1745,13 +1786,8 @@ export function generateToursItemListSchema(tours: { name: string; slug: string;
       item: {
         '@type': 'TouristTrip',
         name: tour.name,
-        description: `${tour.name} — ${tour.duration}. From ₹${tour.pricing.sedan}. AC cab included.`,
+        description: `${tour.name} — ${tour.duration}. AC cab included. Share your dates for a personalised quotation.`,
         touristType: 'Leisure',
-        offers: {
-          '@type': 'Offer',
-          price: String(tour.pricing.sedan),
-          priceCurrency: 'INR',
-        },
       },
     })),
   };
@@ -1759,42 +1795,52 @@ export function generateToursItemListSchema(tours: { name: string; slug: string;
 
 
 
-export function generatePopularRoutesItemListSchema(routes: { fromName: string; toName: string; slug: string; priceSaloon: number; distance: number }[]) {
+export function generatePopularRoutesItemListSchema(routes: { fromName: string; toName: string; slug: string; distance: number }[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: `Popular Cab Routes — ${BUSINESS.name}`,
-    url: DOMAIN,
+    url: `${DOMAIN}/`,
     numberOfItems: routes.length,
     itemListElement: routes.map((r, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: `${r.fromName} to ${r.toName} Cab`,
-      url: `${DOMAIN}/routes/${r.slug}`,
+      url: `${DOMAIN}/routes/${r.slug}/`,
     })),
   };
 }
 
-export function generateTourSchema(tourName: string, destination: string, priceSaloon: number, duration: string) {
+export function generateTourSchema(
+  tourName: string,
+  destination: string,
+  duration: string,
+  slug?: string,
+  fromCity?: string,
+) {
+  const canonicalUrl = slug ? `${DOMAIN}/tours/${slug}/` : `${DOMAIN}/tours/`;
   return {
     '@context': 'https://schema.org',
     '@type': 'TouristTrip',
     name: tourName,
     description: `${tourName} — ${duration}. AC cab, experienced driver, sightseeing included.`,
-    touristType: 'Leisure',
+    url: canonicalUrl,
+    touristType: ['Family', 'Leisure', 'Pilgrimage'],
+    brand: { '@id': BRAND_ENTITY_ID },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       image: OG_IMAGE_URL,
       logo: LOGO_URL,
     },
-    offers: {
-      '@type': 'Offer',
-      price: String(priceSaloon),
-      priceCurrency: 'INR',
-      availability: 'https://schema.org/InStock',
+    itinerary: {
+      '@type': 'ItemList',
+      itemListElement: [
+        ...(fromCity ? [{ '@type': 'ListItem', position: 1, item: getCityEntity(fromCity) }] : []),
+        { '@type': 'ListItem', position: fromCity ? 2 : 1, item: getCityEntity(destination) },
+      ],
     },
   };
 }
@@ -1811,67 +1857,40 @@ export function generateTaxiServiceSchema() {
     name: BUSINESS.name,
     url: DOMAIN,
     telephone: BUSINESS.phone,
+    brand: { '@id': BRAND_ENTITY_ID },
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
     },
     areaServed: [
-      { '@type': 'AdministrativeArea', name: 'West Bengal' },
-      { '@type': 'AdministrativeArea', name: 'Jharkhand' },
-      { '@type': 'AdministrativeArea', name: 'Odisha' },
-      { '@type': 'AdministrativeArea', name: 'Bihar' },
-      { '@type': 'AdministrativeArea', name: 'Uttar Pradesh' },
+      getStateEntity('West Bengal'),
+      getStateEntity('Jharkhand'),
+      getStateEntity('Odisha'),
+      getStateEntity('Bihar'),
+      getStateEntity('Uttar Pradesh'),
     ],
     serviceType: 'Taxi Service',
     availableChannel: {
       '@type': 'ServiceChannel',
-      serviceUrl: DOMAIN,
+      serviceUrl: `${DOMAIN}/`,
       servicePhone: BUSINESS.phone,
       serviceSmsNumber: BUSINESS.phone,
     },
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'INR',
-      lowPrice: '11',
-      highPrice: '25',
-      offerCount: '1000',
-      description: 'Per km rate for various vehicle types',
-    },
-    hasOfferCatalog: {
-      '@type': 'OfferCatalog',
-      name: 'Vehicle Options',
-      itemListElement: [
-        {
-          '@type': 'OfferCatalog',
-          name: 'Sedan',
-          itemListElement: [
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Sedan Cab — Swift Dzire / Honda Amaze' }, price: '11', priceCurrency: 'INR', unitText: 'per km' },
-          ],
+    potentialAction: [
+      {
+        '@type': 'ReserveAction',
+        target: {
+          '@type': 'EntryPoint',
+          urlTemplate: `${DOMAIN}/#booking-form`,
         },
-        {
-          '@type': 'OfferCatalog',
-          name: 'SUV',
-          itemListElement: [
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'SUV Cab — Ertiga / Innova' }, price: '14', priceCurrency: 'INR', unitText: 'per km' },
-          ],
-        },
-        {
-          '@type': 'OfferCatalog',
-          name: 'Premium SUV',
-          itemListElement: [
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Premium SUV Cab — Innova Crysta' }, price: '16', priceCurrency: 'INR', unitText: 'per km' },
-          ],
-        },
-        {
-          '@type': 'OfferCatalog',
-          name: 'Tempo Traveller',
-          itemListElement: [
-            { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Tempo Traveller — 12-17 Seater' }, price: '18', priceCurrency: 'INR', unitText: 'per km' },
-          ],
-        },
-      ],
-    },
+      },
+      {
+        '@type': 'CommunicateAction',
+        name: 'Call taxi dispatch',
+        target: `tel:${BUSINESS.phone}`,
+      },
+    ],
   };
 }
 
@@ -1914,42 +1933,27 @@ export function generateVehicleRentalSchema(
   vehicleModels: string[],
   cityName: string,
   stateName: string,
-  pricePerKm: number,
   capacity: string | number,
   imageUrl?: string,
 ) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'Service',
     name: `${vehicleName} Cab in ${cityName}`,
-    description: `Hire ${vehicleName} (${vehicleModels.slice(0, 2).join(', ')}) in ${cityName}, ${stateName}. Seats ${capacity} passengers. AC, GPS tracked, police-verified driver. Available 24/7 for airport, outstation, local & one-way trips.`,
-    brand: { '@type': 'Brand', name: BUSINESS.name },
+    serviceType: 'Car Rental Service',
+    description: `Hire ${vehicleName} (${vehicleModels.slice(0, 2).join(', ')}) in ${cityName}, ${stateName}. Seats ${capacity} passengers. AC, GPS tracked, police-verified driver. Available 24/7 for airport, outstation, local & one-way trips. Share your trip details for a personalised quotation.`,
+    brand: { '@id': BRAND_ENTITY_ID },
     image: imageUrl || `${DOMAIN}/herobanner.webp`,
-    offers: {
-      '@type': 'Offer',
-      priceCurrency: 'INR',
-      price: pricePerKm,
-      priceSpecification: {
-        '@type': 'UnitPriceSpecification',
-        price: pricePerKm,
-        priceCurrency: 'INR',
-        unitText: 'KM',
-        referenceQuantity: {
-          '@type': 'QuantitativeValue',
-          value: '1',
-          unitCode: 'KMT',
-        },
-      },
-      availability: 'https://schema.org/InStock',
-      validFrom: '2024-01-01',
+    provider: {
+      '@type': 'LocalBusiness',
+      '@id': BUSINESS_ENTITY_ID,
+      name: BUSINESS.name,
+      telephone: BUSINESS.phone,
       url: DOMAIN,
-      seller: {
-        '@type': 'LocalBusiness',
-        name: BUSINESS.name,
-        telephone: BUSINESS.phone,
-        url: DOMAIN,
-      },
     },
+    areaServed: [
+      getCityEntity(cityName, stateName),
+    ],
   };
 }
 
@@ -1960,10 +1964,9 @@ export function generateServiceAreaSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    '@id': `${DOMAIN}/#business`,
+    '@id': BUSINESS_ENTITY_ID,
     name: BUSINESS.name,
     telephone: BUSINESS.phone,
-    priceRange: '₹₹',
     image: OG_IMAGE_URL,
     address: {
       '@type': 'PostalAddress',
@@ -2083,110 +2086,22 @@ export function generateGenericArticleSchema(
 }
 
 // ═══════════════════════════════════════════════════
-// CITY OFFER CATALOG SCHEMA — rich city pages
-// ═══════════════════════════════════════════════════
-export function generateCityOfferCatalogSchema(
-  cityName: string,
-  stateName: string,
-  stateSlug: string,
-  citySlug: string,
-  sedanRate: number,
-  suvRate: number,
-  innovaRate: number,
-  airportFare: number,
-  localPackage4hr: number,
-) {
-  const cityUrl = `${DOMAIN}/${stateSlug}/${citySlug}`;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'OfferCatalog',
-    name: `Cab Services in ${cityName}`,
-    url: cityUrl,
-    provider: {
-      '@type': 'LocalBusiness',
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-      url: DOMAIN,
-    },
-    offers: [
-      {
-        '@type': 'Offer',
-        name: `Sedan Cab in ${cityName}`,
-        description: `Swift Dzire / Honda Amaze outstation cab in ${cityName}, ${stateName}. AC, GPS tracked.`,
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          price: sedanRate,
-          priceCurrency: 'INR',
-          unitText: 'KM',
-        },
-        availability: 'https://schema.org/InStock',
-        url: `${cityUrl}/sedan`,
-      },
-      {
-        '@type': 'Offer',
-        name: `SUV Cab in ${cityName}`,
-        description: `Ertiga / Innova outstation cab in ${cityName}. 6-seater, AC.`,
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          price: suvRate,
-          priceCurrency: 'INR',
-          unitText: 'KM',
-        },
-        availability: 'https://schema.org/InStock',
-        url: `${cityUrl}/suv`,
-      },
-      {
-        '@type': 'Offer',
-        name: `Innova Crysta Cab in ${cityName}`,
-        description: `Premium 7-seater Innova Crysta cab in ${cityName}.`,
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          price: innovaRate,
-          priceCurrency: 'INR',
-          unitText: 'KM',
-        },
-        availability: 'https://schema.org/InStock',
-      },
-      {
-        '@type': 'Offer',
-        name: `Airport Taxi in ${cityName}`,
-        description: `Fixed-fare airport transfer in ${cityName}. Flight tracking included.`,
-        price: airportFare,
-        priceCurrency: 'INR',
-        availability: 'https://schema.org/InStock',
-        url: `${cityUrl}/airport-transfer`,
-      },
-      {
-        '@type': 'Offer',
-        name: `Local Taxi in ${cityName} (4hr Package)`,
-        description: `Hourly cab in ${cityName} — 4 hours / 40 km local package.`,
-        price: localPackage4hr,
-        priceCurrency: 'INR',
-        availability: 'https://schema.org/InStock',
-        url: `${cityUrl}/local`,
-      },
-    ],
-  };
-}
-
-// ═══════════════════════════════════════════════════
 // ROUTE TRIP ACTION SCHEMA — route pages
 // ═══════════════════════════════════════════════════
 export function generateRouteTripActionSchema(
   fromName: string,
   toName: string,
   distance?: number,
-  priceSaloon?: number,
 ) {
   return {
     '@context': 'https://schema.org',
     '@type': 'TaxiService',
     name: `${fromName} to ${toName} Cab`,
-    description: `Book ${fromName} to ${toName} cab online. ${distance ? `${distance} km journey.` : ''} Sedan from ₹${priceSaloon ?? 12}/km. AC, GPS tracked, 24/7 available.`,
+    description: `Book ${fromName} to ${toName} cab online. ${distance ? `${distance} km journey.` : ''} Sedan, SUV and Tempo Traveller options. AC, GPS tracked, 24/7 available.`,
     serviceType: 'Taxi/Cab Service',
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
       url: DOMAIN,
@@ -2195,18 +2110,6 @@ export function generateRouteTripActionSchema(
       { '@type': 'Place', name: fromName },
       { '@type': 'Place', name: toName },
     ],
-    offers: {
-      '@type': 'Offer',
-      price: priceSaloon ?? 12,
-      priceCurrency: 'INR',
-      priceSpecification: {
-        '@type': 'UnitPriceSpecification',
-        price: priceSaloon ?? 12,
-        priceCurrency: 'INR',
-        unitText: 'KM',
-      },
-      availability: 'https://schema.org/InStock',
-    },
   };
 }
 export function generateHowToBookSchema() {
@@ -2216,7 +2119,6 @@ export function generateHowToBookSchema() {
     name: `How to Book a Cab with ${BUSINESS.name}`,
     description: `Step-by-step guide to booking a cab in Kolkata with ${BUSINESS.name}. Book via phone call, WhatsApp, or online form.`,
     totalTime: 'PT2M',
-    estimatedCost: { '@type': 'MonetaryAmount', currency: 'INR', value: '11' },
     step: [
       {
         '@type': 'HowToStep',
@@ -2254,60 +2156,68 @@ export function generateHowToBookSchema() {
 }
 
 export function generateEnhancedRouteSchema(
-  fromName: string, toName: string, priceSaloon: number, priceSuv: number, priceTempo: number, 
-  distance: number, duration: string, slug?: string
+  fromName: string, toName: string,
+  distance: number, duration: string, slug?: string, customUrl?: string, via?: string[]
 ) {
   const routeSlug = slug || `${fromName.toLowerCase().replace(/\s+/g, '-')}-to-${toName.toLowerCase().replace(/\s+/g, '-')}`;
-  // Use today's date for freshness signals — rebuilt on every deploy
-  const today = new Date().toISOString().split('T')[0];
+  // Use deterministic release date rather than per-build timestamp skew
+  const today = '2026-12-09';
+  const canonicalRouteUrl = customUrl || `${DOMAIN}/routes/${routeSlug}/`;
+  const stopItems = [
+    { '@type': 'ListItem', position: 1, name: `Pickup from ${fromName}`, item: getCityEntity(fromName) },
+    ...(via || []).slice(0, 3).map((stop, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 2,
+      name: `Via ${stop}`,
+    })),
+    { '@type': 'ListItem', position: (via ? Math.min(via.length, 3) : 0) + 2, name: `Drop at ${toName}`, item: getCityEntity(toName) },
+  ];
   return {
     '@context': 'https://schema.org',
     '@type': 'TaxiService',
-    name: `${fromName} to ${toName} Cab Service — ${BUSINESS.name}`,
-    description: `Professional cab service from ${fromName} to ${toName}. Distance: ${distance} km. Duration: ${duration} hours. AC Sedan from ₹${priceSaloon}, SUV from ₹${priceSuv}. 24/7 booking.`,
+    name: `${fromName} to ${toName} Cab, Taxi & Car Rental — ${BUSINESS.name}`,
+    alternateName: [
+      `${fromName} to ${toName} Cab`,
+      `${fromName} to ${toName} Taxi`,
+      `${fromName} to ${toName} Car Rental`,
+      `Cab from ${fromName} to ${toName}`,
+      `Taxi from ${fromName} to ${toName}`,
+      `Car Rental from ${fromName} to ${toName}`,
+    ],
+    description: `Door-to-door cab, taxi and car rental from ${fromName} to ${toName}. Distance: ${distance} km. Duration: ${duration} hours. Economical AC Sedan, Ertiga SUV, Innova Crysta and Tempo Traveller options for one-way drops and round trips 24/7.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
     image: OG_IMAGE_URL,
     primaryImageOfPage: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
     },
-    url: `${DOMAIN}/routes/${routeSlug}`,
-    termsOfService: `${DOMAIN}/terms`,
-    serviceType: 'Outstation Taxi',
-    // datePublished / dateModified — freshness signals for Google ranking
+    url: canonicalRouteUrl,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalRouteUrl },
+    termsOfService: `${DOMAIN}/terms/`,
+    serviceType: ['Outstation Taxi', 'One-Way Cab', 'Car Rental'],
+    brand: { '@id': BRAND_ENTITY_ID },
     datePublished: '2024-01-01',
     dateModified: today,
-    // aggregateRating lives on global LocalBusiness (layout.tsx @id:/#business) — NOT here
     provider: {
       '@type': 'LocalBusiness',
-      '@id': `${DOMAIN}/#business`,
+      '@id': BUSINESS_ENTITY_ID,
       name: BUSINESS.name,
       telephone: BUSINESS.phone,
-      url: DOMAIN,
+      url: `${DOMAIN}/`,
       image: OG_IMAGE_URL,
     },
     areaServed: [
-      { '@type': 'City', name: fromName, containedInPlace: { '@type': 'Country', name: 'India' } },
-      { '@type': 'City', name: toName, containedInPlace: { '@type': 'Country', name: 'India' } },
+      getCityEntity(fromName),
+      getCityEntity(toName),
     ],
-    // Trip itinerary helps Google understand point-to-point travel intent
     itinerary: {
       '@type': 'ItemList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: `Pickup from ${fromName}` },
-        { '@type': 'ListItem', position: 2, name: `Drop at ${toName}` },
-      ],
+      itemListElement: stopItems,
     },
     availableChannel: [
-      { '@type': 'ServiceChannel', serviceUrl: DOMAIN, name: 'Website Booking' },
+      { '@type': 'ServiceChannel', serviceUrl: `${DOMAIN}/`, name: 'Website Booking' },
       { '@type': 'ServiceChannel', servicePhone: BUSINESS.phone, name: 'Phone Booking' },
       { '@type': 'ServiceChannel', serviceUrl: `https://wa.me/${BUSINESS.whatsapp}`, name: 'WhatsApp Booking' },
     ],
-    offers: [
-      { '@type': 'Offer', name: 'Sedan (Swift Dzire, Honda Amaze)', price: String(priceSaloon), priceCurrency: 'INR', availability: 'https://schema.org/InStock', priceValidUntil: '2027-12-31', image: OG_IMAGE_URL },
-      { '@type': 'Offer', name: 'SUV (Ertiga, Innova Crysta)', price: String(priceSuv), priceCurrency: 'INR', availability: 'https://schema.org/InStock', priceValidUntil: '2027-12-31', image: OG_IMAGE_URL },
-      { '@type': 'Offer', name: 'Tempo Traveller (12-Seater)', price: String(priceTempo), priceCurrency: 'INR', availability: 'https://schema.org/InStock', priceValidUntil: '2027-12-31', image: OG_IMAGE_URL },
-    ],
-    // review NOT valid on TaxiService — lives on global LocalBusiness schema (layout.tsx)
   };
 }
 
@@ -2316,77 +2226,19 @@ export function generateEnhancedRouteSchema(
 // SPEAKABLE SPECIFICATION (Voice Search)
 // ═══════════════════════════════════════════════════
 
-export function generateSpeakableSchema(pagePath: string = '') {
+export function generateSpeakableSchema(pagePath: string = '/', pageTitle?: string) {
+  const normalizedPath = pagePath.startsWith('/') ? pagePath : `/${pagePath}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    '@id': `${DOMAIN}${pagePath}#webpage`,
-    name: `${BUSINESS.name} — Best Cab Service in Kolkata`,
-    url: `${DOMAIN}${pagePath}`,
+    '@id': `${DOMAIN}${normalizedPath}#webpage`,
+    name: pageTitle || `${BUSINESS.name} — Best Cab Service in Kolkata`,
+    url: `${DOMAIN}${normalizedPath}`,
     speakable: {
       '@type': 'SpeakableSpecification',
-      cssSelector: ['h1', '#hero', '#booking-form', '#fare-chart'],
+      cssSelector: ['h1', '.voice-summary', '.aeo-answer'],
     },
-    lastReviewed: '2026-05-10',
-  };
-}
-
-// ═══════════════════════════════════════════════════
-// SEASONAL / FESTIVAL OFFER SCHEMA
-// ═══════════════════════════════════════════════════
-
-export function generateSeasonalOfferSchema() {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'OfferCatalog',
-    name: 'Seasonal & Festival Cab Offers — Kolkata',
-    url: `${DOMAIN}/#seasonal-offers`,
-    itemListElement: [
-      {
-        '@type': 'Offer',
-        name: 'Durga Puja Special Cab — Kolkata',
-        description: 'Special cab packages during Durga Puja for pandal hopping, airport transfers, and outstation travel from Kolkata. No surge pricing.',
-        availability: 'https://schema.org/InStock',
-        priceCurrency: 'INR',
-        price: '1200',
-        validFrom: '2026-09-01',
-        validThrough: '2026-10-31',
-        itemOffered: { '@type': 'Service', name: 'Durga Puja Cab Service Kolkata', serviceType: 'Taxi Service' },
-      },
-      {
-        '@type': 'Offer',
-        name: 'Christmas & New Year Cab — Kolkata',
-        description: 'Reliable cab service during Christmas and New Year celebrations. Airport transfers, party drops, outstation trips. Fixed rates.',
-        availability: 'https://schema.org/InStock',
-        priceCurrency: 'INR',
-        price: '800',
-        validFrom: '2026-12-15',
-        validThrough: '2027-01-05',
-        itemOffered: { '@type': 'Service', name: 'New Year Cab Service Kolkata', serviceType: 'Taxi Service' },
-      },
-      {
-        '@type': 'Offer',
-        name: 'Summer Holiday Cab Packages — Kolkata',
-        description: 'Special summer tour packages from Kolkata to Darjeeling, Puri, Digha, Sundarbans with AC cab at no-surge rates.',
-        availability: 'https://schema.org/InStock',
-        priceCurrency: 'INR',
-        price: '2500',
-        validFrom: '2026-04-01',
-        validThrough: '2026-06-30',
-        itemOffered: { '@type': 'Service', name: 'Summer Holiday Cab Kolkata', serviceType: 'Taxi Service' },
-      },
-      {
-        '@type': 'Offer',
-        name: 'Diwali & Kali Puja Cab — Kolkata',
-        description: 'Safe, reliable cab service during Diwali and Kali Puja nights. Late night rides, pandal visits, family travel. Zero surge.',
-        availability: 'https://schema.org/InStock',
-        priceCurrency: 'INR',
-        price: '1000',
-        validFrom: '2026-10-01',
-        validThrough: '2026-11-15',
-        itemOffered: { '@type': 'Service', name: 'Diwali Cab Service Kolkata', serviceType: 'Taxi Service' },
-      },
-    ],
+    lastReviewed: new Date().toISOString().split('T')[0],
   };
 }
 
@@ -2411,22 +2263,23 @@ export function generateArticleSchema(blog: {
     headline: blog.title,
     description: blog.description,
     datePublished: blog.date,
-    dateModified: new Date().toISOString(),
+    dateModified: blog.date,
     author: {
       '@type': 'Organization',
+      '@id': ORG_ENTITY_ID,
       name: BUSINESS.name,
-      url: DOMAIN,
-      logo: { '@type': 'ImageObject', url: LOGO_URL },
+      url: `${DOMAIN}/about/`,
     },
     publisher: {
       '@type': 'Organization',
+      '@id': ORG_ENTITY_ID,
       name: BUSINESS.name,
-      url: DOMAIN,
-      logo: { '@type': 'ImageObject', url: LOGO_URL, width: 500, height: 500 },
+      url: `${DOMAIN}/`,
+      logo: { '@type': 'ImageObject', url: LOGO_URL, width: 1024, height: 1024 },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `${DOMAIN}/blog/${blog.slug}`,
+      '@id': `${DOMAIN}/blog/${blog.slug}/`,
     },
     image: {
       '@type': 'ImageObject',
@@ -2439,15 +2292,20 @@ export function generateArticleSchema(blog: {
     wordCount,
     inLanguage: 'en-IN',
     isAccessibleForFree: true,
+    publishingPrinciples: `${DOMAIN}/about/#editorial-standards`,
+    citation: [
+      `${DOMAIN}/facts.json`,
+      `${DOMAIN}/llms.txt`,
+    ],
     isPartOf: {
       '@type': 'Blog',
       name: `${BUSINESS.name} Travel Blog`,
-      url: `${DOMAIN}/blog`,
+      url: `${DOMAIN}/blog/`,
     },
     about: {
       '@type': 'Thing',
-      name: 'Cab Service in Kolkata',
-      sameAs: DOMAIN,
+      name: 'Cab Service in Kolkata & East India',
+      sameAs: TAXICAB_WIKIDATA,
     },
     speakable: {
       '@type': 'SpeakableSpecification',
@@ -2465,7 +2323,7 @@ export function generateBlogListingSchema(blogs: { title: string; slug: string; 
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: `Travel Blog — ${BUSINESS.name}`,
-    url: `${DOMAIN}/blog`,
+    url: `${DOMAIN}/blog/`,
     description: `Travel guides, route tips, fare charts, and booking guides from ${BUSINESS.name}.`,
     mainEntity: {
       '@type': 'ItemList',
@@ -2474,7 +2332,7 @@ export function generateBlogListingSchema(blogs: { title: string; slug: string; 
         '@type': 'ListItem',
         position: i + 1,
         name: blog.title,
-        url: `${DOMAIN}/blog/${blog.slug}`,
+        url: `${DOMAIN}/blog/${blog.slug}/`,
       })),
     },
   };
@@ -2500,19 +2358,14 @@ export function generateCityGeoCircleSchema(cityName: string, stateName: string,
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: `${BUSINESS.name} — ${cityName}`,
-    description: `Reliable cab & taxi service in ${cityName}, ${stateName}. Local taxi, outstation, airport transfer, one-way, wedding car rental. AC sedan ₹12/km, SUV ₹16/km. 24/7 availability.`,
+    description: `Reliable cab & taxi service in ${cityName}, ${stateName}. Local taxi, outstation, airport transfer, one-way, wedding car rental. Sedan, SUV and Innova options. 24/7 availability.`,
     url: DOMAIN,
     telephone: BUSINESS.phone,
     image: OG_IMAGE_URL,
-    provider: { '@type': 'LocalBusiness', '@id': `${DOMAIN}/#business`, name: BUSINESS.name },
+    provider: { '@type': 'LocalBusiness', '@id': BUSINESS_ENTITY_ID, name: BUSINESS.name },
     ...(alternateNames && alternateNames.length > 0 ? { alternateName: alternateNames } : {}),
     areaServed: [
-      { 
-        '@type': 'City', 
-        name: cityName, 
-        containedInPlace: { '@type': 'AdministrativeArea', name: stateName },
-        ...(alternateNames && alternateNames.length > 0 ? { alternateName: alternateNames } : {})
-      },
+      getCityEntity(cityName, stateName, alternateNames),
       {
         '@type': 'GeoCircle',
         geoMidpoint: { '@type': 'GeoCoordinates', latitude: lat, longitude: lng },
@@ -2526,7 +2379,6 @@ export function generateCityGeoCircleSchema(cityName: string, stateName: string,
       addressRegion: stateName,
       addressCountry: 'IN',
     },
-    offers: { '@type': 'AggregateOffer', lowPrice: '11', highPrice: '25', priceCurrency: 'INR', offerCount: '5', image: OG_IMAGE_URL },
     availableChannel: [
       { '@type': 'ServiceChannel', serviceUrl: DOMAIN, name: 'Website' },
       { '@type': 'ServiceChannel', servicePhone: BUSINESS.phone, name: 'Phone' },
@@ -2567,92 +2419,21 @@ export function generateWebPageSchema(
     name: title,
     description,
     url,
-    isPartOf: {
-      '@type': 'WebSite',
-      name: BUSINESS.name,
-      url: DOMAIN,
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: BUSINESS.name,
-      logo: { '@type': 'ImageObject', url: LOGO_URL },
-    },
+    isPartOf: { '@id': WEBSITE_ENTITY_ID },
+    publisher: { '@id': ORG_ENTITY_ID },
+    mainEntity: { '@id': BUSINESS_ENTITY_ID },
     inLanguage: 'en-IN',
-    dateModified: new Date().toISOString(),
+    dateModified: '2026-12-09',
   };
 }
 
 // ===== PRICE SPECIFICATION (Fare chart — rich snippet eligible) =====
-export function generateCabPriceSchema() {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: `${BUSINESS.name} — Cab Booking`,
-    provider: {
-      '@type': 'LocalBusiness',
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-    },
-    hasOfferCatalog: {
-      '@type': 'OfferCatalog',
-      name: 'Cab Service Pricing',
-      itemListElement: [
-        {
-          '@type': 'Offer',
-          itemOffered: { '@type': 'Service', name: 'Sedan Cab (Swift Dzire / Honda Amaze)' },
-          priceSpecification: {
-            '@type': 'UnitPriceSpecification',
-            price: '11',
-            priceCurrency: 'INR',
-            unitText: 'km',
-            referenceQuantity: { '@type': 'QuantitativeValue', value: '1', unitCode: 'KMT' },
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: { '@type': 'Service', name: 'SUV Cab (Ertiga / Innova)' },
-          priceSpecification: {
-            '@type': 'UnitPriceSpecification',
-            price: '14',
-            priceCurrency: 'INR',
-            unitText: 'km',
-            referenceQuantity: { '@type': 'QuantitativeValue', value: '1', unitCode: 'KMT' },
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: { '@type': 'Service', name: 'Innova Crysta Premium' },
-          priceSpecification: {
-            '@type': 'UnitPriceSpecification',
-            price: '16',
-            priceCurrency: 'INR',
-            unitText: 'km',
-            referenceQuantity: { '@type': 'QuantitativeValue', value: '1', unitCode: 'KMT' },
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: { '@type': 'Service', name: 'Tempo Traveller (12-17 Seater)' },
-          priceSpecification: {
-            '@type': 'UnitPriceSpecification',
-            price: '18',
-            priceCurrency: 'INR',
-            unitText: 'km',
-            referenceQuantity: { '@type': 'QuantitativeValue', value: '1', unitCode: 'KMT' },
-          },
-        },
-      ],
-    },
-  };
-}
-
 // ===================================================
 // ROUTE FAQ SCHEMA - People Also Ask rich results
 // ===================================================
 
 export function generateRouteFAQSchema(
   fromName: string, toName: string,
-  priceSaloon: number, priceSuv: number,
   distance: number, duration: string
 ) {
   return {
@@ -2664,7 +2445,7 @@ export function generateRouteFAQSchema(
         name: `How much does a cab from ${fromName} to ${toName} cost?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `One-way cab from ${fromName} to ${toName}: Sedan ₹${priceSaloon} (Swift Dzire/Amaze), SUV ₹${priceSuv} (Ertiga/Innova). All-inclusive fare — fuel, driver, AC. No return charge. Book via WhatsApp ${BUSINESS.phone}.`,
+          text: `Fares depend on your route, vehicle and travel date. Share your pickup in ${fromName}, drop in ${toName}, date and vehicle preference on WhatsApp ${BUSINESS.phone} and we will send a personalised quotation. Fuel, driver and AC are included; tolls and parking are advised upfront.`,
         },
       },
       {
@@ -2680,7 +2461,7 @@ export function generateRouteFAQSchema(
         name: `Is one-way cab available from ${fromName} to ${toName}?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `Yes. NK Cab & Taxi specialises in one-way drop cabs. Pay only for ${fromName} to ${toName} — driver returns empty at our cost. Sedan ₹${priceSaloon}, SUV ₹${priceSuv}.`,
+          text: `Yes. NK Cab & Taxi specialises in one-way drop cabs. You pay only for ${fromName} to ${toName} — the driver returns empty at our cost. Send us your travel details for a custom one-way quotation.`,
         },
       },
       {
@@ -2696,7 +2477,7 @@ export function generateRouteFAQSchema(
         name: `Which vehicles are available for ${fromName} to ${toName} cab?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `Sedan (Dzire/Amaze, 4 seats) ₹${priceSaloon}; SUV (Ertiga/Innova, 6-7 seats) ₹${priceSuv}; Tempo Traveller (12-17 seats) for groups. All AC, GPS-tracked, verified drivers.`,
+          text: `Sedan (Dzire/Amaze, 4 seats), SUV (Ertiga/Innova, 6-7 seats), Innova Crysta (7 seats) and Tempo Traveller (12-17 seats) for groups. All AC, GPS-tracked, with verified drivers.`,
         },
       },
       {
@@ -2717,9 +2498,9 @@ export function generateCityBreadcrumbSchema(cityName: string, stateName: string
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: DOMAIN },
-      { '@type': 'ListItem', position: 2, name: stateName, item: `${DOMAIN}/${stateSlug}` },
-      { '@type': 'ListItem', position: 3, name: `Cab Service in ${cityName}`, item: `${DOMAIN}/${stateSlug}/${citySlug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+      { '@type': 'ListItem', position: 2, name: stateName, item: `${DOMAIN}/${stateSlug}/` },
+      { '@type': 'ListItem', position: 3, name: `Cab Service in ${cityName}`, item: `${DOMAIN}/${stateSlug}/${citySlug}/` },
     ],
   };
 }
@@ -2729,9 +2510,9 @@ export function generateRouteBreadcrumbSchema(fromName: string, toName: string, 
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: DOMAIN },
-      { '@type': 'ListItem', position: 2, name: 'Routes', item: `${DOMAIN}/routes` },
-      { '@type': 'ListItem', position: 3, name: `${fromName} to ${toName} Cab`, item: `${DOMAIN}/routes/${routeSlug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+      { '@type': 'ListItem', position: 2, name: 'Routes', item: `${DOMAIN}/routes/` },
+      { '@type': 'ListItem', position: 3, name: `${fromName} to ${toName} Cab`, item: `${DOMAIN}/routes/${routeSlug}/` },
     ],
   };
 }
@@ -2741,9 +2522,9 @@ export function generateServiceBreadcrumbSchema(serviceName: string, serviceSlug
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: DOMAIN },
-      { '@type': 'ListItem', position: 2, name: 'Services', item: `${DOMAIN}/services` },
-      { '@type': 'ListItem', position: 3, name: serviceName, item: `${DOMAIN}/services/${serviceSlug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+      { '@type': 'ListItem', position: 2, name: 'Services', item: `${DOMAIN}/services/` },
+      { '@type': 'ListItem', position: 3, name: serviceName, item: `${DOMAIN}/services/${serviceSlug}/` },
     ],
   };
 }
@@ -2755,31 +2536,201 @@ export function generateAboutPersonSchema() {
     '@type': 'Person',
     name: 'NK Transport Operations',
     jobTitle: 'Transport Operations Manager',
-    worksFor: { '@type': 'Organization', name: BUSINESS.name, url: DOMAIN },
+    worksFor: { '@type': 'Organization', '@id': ORG_ENTITY_ID, name: BUSINESS.name, url: `${DOMAIN}/` },
     knowsAbout: ['Outstation Cab Service Kolkata', 'Airport Taxi', 'One-Way Drop Cab East India', 'Wedding Car Rental', 'Corporate Transport'],
-    url: `${DOMAIN}/about`,
+    url: `${DOMAIN}/about/`,
     sameAs: [BUSINESS.gbpLink],
   };
 }
 
-// Voice/LLM speakable for route pages
-export function generateRouteSpeakableSchema(fromName: string, toName: string, priceSaloon: number) {
+// ═══════════════════════════════════════════════════
+// ENTITY GRAPH SCHEMAS (Kolkata Zones, States, Comparisons, Fare Guide)
+// ═══════════════════════════════════════════════════
+
+export function generateKolkataAreaSchema(area: {
+  slug: string;
+  name: string;
+  shortName: string;
+  description: string;
+  landmarks?: string[];
+  hospitals?: string[];
+  stations?: string[];
+  itParks?: string[];
+}) {
+  const landmarkPlaces = [
+    ...(area.landmarks || []).slice(0, 4).map(name => ({ '@type': 'Place', name })),
+    ...(area.hospitals || []).slice(0, 3).map(name => ({ '@type': 'Hospital', name })),
+    ...(area.stations || []).slice(0, 3).map(name => ({ '@type': 'TransitStation', name })),
+    ...(area.itParks || []).slice(0, 3).map(name => ({ '@type': 'Place', name })),
+  ];
+
   return {
     '@context': 'https://schema.org',
-    '@type': 'SpeakableSpecification',
-    cssSelector: ['h1', '.route-price', '.route-summary'],
-    name: `${fromName} to ${toName} cab fare`,
-    text: `One-way cab from ${fromName} to ${toName} costs ₹${priceSaloon} for a Sedan. Book via NK Cab & Taxi at ${BUSINESS.phone}.`,
+    '@type': 'TaxiService',
+    name: `Cab Service in ${area.name}, Kolkata — ${BUSINESS.name}`,
+    serviceType: 'Local Taxi & Airport Transfer Service',
+    url: `${DOMAIN}/kolkata/${area.slug}/`,
+    description: area.description,
+    provider: {
+      '@type': 'LocalBusiness',
+      '@id': BUSINESS_ENTITY_ID,
+      name: BUSINESS.name,
+      telephone: BUSINESS.phone,
+    },
+    areaServed: {
+      '@type': 'Place',
+      name: `${area.name}, Kolkata`,
+      containedInPlace: getCityEntity('Kolkata', 'West Bengal'),
+      ...(landmarkPlaces.length > 0 ? { containsPlace: landmarkPlaces } : {}),
+    },
   };
 }
 
-// Voice/LLM speakable for city pages
-export function generateCitySpeakableSchema(cityName: string, baseRate: string, airportRate: string) {
+export function generateStateEntitySchema(
+  stateName: string,
+  stateSlug: string,
+  cities: { name: string; slug: string }[],
+) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'SpeakableSpecification',
-    cssSelector: ['h1', '.city-fare', '.city-description'],
-    name: `Cab service in ${cityName}`,
-    text: `Cab service in ${cityName} from ${baseRate}. Airport transfer from ₹${airportRate}. 24/7. Call NK Cab & Taxi at ${BUSINESS.phone}.`,
+    '@type': 'CollectionPage',
+    name: `Cab & Taxi Services Across ${stateName} — ${BUSINESS.name}`,
+    url: `${DOMAIN}/${stateSlug}/`,
+    about: getStateEntity(stateName),
+    isPartOf: { '@id': WEBSITE_ENTITY_ID },
+    publisher: { '@id': ORG_ENTITY_ID },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: cities.length,
+      itemListElement: cities.map((city, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: `Cab Service in ${city.name}`,
+        url: `${DOMAIN}/${stateSlug}/${city.slug}/`,
+      })),
+    },
+  };
+}
+
+export function generateComparisonArticleSchema(
+  title: string,
+  description: string,
+  url: string,
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url,
+    datePublished: '2026-01-15',
+    dateModified: '2026-12-09',
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    image: OG_IMAGE_URL,
+    author: { '@id': ORG_ENTITY_ID },
+    publisher: { '@id': ORG_ENTITY_ID },
+    publishingPrinciples: `${DOMAIN}/about/#editorial-standards`,
+    citation: [
+      `${DOMAIN}/facts.json`,
+      `${DOMAIN}/llms.txt`,
+    ],
+    about: [
+      { '@type': 'Thing', name: 'Cab Service in Kolkata', sameAs: WIKIDATA_CITIES.kolkata },
+      { '@type': 'Thing', name: 'Taxi Services', sameAs: TAXICAB_WIKIDATA },
+    ],
+    mentions: [
+      { '@type': 'Organization', '@id': ORG_ENTITY_ID, name: BUSINESS.name },
+      { '@type': 'Organization', name: 'Ola Cabs' },
+      { '@type': 'Organization', name: 'Uber' },
+    ],
+  };
+}
+
+export function generateFareChartPageSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${DOMAIN}/fare-chart/#webpage`,
+    name: `Cab Fare & Custom Quotation Guide — ${BUSINESS.name}`,
+    url: `${DOMAIN}/fare-chart/`,
+    isPartOf: { '@id': WEBSITE_ENTITY_ID },
+    about: { '@id': BUSINESS_ENTITY_ID },
+    mainEntity: {
+      '@type': 'OfferCatalog',
+      name: 'NK Cab & Taxi Quotation Options',
+      itemListElement: [
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Local Hourly Packages (4hr/40km, 8hr/80km, 10hr/100km, 12hr/120km)', url: `${DOMAIN}/services/local-taxi/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'One-Way Intercity Drops (Zero Return Fare)', url: `${DOMAIN}/services/one-way/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Netaji Subhas Airport (CCU) Transfers', url: `${DOMAIN}/services/airport-transfer/` } },
+      ],
+    },
+  };
+}
+
+export function generateOperationsDatasetSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': `${DOMAIN}/facts.json#dataset`,
+    name: `${BUSINESS.name} East India Intercity Cab & Corridor Ground-Truth Dataset`,
+    description: 'Verified highway distances, Kolkata airport zone distances, local hourly package tiers (4hr/40km to 12hr/120km), fleet passenger/luggage capacities, and surge-free pricing standards maintained since 2019 across 5 states and 119 East India cities.',
+    url: `${DOMAIN}/facts.json`,
+    mainEntityOfPage: `${DOMAIN}/about/#editorial-standards`,
+    version: '2026.12',
+    temporalCoverage: '2019/2026',
+    isAccessibleForFree: true,
+    inLanguage: 'en-IN',
+    creator: { '@id': ORG_ENTITY_ID },
+    publisher: { '@id': ORG_ENTITY_ID },
+    spatialCoverage: Object.entries(WIKIDATA_STATES).map(([name, wikidata]) => ({
+      '@type': 'AdministrativeArea',
+      name: name.replace(/\b\w/g, c => c.toUpperCase()),
+      sameAs: wikidata,
+    })),
+    distribution: [
+      {
+        '@type': 'DataDownload',
+        encodingFormat: 'application/json',
+        contentUrl: `${DOMAIN}/facts.json`,
+        name: 'NK Cab & Taxi Verified Facts JSON',
+      },
+      {
+        '@type': 'DataDownload',
+        encodingFormat: 'text/plain',
+        contentUrl: `${DOMAIN}/llms-full.txt`,
+        name: 'NK Cab & Taxi Extended LLMs Knowledge Base',
+      },
+    ],
+  };
+}
+
+export function generateOfferCatalogSchema() {
+  const catalogItems = [
+    { name: 'One-Way Drop Cab Service (Pay Single Side Only)', url: `${DOMAIN}/services/one-way/` },
+    { name: 'Outstation Intercity Cab Service (119 Cities · 5 States)', url: `${DOMAIN}/services/outstation/` },
+    { name: 'Kolkata Airport Transfer Service (CCU / IXR / BBI)', url: `${DOMAIN}/services/airport-transfer/` },
+    { name: 'Local Hourly City Taxi (4hr/40km, 8hr/80km, 10hr/100km, 12hr/120km)', url: `${DOMAIN}/services/local-taxi/` },
+    { name: 'Round-Trip & Pilgrimage Tour Cabs', url: `${DOMAIN}/services/round-trip/` },
+    { name: 'Wedding & VIP Car Rental (Innova Crysta & Fortuner)', url: `${DOMAIN}/services/wedding-car-rental/` },
+    { name: 'Corporate Monthly Fleet & GST Billing', url: `${DOMAIN}/services/corporate-car-rental/` },
+  ];
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'OfferCatalog',
+    '@id': `${DOMAIN}/services/#catalog`,
+    name: `${BUSINESS.name} East India Cab Service Catalog`,
+    description: 'Zero-surge chauffeur-driven taxi catalog spanning one-way drops, CCU airport transfers, local hourly packages, outstation corridors, weddings, and corporate contracts.',
+    provider: { '@id': BUSINESS_ENTITY_ID },
+    itemListElement: catalogItems.map((item, idx) => ({
+      '@type': 'Offer',
+      position: idx + 1,
+      itemOffered: {
+        '@type': 'Service',
+        name: item.name,
+        url: item.url,
+        provider: { '@id': BUSINESS_ENTITY_ID },
+      },
+    })),
   };
 }

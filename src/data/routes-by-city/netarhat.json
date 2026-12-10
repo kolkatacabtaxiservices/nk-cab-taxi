@@ -9,10 +9,7 @@
     "distance": 561,
     "duration": "11-13",
     "slug": "netarhat-to-kolkata",
-    "via": [],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13100
+    "via": []
   },
   {
     "from": "netarhat",
@@ -26,10 +23,7 @@
     "slug": "netarhat-to-ranchi",
     "via": [
       "Lohardaga"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "netarhat",
@@ -41,10 +35,7 @@
     "distance": 506,
     "duration": "10-12",
     "slug": "netarhat-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    "via": []
   },
   {
     "from": "netarhat",
@@ -56,10 +47,7 @@
     "distance": 75,
     "duration": "2-3",
     "slug": "netarhat-to-palamu",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3100,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "netarhat",
@@ -71,10 +59,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "netarhat-to-latehar",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "netarhat",
@@ -89,10 +74,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "netarhat",
@@ -107,10 +89,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "netarhat",
@@ -125,10 +104,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "netarhat",
@@ -143,10 +119,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "netarhat",
@@ -161,10 +134,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "netarhat",
@@ -179,10 +149,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "netarhat",
@@ -197,10 +164,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "netarhat",
@@ -215,10 +179,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "netarhat",
@@ -233,10 +194,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "netarhat",
@@ -251,10 +209,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "netarhat",
@@ -269,10 +224,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "netarhat",
@@ -287,10 +239,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "netarhat",
@@ -305,10 +254,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "netarhat",
@@ -323,10 +269,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "netarhat",
@@ -341,10 +284,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "netarhat",
@@ -359,10 +299,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "netarhat",
@@ -377,10 +314,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "netarhat",
@@ -395,10 +329,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "netarhat",
@@ -413,10 +344,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "netarhat",
@@ -431,10 +359,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "netarhat",
@@ -449,10 +374,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "netarhat",
@@ -467,10 +389,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "netarhat",
@@ -485,10 +404,7 @@
     "via": [
       "Ranchi",
       "Durgapur"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "netarhat",
@@ -503,10 +419,7 @@
     "via": [
       "Ranchi",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "netarhat",
@@ -521,10 +434,7 @@
     "via": [
       "Ranchi",
       "Durgapur"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "netarhat",
@@ -539,10 +449,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "netarhat",
@@ -557,10 +464,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "netarhat",
@@ -575,10 +479,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "netarhat",
@@ -593,10 +494,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "netarhat",
@@ -611,10 +509,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "netarhat",
@@ -629,10 +524,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "netarhat",
@@ -647,10 +539,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "netarhat",
@@ -665,10 +554,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "netarhat",
@@ -683,10 +569,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "netarhat",
@@ -701,10 +584,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -719,10 +599,7 @@
     "via": [
       "Ranchi",
       "Howrah"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "netarhat",
@@ -737,10 +614,7 @@
     "via": [
       "Ranchi",
       "Howrah"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -755,10 +629,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "netarhat",
@@ -773,10 +644,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "netarhat",
@@ -791,10 +659,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "netarhat",
@@ -809,10 +674,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "netarhat",
@@ -827,10 +689,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "netarhat",
@@ -845,10 +704,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "netarhat",
@@ -863,10 +719,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "netarhat",
@@ -881,10 +734,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "netarhat",
@@ -899,10 +749,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -917,10 +764,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "netarhat",
@@ -935,10 +779,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "netarhat",
@@ -953,10 +794,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -971,10 +809,7 @@
     "via": [
       "Ranchi",
       "Barasat"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "netarhat",
@@ -989,10 +824,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "netarhat",
@@ -1007,10 +839,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "netarhat",
@@ -1025,10 +854,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "netarhat",
@@ -1043,10 +869,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "netarhat",
@@ -1061,10 +884,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -1079,10 +899,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "netarhat",
@@ -1097,10 +914,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "netarhat",
@@ -1115,10 +929,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "netarhat",
@@ -1133,10 +944,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "netarhat",
@@ -1151,10 +959,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -1169,10 +974,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "netarhat",
@@ -1187,10 +989,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "netarhat",
@@ -1205,10 +1004,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "netarhat",
@@ -1223,10 +1019,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "netarhat",
@@ -1241,10 +1034,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "netarhat",
@@ -1259,10 +1049,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "netarhat",
@@ -1277,10 +1064,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "netarhat",
@@ -1292,10 +1076,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "netarhat-to-rourkela",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1307,10 +1088,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "netarhat-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1325,10 +1103,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "netarhat",
@@ -1343,10 +1118,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "netarhat",
@@ -1361,10 +1133,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "netarhat",
@@ -1379,10 +1148,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "netarhat",
@@ -1397,10 +1163,7 @@
     "via": [
       "Cuttack",
       "Ranchi"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "netarhat",
@@ -1414,10 +1177,7 @@
     "slug": "netarhat-to-koraput",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "netarhat",
@@ -1431,10 +1191,7 @@
     "slug": "netarhat-to-rayagada",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "netarhat",
@@ -1448,10 +1205,7 @@
     "slug": "netarhat-to-angul",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "netarhat",
@@ -1463,10 +1217,7 @@
     "distance": 240,
     "duration": "4-6",
     "slug": "netarhat-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1481,10 +1232,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "netarhat",
@@ -1498,10 +1246,7 @@
     "slug": "netarhat-to-jeypore",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "netarhat",
@@ -1516,10 +1261,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "netarhat",
@@ -1533,10 +1275,7 @@
     "slug": "netarhat-to-jamshedpur",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "netarhat",
@@ -1551,10 +1290,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "netarhat",
@@ -1569,10 +1305,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "netarhat",
@@ -1584,10 +1317,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "netarhat-to-hazaribagh",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1602,10 +1332,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "netarhat",
@@ -1620,10 +1347,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "netarhat",
@@ -1637,10 +1361,7 @@
     "slug": "netarhat-to-ramgarh",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "netarhat",
@@ -1652,10 +1373,7 @@
     "distance": 80,
     "duration": "1-3",
     "slug": "netarhat-to-betla",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1670,10 +1388,7 @@
     "via": [
       "Hazaribagh",
       "Dhanbad"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "netarhat",
@@ -1687,10 +1402,7 @@
     "slug": "netarhat-to-chaibasa",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "netarhat",
@@ -1705,10 +1417,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "netarhat",
@@ -1723,10 +1432,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "netarhat",
@@ -1740,10 +1446,7 @@
     "slug": "netarhat-to-tatanagar",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "netarhat",
@@ -1757,10 +1460,7 @@
     "slug": "netarhat-to-adityapur",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "netarhat",
@@ -1774,10 +1474,7 @@
     "slug": "netarhat-to-khunti",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "netarhat",
@@ -1789,10 +1486,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "netarhat-to-gumla",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1804,10 +1498,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "netarhat-to-simdega",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1819,10 +1510,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "netarhat-to-chatra",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1834,10 +1522,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "netarhat-to-lohardaga",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1852,10 +1537,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "netarhat",
@@ -1870,10 +1552,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "netarhat",
@@ -1887,10 +1566,7 @@
     "slug": "netarhat-to-koderma",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "netarhat",
@@ -1905,10 +1581,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "netarhat",
@@ -1923,10 +1596,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "netarhat",
@@ -1938,10 +1608,7 @@
     "distance": 215,
     "duration": "4-5",
     "slug": "netarhat-to-gaya",
-    "via": [],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1953,10 +1620,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "netarhat-to-bodh-gaya",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "netarhat",
@@ -1971,10 +1635,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "netarhat",
@@ -1989,10 +1650,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "netarhat",
@@ -2007,10 +1665,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "netarhat",
@@ -2022,10 +1677,7 @@
     "distance": 320,
     "duration": "6-7",
     "slug": "netarhat-to-varanasi",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    "via": []
   },
   {
     "from": "netarhat",
@@ -2039,9 +1691,6 @@
     "slug": "netarhat-to-prayagraj",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   }
 ]

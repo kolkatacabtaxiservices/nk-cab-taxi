@@ -9,10 +9,7 @@
     "distance": 157,
     "duration": "3-5",
     "slug": "bishnupur-to-kolkata",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -24,10 +21,7 @@
     "distance": 270,
     "duration": "5-7",
     "slug": "bishnupur-to-ranchi",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7900
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -39,10 +33,7 @@
     "distance": 450,
     "duration": "9-10",
     "slug": "bishnupur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 6500,
-    "priceSuv": 8300,
-    "priceTempo": 11100
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -54,10 +45,7 @@
     "distance": 35,
     "duration": "0-1",
     "slug": "bishnupur-to-bankura",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3600
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -69,10 +57,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "bishnupur-to-bolpur-shantiniketan",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -86,10 +71,7 @@
     "slug": "bishnupur-to-durgapur",
     "via": [
       "Bankura"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bishnupur",
@@ -103,10 +85,7 @@
     "slug": "bishnupur-to-bardhaman",
     "via": [
       "Bankura Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bishnupur",
@@ -120,10 +99,7 @@
     "slug": "bishnupur-to-purulia",
     "via": [
       "Bishnupur Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bishnupur",
@@ -137,10 +113,7 @@
     "slug": "bishnupur-to-midnapore",
     "via": [
       "Bankura Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bishnupur",
@@ -155,10 +128,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "bishnupur",
@@ -173,10 +143,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "bishnupur",
@@ -190,10 +157,7 @@
     "slug": "bishnupur-to-asansol",
     "via": [
       "Durgapur"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bishnupur",
@@ -207,10 +171,7 @@
     "slug": "bishnupur-to-howrah",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -222,10 +183,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "bishnupur-to-kharagpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -240,10 +198,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "bishnupur",
@@ -258,10 +213,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bishnupur",
@@ -276,10 +228,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "bishnupur",
@@ -294,10 +243,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "bishnupur",
@@ -312,10 +258,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "bishnupur",
@@ -330,10 +273,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "bishnupur",
@@ -348,10 +288,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "bishnupur",
@@ -366,10 +303,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "bishnupur",
@@ -384,10 +318,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bishnupur",
@@ -402,10 +333,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "bishnupur",
@@ -419,10 +347,7 @@
     "slug": "bishnupur-to-mayapur",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bishnupur",
@@ -436,10 +361,7 @@
     "slug": "bishnupur-to-nabadwip",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -453,10 +375,7 @@
     "slug": "bishnupur-to-krishnanagar",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "bishnupur",
@@ -471,10 +390,7 @@
     "via": [
       "Howrah",
       "Midnapore"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "bishnupur",
@@ -489,10 +405,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "bishnupur",
@@ -507,10 +420,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "bishnupur",
@@ -524,10 +434,7 @@
     "slug": "bishnupur-to-tamluk",
     "via": [
       "Midnapore"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -542,10 +449,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "bishnupur",
@@ -560,10 +464,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "bishnupur",
@@ -578,10 +479,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "bishnupur",
@@ -596,10 +494,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bishnupur",
@@ -613,10 +508,7 @@
     "slug": "bishnupur-to-hooghly",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -631,10 +523,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "bishnupur",
@@ -649,10 +538,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "bishnupur",
@@ -667,10 +553,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "bishnupur",
@@ -684,10 +567,7 @@
     "slug": "bishnupur-to-satragachhi",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "bishnupur",
@@ -701,10 +581,7 @@
     "slug": "bishnupur-to-uluberia",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "bishnupur",
@@ -719,10 +596,7 @@
     "via": [
       "Howrah",
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -736,10 +610,7 @@
     "slug": "bishnupur-to-chandannagar",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "bishnupur",
@@ -751,10 +622,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "bishnupur-to-tarkeshwar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -766,10 +634,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "bishnupur-to-kolaghat",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -781,10 +646,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "bishnupur-to-bagnan",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -796,10 +658,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "bishnupur-to-arambagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -814,10 +673,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "bishnupur",
@@ -831,10 +687,7 @@
     "slug": "bishnupur-to-kalyani",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bishnupur",
@@ -849,10 +702,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bishnupur",
@@ -867,10 +717,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "bishnupur",
@@ -885,10 +732,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "bishnupur",
@@ -903,10 +747,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -920,10 +761,7 @@
     "slug": "bishnupur-to-dum-dum",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "bishnupur",
@@ -938,10 +776,7 @@
     "via": [
       "Barasat",
       "Bardhaman"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "bishnupur",
@@ -956,10 +791,7 @@
     "via": [
       "Bardhaman",
       "Barasat"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "bishnupur",
@@ -974,10 +806,7 @@
     "via": [
       "Midnapore",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "bishnupur",
@@ -989,10 +818,7 @@
     "distance": 115,
     "duration": "2-3",
     "slug": "bishnupur-to-jhargram",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -1006,10 +832,7 @@
     "slug": "bishnupur-to-raniganj",
     "via": [
       "Durgapur"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1023,10 +846,7 @@
     "slug": "bishnupur-to-kalna",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "bishnupur",
@@ -1041,10 +861,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "bishnupur",
@@ -1058,10 +875,7 @@
     "slug": "bishnupur-to-chakdah",
     "via": [
       "Bardhaman"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1076,10 +890,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "bishnupur",
@@ -1094,10 +905,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bishnupur",
@@ -1112,10 +920,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "bishnupur",
@@ -1130,10 +935,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1148,10 +950,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1166,10 +965,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1184,10 +980,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1202,10 +995,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1220,10 +1010,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "bishnupur",
@@ -1238,10 +1025,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1256,10 +1040,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "bishnupur",
@@ -1274,10 +1055,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "bishnupur",
@@ -1292,10 +1070,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "bishnupur",
@@ -1310,10 +1085,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "bishnupur",
@@ -1328,10 +1100,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1346,10 +1115,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1364,10 +1130,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1382,10 +1145,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1400,10 +1160,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4700
+    ]
   },
   {
     "from": "bishnupur",
@@ -1418,10 +1175,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1436,10 +1190,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1451,10 +1202,7 @@
     "distance": 165,
     "duration": "3-4",
     "slug": "bishnupur-to-jamshedpur",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -1469,10 +1217,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "bishnupur",
@@ -1487,10 +1232,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "bishnupur",
@@ -1505,10 +1247,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1523,10 +1262,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1541,10 +1277,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "bishnupur",
@@ -1559,10 +1292,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1577,10 +1307,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "bishnupur",
@@ -1595,10 +1322,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "bishnupur",
@@ -1613,10 +1337,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1631,10 +1352,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1648,10 +1366,7 @@
     "slug": "bishnupur-to-chaibasa",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "bishnupur",
@@ -1666,10 +1381,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "bishnupur",
@@ -1684,10 +1396,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "bishnupur",
@@ -1702,10 +1411,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1717,10 +1423,7 @@
     "distance": 165,
     "duration": "3-4",
     "slug": "bishnupur-to-tatanagar",
-    "via": [],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -1732,10 +1435,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "bishnupur-to-adityapur",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "bishnupur",
@@ -1750,10 +1450,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "bishnupur",
@@ -1768,10 +1465,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "bishnupur",
@@ -1786,10 +1480,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "bishnupur",
@@ -1804,10 +1495,7 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "bishnupur",
@@ -1822,10 +1510,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1840,10 +1525,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "bishnupur",
@@ -1858,10 +1540,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 3700
+    ]
   },
   {
     "from": "bishnupur",
@@ -1876,10 +1555,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1893,10 +1569,7 @@
     "slug": "bishnupur-to-seraikela",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "bishnupur",
@@ -1911,10 +1584,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "bishnupur",
@@ -1929,10 +1599,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "bishnupur",
@@ -1947,10 +1614,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1965,10 +1629,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "bishnupur",
@@ -1983,10 +1644,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "bishnupur",
@@ -2001,10 +1659,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "bishnupur",
@@ -2019,10 +1674,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "bishnupur",
@@ -2037,9 +1689,6 @@
     "via": [
       "Hazaribagh",
       "Bokaro"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   }
 ]

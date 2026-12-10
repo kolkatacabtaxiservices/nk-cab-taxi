@@ -1,12 +1,13 @@
 'use client';
 
-import { useState } from 'react';
-import { ChevronDown, HelpCircle } from 'lucide-react';
+import { useId, useState } from 'react';
+import { Plus, Minus, Phone, ArrowRight } from 'lucide-react';
+import { BUSINESS } from '@/lib/data';
 
 interface FAQ {
   question: string;
   answer: string;
-  lang?: string;  // e.g. 'hi' for Hindi FAQs — renders with lang="hi" to avoid mixed-language duplicate content signals
+  lang?: string; // e.g. 'hi' for Hindi FAQs — renders with lang="hi" to avoid mixed-language duplicate content signals
 }
 
 interface FAQSectionProps {
@@ -15,85 +16,136 @@ interface FAQSectionProps {
 }
 
 export default function FAQSection({ faqs, title = 'Common Questions & Answers' }: FAQSectionProps) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const uid = useId();
+  const [openIndices, setOpenIndices] = useState<Set<number>>(
+    () => new Set(faqs.length > 1 ? [0, 1] : [0])
+  );
+
+  const allOpen = faqs.length > 0 && openIndices.size >= faqs.length;
+
+  const toggleItem = (index: number) => {
+    setOpenIndices((prev) => {
+      const next = new Set(prev);
+      if (next.has(index)) next.delete(index);
+      else next.add(index);
+      return next;
+    });
+  };
+
+  const toggleAll = () => {
+    if (allOpen) {
+      setOpenIndices(new Set());
+    } else {
+      setOpenIndices(new Set(faqs.map((_, idx) => idx)));
+    }
+  };
 
   return (
-    <section className="py-12 md:py-16" id="faq-section">
-      <div className="text-center mb-8 md:mb-10">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-amber-100 rounded-full text-amber-800 text-sm font-medium mb-3">
-          <HelpCircle size={14} /> Q&A
+    <section className="py-10 md:py-14" id="faq-section" aria-label={title}>
+      <div className="mb-8 md:mb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span className="nk-eyebrow mb-3">Q &amp; A</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] text-balance">{title}</h2>
         </div>
-        <h2 className="text-2xl md:text-3xl font-bold text-secondary text-balance">{title}</h2>
-      </div>
-      <div className="max-w-3xl mx-auto space-y-3">
-        {faqs.map((faq, i) => (
-          <div
-            key={i}
-            className={`rounded-xl overflow-hidden transition-all duration-300 ${
-              openIndex === i
-                ? 'bg-white shadow-lg shadow-primary/5 border-2 border-primary/20'
-                : 'bg-white border border-gray-200 hover:border-primary/30 hover:shadow-md'
-            }`}
+        {faqs.length > 2 && (
+          <button
+            type="button"
+            onClick={toggleAll}
+            className="nk-mono self-start sm:self-auto px-3.5 py-2 rounded-lg border border-[rgba(16,28,36,0.18)] bg-white hover:border-[#9f1239] text-[10px] uppercase tracking-wider font-semibold text-[#101c24] hover:text-[#881337] transition-colors cursor-pointer"
           >
-            <button
-              onClick={() => setOpenIndex(openIndex === i ? null : i)}
-              className="w-full flex items-center justify-between p-4 md:p-5 text-left transition-colors"
-              aria-expanded={openIndex === i}
-            >
-              <div className="flex items-start gap-3 pr-4">
-                <span className={`flex items-center justify-center w-7 h-7 rounded-lg text-xs font-bold shrink-0 mt-0.5 transition-colors ${
-                  openIndex === i ? 'bg-primary text-white' : 'bg-gray-100 text-gray-700'
-                }`}>
-                  {i + 1}
-                </span>
-                <span
-                  className={`font-semibold text-sm md:text-base transition-colors ${
-                    openIndex === i ? 'text-primary' : 'text-secondary'
-                  }`}
-                  lang={faq.lang === 'hi' ? 'hi' : undefined}
-                >
-                  {faq.question}
-                </span>
-              </div>
-              <div className={`flex items-center justify-center w-8 h-8 rounded-full shrink-0 transition-all ${
-                openIndex === i ? 'bg-primary/10 rotate-180' : 'bg-gray-100'
-              }`}>
-                <ChevronDown size={16} className={`transition-colors ${openIndex === i ? 'text-primary' : 'text-gray-400'}`} />
-              </div>
-            </button>
+            {allOpen ? 'Collapse all' : `Expand all (${faqs.length})`}
+          </button>
+        )}
+      </div>
+
+      <div className="max-w-3xl mx-auto space-y-2.5">
+        {faqs.map((faq, i) => {
+          const open = openIndices.has(i);
+          const triggerId = `${uid}-q-${i}`;
+          const panelId = `${uid}-a-${i}`;
+          return (
             <div
-              className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                openIndex === i ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'
+              key={i}
+              className={`rounded-xl border transition-colors ${
+                open
+                  ? 'border-[#9f1239]/35 bg-[#fff1f2]/50 shadow-[3px_3px_0_rgba(159,18,57,0.12)]'
+                  : 'border-[rgba(16,28,36,0.12)] bg-white hover:border-[#9f1239]/25'
               }`}
             >
-              <div className="px-4 md:px-5 pb-4 md:pb-5 pl-14 md:pl-16">
-                <p
-                  className="text-gray-600 text-sm leading-relaxed"
-                  lang={faq.lang === 'hi' ? 'hi' : undefined}
-                >
-                  {faq.answer}
-                </p>
+              <button
+                id={triggerId}
+                type="button"
+                onClick={() => toggleItem(i)}
+                aria-expanded={open}
+                aria-controls={panelId}
+                className="w-full flex items-center justify-between gap-3 sm:gap-4 px-4 py-3.5 sm:px-5 sm:py-4 text-left group cursor-pointer"
+              >
+                <span className="flex items-start gap-3 flex-1 min-w-0">
+                  <span className={`nk-mono text-[11px] font-semibold shrink-0 mt-1 transition-colors ${open ? 'text-[#9f1239]' : 'text-[#14202b]/40'}`}>
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  <h3
+                    className={`m-0 font-semibold text-[15px] md:text-base leading-snug transition-colors ${open ? 'text-[#881337]' : 'text-[#14202b] group-hover:text-[#881337]'}`}
+                    lang={faq.lang === 'hi' ? 'hi' : undefined}
+                  >
+                    {faq.question}
+                  </h3>
+                </span>
+                <span className={`shrink-0 w-7 h-7 flex items-center justify-center rounded border transition-colors ${
+                  open ? 'bg-[#9f1239] border-[#9f1239] text-white' : 'bg-[#fbf8f1] border-[rgba(16,28,36,0.2)] text-[#14202b]/60 group-hover:border-[#9f1239]'
+                }`}>
+                  {open ? <Minus size={14} /> : <Plus size={14} />}
+                </span>
+              </button>
+              <div
+                id={panelId}
+                role="region"
+                aria-labelledby={triggerId}
+                className={`grid transition-all duration-300 ease-in-out ${
+                  open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                }`}
+              >
+                <div className="overflow-hidden">
+                  <div className="pb-4 px-4 sm:px-5 pl-11 sm:pl-12">
+                    <p
+                      className="text-[#14202b]/75 text-sm leading-relaxed whitespace-pre-line"
+                      lang={faq.lang === 'hi' ? 'hi' : undefined}
+                    >
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-        ))}
+          );
+        })}
+      </div>
+
+      {/* Post-FAQ Conversion Bridge */}
+      <div className="max-w-3xl mx-auto mt-8 nk-ticket p-4 sm:p-5 bg-[#fbf8f1] flex flex-col sm:flex-row sm:items-center justify-between gap-4" style={{ borderLeft: '4px solid #9f1239' }}>
+        <div>
+          <p className="nk-display text-base sm:text-lg text-[#101c24]">
+            Need a confirmed fare or driver availability check?
+          </p>
+          <p className="text-xs text-[#14202b]/65 mt-0.5">
+            Share your route and travel date for a 2-minute WhatsApp quote with zero surge.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-2 shrink-0">
+          <a
+            href="#booking-form"
+            className="nk-mono inline-flex items-center gap-1.5 px-4 py-2.5 btn-primary text-[11px] uppercase tracking-wider"
+          >
+            Get 2-Min Quote <ArrowRight size={12} />
+          </a>
+          <a
+            href={`tel:${BUSINESS.phone}`}
+            className="nk-mono inline-flex items-center gap-1.5 px-3.5 py-2.5 bg-[#101c24] hover:bg-[#14312c] text-white rounded-lg text-[11px] font-bold uppercase tracking-wider transition-colors"
+          >
+            <Phone size={12} /> Call 24/7
+          </a>
+        </div>
       </div>
     </section>
   );
-}
-
-// Helper to generate FAQ schema - used server-side
-export function generateFaqSchemaData(faqs: FAQ[]) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(faq => ({
-      '@type': 'Question',
-      name: faq.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: faq.answer,
-      },
-    })),
-  };
 }

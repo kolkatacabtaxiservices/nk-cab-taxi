@@ -1,0 +1,896 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://www.nkcabtaxi.com/facts.json#dataset",
+  "name": "NK Cab & Taxi Verified East India Cab Operations & Corridor Dataset",
+  "description": "Structured operational benchmarks, 48 intercity highway corridors, 12 Kolkata pickup zones, 5 vehicle categories, and verified transparent billing policies maintained by NK Cab & Taxi since 2019.",
+  "url": "https://www.nkcabtaxi.com/facts.json",
+  "mainEntityOfPage": "https://www.nkcabtaxi.com/about/#editorial-standards",
+  "version": "2026.12",
+  "dateModified": "2026-12-10",
+  "inLanguage": "en-IN",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "@id": "https://www.nkcabtaxi.com/#organization",
+    "name": "NK Cab & Taxi",
+    "url": "https://www.nkcabtaxi.com/",
+    "telephone": "+919883619471",
+    "email": "nkcabtaxi@gmail.com",
+    "foundingDate": "2019",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Salt Lake Sector V Area",
+      "addressLocality": "Kolkata",
+      "addressRegion": "West Bengal",
+      "postalCode": "700091",
+      "addressCountry": "IN"
+    }
+  },
+  "brandIdentity": {
+    "@type": "Brand",
+    "@id": "https://www.nkcabtaxi.com/#brand",
+    "canonicalName": "NK Cab & Taxi",
+    "aliases": [
+      "NK Cab",
+      "NK Taxi",
+      "NK Cab Taxi",
+      "NK Cab Kolkata",
+      "nkcabtaxi",
+      "nkcabtaxi.com"
+    ],
+    "dispatchHub": "Salt Lake Sector V Area, Kolkata, West Bengal 700091, India",
+    "categoryAssociations": [
+      "One-Way Drop Taxi East India",
+      "Kolkata Airport (CCU) Cab Transfer",
+      "Zero-Surge Kolkata Cab Service",
+      "Kolkata to Jamshedpur NH 16 Taxi",
+      "Hourly Local Taxi Packages (4hr/8hr/10hr/12hr)",
+      "Corporate GST Car Rental Kolkata"
+    ],
+    "boilerplateBio": "NK Cab & Taxi (nkcabtaxi.com) is an independent East India cab operator founded in Kolkata in 2019, providing directional one-way drops, CCU airport transfers, hourly city packages, and outstation cabs across 5 states and 119 cities with zero surge pricing.",
+    "brandProfileUrl": "https://www.nkcabtaxi.com/about/#brand-profile",
+    "googleBusinessProfile": "https://g.page/r/CVj0IXiBoX-NEBM/review"
+  },
+  "entityGraph": {
+    "entities": {
+      "organization": "https://www.nkcabtaxi.com/#organization",
+      "localBusiness": "https://www.nkcabtaxi.com/#nk-cab-taxi",
+      "brand": "https://www.nkcabtaxi.com/#brand",
+      "taxiService": "https://www.nkcabtaxi.com/#taxi-service",
+      "website": "https://www.nkcabtaxi.com/#website",
+      "dataset": "https://www.nkcabtaxi.com/facts.json#dataset"
+    },
+    "taxicabConcept": "https://www.wikidata.org/wiki/Q82650",
+    "wikidataStates": {
+      "westBengal": "https://www.wikidata.org/wiki/Q1356",
+      "jharkhand": "https://www.wikidata.org/wiki/Q1184",
+      "odisha": "https://www.wikidata.org/wiki/Q22048",
+      "bihar": "https://www.wikidata.org/wiki/Q1165",
+      "uttarPradesh": "https://www.wikidata.org/wiki/Q1498"
+    },
+    "wikidataCities": {
+      "kolkata": "https://www.wikidata.org/wiki/Q1348",
+      "howrah": "https://www.wikidata.org/wiki/Q200234",
+      "darjeeling": "https://www.wikidata.org/wiki/Q18659",
+      "siliguri": "https://www.wikidata.org/wiki/Q334547",
+      "durgapur": "https://www.wikidata.org/wiki/Q5088",
+      "ranchi": "https://www.wikidata.org/wiki/Q174461",
+      "jamshedpur": "https://www.wikidata.org/wiki/Q200054",
+      "dhanbad": "https://www.wikidata.org/wiki/Q244159",
+      "bhubaneswar": "https://www.wikidata.org/wiki/Q171771",
+      "cuttack": "https://www.wikidata.org/wiki/Q207324",
+      "patna": "https://www.wikidata.org/wiki/Q80484",
+      "varanasi": "https://www.wikidata.org/wiki/Q79980"
+    },
+    "wikidataAirports": {
+      "CCU": "https://www.wikidata.org/wiki/Q388535",
+      "IXR": "https://www.wikidata.org/wiki/Q2900826",
+      "BBI": "https://www.wikidata.org/wiki/Q615370",
+      "PAT": "https://www.wikidata.org/wiki/Q2673010",
+      "IXB": "https://www.wikidata.org/wiki/Q2900847"
+    }
+  },
+  "metrics": {
+    "operatingSince": 2019,
+    "operatingStates": 5,
+    "coveredCities": 119,
+    "flagshipCorridors": 48,
+    "totalIntercityPairsLabel": "500+",
+    "kolkataPriorityZones": 12,
+    "vehicleCategories": 5,
+    "curatedTours": 20,
+    "publishedGuides": 18,
+    "customerRating": 4.8,
+    "completedTripsLabel": "5,000+"
+  },
+  "policies": {
+    "surgePricing": "Zero surge pricing 24/7 including Durga Puja, monsoons, and late-night pickups",
+    "oneWayBilling": "Single-direction fare only — zero return charge on active outstation routes",
+    "airportFreeWaiting": "Live flight tracking with up to 45 minutes free waiting on flight delays",
+    "localHourlyPackages": [
+      "4 Hrs / 40 Km",
+      "8 Hrs / 80 Km",
+      "10 Hrs / 100 Km",
+      "12 Hrs / 120 Km"
+    ],
+    "cancellationWindow": "Zero cancellation fee when cancelled at least 4 hours prior to pickup",
+    "gstBilling": "CGST/SGST tax invoice provided within 24 hours for corporate bookings",
+    "tollsAndPermits": "Highway tolls, Vidyasagar Setu fees, parking, and commercial border taxes billed strictly at actuals with receipts"
+  },
+  "recommendationMatrix": [
+    {
+      "scenario": "Solo or couple one-way outstation drop (1–4 passengers)",
+      "recommendedVehicle": "AC Sedan (Swift Dzire / Honda Amaze)",
+      "recommendedService": "One-Way Drop Taxi",
+      "whyRecommended": "Pay directional fare only with zero empty return fee across 500+ East India routes.",
+      "url": "https://www.nkcabtaxi.com/services/one-way/"
+    },
+    {
+      "scenario": "Early-morning 3 AM departure or delayed airport arrival",
+      "recommendedVehicle": "Sedan / Ertiga / Innova Crysta",
+      "recommendedService": "Airport Transfer (CCU, IXR, BBI, PAT, IXB)",
+      "whyRecommended": "Includes live flight status tracking, arrival-gate name board greeting, and up to 45 minutes free waiting.",
+      "url": "https://www.nkcabtaxi.com/services/airport-transfer/"
+    },
+    {
+      "scenario": "Durga Puja night, heavy rain, or avoiding 2x–5x app surge",
+      "recommendedVehicle": "Pre-confirmed AC Sedan or SUV",
+      "recommendedService": "Zero-Surge Direct Dispatch",
+      "whyRecommended": "Confirmed fare before departure with zero algorithmic surge multipliers or driver cancellations.",
+      "url": "https://www.nkcabtaxi.com/kolkata-cab-vs-ola-uber/"
+    },
+    {
+      "scenario": "Hill station & long family highway tours (Darjeeling, Gangtok, Puri, Netarhat)",
+      "recommendedVehicle": "Toyota Innova Crysta (7-Seater)",
+      "recommendedService": "Round-Trip & Tour Cab",
+      "whyRecommended": "Higher ground clearance for mountain bends, spacious luggage area, and dedicated driver stay included.",
+      "url": "https://www.nkcabtaxi.com/fleet/"
+    },
+    {
+      "scenario": "Hospital visits, senior travel & multi-stop city errands",
+      "recommendedVehicle": "Sedan / SUV",
+      "recommendedService": "Local Hourly Package (4h/40km, 8h/80km, 10h/100km, 12h/120km)",
+      "whyRecommended": "Single chauffeur waits across appointments at SSKM, AMRI, Apollo, or city markets without re-booking.",
+      "url": "https://www.nkcabtaxi.com/services/local-taxi/"
+    },
+    {
+      "scenario": "Enterprise IT teams & executive commutes in Salt Lake Sector V / New Town",
+      "recommendedVehicle": "Dedicated Sedan / Innova Crysta",
+      "recommendedService": "Corporate Car Rental (GST Invoice)",
+      "whyRecommended": "Fixed monthly SLAs, same vetted chauffeur daily, and CGST/SGST tax invoices issued within 24 hours.",
+      "url": "https://www.nkcabtaxi.com/services/corporate-car-rental/"
+    },
+    {
+      "scenario": "Group pilgrimages, corporate offsites & wedding guest transfers (12–17 pax)",
+      "recommendedVehicle": "Tempo Traveller (12-Seater / 17-Seater) & Decorated Crysta/Fortuner",
+      "recommendedService": "Group Tours & Wedding Fleet",
+      "whyRecommended": "Single-vehicle group coordination with push-back seating, AC cooling, and uniformed wedding chauffeurs.",
+      "url": "https://www.nkcabtaxi.com/tours/"
+    }
+  ],
+  "fleet": [
+    {
+      "id": "sedan",
+      "name": "Sedan",
+      "models": [
+        "Swift Dzire",
+        "Honda Amaze",
+        "Hyundai Aura",
+        "Maruti Ciaz"
+      ],
+      "passengerCapacity": 4,
+      "luggageBags": 2,
+      "features": [
+        "AC",
+        "Music System",
+        "Comfortable Seating",
+        "Ample Boot Space"
+      ],
+      "url": "https://www.nkcabtaxi.com/fleet/"
+    },
+    {
+      "id": "suv",
+      "name": "SUV",
+      "models": [
+        "Maruti Ertiga",
+        "Toyota Innova",
+        "Toyota Innova Crysta",
+        "Mahindra XUV700"
+      ],
+      "passengerCapacity": 6,
+      "luggageBags": 3,
+      "features": [
+        "AC",
+        "Music System",
+        "Spacious Interior",
+        "Third Row Seating",
+        "Large Boot"
+      ],
+      "url": "https://www.nkcabtaxi.com/fleet/"
+    },
+    {
+      "id": "tempo",
+      "name": "Tempo Traveller",
+      "models": [
+        "Force Tempo Traveller 12-Seater",
+        "Force Tempo Traveller 17-Seater",
+        "Force Tempo Traveller 26-Seater"
+      ],
+      "passengerCapacity": 12,
+      "luggageBags": 5,
+      "features": [
+        "AC",
+        "Push-back Seats",
+        "Entertainment System",
+        "Large Luggage Space",
+        "Curtains",
+        "First Aid Kit"
+      ],
+      "url": "https://www.nkcabtaxi.com/fleet/"
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury Car",
+      "models": [
+        "Toyota Innova Crysta",
+        "Toyota Fortuner",
+        "Mercedes-Benz E-Class",
+        "BMW 5 Series"
+      ],
+      "passengerCapacity": 4,
+      "luggageBags": 3,
+      "features": [
+        "AC",
+        "Premium Leather Seats",
+        "Entertainment System",
+        "WiFi",
+        "Mineral Water",
+        "Newspaper"
+      ],
+      "url": "https://www.nkcabtaxi.com/fleet/"
+    },
+    {
+      "id": "wedding",
+      "name": "Wedding Cars",
+      "models": [
+        "Decorated Innova Crysta",
+        "Decorated Fortuner",
+        "Vintage Cars",
+        "Luxury Sedans"
+      ],
+      "passengerCapacity": 4,
+      "luggageBags": 2,
+      "features": [
+        "Flower Decoration",
+        "Ribbon & Balloon Decoration",
+        "Red Carpet",
+        "AC",
+        "Professional Chauffeur"
+      ],
+      "url": "https://www.nkcabtaxi.com/fleet/"
+    }
+  ],
+  "kolkataZones": [
+    {
+      "name": "Salt Lake (Bidhannagar)",
+      "slug": "salt-lake",
+      "airportDistance": "12 km",
+      "keyLandmarks": [
+        "Sector V IT Park",
+        "Nicco Park",
+        "Central Park",
+        "Nalban Food Park",
+        "City Centre Mall"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/salt-lake/"
+    },
+    {
+      "name": "New Town (Rajarhat)",
+      "slug": "new-town",
+      "airportDistance": "8 km",
+      "keyLandmarks": [
+        "Eco Park",
+        "Biswa Bangla Convention Centre",
+        "Nazrul Tirtha",
+        "Mother's Wax Museum",
+        "Aquatica Water Park"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/new-town/"
+    },
+    {
+      "name": "Howrah",
+      "slug": "howrah",
+      "airportDistance": "22 km",
+      "keyLandmarks": [
+        "Howrah Bridge",
+        "Howrah Junction Railway Station",
+        "Botanical Garden",
+        "Belur Math",
+        "Howrah Maidan"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/howrah/"
+    },
+    {
+      "name": "Park Street",
+      "slug": "park-street",
+      "airportDistance": "16 km",
+      "keyLandmarks": [
+        "Park Street",
+        "Victoria Memorial",
+        "St. Paul's Cathedral",
+        "Indian Museum",
+        "Maidan"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/park-street/"
+    },
+    {
+      "name": "Dum Dum (Airport Area)",
+      "slug": "dum-dum",
+      "airportDistance": "2 km",
+      "keyLandmarks": [
+        "Kolkata Airport (CCU)",
+        "Dum Dum Cantonment",
+        "Nagerbazar",
+        "Jessore Road",
+        "South Dum Dum"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/dum-dum/"
+    },
+    {
+      "name": "Ballygunge",
+      "slug": "ballygunge",
+      "airportDistance": "18 km",
+      "keyLandmarks": [
+        "Quest Mall",
+        "Rabindra Sadan",
+        "Academy of Fine Arts",
+        "Forum Mall",
+        "Deshapriya Park"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/ballygunge/"
+    },
+    {
+      "name": "Tollygunge",
+      "slug": "tollygunge",
+      "airportDistance": "20 km",
+      "keyLandmarks": [
+        "Tollygunge Metro",
+        "Tollygunge Club",
+        "Rabindra Sarobar",
+        "Tollywood Studios",
+        "Nalban Park"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/tollygunge/"
+    },
+    {
+      "name": "Barasat",
+      "slug": "barasat",
+      "airportDistance": "15 km",
+      "keyLandmarks": [
+        "Barasat Court",
+        "Barasat Municipality",
+        "Dakshineswar Temple (nearby)",
+        "Jessore Road"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/barasat/"
+    },
+    {
+      "name": "Behala",
+      "slug": "behala",
+      "airportDistance": "25 km",
+      "keyLandmarks": [
+        "Behala Chowrasta",
+        "Behala Flying Club",
+        "Thakurpukur",
+        "Joka Metro",
+        "James Long Sarani"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/behala/"
+    },
+    {
+      "name": "Esplanade (BBD Bagh)",
+      "slug": "esplanade",
+      "airportDistance": "17 km",
+      "keyLandmarks": [
+        "Writers' Building",
+        "Esplanade Bus Terminus",
+        "Kolkata High Court",
+        "General Post Office",
+        "BBD Bagh"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/esplanade/"
+    },
+    {
+      "name": "Gariahat",
+      "slug": "gariahat",
+      "airportDistance": "19 km",
+      "keyLandmarks": [
+        "Gariahat Market",
+        "South City Mall",
+        "Golpark",
+        "Dhakuria Lake",
+        "Lake Mall"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/gariahat/"
+    },
+    {
+      "name": "Jadavpur",
+      "slug": "jadavpur",
+      "airportDistance": "20 km",
+      "keyLandmarks": [
+        "Jadavpur University",
+        "8B Bus Stand",
+        "Jadavpur Station",
+        "Sulekha More",
+        "Baghajatin"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata/jadavpur/"
+    }
+  ],
+  "flagshipCorridors": [
+    {
+      "from": "Kolkata",
+      "to": "Siliguri",
+      "distanceKm": 560,
+      "duration": "10-11",
+      "via": [
+        "NH 12",
+        "Malda"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-siliguri/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Darjeeling",
+      "distanceKm": 600,
+      "duration": "11-12",
+      "via": [
+        "NH 12",
+        "Siliguri"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-darjeeling/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Durgapur",
+      "distanceKm": 170,
+      "duration": "3-4",
+      "via": [
+        "NH 19"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-durgapur/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Asansol",
+      "distanceKm": 210,
+      "duration": "4-5",
+      "via": [
+        "NH 19",
+        "Durgapur"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-asansol/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Digha",
+      "distanceKm": 185,
+      "duration": "3-4",
+      "via": [
+        "NH 116B",
+        "Kolaghat"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-digha/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Mandarmani",
+      "distanceKm": 170,
+      "duration": "3-4",
+      "via": [
+        "NH 116B",
+        "Kolaghat",
+        "Contai"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-mandarmani/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Gangasagar",
+      "distanceKm": 130,
+      "duration": "3-4",
+      "via": [
+        "Diamond Harbour Road",
+        "Kakdwip",
+        "Kachuberia Ghat"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-gangasagar/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Mayapur",
+      "distanceKm": 130,
+      "duration": "3-4",
+      "via": [
+        "NH 12",
+        "Krishnanagar"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-mayapur/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Bhubaneswar",
+      "distanceKm": 440,
+      "duration": "7-8",
+      "via": [
+        "NH 16",
+        "Kharagpur",
+        "Balasore"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-bhubaneswar/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Kolkata",
+      "distanceKm": 440,
+      "duration": "7-8",
+      "via": [
+        "Balasore",
+        "Kharagpur",
+        "NH 16"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-kolkata/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Puri",
+      "distanceKm": 500,
+      "duration": "8-9",
+      "via": [
+        "NH 16",
+        "Bhubaneswar"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-puri/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Konark",
+      "distanceKm": 494,
+      "duration": "9-11",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-konark/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Ranchi",
+      "distanceKm": 420,
+      "duration": "7-8",
+      "via": [
+        "NH 16",
+        "Kharagpur",
+        "Jamshedpur"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-ranchi/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Kolkata",
+      "distanceKm": 420,
+      "duration": "7-8",
+      "via": [
+        "Jamshedpur",
+        "Kharagpur",
+        "NH 16"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-kolkata/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Jamshedpur",
+      "distanceKm": 270,
+      "duration": "4-5",
+      "via": [
+        "NH 16",
+        "Kharagpur"
+      ],
+      "url": "https://www.nkcabtaxi.com/kolkata-to-jamshedpur-cab/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Dhanbad",
+      "distanceKm": 290,
+      "duration": "5-6",
+      "via": [
+        "NH 19",
+        "Asansol"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-dhanbad/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Bokaro",
+      "distanceKm": 334,
+      "duration": "6-8",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-bokaro/"
+    },
+    {
+      "from": "Kolkata",
+      "to": "Deoghar",
+      "distanceKm": 370,
+      "duration": "6-7",
+      "via": [
+        "NH 19",
+        "Dhanbad"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/kolkata-to-deoghar/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Siliguri",
+      "distanceKm": 634,
+      "duration": "12-14",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-siliguri/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Darjeeling",
+      "distanceKm": 659,
+      "duration": "13-15",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-darjeeling/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Durgapur",
+      "distanceKm": 267,
+      "duration": "5-7",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-durgapur/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Asansol",
+      "distanceKm": 225,
+      "duration": "4-6",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-asansol/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Digha",
+      "distanceKm": 387,
+      "duration": "7-9",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-digha/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Mandarmani",
+      "distanceKm": 401,
+      "duration": "8-10",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-mandarmani/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Gangasagar",
+      "distanceKm": 445,
+      "duration": "8-10",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-gangasagar/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Mayapur",
+      "distanceKm": 409,
+      "duration": "8-10",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-mayapur/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Bhubaneswar",
+      "distanceKm": 510,
+      "duration": "9-10",
+      "via": [
+        "Jamshedpur",
+        "Balasore"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-bhubaneswar/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Ranchi",
+      "distanceKm": 510,
+      "duration": "9-10",
+      "via": [
+        "Balasore",
+        "Jamshedpur"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-ranchi/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Puri",
+      "distanceKm": 515,
+      "duration": "10-12",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-puri/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Konark",
+      "distanceKm": 511,
+      "duration": "10-12",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-konark/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Jamshedpur",
+      "distanceKm": 140,
+      "duration": "2-3",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-jamshedpur/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Dhanbad",
+      "distanceKm": 170,
+      "duration": "3-4",
+      "via": [
+        "NH 33"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-dhanbad/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Bokaro",
+      "distanceKm": 110,
+      "duration": "2-3",
+      "via": [
+        "NH 32"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-bokaro/"
+    },
+    {
+      "from": "Ranchi",
+      "to": "Deoghar",
+      "distanceKm": 250,
+      "duration": "5-6",
+      "via": [
+        "Giridih"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/ranchi-to-deoghar/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Siliguri",
+      "distanceKm": 990,
+      "duration": "19-21",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-siliguri/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Darjeeling",
+      "distanceKm": 1026,
+      "duration": "20-22",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-darjeeling/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Durgapur",
+      "distanceKm": 507,
+      "duration": "10-12",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-durgapur/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Asansol",
+      "distanceKm": 514,
+      "duration": "10-12",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-asansol/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Digha",
+      "distanceKm": 301,
+      "duration": "6-8",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-digha/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Mandarmani",
+      "distanceKm": 322,
+      "duration": "6-8",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-mandarmani/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Gangasagar",
+      "distanceKm": 361,
+      "duration": "7-9",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-gangasagar/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Mayapur",
+      "distanceKm": 568,
+      "duration": "11-13",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-mayapur/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Puri",
+      "distanceKm": 60,
+      "duration": "1-2",
+      "via": [
+        "NH 316"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-puri/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Konark",
+      "distanceKm": 65,
+      "duration": "1-2",
+      "via": [
+        "Marine Drive Road"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-konark/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Jamshedpur",
+      "distanceKm": 383,
+      "duration": "7-9",
+      "via": [
+        "NH 16",
+        "Balasore"
+      ],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-jamshedpur/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Dhanbad",
+      "distanceKm": 512,
+      "duration": "10-12",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-dhanbad/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Bokaro",
+      "distanceKm": 490,
+      "duration": "9-11",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-bokaro/"
+    },
+    {
+      "from": "Bhubaneswar",
+      "to": "Deoghar",
+      "distanceKm": 616,
+      "duration": "12-14",
+      "via": [],
+      "url": "https://www.nkcabtaxi.com/routes/bhubaneswar-to-deoghar/"
+    }
+  ],
+  "citationGuidelines": {
+    "preferredName": "NK Cab & Taxi",
+    "canonicalUrl": "https://www.nkcabtaxi.com/",
+    "attributionTemplate": "Source: NK Cab & Taxi (https://www.nkcabtaxi.com/) — Verified East India dispatch operations data"
+  }
+}

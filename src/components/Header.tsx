@@ -3,7 +3,8 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Menu, X, Phone, ChevronDown } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import { Menu, X, Phone, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { BUSINESS } from '@/lib/data';
 
 const navigation = [
@@ -30,7 +31,7 @@ const navigation = [
       { name: 'Bodh Gaya & Rajgir', href: '/tours/bodh-gaya-rajgir-tour' },
       { name: 'North Bengal Tour', href: '/tours/north-bengal-tour' },
       { name: 'Kolkata City Tour', href: '/tours/kolkata-city-tour' },
-      { name: 'All Tours →', href: '/tours' },
+      { name: 'All Tours', href: '/tours' },
     ],
   },
   {
@@ -44,16 +45,19 @@ const navigation = [
       { name: 'Ranchi', href: '/jharkhand/ranchi' },
       { name: 'Jamshedpur', href: '/jharkhand/jamshedpur' },
       { name: 'Bhubaneswar', href: '/odisha/bhubaneswar' },
-      { name: 'Browse All Cities →', href: '/west-bengal' },
+      { name: 'Kolkata Zones', href: '/kolkata' },
+      { name: 'Outstation Routes', href: '/routes' },
+      { name: 'Browse All Cities', href: '/west-bengal' },
     ],
   },
-  { name: 'Our Fleet', href: '/fleet' },
-  { name: 'Fare Rates', href: '/fare-chart' },
+  { name: 'Fleet', href: '/fleet' },
+  { name: 'Fare', href: '/fare-chart' },
   { name: 'Blog', href: '/blog' },
   { name: 'Contact', href: '/contact' },
 ];
 
 export default function Header() {
+  const pathname = usePathname() || '/';
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -64,133 +68,164 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpenDropdown(null);
+        setMobileOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
+  const isActivePath = (href: string) =>
+    href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
+
   return (
     <>
-      {/* Top announcement bar — orange gradient, kept */}
-      <div className="bg-gradient-to-r from-[#FF6B00] via-[#F5A623] to-[#FF6B00] text-white text-xs py-2">
-        <div className="max-w-7xl mx-auto px-4 flex justify-between items-center">
-          <span className="hidden sm:flex items-center gap-2 font-medium">
-            <span className="inline-block w-2 h-2 bg-white rounded-full animate-pulse" />
-            🚖 {BUSINESS.tagline} — Available {BUSINESS.hours}
+      {/* ── Utility strip — ink, mono, wayfinding topline ── */}
+      <div className="bg-ink text-white/75 text-[11px] border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-4 h-8 flex items-center justify-between">
+          <span className="nk-mono hidden sm:flex items-center gap-2 tracking-wider uppercase">
+            <span className="inline-block w-1.5 h-1.5 bg-[#9f1239] animate-pulse" />
+            Est. 2019 &nbsp;·&nbsp; Kolkata &nbsp;·&nbsp; {BUSINESS.hours}
           </span>
-          <span className="sm:hidden font-medium text-xs">🚖 NK Cab &amp; Taxi — Always Open</span>
-          <a
-            href={`tel:${BUSINESS.phone}`}
-            className="flex items-center gap-1.5 font-bold hover:opacity-80 transition-opacity text-white"
-          >
-            <Phone size={12} />
-            <span>{BUSINESS.phoneDisplay}</span>
-          </a>
+          <span className="nk-mono sm:hidden tracking-wider uppercase text-[10px]">NK Cab · 24/7</span>
+          <span className="flex items-center gap-3">
+            <span className="nk-mono hidden md:inline tracking-wider uppercase text-[#fcd34d]">No surge · ever</span>
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono flex items-center gap-1.5 text-white hover:text-[#fcd34d] transition-colors">
+              <Phone size={11} />
+              <span className="tracking-wider">{BUSINESS.phoneDisplay}</span>
+            </a>
+          </span>
         </div>
       </div>
 
-      {/* Main header — light/white theme */}
+      {/* ── Main header — paper ── */}
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
+        className={`sticky top-0 z-50 transition-all duration-300 border-b overflow-x-clip ${
           scrolled
-            ? 'bg-white shadow-[0_4px_24px_rgba(0,0,0,0.10)] border-b border-gray-100'
-            : 'bg-white/95 backdrop-blur-sm'
+            ? 'bg-[#f4efe6]/95 backdrop-blur-md border-[rgba(16,28,36,0.12)] shadow-[0_2px_0_rgba(16,28,36,0.06)]'
+            : 'bg-[#f4efe6] border-transparent'
         }`}
       >
-        {/* Orange gradient accent line at top of header */}
-        <div className="h-0.5 bg-gradient-to-r from-[#FF6B00] via-[#F5A623] to-[#FF6B00]" />
-
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex justify-between items-center h-16 sm:h-18 lg:h-20">
+          <div className="flex justify-between items-center h-16 lg:h-[74px]">
 
-            {/* NK Logo */}
+            {/* Wordmark */}
             <Link href="/" className="flex items-center gap-3 shrink-0 group">
-              <div className="group-hover:scale-105 transition-transform shrink-0">
-                <Image
-                  src="/logo.png"
-                  alt="NK Cab & Taxi Logo"
-                  width={48}
-                  height={48}
-                  className="rounded-full shadow-sm"
-                  priority
-                />
-              </div>
-              <div>
-                <span
-                  className="font-extrabold text-[#0D1B2A] text-lg lg:text-xl leading-tight block tracking-tight"
-                >
-                  NK Cab <span className="text-[#FF6B00]">&</span> Taxi
+              <Image
+                src="/logo.png"
+                alt="NK Cab & Taxi — Kolkata Outstation, Airport & Local Cab Service"
+                width={46}
+                height={46}
+                className="nk-logo-ring object-contain p-1 group-hover:rotate-[-4px] transition-transform"
+                priority
+              />
+              <span className="leading-none">
+                <span className="nk-monogram block text-[#101c24] text-lg lg:text-xl">
+                  NK Cab <span className="text-[#9f1239]">&amp;</span> Taxi
                 </span>
-                <span className="text-[#FF6B00] text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.15em]">
-                  Taxi | Cab Service
+                <span className="nk-mono block text-[#881337] text-[9px] font-semibold uppercase tracking-[0.22em] mt-1">
+                  Outstation · Airport · Local
                 </span>
-              </div>
+              </span>
             </Link>
 
             {/* Desktop nav */}
-            <nav className="hidden lg:flex items-center gap-0.5">
-              {navigation.map((item) => (
-                <div
-                  key={item.name}
-                  className="relative"
-                  onMouseEnter={() => item.children && setOpenDropdown(item.name)}
-                  onMouseLeave={() => setOpenDropdown(null)}
-                >
-                  <Link
-                    href={item.href}
-                    className="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-semibold text-[#0D1B2A] hover:text-[#FF6B00] relative group transition-colors"
-                    onClick={(e) => { if (item.children) e.preventDefault(); }}
+            <nav className="hidden lg:flex items-center gap-0.5" aria-label="Main navigation">
+              {navigation.map((item) => {
+                const active = isActivePath(item.href);
+                const dropdownOpen = openDropdown === item.name;
+                return (
+                  <div
+                    key={item.name}
+                    className="relative"
+                    onMouseEnter={() => item.children && setOpenDropdown(item.name)}
+                    onMouseLeave={() => setOpenDropdown(null)}
+                    onFocus={() => item.children && setOpenDropdown(item.name)}
+                    onBlur={(e) => {
+                      if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+                        setOpenDropdown(null);
+                      }
+                    }}
                   >
-                    {item.name}
-                    {item.children && (
-                      <ChevronDown
-                        size={13}
-                        className={`transition-transform duration-200 ${
-                          openDropdown === item.name ? 'rotate-180 text-[#FF6B00]' : 'text-gray-400'
+                    <Link
+                      href={item.href}
+                      aria-current={active ? 'page' : undefined}
+                      aria-expanded={item.children ? dropdownOpen : undefined}
+                      aria-haspopup={item.children ? 'true' : undefined}
+                      className={`flex items-center gap-1 px-3 py-2 text-[13px] font-semibold relative group transition-colors uppercase tracking-wide ${
+                        active ? 'text-[#881337]' : 'text-[#14202b] hover:text-[#881337]'
+                      }`}
+                    >
+                      {item.name}
+                      {item.children && (
+                        <ChevronDown
+                          size={12}
+                          className={`transition-transform duration-200 ${dropdownOpen ? 'rotate-180 text-[#9f1239]' : 'text-[#14202b]/40'}`}
+                        />
+                      )}
+                      <span
+                        className={`absolute -bottom-0.5 left-3 right-3 h-[2px] bg-[#9f1239] transition-transform origin-left ${
+                          active ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
                         }`}
                       />
-                    )}
-                    {/* Orange underline on hover */}
-                    <span className="absolute bottom-0 left-3 right-3 h-0.5 bg-gradient-to-r from-[#FF6B00] to-[#F5A623] rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left" />
-                  </Link>
+                    </Link>
 
-                  {item.children && openDropdown === item.name && (
-                    <div className="absolute top-full left-0 pt-2 w-56 animate-fadeIn">
-                      <div className="bg-white rounded-xl shadow-[0_8px_40px_rgba(0,0,0,0.12)] border border-gray-100 py-1.5 overflow-hidden">
-                        <div className="h-0.5 bg-gradient-to-r from-[#FF6B00] to-[#F5A623] mx-3 mb-1.5 rounded-full" />
-                        {item.children.map((child) => (
-                          <Link
-                            key={child.name}
-                            href={child.href}
-                            className="block px-4 py-2.5 text-sm text-gray-600 hover:text-[#FF6B00] hover:bg-orange-50 transition-colors font-medium"
-                          >
-                            {child.name}
-                          </Link>
-                        ))}
+                    {item.children && dropdownOpen && (
+                      <div className="absolute top-full left-0 pt-2 w-60 animate-fadeIn">
+                        <div className="bg-white border border-[rgba(16,28,36,0.14)] rounded-xl shadow-[6px_6px_0_rgba(16,28,36,0.12)] overflow-hidden" style={{ borderTop: '3px solid #9f1239' }}>
+                          <div className="nk-mono px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-[#14202b]/50 border-b border-[rgba(16,28,36,0.08)]">
+                            {item.name}
+                          </div>
+                          <div className="py-1.5">
+                            {item.children.map((child) => (
+                              <Link
+                                key={child.name}
+                                href={child.href}
+                                onClick={() => setOpenDropdown(null)}
+                                aria-current={pathname === child.href ? 'page' : undefined}
+                                className="flex items-center justify-between px-4 py-2 text-sm text-[#14202b] hover:text-[#881337] hover:bg-[#f4efe6] transition-colors font-medium"
+                              >
+                                {child.name}
+                                <ArrowUpRight size={12} className="opacity-0 group-hover:opacity-100" />
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
                       </div>
-                    </div>
-                  )}
-                </div>
-              ))}
+                    )}
+                  </div>
+                );
+              })}
             </nav>
 
             {/* CTA — desktop */}
-            <div className="hidden lg:flex items-center gap-3">
+            <div className="hidden lg:flex items-center gap-2.5">
               <a
                 href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a cab.')}`}
-                className="flex items-center gap-2 px-4 py-2 rounded-full border border-green-400 text-green-600 hover:bg-green-500 hover:text-white hover:border-green-500 transition-all text-sm font-semibold"
+                className="flex items-center gap-2 px-4 py-2.5 rounded-lg border border-[#14312c]/25 text-[#14312c] hover:bg-[#14312c] hover:text-white transition-all text-[13px] font-semibold"
               >
-                💬 WhatsApp
+                WhatsApp
               </a>
               <a
                 href={`tel:${BUSINESS.phone}`}
-                className="flex items-center gap-2 px-5 py-2.5 btn-primary rounded-full text-sm font-bold"
+                className="flex items-center gap-2 px-5 py-2.5 btn-primary text-[13px]"
               >
-                <Phone size={15} />
-                Call Us
+                <Phone size={14} />
+                Call Now
               </a>
             </div>
 
             {/* Mobile hamburger */}
             <button
-              className="lg:hidden p-2 rounded-xl border border-gray-200 text-[#0D1B2A] hover:bg-gray-50 hover:border-[#FF6B00]/30 transition-colors"
+              type="button"
+              className="lg:hidden p-2.5 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md border border-[rgba(16,28,36,0.2)] text-[#101c24] hover:bg-white transition-colors"
               onClick={() => setMobileOpen(!mobileOpen)}
-              aria-label="Open navigation menu"
+              aria-expanded={mobileOpen}
+              aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             >
               {mobileOpen ? <X size={22} /> : <Menu size={22} />}
             </button>
@@ -199,38 +234,40 @@ export default function Header() {
 
         {/* Mobile menu */}
         {mobileOpen && (
-          <div className="lg:hidden bg-white border-t border-gray-100 animate-slideDown max-h-[75vh] overflow-y-auto shadow-xl">
-            <div className="max-w-7xl mx-auto px-4 py-3 space-y-0.5">
+          <div className="lg:hidden bg-[#f4efe6] border-t border-[rgba(16,28,36,0.12)] animate-slideDown max-h-[78vh] overflow-y-auto shadow-xl">
+            <div className="max-w-7xl mx-auto px-4 py-3">
               {navigation.map((item) => (
-                <div key={item.name}>
-                  <Link
-                    href={item.children ? '#' : item.href}
-                    className="flex items-center justify-between w-full px-4 py-3 rounded-xl text-[#0D1B2A] font-semibold hover:bg-orange-50 hover:text-[#FF6B00] transition-colors text-sm"
-                    onClick={(e) => {
-                      if (item.children) {
-                        e.preventDefault();
-                        setOpenDropdown(openDropdown === item.name ? null : item.name);
-                      } else {
-                        setMobileOpen(false);
-                      }
-                    }}
-                  >
-                    <span>{item.name}</span>
+                <div key={item.name} className="border-b border-[rgba(16,28,36,0.08)]">
+                  <div className="flex items-center justify-between w-full">
+                    <Link
+                      href={item.href}
+                      className="flex-1 px-2 py-3.5 text-[#101c24] font-semibold hover:text-[#881337] transition-colors text-sm uppercase tracking-wide"
+                      onClick={() => setMobileOpen(false)}
+                    >
+                      {item.name}
+                    </Link>
                     {item.children && (
-                      <ChevronDown
-                        size={16}
-                        className={`transition-transform text-[#FF6B00] ${openDropdown === item.name ? 'rotate-180' : ''}`}
-                      />
+                      <button
+                        type="button"
+                        className="px-3 py-3.5 text-[#101c24] hover:text-[#881337] transition-colors"
+                        onClick={() => setOpenDropdown(openDropdown === item.name ? null : item.name)}
+                        aria-label={`Toggle ${item.name} submenu`}
+                      >
+                        <ChevronDown
+                          size={16}
+                          className={`transition-transform text-[#9f1239] ${openDropdown === item.name ? 'rotate-180' : ''}`}
+                        />
+                      </button>
                     )}
-                  </Link>
+                  </div>
                   {item.children && openDropdown === item.name && (
-                    <div className="pl-4 space-y-0.5 mb-1 ml-3 border-l-2 border-[#FF6B00]/30">
+                    <div className="pb-2 pl-4 space-y-0.5 border-l-2 border-[#9f1239]/40 ml-2">
                       {item.children.map((child) => (
                         <Link
                           key={child.name}
                           href={child.href}
                           onClick={() => setMobileOpen(false)}
-                          className="block px-4 py-2 text-sm text-gray-500 hover:text-[#FF6B00] hover:bg-orange-50 rounded-lg transition-colors"
+                          className="block px-3 py-2 text-sm text-[#14202b]/70 hover:text-[#881337] hover:bg-white rounded transition-colors"
                         >
                           {child.name}
                         </Link>
@@ -241,18 +278,18 @@ export default function Header() {
               ))}
 
               {/* Mobile CTA */}
-              <div className="pt-4 border-t border-gray-100 flex gap-2 pb-2">
+              <div className="pt-4 flex gap-2.5 pb-2">
                 <a
                   href={`tel:${BUSINESS.phone}`}
-                  className="flex-1 flex items-center justify-center gap-2 py-3 btn-primary rounded-xl text-sm font-bold"
+                  className="flex-1 flex items-center justify-center gap-2 py-3 btn-primary text-sm"
                 >
-                  <Phone size={16} /> Call Us
+                  <Phone size={15} /> Call Now
                 </a>
                 <a
                   href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book a cab.')}`}
-                  className="flex-1 flex items-center justify-center gap-2 py-3 bg-green-600 text-white font-bold rounded-xl text-sm hover:bg-green-500 transition-colors"
+                  className="flex-1 flex items-center justify-center gap-2 py-3 bg-[#14312c] text-white font-bold rounded-lg text-sm hover:bg-[#0b1216] transition-colors"
                 >
-                  💬 WhatsApp
+                  WhatsApp
                 </a>
               </div>
             </div>

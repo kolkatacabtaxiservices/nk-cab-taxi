@@ -9,10 +9,7 @@
     "distance": 505,
     "duration": "10-12",
     "slug": "angul-to-kolkata",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    "via": []
   },
   {
     "from": "angul",
@@ -24,10 +21,7 @@
     "distance": 364,
     "duration": "7-9",
     "slug": "angul-to-ranchi",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9600
+    "via": []
   },
   {
     "from": "angul",
@@ -41,10 +35,7 @@
     "slug": "angul-to-bhubaneswar",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5700
+    ]
   },
   {
     "from": "angul",
@@ -58,10 +49,7 @@
     "slug": "angul-to-cuttack",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "angul",
@@ -75,10 +63,7 @@
     "slug": "angul-to-sambalpur",
     "via": [
       "NH 55"
-    ],
-    "priceSaloon": 1900,
-    "priceSuv": 2500,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "angul",
@@ -93,10 +78,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "angul",
@@ -111,10 +93,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "angul",
@@ -129,10 +108,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "angul",
@@ -147,10 +123,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "angul",
@@ -165,10 +138,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "angul",
@@ -182,10 +152,7 @@
     "slug": "angul-to-kharagpur",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "angul",
@@ -200,10 +167,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "angul",
@@ -218,10 +182,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "angul",
@@ -236,10 +197,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "angul",
@@ -254,10 +212,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "angul",
@@ -272,10 +227,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "angul",
@@ -290,10 +242,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "angul",
@@ -308,10 +257,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "angul",
@@ -326,10 +272,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "angul",
@@ -344,10 +287,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "angul",
@@ -362,10 +302,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "angul",
@@ -380,10 +317,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "angul",
@@ -398,10 +332,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "angul",
@@ -416,10 +347,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22200
+    ]
   },
   {
     "from": "angul",
@@ -434,10 +362,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "angul",
@@ -452,10 +377,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "angul",
@@ -470,10 +392,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "angul",
@@ -488,10 +407,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "angul",
@@ -506,10 +422,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "angul",
@@ -524,10 +437,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "angul",
@@ -542,10 +452,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "angul",
@@ -560,10 +467,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "angul",
@@ -578,10 +482,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "angul",
@@ -596,10 +497,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "angul",
@@ -614,10 +512,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "angul",
@@ -632,10 +527,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "angul",
@@ -650,10 +542,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "angul",
@@ -668,10 +557,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "angul",
@@ -686,10 +572,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "angul",
@@ -704,10 +587,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "angul",
@@ -722,10 +602,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "angul",
@@ -740,10 +617,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "angul",
@@ -758,10 +632,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "angul",
@@ -776,10 +647,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "angul",
@@ -794,10 +662,7 @@
     "via": [
       "Howrah",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "angul",
@@ -812,10 +677,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "angul",
@@ -830,10 +692,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "angul",
@@ -848,10 +707,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "angul",
@@ -866,10 +722,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "angul",
@@ -884,10 +737,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "angul",
@@ -902,10 +752,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "angul",
@@ -920,10 +767,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "angul",
@@ -938,10 +782,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "angul",
@@ -956,10 +797,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "angul",
@@ -974,10 +812,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "angul",
@@ -992,10 +827,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "angul",
@@ -1010,10 +842,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "angul",
@@ -1028,10 +857,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "angul",
@@ -1046,10 +872,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "angul",
@@ -1064,10 +887,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "angul",
@@ -1082,10 +902,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "angul",
@@ -1100,10 +917,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "angul",
@@ -1118,10 +932,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "angul",
@@ -1136,10 +947,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "angul",
@@ -1154,10 +962,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "angul",
@@ -1172,10 +977,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "angul",
@@ -1190,10 +992,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "angul",
@@ -1208,10 +1007,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "angul",
@@ -1226,10 +1022,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "angul",
@@ -1244,10 +1037,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "angul",
@@ -1262,10 +1052,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "angul",
@@ -1277,10 +1064,7 @@
     "distance": 205,
     "duration": "3-5",
     "slug": "angul-to-rourkela",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "angul",
@@ -1292,10 +1076,7 @@
     "distance": 225,
     "duration": "4-5",
     "slug": "angul-to-berhampur",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "angul",
@@ -1309,10 +1090,7 @@
     "slug": "angul-to-balasore",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "angul",
@@ -1327,10 +1105,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "angul",
@@ -1342,10 +1117,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "angul-to-chilika",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "angul",
@@ -1357,10 +1129,7 @@
     "distance": 85,
     "duration": "1-3",
     "slug": "angul-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "angul",
@@ -1372,10 +1141,7 @@
     "distance": 430,
     "duration": "8-9",
     "slug": "angul-to-koraput",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "angul",
@@ -1387,10 +1153,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "angul-to-rayagada",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "angul",
@@ -1402,10 +1165,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "angul-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "angul",
@@ -1417,10 +1177,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "angul-to-baripada",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "angul",
@@ -1432,10 +1189,7 @@
     "distance": 440,
     "duration": "8-9",
     "slug": "angul-to-jeypore",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    "via": []
   },
   {
     "from": "angul",
@@ -1447,10 +1201,7 @@
     "distance": 235,
     "duration": "4-6",
     "slug": "angul-to-gopalpur",
-    "via": [],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "angul",
@@ -1462,10 +1213,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "angul-to-jamshedpur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "angul",
@@ -1480,10 +1228,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "angul",
@@ -1498,10 +1243,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "angul",
@@ -1516,10 +1258,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "angul",
@@ -1534,10 +1273,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "angul",
@@ -1552,10 +1288,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "angul",
@@ -1570,10 +1303,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "angul",
@@ -1587,10 +1317,7 @@
     "slug": "angul-to-palamu",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "angul",
@@ -1604,10 +1331,7 @@
     "slug": "angul-to-netarhat",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "angul",
@@ -1621,10 +1345,7 @@
     "slug": "angul-to-betla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "angul",
@@ -1639,10 +1360,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "angul",
@@ -1654,10 +1372,7 @@
     "distance": 270,
     "duration": "5-6",
     "slug": "angul-to-chaibasa",
-    "via": [],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    "via": []
   },
   {
     "from": "angul",
@@ -1672,10 +1387,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "angul",
@@ -1690,10 +1402,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "angul",
@@ -1707,10 +1416,7 @@
     "slug": "angul-to-latehar",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "angul",
@@ -1722,10 +1428,7 @@
     "distance": 320,
     "duration": "6-7",
     "slug": "angul-to-tatanagar",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    "via": []
   },
   {
     "from": "angul",
@@ -1737,10 +1440,7 @@
     "distance": 320,
     "duration": "6-7",
     "slug": "angul-to-adityapur",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    "via": []
   },
   {
     "from": "angul",
@@ -1754,10 +1454,7 @@
     "slug": "angul-to-khunti",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "angul",
@@ -1769,10 +1466,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "angul-to-gumla",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "angul",
@@ -1784,10 +1478,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "angul-to-simdega",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "angul",
@@ -1802,10 +1493,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "angul",
@@ -1819,10 +1507,7 @@
     "slug": "angul-to-lohardaga",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "angul",
@@ -1837,10 +1522,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "angul",
@@ -1855,10 +1537,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "angul",
@@ -1873,10 +1552,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "angul",
@@ -1888,10 +1564,7 @@
     "distance": 285,
     "duration": "5-6",
     "slug": "angul-to-seraikela",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    "via": []
   },
   {
     "from": "angul",
@@ -1906,10 +1579,7 @@
     "via": [
       "Gaya",
       "Ranchi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "angul",
@@ -1924,10 +1594,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "angul",
@@ -1942,10 +1609,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "angul",
@@ -1960,10 +1624,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "angul",
@@ -1978,10 +1639,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "angul",
@@ -1996,10 +1654,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "angul",
@@ -2014,10 +1669,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "angul",
@@ -2032,9 +1684,6 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   }
 ]

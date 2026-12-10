@@ -19,6 +19,8 @@ import { Route } from './data';
  * must not exist for the redirect to fire.
  */
 const EXCLUDED_ROUTE_SLUGS = new Set(['kolkata-to-jamshedpur', 'jamshedpur-to-kolkata']);
+const REDIRECTED_CITY_SLUGS = new Set(['salt-lake-kolkata', 'new-town-kolkata']);
+const MAX_INDEXABLE_ROUTES = 800;
 
 function loadAllSync(): Route[] {
   // eslint-disable-next-line @typescript-eslint/no-require-imports
@@ -42,82 +44,136 @@ function loadAllSync(): Route[] {
   return [...wb, ...jh, ...od, ...bh, ...up, ...cwb, ...cjh, ...cod, ...coth];
 }
 
-/**
- * Returns PRIORITY route slugs for SSG — runs ONLY at build time.
- *
- * SEO Strategy: Quality > Quantity.
- * Google's "Scaled Content Abuse" policy penalizes thousands of near-identical pages.
- * We pre-render ~2,000 high-priority routes in tier order:
- *   Tier 1: Kolkata↔all (highest search volume, brand's primary market)
- *   Tier 2: Hub↔hub inter-city (Ranchi, Jamshedpur, Bhubaneswar, Patna)
- *   Tier 3: Hub↔tourist city routes (beach, hill, temple destinations)
- *   Tier 4: Short-distance intra-state routes (< 200km) — high booking intent
- *   Tier 5: Remaining routes sorted by distance (shorter = more demand)
- *
- * This ensures Google crawls & trusts all our pages, rather than ignoring
- * thousands of low-authority programmatic pages.
- */
-export function getAllRouteSlugs(): string[] {
-  const routes = loadAllSync();
-  // NO cap — generate pages for ALL routes in the data files.
-  // Every city-to-city pair gets a dedicated static HTML page.
-  // This is the complete mesh: 119 cities × 119 cities = ~14,000 routes.
+function loadPopularSlugsSync(): string[] {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const popular = require('@/data/popular-routes.json') as Route[];
+  const slugs: string[] = [];
+  for (const r of popular) {
+    slugs.push(r.slug);
+    const parts = r.slug.split('-to-');
+    if (parts.length === 2) {
+      slugs.push(`${parts[1]}-to-${parts[0]}`);
+    }
+  }
+  return slugs;
+}
 
-  // Priority order for Googlebot crawl budget allocation:
-  const primaryHub = new Set(['kolkata']);
-  const hubSlugs = new Set([
-    'kolkata', 'siliguri', 'durgapur', 'asansol', 'haldia', 'kharagpur', 'bardhaman',
+/**
+ * Returns PRIORITY route slugs for indexation — runs ONLY at build time.
+ *
+ * Tier 1: Curated popular corridors (both directions)
+ * Tier 2: Core Major Hub ↔ Hub corridors (across WB, JH, OD, BR, UP)
+ * Tier 3: Hub ↔ Tourist / Pilgrimage / Airport corridors (e.g. Siliguri↔Darjeeling, Bhubaneswar↔Puri)
+ * Tier 4: Remaining Kolkata outstation routes (35km+ first, then shorter)
+ * Tier 5: High-demand intra-state routes (< 200km) & shortest corridors up to MAX_INDEXABLE_ROUTES
+ */
+function getPrioritizedRouteSlugs(): string[] {
+  const routes = loadAllSync().filter(
+    r => !EXCLUDED_ROUTE_SLUGS.has(r.slug) && !REDIRECTED_CITY_SLUGS.has(r.from) && !REDIRECTED_CITY_SLUGS.has(r.to)
+  );
+  const routeMap = new Map(routes.map(r => [r.slug, r]));
+
+  const coreHubs = new Set([
+    'kolkata', 'siliguri', 'durgapur', 'asansol',
     'ranchi', 'jamshedpur', 'dhanbad', 'bokaro', 'deoghar',
-    'bhubaneswar', 'cuttack', 'rourkela', 'berhampur',
-    'patna', 'gaya', 'muzaffarpur',
+    'bhubaneswar', 'puri', 'cuttack',
+    'patna', 'gaya',
     'varanasi', 'prayagraj',
   ]);
-  const touristSlugs = new Set([
-    'digha', 'mandarmani', 'darjeeling', 'puri', 'konark', 'sundarbans', 'mayapur',
+  const touristAndRegionalHubs = new Set([
+    'digha', 'mandarmani', 'darjeeling', 'konark', 'sundarbans', 'mayapur',
     'gangasagar', 'bishnupur', 'shantiniketan', 'bolpur-shantiniketan', 'murshidabad',
-    'deoghar', 'netarhat', 'hazaribagh', 'betla', 'bodh-gaya', 'gaya', 'rajgir',
-    'nalanda', 'varanasi', 'prayagraj', 'tajpur', 'bakkhali', 'kolkata-airport',
-    'ayodhya', 'agra', 'mathura', 'chilika', 'kalimpong', 'mirik', 'cooch-behar',
+    'netarhat', 'hazaribagh', 'betla', 'bodh-gaya', 'rajgir', 'nalanda',
+    'tajpur', 'bakkhali', 'kolkata-airport', 'ayodhya', 'agra', 'mathura',
+    'chilika', 'kalimpong', 'mirik', 'dooars', 'haldia', 'kharagpur', 'bardhaman',
+    'howrah', 'rourkela', 'berhampur', 'muzaffarpur', 'cooch-behar', 'malda',
   ]);
 
   const seen = new Set<string>();
   const result: string[] = [];
 
   function addSlug(slug: string) {
-    if (!seen.has(slug) && !EXCLUDED_ROUTE_SLUGS.has(slug)) {
+    if (!seen.has(slug) && routeMap.has(slug)) {
       seen.add(slug);
       result.push(slug);
     }
   }
 
-  // Tier 1: All Kolkata routes — highest commercial value
-  routes.filter(r => primaryHub.has(r.from) || primaryHub.has(r.to))
+  // Tier 1: Curated popular routes + reverse directions
+  loadPopularSlugsSync().forEach(addSlug);
+
+  // Tier 2: Core Hub ↔ Core Hub
+  routes.filter(r => coreHubs.has(r.from) && coreHubs.has(r.to))
     .sort((a, b) => a.distance - b.distance)
     .forEach(r => addSlug(r.slug));
 
-  // Tier 2: Hub ↔ Hub (full mesh between expanded hubs)
-  routes.filter(r => hubSlugs.has(r.from) && hubSlugs.has(r.to))
-    .sort((a, b) => a.distance - b.distance)
-    .forEach(r => addSlug(r.slug));
-
-  // Tier 3: Hub → Tourist city
+  // Tier 3: Hub ↔ Tourist / Regional Hubs (guarantees Siliguri↔Darjeeling, Bhubaneswar↔Puri, Durgapur↔Digha, etc.)
   routes.filter(r =>
-    (hubSlugs.has(r.from) && touristSlugs.has(r.to)) ||
-    (touristSlugs.has(r.from) && hubSlugs.has(r.to))
+    (coreHubs.has(r.from) && touristAndRegionalHubs.has(r.to)) ||
+    (touristAndRegionalHubs.has(r.from) && coreHubs.has(r.to)) ||
+    (touristAndRegionalHubs.has(r.from) && touristAndRegionalHubs.has(r.to))
   ).sort((a, b) => a.distance - b.distance)
     .forEach(r => addSlug(r.slug));
 
-  // Tier 4: Short routes < 200km
+  // Tier 4: Remaining Kolkata outstation routes (intercity 35km+ before suburbs)
+  routes.filter(r => (r.from === 'kolkata' || r.to === 'kolkata') && !seen.has(r.slug))
+    .sort((a, b) => {
+      const aLong = a.distance >= 35 ? 0 : 1;
+      const bLong = b.distance >= 35 ? 0 : 1;
+      if (aLong !== bLong) return aLong - bLong;
+      return a.distance - b.distance;
+    })
+    .forEach(r => addSlug(r.slug));
+
+  // Tier 5: Remaining routes < 200km, then rest by distance
   routes.filter(r => r.distance < 200 && !seen.has(r.slug))
     .sort((a, b) => a.distance - b.distance)
     .forEach(r => addSlug(r.slug));
 
-  // Tier 5: ALL remaining routes (complete mesh)
   routes.filter(r => !seen.has(r.slug))
     .sort((a, b) => a.distance - b.distance)
     .forEach(r => addSlug(r.slug));
 
   return result;
+}
+
+/**
+ * Returns every valid route slug so linked routes are never missing from the
+ * static export. Only the priority subset is submitted in the sitemap.
+ */
+export function getAllRouteSlugs(): string[] {
+  return loadAllSync()
+    .map(route => route.slug)
+    .filter(slug => !EXCLUDED_ROUTE_SLUGS.has(slug));
+}
+
+let cachedIndexableSlugs: string[] | null = null;
+let cachedIndexableSet: Set<string> | null = null;
+
+export function getIndexableRouteSlugs(): string[] {
+  if (!cachedIndexableSlugs) {
+    cachedIndexableSlugs = getPrioritizedRouteSlugs().slice(0, MAX_INDEXABLE_ROUTES);
+  }
+  return cachedIndexableSlugs;
+}
+
+export function getIndexableRouteSlugSet(): Set<string> {
+  if (!cachedIndexableSet) {
+    cachedIndexableSet = new Set(getIndexableRouteSlugs());
+  }
+  return cachedIndexableSet;
+}
+
+export function isIndexableRouteSlug(slug: string): boolean {
+  return getIndexableRouteSlugSet().has(slug);
+}
+
+export function getAllHubOriginRouteSlugs(): string[] {
+  const routes = loadAllSync();
+  const hubSlugs = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);
+  return routes
+    .filter(route => hubSlugs.has(route.from) && !EXCLUDED_ROUTE_SLUGS.has(route.slug))
+    .map(route => route.slug);
 }
 
 /**
@@ -178,7 +234,7 @@ export function getStaticRouteSlugs(limit = 200): string[] {
  *
  * @param limit - Max route slugs returned. Default 1400 → 1400×4 = 5,600 vehicle pages max.
  */
-export function getStaticVehicleRouteSlugs(limit = 1400): string[] {
+export function getStaticVehicleRouteSlugs(limit = 300): string[] {
   const routes = loadAllSync();
   // Must match isHubRoute() hub set in routeData.ts exactly — FROM city only
   const hubSlugs = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);

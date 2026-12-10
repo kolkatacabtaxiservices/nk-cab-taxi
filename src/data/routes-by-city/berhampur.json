@@ -9,10 +9,7 @@
     "distance": 674,
     "duration": "13-15",
     "slug": "berhampur-to-kolkata",
-    "via": [],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15100
+    "via": []
   },
   {
     "from": "berhampur",
@@ -24,10 +21,7 @@
     "distance": 587,
     "duration": "11-13",
     "slug": "berhampur-to-ranchi",
-    "via": [],
-    "priceSaloon": 8000,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    "via": []
   },
   {
     "from": "berhampur",
@@ -39,10 +33,7 @@
     "distance": 199,
     "duration": "3-5",
     "slug": "berhampur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "berhampur",
@@ -54,10 +45,7 @@
     "distance": 16,
     "duration": "0-1",
     "slug": "berhampur-to-gopalpur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "berhampur",
@@ -71,10 +59,7 @@
     "slug": "berhampur-to-chilika",
     "via": [
       "NH 16"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "berhampur",
@@ -89,10 +74,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 14900,
-    "priceSuv": 19200,
-    "priceTempo": 25600
+    ]
   },
   {
     "from": "berhampur",
@@ -107,10 +89,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 15300,
-    "priceSuv": 19700,
-    "priceTempo": 26300
+    ]
   },
   {
     "from": "berhampur",
@@ -125,10 +104,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "berhampur",
@@ -143,10 +119,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "berhampur",
@@ -161,10 +134,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "berhampur",
@@ -179,10 +149,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "berhampur",
@@ -197,10 +164,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "berhampur",
@@ -215,10 +179,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "berhampur",
@@ -233,10 +194,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "berhampur",
@@ -251,10 +209,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 15100,
-    "priceSuv": 19400,
-    "priceTempo": 25900
+    ]
   },
   {
     "from": "berhampur",
@@ -269,10 +224,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 14800,
-    "priceSuv": 19100,
-    "priceTempo": 25400
+    ]
   },
   {
     "from": "berhampur",
@@ -287,10 +239,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "berhampur",
@@ -305,10 +254,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "berhampur",
@@ -323,10 +269,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "berhampur",
@@ -341,10 +284,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "berhampur",
@@ -359,10 +299,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "berhampur",
@@ -377,10 +314,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "berhampur",
@@ -395,10 +329,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "berhampur",
@@ -413,10 +344,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 15600,
-    "priceSuv": 20100,
-    "priceTempo": 26800
+    ]
   },
   {
     "from": "berhampur",
@@ -431,10 +359,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "berhampur",
@@ -449,10 +374,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "berhampur",
@@ -467,10 +389,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "berhampur",
@@ -485,10 +404,7 @@
     "via": [
       "Midnapore",
       "Cuttack"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "berhampur",
@@ -503,10 +419,7 @@
     "via": [
       "Midnapore",
       "Cuttack"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "berhampur",
@@ -521,10 +434,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "berhampur",
@@ -539,10 +449,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "berhampur",
@@ -557,10 +464,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "berhampur",
@@ -575,10 +479,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "berhampur",
@@ -593,10 +494,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "berhampur",
@@ -611,10 +509,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 15400,
-    "priceSuv": 19800,
-    "priceTempo": 26400
+    ]
   },
   {
     "from": "berhampur",
@@ -629,10 +524,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "berhampur",
@@ -647,10 +539,7 @@
     "via": [
       "Cuttack",
       "Durgapur"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "berhampur",
@@ -665,10 +554,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "berhampur",
@@ -683,10 +569,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "berhampur",
@@ -701,10 +584,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "berhampur",
@@ -719,10 +599,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "berhampur",
@@ -737,10 +614,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "berhampur",
@@ -755,10 +629,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "berhampur",
@@ -773,10 +644,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "berhampur",
@@ -791,10 +659,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "berhampur",
@@ -809,10 +674,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "berhampur",
@@ -827,10 +689,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "berhampur",
@@ -845,10 +704,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "berhampur",
@@ -863,10 +719,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "berhampur",
@@ -881,10 +734,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "berhampur",
@@ -899,10 +749,7 @@
     "via": [
       "Kolkata",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "berhampur",
@@ -917,10 +764,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "berhampur",
@@ -935,10 +779,7 @@
     "via": [
       "Barasat",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "berhampur",
@@ -953,10 +794,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "berhampur",
@@ -971,10 +809,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "berhampur",
@@ -989,10 +824,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "berhampur",
@@ -1007,10 +839,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "berhampur",
@@ -1025,10 +854,7 @@
     "via": [
       "Bhubaneswar",
       "Kolkata"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "berhampur",
@@ -1043,10 +869,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "berhampur",
@@ -1061,10 +884,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "berhampur",
@@ -1079,10 +899,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "berhampur",
@@ -1097,10 +914,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "berhampur",
@@ -1115,10 +929,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "berhampur",
@@ -1133,10 +944,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "berhampur",
@@ -1151,10 +959,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "berhampur",
@@ -1169,10 +974,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 14000,
-    "priceSuv": 18000,
-    "priceTempo": 24000
+    ]
   },
   {
     "from": "berhampur",
@@ -1187,10 +989,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 13100,
-    "priceSuv": 16800,
-    "priceTempo": 22400
+    ]
   },
   {
     "from": "berhampur",
@@ -1205,10 +1004,7 @@
     "via": [
       "Cuttack",
       "Kharagpur"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "berhampur",
@@ -1223,10 +1019,7 @@
     "via": [
       "Bardhaman",
       "Kharagpur"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "berhampur",
@@ -1241,10 +1034,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "berhampur",
@@ -1256,10 +1046,7 @@
     "distance": 170,
     "duration": "3-4",
     "slug": "berhampur-to-puri",
-    "via": [],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1274,10 +1061,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "berhampur",
@@ -1292,10 +1076,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "berhampur",
@@ -1307,10 +1088,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "berhampur-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1325,10 +1103,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "berhampur",
@@ -1342,10 +1117,7 @@
     "slug": "berhampur-to-konark",
     "via": [
       "Puri"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "berhampur",
@@ -1360,10 +1132,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "berhampur",
@@ -1375,10 +1144,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "berhampur-to-koraput",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1390,10 +1156,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "berhampur-to-rayagada",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1405,10 +1168,7 @@
     "distance": 225,
     "duration": "4-5",
     "slug": "berhampur-to-angul",
-    "via": [],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1420,10 +1180,7 @@
     "distance": 375,
     "duration": "7-8",
     "slug": "berhampur-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1438,10 +1195,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "berhampur",
@@ -1453,10 +1207,7 @@
     "distance": 315,
     "duration": "6-7",
     "slug": "berhampur-to-jeypore",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    "via": []
   },
   {
     "from": "berhampur",
@@ -1471,10 +1222,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "berhampur",
@@ -1489,10 +1237,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "berhampur",
@@ -1507,10 +1252,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "berhampur",
@@ -1525,10 +1267,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "berhampur",
@@ -1543,10 +1282,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "berhampur",
@@ -1561,10 +1297,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "berhampur",
@@ -1579,10 +1312,7 @@
     "via": [
       "Ranchi",
       "Cuttack"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "berhampur",
@@ -1597,10 +1327,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "berhampur",
@@ -1615,10 +1342,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "berhampur",
@@ -1633,10 +1357,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "berhampur",
@@ -1651,10 +1372,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "berhampur",
@@ -1669,10 +1387,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "berhampur",
@@ -1687,10 +1402,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "berhampur",
@@ -1705,10 +1417,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18700
+    ]
   },
   {
     "from": "berhampur",
@@ -1723,10 +1432,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "berhampur",
@@ -1741,10 +1447,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "berhampur",
@@ -1759,10 +1462,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "berhampur",
@@ -1777,10 +1477,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "berhampur",
@@ -1795,10 +1492,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "berhampur",
@@ -1813,10 +1507,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "berhampur",
@@ -1831,10 +1522,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "berhampur",
@@ -1849,10 +1537,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "berhampur",
@@ -1867,10 +1552,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "berhampur",
@@ -1885,10 +1567,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "berhampur",
@@ -1903,10 +1582,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "berhampur",
@@ -1921,10 +1597,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "berhampur",
@@ -1939,10 +1612,7 @@
     "via": [
       "Gaya",
       "Ranchi"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "berhampur",
@@ -1957,10 +1627,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "berhampur",
@@ -1975,10 +1642,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "berhampur",
@@ -1993,10 +1657,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "berhampur",
@@ -2011,10 +1672,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "berhampur",
@@ -2029,10 +1687,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "berhampur",
@@ -2047,10 +1702,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "berhampur",
@@ -2065,9 +1717,6 @@
     "via": [
       "Varanasi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   }
 ]

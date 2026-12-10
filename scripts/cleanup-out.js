@@ -19,23 +19,29 @@ const path = require('path');
 const OUT_DIR = path.join(__dirname, '..', 'out');
 let removedCount = 0;
 
-// Root-level .txt files that MUST be preserved (never delete these)
+// Root-level and .well-known .txt files that MUST be preserved (never delete these)
 const PRESERVE_ROOT_TXT = new Set([
   'robots.txt',
+  'llms.txt',
+  'llms-full.txt',
+  'b8e4c2a1f3d7e9b0.txt',
 ]);
 
 function cleanDir(dir, isRoot = false) {
   if (!fs.existsSync(dir)) return;
   const entries = fs.readdirSync(dir, { withFileTypes: true });
+  const isWellKnown = path.basename(dir) === '.well-known';
 
   for (const entry of entries) {
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       cleanDir(fullPath, false); // Never root after first level
     } else if (entry.name.endsWith('.txt')) {
-      // At root level: preserve robots.txt and any IndexNow key files
-      if (isRoot && (PRESERVE_ROOT_TXT.has(entry.name) || /^[a-f0-9]{32}\.txt$/.test(entry.name))) {
-        console.log(`  ✅ Preserved root-level: ${entry.name}`);
+      // Preserve robots.txt, llms.txt, llms-full.txt, .well-known/llms.txt, and 32-hex verification files
+      const keepRoot = isRoot && (PRESERVE_ROOT_TXT.has(entry.name) || /^[a-f0-9]{16,32}\.txt$/.test(entry.name));
+      const keepWellKnown = isWellKnown && entry.name === 'llms.txt';
+      if (keepRoot || keepWellKnown) {
+        console.log(`  ✅ Preserved: ${isWellKnown ? '.well-known/' : ''}${entry.name}`);
         continue;
       }
       try {
@@ -48,18 +54,29 @@ function cleanDir(dir, isRoot = false) {
   }
 }
 
-console.log('🧹 Cleaning ./out/ — removing RSC payload .txt files (preserving root-level .txt)...');
+console.log('🧹 Cleaning ./out/ — removing RSC payload .txt files (preserving robots, llms & verification .txt)...');
 cleanDir(OUT_DIR, true);
 
-// Verify robots.txt survived
-const robotsPath = path.join(OUT_DIR, 'robots.txt');
-if (!fs.existsSync(robotsPath)) {
-  console.error('❌ CRITICAL: robots.txt missing from out/ — Google cannot crawl the site!');
-  console.error('   Run: node scripts/generate-static-files.js  then  next build  again.');
-  process.exit(1);
-} else {
-  console.log('✅ robots.txt verified present in out/');
+// Verify critical crawl & AI search discovery files survived
+const requiredOutFiles = [
+  'robots.txt',
+  'llms.txt',
+  'llms-full.txt',
+  'facts.json',
+  'sitemap.xml',
+  'sitemap_index.xml',
+  path.join('.well-known', 'llms.txt'),
+  path.join('.well-known', 'facts.json'),
+];
+for (const rel of requiredOutFiles) {
+  const full = path.join(OUT_DIR, rel);
+  if (!fs.existsSync(full)) {
+    console.error(`❌ CRITICAL: ${rel} missing from out/ — AI Search / search crawler discovery degraded!`);
+    console.error('   Run: node scripts/generate-static-files.js  then  next build  again.');
+    process.exit(1);
+  }
 }
+console.log('✅ Verified robots.txt, llms.txt, llms-full.txt, facts.json, .well-known & sitemaps present in out/');
 
 const remaining = countFiles(OUT_DIR);
 console.log(`✅ Removed ${removedCount} RSC .txt files. Total files remaining: ${remaining}`);

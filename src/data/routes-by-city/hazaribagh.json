@@ -9,10 +9,7 @@
     "distance": 448,
     "duration": "8-10",
     "slug": "hazaribagh-to-kolkata",
-    "via": [],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11100
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -26,10 +23,7 @@
     "slug": "hazaribagh-to-ranchi",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -41,10 +35,7 @@
     "distance": 538,
     "duration": "10-12",
     "slug": "hazaribagh-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -56,10 +47,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "hazaribagh-to-bokaro",
-    "via": [],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 4900
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -71,10 +59,7 @@
     "distance": 90,
     "duration": "2-3",
     "slug": "hazaribagh-to-giridih",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3300,
-    "priceTempo": 4600
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -86,10 +71,7 @@
     "distance": 50,
     "duration": "1-2",
     "slug": "hazaribagh-to-ramgarh",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -103,10 +85,7 @@
     "slug": "hazaribagh-to-jamshedpur",
     "via": [
       "Bokaro Road"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -120,10 +99,7 @@
     "slug": "hazaribagh-to-dhanbad",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -137,10 +113,7 @@
     "slug": "hazaribagh-to-chatra",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -154,10 +127,7 @@
     "slug": "hazaribagh-to-koderma",
     "via": [
       "NH 2"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -171,10 +141,7 @@
     "slug": "hazaribagh-to-latehar",
     "via": [
       "Ranchi Road"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -189,10 +156,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -207,10 +171,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -225,10 +186,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "hazaribagh",
@@ -243,10 +201,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -261,10 +216,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -279,10 +231,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -297,10 +246,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -315,10 +261,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -333,10 +276,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -351,10 +291,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -369,10 +306,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -387,10 +321,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -405,10 +336,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -423,10 +351,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -441,10 +366,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -459,10 +381,7 @@
     "via": [
       "Howrah",
       "Bokaro"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "hazaribagh",
@@ -477,10 +396,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -495,10 +411,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -513,10 +426,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -531,10 +441,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -549,10 +456,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -567,10 +471,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -585,10 +486,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -603,10 +501,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -621,10 +516,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -639,10 +531,7 @@
     "via": [
       "Midnapore",
       "Bokaro"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -657,10 +546,7 @@
     "via": [
       "Bokaro",
       "Midnapore"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -675,10 +561,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -693,10 +576,7 @@
     "via": [
       "Midnapore",
       "Bokaro"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -711,10 +591,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -729,10 +606,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -747,10 +621,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -765,10 +636,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -783,10 +651,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -801,10 +666,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -819,10 +681,7 @@
     "via": [
       "Howrah",
       "Bokaro"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -837,10 +696,7 @@
     "via": [
       "Howrah",
       "Bokaro"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -855,10 +711,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -873,10 +726,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -891,10 +741,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -909,10 +756,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -927,10 +771,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -945,10 +786,7 @@
     "via": [
       "Midnapore",
       "Bokaro"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -963,10 +801,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -981,10 +816,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "hazaribagh",
@@ -999,10 +831,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1017,10 +846,7 @@
     "via": [
       "Bokaro",
       "Bardhaman"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1035,10 +861,7 @@
     "via": [
       "Dhanbad",
       "Durgapur"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1053,10 +876,7 @@
     "via": [
       "Dhanbad",
       "Durgapur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1071,10 +891,7 @@
     "via": [
       "Barasat",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1089,10 +906,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1107,10 +921,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1125,10 +936,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1143,10 +951,7 @@
     "via": [
       "Bardhaman",
       "Bokaro"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1161,10 +966,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1179,10 +981,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1197,10 +996,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1215,10 +1011,7 @@
     "via": [
       "Dhanbad",
       "Durgapur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1233,10 +1026,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1251,10 +1041,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1269,10 +1056,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1287,10 +1071,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1305,10 +1086,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1323,10 +1101,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1341,10 +1116,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1359,10 +1131,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1377,10 +1146,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1394,10 +1160,7 @@
     "slug": "hazaribagh-to-rourkela",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1411,10 +1174,7 @@
     "slug": "hazaribagh-to-sambalpur",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1429,10 +1189,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1447,10 +1204,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1465,10 +1219,7 @@
     "via": [
       "Ranchi",
       "Cuttack"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1483,10 +1234,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1501,10 +1249,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1519,10 +1264,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1537,10 +1279,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1555,10 +1294,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1572,10 +1308,7 @@
     "slug": "hazaribagh-to-jharsuguda",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1590,10 +1323,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1608,10 +1338,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1626,10 +1353,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1641,10 +1365,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "hazaribagh-to-deoghar",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1656,10 +1377,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "hazaribagh-to-palamu",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1671,10 +1389,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "hazaribagh-to-netarhat",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1686,10 +1401,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "hazaribagh-to-betla",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1704,10 +1416,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1722,10 +1431,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1740,10 +1446,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1758,10 +1461,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1776,10 +1476,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1794,10 +1491,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1811,10 +1505,7 @@
     "slug": "hazaribagh-to-khunti",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1828,10 +1519,7 @@
     "slug": "hazaribagh-to-gumla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1845,10 +1533,7 @@
     "slug": "hazaribagh-to-simdega",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1860,10 +1545,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "hazaribagh-to-lohardaga",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1878,10 +1560,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1896,10 +1575,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1914,10 +1590,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1931,10 +1604,7 @@
     "slug": "hazaribagh-to-patna",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 3300,
-    "priceSuv": 4200,
-    "priceTempo": 5600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1946,10 +1616,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "hazaribagh-to-gaya",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1961,10 +1628,7 @@
     "distance": 125,
     "duration": "2-3",
     "slug": "hazaribagh-to-bodh-gaya",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "hazaribagh",
@@ -1978,10 +1642,7 @@
     "slug": "hazaribagh-to-nalanda",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "hazaribagh",
@@ -1995,10 +1656,7 @@
     "slug": "hazaribagh-to-rajgir",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "hazaribagh",
@@ -2013,10 +1671,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "hazaribagh",
@@ -2030,10 +1685,7 @@
     "slug": "hazaribagh-to-varanasi",
     "via": [
       "Gaya"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "hazaribagh",
@@ -2048,9 +1700,6 @@
     "via": [
       "Varanasi",
       "Gaya"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   }
 ]

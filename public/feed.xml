@@ -2,23 +2,68 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>NK Cab & Taxi — Travel Blog</title>
-    <link>https://www.nkcabtaxi.com/blog</link>
-    <description>Travel guides, route tips, fare charts, and cab booking guides from NK Cab & Taxi. Expert advice for cab travel in Kolkata, Ranchi, Jamshedpur, and 80+ cities across East India.</description>
+    <link>https://www.nkcabtaxi.com/blog/</link>
+    <description>Travel guides, route tips, fare guides, and cab booking guides from NK Cab & Taxi. Expert advice for cab travel in Kolkata, Ranchi, Jamshedpur, and 80+ cities across East India.</description>
     <language>en-IN</language>
     <managingEditor>nkcabtaxi@gmail.com (NK Cab & Taxi)</managingEditor>
     <webMaster>nkcabtaxi@gmail.com (NK Cab & Taxi)</webMaster>
-    <lastBuildDate>Wed, 11 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:01:59 GMT</lastBuildDate>
     <atom:link href="https://www.nkcabtaxi.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
-      <url>https://www.nkcabtaxi.com/logo.webp</url>
+      <url>https://www.nkcabtaxi.com/logo.png</url>
       <title>NK Cab & Taxi</title>
-      <link>https://www.nkcabtaxi.com</link>
+      <link>https://www.nkcabtaxi.com/</link>
     </image>
     
     <item>
+      <title><![CDATA[How One-Way Drop Cabs Work in East India — Zero Return Fare Explained (2026)]]></title>
+      <link>https://www.nkcabtaxi.com/blog/how-one-way-drop-taxi-works-east-india/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/how-one-way-drop-taxi-works-east-india/</guid>
+      <description><![CDATA[Understand how one-way intercity taxis eliminate empty return-trip charges across West Bengal, Jharkhand, Odisha & Bihar without sacrificing AC fleet quality.]]></description>
+      <category>Guide</category>
+      <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
+      <author>nkcabtaxi@gmail.com (NK Cab & Taxi)</author>
+    </item>
+    <item>
+      <title><![CDATA[Howrah & Sealdah Railway Station Cab Pickup Guide — Avoiding Touts & Delays (2026)]]></title>
+      <link>https://www.nkcabtaxi.com/blog/howrah-sealdah-railway-station-pickup-cab-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/howrah-sealdah-railway-station-pickup-cab-guide/</guid>
+      <description><![CDATA[Step-by-step guide for booking hassle-free pre-confirmed AC cabs from Howrah Junction, Sealdah, and Santragachi stations in Kolkata at any hour.]]></description>
+      <category>Guide</category>
+      <pubDate>Sun, 28 Jun 2026 00:00:00 GMT</pubDate>
+      <author>nkcabtaxi@gmail.com (NK Cab & Taxi)</author>
+    </item>
+    <item>
+      <title><![CDATA[Patna, Bodh Gaya, Rajgir & Nalanda Cab Circuit — Complete Travel Guide (2026)]]></title>
+      <link>https://www.nkcabtaxi.com/blog/patna-bodh-gaya-rajgir-nalanda-cab-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/patna-bodh-gaya-rajgir-nalanda-cab-guide/</guid>
+      <description><![CDATA[How to plan the Bihar heritage and Buddhist circuit connecting Patna, Nalanda University ruins, Rajgir Glass Bridge & Mahabodhi Temple in Bodh Gaya by private AC cab.]]></description>
+      <category>Travel Guide</category>
+      <pubDate>Thu, 25 Jun 2026 00:00:00 GMT</pubDate>
+      <author>nkcabtaxi@gmail.com (NK Cab & Taxi)</author>
+    </item>
+    <item>
+      <title><![CDATA[Bhubaneswar, Puri & Konark Golden Triangle by Cab — Itinerary & Timing Guide (2026)]]></title>
+      <link>https://www.nkcabtaxi.com/blog/bhubaneswar-puri-konark-golden-triangle-cab-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/bhubaneswar-puri-konark-golden-triangle-cab-guide/</guid>
+      <description><![CDATA[Complete road guide to covering Odisha’s Golden Triangle (Bhubaneswar, Konark Sun Temple, Chandrabhaga, Marine Drive & Puri Jagannath Temple) with an AC cab.]]></description>
+      <category>Route Guide</category>
+      <pubDate>Mon, 22 Jun 2026 00:00:00 GMT</pubDate>
+      <author>nkcabtaxi@gmail.com (NK Cab & Taxi)</author>
+    </item>
+    <item>
+      <title><![CDATA[Kolkata to Jamshedpur Cab on NH 16 — Highway Guide, Stops & Booking Tips (2026)]]></title>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-to-jamshedpur-nh16-highway-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-jamshedpur-nh16-highway-guide/</guid>
+      <description><![CDATA[Practical driver-level guide for travelling by cab between Kolkata and Jamshedpur (Tatanagar) over NH 16 — Kharagpur bypass, Kolaghat halts, CCU airport drops & one-way booking.]]></description>
+      <category>Route Guide</category>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+      <author>nkcabtaxi@gmail.com (NK Cab & Taxi)</author>
+    </item>
+    <item>
       <title><![CDATA[Monsoon Cab Travel in East India — What to Expect & How to Plan Smart (2026)]]></title>
-      <link>https://www.nkcabtaxi.com/blog/monsoon-road-trip-east-india-tips</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/monsoon-road-trip-east-india-tips</guid>
+      <link>https://www.nkcabtaxi.com/blog/monsoon-road-trip-east-india-tips/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/monsoon-road-trip-east-india-tips/</guid>
       <description><![CDATA[NK Cab & Taxi's honest guide to cab travel in West Bengal, Jharkhand, and Odisha during monsoon season. Route-specific risks, safety measures, and which trips to avoid vs which are fine.]]></description>
       <category>Travel Guide</category>
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
@@ -26,8 +71,8 @@
     </item>
     <item>
       <title><![CDATA[Ranchi to East India Cities — Complete Cab Route Guide 2026]]></title>
-      <link>https://www.nkcabtaxi.com/blog/ranchi-to-east-india-cab-guide</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/ranchi-to-east-india-cab-guide</guid>
+      <link>https://www.nkcabtaxi.com/blog/ranchi-to-east-india-cab-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/ranchi-to-east-india-cab-guide/</guid>
       <description><![CDATA[NK Cab & Taxi's guide to cab routes from Ranchi to Kolkata, Jamshedpur, Dhanbad, Patna, Bhubaneswar & Deoghar. Distances, fares, road conditions, and booking.]]></description>
       <category>Route Guide</category>
       <pubDate>Fri, 15 May 2026 00:00:00 GMT</pubDate>
@@ -35,8 +80,8 @@
     </item>
     <item>
       <title><![CDATA[NK Cab & Taxi vs OLA/Uber in Kolkata — 7 Real Differences That Matter (2026)]]></title>
-      <link>https://www.nkcabtaxi.com/blog/nk-cab-vs-ola-uber-kolkata</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/nk-cab-vs-ola-uber-kolkata</guid>
+      <link>https://www.nkcabtaxi.com/blog/nk-cab-vs-ola-uber-kolkata/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/nk-cab-vs-ola-uber-kolkata/</guid>
       <description><![CDATA[An honest comparison of NK Cab & Taxi versus OLA and Uber in Kolkata. Pricing, reliability, surge scenarios, driver quality, and which works better for which situation.]]></description>
       <category>Guide</category>
       <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
@@ -44,8 +89,8 @@
     </item>
     <item>
       <title><![CDATA[Kolkata Cab Service Guide 2026 — How to Book, Pricing & What to Expect]]></title>
-      <link>https://www.nkcabtaxi.com/blog/complete-guide-cab-service-kolkata</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/complete-guide-cab-service-kolkata</guid>
+      <link>https://www.nkcabtaxi.com/blog/complete-guide-cab-service-kolkata/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/complete-guide-cab-service-kolkata/</guid>
       <description><![CDATA[NK Cab & Taxi's insider guide to booking a cab in Kolkata — honest pricing breakdown, best booking method, which areas get fastest service, and how to avoid overpaying.]]></description>
       <category>Guide</category>
       <pubDate>Wed, 15 Apr 2026 00:00:00 GMT</pubDate>
@@ -53,8 +98,8 @@
     </item>
     <item>
       <title><![CDATA[Kolkata to Darjeeling Cab — What Nobody Tells You About This Trip (2026)]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-to-darjeeling-road-trip-guide</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-darjeeling-road-trip-guide</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-to-darjeeling-road-trip-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-darjeeling-road-trip-guide/</guid>
       <description><![CDATA[The real driver's-eye guide to Kolkata–Darjeeling by cab. NK Cab & Taxi's route insights, toll breakdown, best pit stops, hill driving tips, and exact 2026 fares.]]></description>
       <category>Route Guide</category>
       <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
@@ -62,8 +107,8 @@
     </item>
     <item>
       <title><![CDATA[How NK Cab & Taxi Does Kolkata Airport Pickups — CCU Transfer Guide 2026]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-airport-cab-service-guide</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-airport-cab-service-guide</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-airport-cab-service-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-airport-cab-service-guide/</guid>
       <description><![CDATA[Our exact process for CCU airport pickups in Kolkata. Flight tracking, meeting point, terminal nuances, and why fixed-rate airport cabs beat app-based options every time.]]></description>
       <category>Guide</category>
       <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
@@ -71,8 +116,8 @@
     </item>
     <item>
       <title><![CDATA[Weekend Trips from Kolkata by Cab — 10 Real Recommendations with 2026 Fares]]></title>
-      <link>https://www.nkcabtaxi.com/blog/best-weekend-trips-from-kolkata</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/best-weekend-trips-from-kolkata</guid>
+      <link>https://www.nkcabtaxi.com/blog/best-weekend-trips-from-kolkata/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/best-weekend-trips-from-kolkata/</guid>
       <description><![CDATA[Actual weekend trip recommendations from NK Cab & Taxi drivers who run these routes weekly. Real distances, honest road conditions, correct 2026 fares, and departure timing advice.]]></description>
       <category>Travel Guide</category>
       <pubDate>Sun, 05 Apr 2026 00:00:00 GMT</pubDate>
@@ -80,8 +125,8 @@
     </item>
     <item>
       <title><![CDATA[Kolkata to Puri Cab 2026 — The Complete Pilgrim & Tourist Route Guide]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-to-puri-cab-jagannath-temple</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-puri-cab-jagannath-temple</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-to-puri-cab-jagannath-temple/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-puri-cab-jagannath-temple/</guid>
       <description><![CDATA[NK Cab & Taxi's route-level guide for Kolkata to Puri by cab. Toll breakdown, Jagannath temple visiting tips, Konark timing, Chilika boat advance booking info, and 2026 fares.]]></description>
       <category>Route Guide</category>
       <pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
@@ -89,8 +134,8 @@
     </item>
     <item>
       <title><![CDATA[Wedding Car Rental in Kolkata — What to Book, When, and at What Price (2026)]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-wedding-car-rental-guide</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-wedding-car-rental-guide</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-wedding-car-rental-guide/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-wedding-car-rental-guide/</guid>
       <description><![CDATA[NK Cab & Taxi's practical guide to booking wedding cars in Kolkata. Baraat vs vidaai requirements, decoration types, fleet planning for guest transport, and wedding season timing.]]></description>
       <category>Service Guide</category>
       <pubDate>Wed, 25 Mar 2026 00:00:00 GMT</pubDate>
@@ -98,8 +143,8 @@
     </item>
     <item>
       <title><![CDATA[Kolkata to Digha Cab — Road Conditions, Timing, Beaches & 2026 Fare Chart]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-to-digha-road-trip</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-digha-road-trip</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-to-digha-road-trip/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-digha-road-trip/</guid>
       <description><![CDATA[The driver's guide to Kolkata–Digha by cab. Route advice, exact toll amounts, which beaches to visit in what order, monsoon considerations, and 2026 prices.]]></description>
       <category>Route Guide</category>
       <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
@@ -107,8 +152,8 @@
     </item>
     <item>
       <title><![CDATA[How to Set Up Corporate Cab Service in Kolkata — A Business Owner's Guide]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-corporate-car-rental</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-corporate-car-rental</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-corporate-car-rental/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-corporate-car-rental/</guid>
       <description><![CDATA[The practical guide to corporate car rental in Kolkata from NK Cab & Taxi — monthly contracts, GST invoice process, SLA expectations, and how to structure employee transport.]]></description>
       <category>Service Guide</category>
       <pubDate>Sun, 15 Mar 2026 00:00:00 GMT</pubDate>
@@ -116,8 +161,8 @@
     </item>
     <item>
       <title><![CDATA[Kolkata to Siliguri by Cab — NH12 Route Guide, Timing, Fares & Onward Connections (2026)]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-to-siliguri-cab-nh12</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-siliguri-cab-nh12</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-to-siliguri-cab-nh12/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-to-siliguri-cab-nh12/</guid>
       <description><![CDATA[Complete guide to Kolkata–Siliguri cab trip via NH12. Real road conditions, best departure time, halt recommendations, onward connections to Darjeeling & Gangtok, and 2026 fares.]]></description>
       <category>Route Guide</category>
       <pubDate>Tue, 10 Mar 2026 00:00:00 GMT</pubDate>
@@ -125,8 +170,8 @@
     </item>
     <item>
       <title><![CDATA[Kolkata Cab Fare Chart 2026 — Local, Outstation, Airport Rates with No Hidden Charges]]></title>
-      <link>https://www.nkcabtaxi.com/blog/kolkata-local-taxi-fare-chart</link>
-      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-local-taxi-fare-chart</guid>
+      <link>https://www.nkcabtaxi.com/blog/kolkata-local-taxi-fare-chart/</link>
+      <guid isPermaLink="true">https://www.nkcabtaxi.com/blog/kolkata-local-taxi-fare-chart/</guid>
       <description><![CDATA[Complete and transparent cab fare chart for Kolkata in 2026 from NK Cab & Taxi. Local packages, per-km outstation rates, airport transfer fares, and exactly what's included vs extra.]]></description>
       <category>Guide</category>
       <pubDate>Thu, 05 Mar 2026 00:00:00 GMT</pubDate>

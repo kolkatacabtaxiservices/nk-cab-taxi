@@ -1,89 +1,6 @@
 import citiesData from '@/data/cities.json';
 import fleetData from '@/data/fleet.json';
 import toursData from '@/data/tours.json';
-import stateFaresData from '@/data/state-fares.json';
-
-// ═══════════════════════════════════════════════
-// STATE FARE TYPES
-// ═══════════════════════════════════════════════
-export interface VehicleRate {
-  pricePerKm: number;           // per-km rate (outstation / short trip base)
-  baseFare: number;             // base fare / local package price
-  minKm: number;                // minimum km billing per day
-  driverAllowance: number;      // daily driver / night allowance
-  // Optional two-tier fields (Odisha-style)
-  label?: string;
-  shortDistanceThreshold?: number;
-  longDistancePerKm?: number;
-  longDistanceMinKm?: number;
-  nightCharge?: number;
-  // Optional WB-specific fields
-  extraKmRate?: number;         // extra km rate beyond package
-  extraHourRate?: number;       // extra hour rate beyond package
-  cityTransfer?: number;        // city transfer flat rate (up to 60km)
-  tollInclusive?: boolean;      // true = toll included in outstation fare
-  notes?: string;               // vehicle-level note
-}
-
-export interface StateFares {
-  sedan: VehicleRate;
-  suv: VehicleRate;
-  innova: VehicleRate;
-  tempo: VehicleRate;
-  luxury: VehicleRate;
-  // Optional extended vehicle types
-  crysta?: VehicleRate;
-  tempo17?: VehicleRate;
-  tempo25?: VehicleRate;
-  tempo26?: VehicleRate;
-  localPackages: { name: string; sedan: number; suv: number; innova: number; tempo: number; [key: string]: number | string }[];
-  airportTransfer: { sedan: number; suv: number; innova: number };
-  displayRate: string;
-  notes?: string[];
-}
-
-// Returns state-specific fare rates. Falls back to 'default' for unknown states.
-export function getStateFares(stateSlug: string): StateFares {
-  const fares = stateFaresData as Record<string, StateFares>;
-  return fares[stateSlug] ?? fares['default'];
-}
-
-// Returns just the per-km display string for a state (e.g. '₹12/km')
-export function getStateDisplayRate(stateSlug: string): string {
-  return getStateFares(stateSlug).displayRate;
-}
-
-// Returns display-ready price labels for a state — use this in all pages
-export function getStatePriceLabels(stateSlug: string) {
-  const f = getStateFares(stateSlug);
-  return {
-    sedanRate: f.sedan.pricePerKm,
-    suvRate: f.suv.pricePerKm,
-    innovaRate: f.innova.pricePerKm,
-    crystaRate: f.crysta?.pricePerKm ?? f.innova.pricePerKm,
-    tempoRate: f.tempo.pricePerKm,
-    sedanPerKm: `₹${f.sedan.pricePerKm}/km`,
-    suvPerKm: `₹${f.suv.pricePerKm}/km`,
-    innovaPerKm: `₹${f.innova.pricePerKm}/km`,
-    crystaPerKm: `₹${f.crysta?.pricePerKm ?? f.innova.pricePerKm}/km`,
-    tempoPerKm: `₹${f.tempo.pricePerKm}/km`,
-    airportSedan: `₹${f.airportTransfer.sedan}`,
-    airportSuv: `₹${f.airportTransfer.suv}`,
-    airportInnova: `₹${f.airportTransfer.innova}`,
-    airportSedanNum: f.airportTransfer.sedan,
-    airportSuvNum: f.airportTransfer.suv,
-    airportInnovaNum: f.airportTransfer.innova,
-    localPkgName: f.localPackages[0]?.name ?? '8 Hours / 80 KM',
-    localPkgSedan: f.localPackages[0]?.sedan ?? 2200,
-    localPkgSuv: f.localPackages[0]?.suv ?? 2700,
-    localPkgInnova: f.localPackages[0]?.innova ?? 2900,
-    localPkgTempo: f.localPackages[0]?.tempo ?? 3700,
-    displayRate: f.displayRate,
-    driverAllowance: f.sedan.driverAllowance,
-    minKm: f.sedan.minKm,
-    fares: f,  // full fares object for advanced usage
-  };
-}
 
 export interface City {
   name: string;
@@ -118,9 +35,6 @@ export interface Route {
   duration: string;
   slug: string;
   via: string[];
-  priceSaloon: number;
-  priceSuv: number;
-  priceTempo: number;
 }
 
 const states = citiesData as Record<string, StateData>;
@@ -186,10 +100,6 @@ export function getVehicleSlugs(): string[] {
   return VEHICLE_SLUGS as unknown as string[];
 }
 
-export function getLocalPackages() {
-  return fleetData.localPackages;
-}
-
 export function getServices() {
   return fleetData.services;
 }
@@ -211,6 +121,10 @@ export const BUSINESS = {
   foundYear: 2019,
   gbpLink: 'https://g.page/r/CVj0IXiBoX-NEBM/review',
   gbpReviewLink: 'https://g.page/r/CVj0IXiBoX-NEBM/review',
+  externalSameAs: (process.env.NEXT_PUBLIC_SOCIAL_PROFILES || '')
+    .split(',')
+    .map(url => url.trim())
+    .filter(url => /^https?:\/\//i.test(url)),
   states: ['West Bengal', 'Jharkhand', 'Odisha', 'Bihar', 'Uttar Pradesh'],
   hubs: ['Kolkata', 'Ranchi', 'Bhubaneswar', 'Jamshedpur', 'Patna'],
 };
@@ -236,7 +150,6 @@ export interface Tour {
   highlights: string[];
   description: string;
   itinerary: TourItinerary[];
-  pricing: { sedan: number; suv: number; tempo: number };
   included: string[];
   excluded: string[];
 }

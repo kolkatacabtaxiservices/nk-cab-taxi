@@ -218,12 +218,11 @@ This site is built with **comprehensive Technical SEO** out of the box:
 
 ### Structured Data (Schema.org JSON-LD)
 - ✅ `LocalBusiness` with AggregateRating (4.8★, 5000 reviews)
-- ✅ `TaxiService` with detailed pricing
+- ✅ `TaxiService` with service and contact details
 - ✅ `FAQPage` on every page (city, route, vehicle, fleet, blog)
 - ✅ `BreadcrumbList` for full navigation hierarchy
 - ✅ `ItemList` for route listings
-- ✅ `Product` + `UnitPriceSpecification` on vehicle pages
-- ✅ `OfferCatalog` on city and fleet pages
+- ✅ `Service` and `ItemList` schemas for vehicle and fleet pages
 - ✅ `Article` on all blog posts
 - ✅ `SitelinksSearchBox` on homepage
 - ✅ `ServiceArea` covering 5 states

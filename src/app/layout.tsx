@@ -1,39 +1,48 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Fraunces, Manrope, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingButtons from '@/components/FloatingButtons';
 import ScrollToTop from '@/components/ScrollToTop';
+import AiSearchAnalytics from '@/components/AiSearchAnalytics';
 import { BUSINESS } from '@/lib/data';
-import { generateLocalBusinessSchema, generateOrganizationSchema, generateWebsiteSchema, generateTaxiServiceSchema, generateHowToBookSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateLocalBusinessSchema, generateOrganizationSchema, generateBrandSchema, generateWebsiteSchema, generateTaxiServiceSchema, generateHowToBookSchema } from '@/lib/seo';
 
-const inter = Inter({
+// Body / UI face — Manrope (warm geometric, distinctly not the generic Inter look)
+const manrope = Manrope({
   subsets: ['latin'],
-  // 'swap' shows text immediately in fallback font then swaps to Inter once loaded.
-  // This improves FCP and LCP vs 'optional' which can hide text until font arrives.
   display: 'swap',
   variable: '--font-inter',
   preload: true,
-  adjustFontFallback: true, // reduces CLS by matching fallback metrics to Inter
+  adjustFontFallback: true,
 });
 
-const plusJakarta = Plus_Jakarta_Sans({
+// Display face — Fraunces (high-contrast editorial serif with character)
+const fraunces = Fraunces({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
   display: 'swap',
   variable: '--font-heading',
+  preload: true,
+});
+
+// Micro-label / signage face — JetBrains Mono (wayfinding, ticket stubs, eyebrows)
+const jetbrains = JetBrains_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '700'],
+  display: 'swap',
+  variable: '--font-mono',
   preload: true,
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.domain),
   title: {
-    default: 'NK Cab & Taxi Kolkata | One-Way Drop ₹12/km | Outstation & Airport Taxi Since 2019',
+    default: 'NK Cab & Taxi Kolkata | One-Way Drop Taxi Specialist | Outstation & Airport Taxi Since 2019',
     template: '%s | NK Cab & Taxi',
   },
-  description: `NK Cab & Taxi — East India's one-way drop taxi specialist since 2019. Kolkata outstation ₹12/km | Airport taxi ₹1,800 | Local 4hr ₹1,800. Police-verified drivers, AC Innova Crysta, Ertiga, Dzire. 4.8★ rated. No surge ever. Call ${BUSINESS.phone}`,
+  description: `NK Cab & Taxi — East India's one-way drop taxi specialist since 2019. Kolkata outstation cabs | Airport transfers | Local 4hr hire. Police-verified drivers, AC Innova Crysta, Ertiga, Dzire. 4.8★ rated. No surge ever. Call ${BUSINESS.phone}`,
   // keywords meta tag intentionally removed — Google has ignored it since 2009
   // and a long list signals keyword stuffing. Page-level metadata handles targeting.
   authors: [{ name: BUSINESS.name, url: BUSINESS.domain }],
@@ -55,16 +64,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'NK Cab & Taxi | One-Way Drop ₹12/km | East India Outstation Specialist 2019',
+    title: 'NK Cab & Taxi | One-Way Drop Taxi Specialist | East India Since 2019',
     description: `East India one-way drop specialist since 2019. Kolkata airport taxi, outstation to Darjeeling, Puri, Ranchi. AC Innova Crysta, Ertiga, Sedan. No surge 24/7. Call ${BUSINESS.phone}`,
     images: [`${BUSINESS.domain}/herobanner.webp`],
   },
-  alternates: {
-    languages: {
-      'en-IN': BUSINESS.domain,
-      'x-default': BUSINESS.domain,
-    },
-  },
+  // Page-level metadata declares self-referencing canonicals (and homepage sets hreflang)
   robots: {
     index: true,
     follow: true,
@@ -113,23 +117,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const localBusinessSchema = generateLocalBusinessSchema();
   const orgSchema = generateOrganizationSchema();
+  const brandSchema = generateBrandSchema();
   const websiteSchema = generateWebsiteSchema();
   const taxiServiceSchema = generateTaxiServiceSchema();
   const howToBookSchema = generateHowToBookSchema();
-  const speakableSchema = generateSpeakableSchema();
-
-  // BreadcrumbList for homepage — signals site hierarchy to Google
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${BUSINESS.domain}/` },
-      { '@type': 'ListItem', position: 2, name: 'Services', item: `${BUSINESS.domain}/services/` },
-      { '@type': 'ListItem', position: 3, name: 'Routes', item: `${BUSINESS.domain}/routes/` },
-      { '@type': 'ListItem', position: 4, name: 'Fleet', item: `${BUSINESS.domain}/fleet/` },
-      { '@type': 'ListItem', position: 5, name: 'Tours', item: `${BUSINESS.domain}/tours/` },
-    ],
-  };
 
   // ItemList of services — eligible for Google\'s "Sitelinks" and rich results
   const servicesItemList = {
@@ -148,7 +139,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   };
 
   return (
-    <html lang="en-IN" dir="ltr" className={inter.variable} suppressHydrationWarning>
+    <html lang="en-IN" dir="ltr" className={`${manrope.variable} ${fraunces.variable} ${jetbrains.variable}`} suppressHydrationWarning>
       <head>
         {/* Google Tag Manager — GTM-5VKP87LN */}
         <Script
@@ -193,31 +184,28 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* ═══ CRITICAL: Preload LCP hero image ═══
             This eliminates the 2,000ms "Element render delay" in PageSpeed.
             Without this, browser waits for React hydration before discovering the image. */}
-        <link rel="preload" as="image" type="image/webp" href="/herobanner.webp" fetchPriority="high" />
+        <link rel="preload" as="image" type="image/webp" href="/herobanner1.webp" fetchPriority="high" />
         
         {/* Content-Language for SEO */}
         <meta httpEquiv="Content-Language" content="en-IN" />
         {/* hrefLang is handled per-page via Next.js metadata.alternates — not here */}
         
         {/* PWA & Theme */}
-        <meta name="theme-color" content="#FF6B00" />
+        <meta name="theme-color" content="#9f1239" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <meta name="apple-mobile-web-app-title" content="NK Cab" />
 
-
-        
-        {/* Geo meta — critical for 'cab near me Kolkata' Local Pack ranking */}
-        <meta name="geo.region" content="IN-WB" />
-        <meta name="geo.placename" content="Kolkata, West Bengal, India" />
-        <meta name="geo.position" content="22.5726;88.3639" />
-        <meta name="ICBM" content="22.5726, 88.3639" />
-
         {/* GMB Integration — update with your GBP link */}
         <link rel="me" href={BUSINESS.gbpLink} />
         <link rel="author" href={BUSINESS.gbpLink} />
+        <link rel="alternate" type="text/plain" title="LLMs Ground Truth" href="/llms.txt" />
+        <link rel="alternate" type="text/plain" title="Well-Known LLMs Ground Truth" href="/.well-known/llms.txt" />
+        <link rel="alternate" type="application/json" title="Verified Taxi Operations Facts" href="/facts.json" />
+        <link rel="alternate" type="application/rss+xml" title="NK Cab & Taxi — East India Travel Guides RSS" href="/feed.xml" />
+        <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap_index.xml" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
@@ -225,6 +213,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(brandSchema) }}
         />
         <script
           type="application/ld+json"
@@ -240,18 +232,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-        />
-        <script
-          type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesItemList) }}
         />
       </head>
-      <body className={`${inter.variable} ${plusJakarta.variable} ${inter.className} font-sans antialiased`} suppressHydrationWarning>
+      <body className={`${manrope.className} antialiased`} suppressHydrationWarning>
         {/* Google Tag Manager (noscript) — required fallback for browsers with JS disabled */}
         <noscript>
           <iframe
@@ -262,11 +246,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           />
         </noscript>
         {/* End Google Tag Manager (noscript) */}
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2.5 focus:rounded-lg focus:bg-[#9f1239] focus:text-white focus:font-bold focus:text-xs focus:uppercase focus:tracking-wider focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
         <Header />
-        <main className="min-h-screen">{children}</main>
+        <main id="main-content" tabIndex={-1} className="min-h-screen focus:outline-none">{children}</main>
         <Footer />
         <FloatingButtons />
         <ScrollToTop />
+        <AiSearchAnalytics />
       </body>
     </html>
   );

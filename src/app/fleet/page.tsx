@@ -1,36 +1,50 @@
-﻿import Image from 'next/image';
+import Image from 'next/image';
 import Link from 'next/link';
-import { Phone, Shield, Star, CheckCircle, Clock, Car, Users, Briefcase, Fuel, Gauge } from 'lucide-react';
+import { Phone, Shield, Star, CheckCircle, Clock, Car, Users, Briefcase, Fuel, Gauge, ArrowRight } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import FAQSection from '@/components/FAQSection';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
+import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
+import GeoCitationBlock from '@/components/GeoCitationBlock';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
+import LuggageCapacityEstimator from '@/components/LuggageCapacityEstimator';
+import BookingForm from '@/components/BookingForm';
 
 import { BUSINESS, getVehicles } from '@/lib/data';
-import { generateFleetOfferCatalogSchema, generateBreadcrumbSchema, generateFaqSchema } from '@/lib/seo';
+import { generateFleetSchema, generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
+import { FLEET_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata = {
-  title: `Car Rental Kolkata With Driver | Innova ₹18/km, Sedan ₹12/km, Tempo ₹22/km — NK Cab & Taxi`,
-  description: `Driver-included car rental in Kolkata. No surge, no self-drive stress. Innova Crysta ₹18/km | Sedan ₹12/km | Tempo Traveller ₹22/km. AC fleet for local, airport & outstation. Call ${BUSINESS.phone}`,
+  title: `Car Rental Kolkata With Driver | Innova, Sedan & SUV`,
+  description: `Book chauffeur-driven car rental in Kolkata with zero surge pricing. Clean AC Dzire, Ertiga, Innova Crysta & Tempo Traveller for local, airport & outstation rides. Call ${BUSINESS.phone}.`,
   openGraph: {
-    title: `Kolkata Car Rental With Driver — Innova, Ertiga, Sedan | NK Cab & Taxi`,
-    description: `Driver-included rentals. No surge. AC fleet in Kolkata, Ranchi & 80+ cities. Innova ₹18/km | Sedan ₹12/km. Call ${BUSINESS.phone}`,
+    title: `Car Rental Kolkata With Driver — Innova, Ertiga, Sedan | ${BUSINESS.name}`,
+    description: `Chauffeur-driven AC fleet in Kolkata, Ranchi & 80+ cities. No surge pricing, verified drivers. WhatsApp or call ${BUSINESS.phone}.`,
     type: 'website',
     siteName: 'NK Cab & Taxi',
-    url: `${BUSINESS.domain}/fleet`,
+    url: `${BUSINESS.domain}/fleet/`,
     locale: 'en_IN',
     images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi Fleet — Innova Crysta, Ertiga, Dzire, Tempo Traveller' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Car Rental Kolkata | Innova ₹18/km | Sedan ₹12/km — NK Cab & Taxi`,
+    title: `Car Rental Kolkata | NK Cab & Taxi`,
     description: `Driver-included. AC fleet. No surge. Kolkata, Ranchi, 80+ cities. Call ${BUSINESS.phone}`,
     images: [`${BUSINESS.domain}/herobanner.webp`],
   },
   alternates: { canonical: `${BUSINESS.domain}/fleet/` },
   other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
+};
+
+const ACCENT: Record<string, string> = {
+  sedan: '#9f1239',
+  suv: '#f59e0b',
+  tempo: '#1f8a54',
+  luxury: '#14312c',
+  wedding: '#b23a6b',
 };
 
 export default function FleetPage() {
@@ -39,278 +53,206 @@ export default function FleetPage() {
   const faqs = [
     { question: 'How does NK Cab & Taxi differ from self-drive rental platforms like Zoomcar?', answer: `NK Cab & Taxi provides driver-included car rental — you don't drive, you travel. Our drivers know every route across East India, handle tolls and fuel, and you reach your destination without the stress of unfamiliar roads. Unlike self-drive platforms, we operate 24/7, include driver accommodation for outstation trips, and offer no surge pricing. Call ${BUSINESS.phone} for bookings.` },
     { question: 'How many vehicles does NK Cab & Taxi have in its fleet?', answer: `Our active fleet covers: 12+ Sedans (Swift Dzire, Honda Amaze), 8+ SUVs (Ertiga, Innova MUV), 6+ Premium SUVs (Innova Crysta), 4 Tempo Travellers (12-seat and 17-seat), and 2 luxury vehicles (Fortuner, high-end sedans). Fleet size varies seasonally — during Durga Puja and year-end we partner with vetted associate vehicles. All associate vehicles meet the same fitness and documentation standards. Call ${BUSINESS.phone} for current availability.` },
-    { question: 'What is the minimum booking period for a Tempo Traveller in Kolkata?', answer: `Tempo Traveller minimum booking is 8 hours/80 km for local (in-city) use at ₹5,500. For outstation, minimum 250 km/day applies (₹22/km). Our 12-seat Tempo is ideal for corporate team outings, pilgrimage groups (Gangasagar, Deoghar), school trips, and wedding guest transport. For 17-seater, add ₹2,000 to the base rate. Call ${BUSINESS.phone} — Tempo must be booked 48+ hours in advance.` },
+    { question: 'What is the minimum booking period for a Tempo Traveller in Kolkata?', answer: `Tempo Traveller bookings start at 8 hours / 80 km for local Kolkata travel and a 250 km daily minimum for outstation trips. Our 12-seater and 17-seater vehicles handle corporate team outings, group pilgrimages, and wedding guest transfers. Book at least 48 hours ahead on WhatsApp or call ${BUSINESS.phone} for a custom quotation.` },
     { question: 'How often are NK Cab & Taxi vehicles serviced?', answer: `Every vehicle in our fleet undergoes: (1) Pre-trip inspection by driver before each booking, (2) Monthly servicing at authorized service centres (Honda, Maruti, Toyota ASS), (3) Quarterly RTO fitness certificate renewal for commercial vehicles, (4) Annual insurance renewal and PUC testing. Vehicles with any mechanical issue are taken off the road immediately — we do not operate compromised vehicles.` },
-    { question: 'Can I hire a Fortuner or luxury car in Kolkata for a day?', answer: `Yes. We offer Fortuner and luxury sedan rental for full-day (8hr/80km, ₹8,000+), airport transfers (₹3,500+), and multi-day outstation trips. These vehicles are available with advance booking (minimum 48 hours). Suitable for corporate client pickups, wedding car, and high-profile airport transfers. Call ${BUSINESS.phone} for luxury vehicle availability.` },
-    { question: 'Is Innova Crysta available for Kolkata to Darjeeling / long hill station routes?', answer: `Yes — Innova Crysta is our recommended vehicle for hill station routes. The Crysta's higher ground clearance, stronger AC performance at altitude, and 7-passenger capacity make it ideal for the 74-hairpin section before Darjeeling, and for routes like Kolkata–Gangtok, Kolkata–Kalimpong, and Ranchi–Netarhat. Rate: ₹18/km outstation. Full Kolkata–Darjeeling: ₹11,000 approx (596 km). Call ${BUSINESS.phone}.` },
-    { question: 'Are the vehicles non-AC option available for budget trips?', answer: `No — all NK Cab & Taxi vehicles are air-conditioned. We made a deliberate decision not to maintain non-AC vehicles: during summer months in West Bengal, Jharkhand, and Odisha (March–June, humidity peaks 85–95%), non-AC travel for 4+ hours is genuinely uncomfortable and we do not want to offer that. Our Sedan AC rate of ₹12/km is already among the most competitive in East India.` },
-    { question: 'What luggage capacity can I expect for a Kolkata to Puri family trip in an Ertiga?', answer: `The Maruti Ertiga has a 209-litre boot — fits 2 large trolley bags (28") comfortably. With 5 passengers, you'd have 3 large bags + cabin bags in the Ertiga. For 6 passengers with heavy luggage, we recommend Innova Crysta (larger boot + rear cargo area). For groups with 4+ large bags, mention luggage count at booking and we'll assign the right vehicle. Call ${BUSINESS.phone}.` },
+    { question: 'Can I hire a Fortuner or luxury car in Kolkata for a day?', answer: `Yes. Fortuner and luxury sedans are available for full-day local hire (8 hours / 80 km), CCU airport transfers, wedding functions, and multi-day outstation trips when booked at least 48 hours ahead. Message us on WhatsApp or call ${BUSINESS.phone} for vehicle availability and a tailored quote.` },
+    { question: 'Is Innova Crysta available for Kolkata to Darjeeling / long hill station routes?', answer: `Yes — Innova Crysta is our recommended vehicle for hill station routes. The Crysta's higher ground clearance, stronger AC performance at altitude, and 7-passenger capacity make it ideal for the 74-hairpin section before Darjeeling, and for routes like Kolkata–Gangtok, Kolkata–Kalimpong, and Ranchi–Netarhat. Contact us for pricing. Full Kolkata–Darjeeling approx 596 km. Call ${BUSINESS.phone}.` },
   ];
-
-  // Color schemes per vehicle type for visual variety
-  const vehicleThemes: Record<string, { gradient: string; accent: string; badge: string }> = {
-    sedan: { gradient: 'from-slate-900 via-slate-800 to-slate-900', accent: 'text-amber-400', badge: 'bg-amber-500/20 text-amber-400 border-amber-500/30' },
-    suv: { gradient: 'from-indigo-950 via-indigo-900 to-indigo-950', accent: 'text-sky-400', badge: 'bg-sky-500/20 text-sky-400 border-sky-500/30' },
-    tempo: { gradient: 'from-emerald-950 via-emerald-900 to-emerald-950', accent: 'text-emerald-400', badge: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30' },
-    luxury: { gradient: 'from-purple-950 via-purple-900 to-purple-950', accent: 'text-purple-400', badge: 'bg-purple-500/20 text-purple-400 border-purple-500/30' },
-    wedding: { gradient: 'from-rose-950 via-rose-900 to-rose-950', accent: 'text-rose-400', badge: 'bg-rose-500/20 text-rose-400 border-rose-500/30' },
-  };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFleetOfferCatalogSchema(vehicles)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFleetSchema(vehicles)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/fleet/', 'Car Rental Fleet Kolkata — Sedan, SUV, Innova & Tempo')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: 'Our Fleet', url: `${BUSINESS.domain}/fleet` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
 
-      {/* Geo meta — Kolkata primary */}
       <meta name="geo.region" content="IN-WB" />
       <meta name="geo.placename" content="Kolkata" />
       <meta name="geo.position" content="22.5726;88.3639" />
       <meta name="ICBM" content="22.5726, 88.3639" />
 
       {/* Hero */}
-      <section className="relative text-white py-16 lg:py-20 overflow-hidden">
+      <section className="relative text-white py-14 lg:py-20 overflow-hidden">
         <HeroBanner hideDots />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: 'Car Rental Fleet', href: '/fleet' }]} />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-4 mb-4">Car Rental <span className="text-gradient">Kolkata</span> — Innova, Sedan, SUV, Tempo</h1>
-          <p className="text-base md:text-lg text-gray-300 max-w-3xl">Book car rental in Kolkata from ₹12/km — Innova Crysta, Ertiga SUV, Swift Dzire Sedan & Tempo Traveller. AC, verified drivers, GPS tracked. Available 24/7 in Kolkata, Ranchi, Jamshedpur & 80+ cities.</p>
-          <div className="flex flex-wrap gap-3 mt-6">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-all text-sm md:text-base">
-              <Phone size={18} /> Book Now: {BUSINESS.phone}
-            </a>
-          </div>
+          <Breadcrumbs items={[{ name: 'Car Rental Fleet', href: '/fleet' }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Our fleet</span>
+          <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-3xl">Car rental <span className="italic text-gradient-light">Kolkata</span> — with driver</h1>
+          <p className="text-white/70 text-base md:text-lg max-w-2xl mb-7">Innova Crysta, Ertiga SUV, Swift Dzire Sedan &amp; Tempo Traveller. AC, verified drivers, GPS tracked. Available 24/7 in Kolkata, Ranchi, Jamshedpur &amp; 80+ cities.</p>
+          <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 btn-primary text-sm uppercase tracking-wider">
+            <Phone size={16} /> Book now: {BUSINESS.phoneDisplay}
+          </a>
         </div>
       </section>
 
-      {/* Trust Badges — improved mobile */}
-      <section className="py-4 md:py-6 bg-white border-b border-gray-100">
+      {/* Trust strip */}
+      <section className="py-4 bg-[#f4efe6] border-b border-[rgba(16,28,36,0.12)]">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-wrap justify-center gap-4 md:gap-6 text-xs md:text-sm text-gray-600">
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/60">
             {[
-              { icon: <Shield size={14} />, text: 'Verified Drivers' },
-              { icon: <Clock size={14} />, text: '24/7 Available' },
-              { icon: <Star size={14} />, text: '4.8★ Rating' },
-              { icon: <CheckCircle size={14} />, text: 'No Surge' },
-              { icon: <Car size={14} />, text: 'AC Fleet' },
+              { icon: <Shield size={13} />, text: 'Verified drivers' },
+              { icon: <Clock size={13} />, text: '24/7 available' },
+              { icon: <Star size={13} />, text: '4.8 rating' },
+              { icon: <CheckCircle size={13} />, text: 'No surge' },
+              { icon: <Car size={13} />, text: 'AC fleet' },
             ].map((b, i) => (
-              <div key={i} className="flex items-center gap-1.5 text-primary font-medium">{b.icon} {b.text}</div>
+              <div key={i} className="flex items-center gap-1.5 text-[#881337]">{b.icon} {b.text}</div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Fleet Cards — Premium Redesign */}
-      <section className="py-10 md:py-16 bg-gray-50">
+      {/* Fleet cards */}
+      <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="space-y-6 md:space-y-8">
+          <div className="mb-10">
+            <QuickAnswerBox
+              voiceQuery='Say: "Book an Innova Crysta or Tempo Traveller in Kolkata"'
+              question="Which chauffeur-driven cars are available in NK Cab & Taxi's fleet?"
+              answer="Choose from AC Sedans (Swift Dzire / Honda Amaze, 4 seats), Ertiga SUVs (6 seats), Toyota Innova Crysta (7 seats), Tempo Travellers (12–17 seats), and luxury vehicles (Fortuner / executive sedans). Every car is GPS-tracked, serviced monthly, and driven by a police-verified chauffeur."
+              facts={[
+                { label: 'Vehicle Classes', value: `${vehicles.length} Categories` },
+                { label: 'Group Range', value: '1 to 17 Passengers' },
+                { label: 'Climate & Safety', value: 'AC + GPS + Sanitized' },
+                { label: 'Chauffeur', value: 'Included (5+ Yrs)' },
+              ]}
+            />
+          </div>
+          <div className="max-w-2xl mb-10">
+            <span className="nk-eyebrow mb-3">The line-up</span>
+            <h2 className="nk-display text-2xl md:text-4xl text-[#101c24]">Choose your <span className="text-gradient">vehicle</span></h2>
+            <p className="text-[#14202b]/60 text-sm mt-2">Every car is air-conditioned, insured and driven by a police-verified chauffeur.</p>
+          </div>
+
+          <div className="space-y-6">
             {vehicles.map((vehicle, idx) => {
-              const theme = vehicleThemes[vehicle.id] || vehicleThemes.sedan;
-              const isEven = idx % 2 === 0;
+              const accent = ACCENT[vehicle.id] || '#9f1239';
+              const flip = idx % 2 === 1;
               return (
-                <div key={vehicle.id} className={`rounded-2xl md:rounded-3xl overflow-hidden shadow-xl bg-gradient-to-br ${theme.gradient} border border-white/10`}>
-                  <div className={`grid grid-cols-1 lg:grid-cols-2 ${isEven ? '' : 'lg:[direction:rtl]'}`}>
-                    {/* Image — Much bigger now */}
-                    <div className="relative h-56 sm:h-72 md:h-80 lg:h-[420px] overflow-hidden lg:[direction:ltr]">
-                      {/* Decorative circles */}
-                      <div className="absolute top-0 right-0 w-40 h-40 bg-white/5 rounded-full -translate-y-16 translate-x-16" />
-                      <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full translate-y-12 -translate-x-12" />
+                <article key={vehicle.id} className="nk-ticket overflow-hidden hover:shadow-[6px_6px_0_rgba(16,28,36,0.1)] transition-shadow">
+                  <div className="grid grid-cols-1 lg:grid-cols-2">
+                    <div className={`relative h-60 sm:h-72 lg:h-[380px] bg-gradient-to-br from-[#f7f1e6] to-[#ece5d6] ${flip ? 'lg:order-2' : ''}`} style={{ borderTop: `3px solid ${accent}` }}>
                       <Image
                         src={vehicle.image}
                         alt={`${vehicle.name} - ${vehicle.models.join(', ')} for rent at ${BUSINESS.name}`}
                         fill
-                        className="object-contain p-6 md:p-8 lg:p-10 drop-shadow-2xl hover:scale-105 transition-transform duration-500"
+                        className="object-contain p-6 lg:p-10"
                         sizes="(max-width: 1024px) 100vw, 50vw"
                         priority={idx < 2}
                       />
-                      {/* Price badge on image */}
-                      <div className="absolute top-4 left-4 md:top-6 md:left-6">
-                        <div className={`px-4 py-2 rounded-xl border ${theme.badge} backdrop-blur-sm font-bold text-sm md:text-base`}>
-                          ₹{vehicle.pricePerKm}<span className="text-xs font-normal opacity-80">/km</span>
-                        </div>
-                      </div>
+                      <span className="nk-mono absolute top-4 left-4 px-3 py-1 bg-[#101c24] text-white text-[10px] uppercase tracking-wider rounded">{vehicle.capacity} seats</span>
                     </div>
 
-                    {/* Content */}
-                    <div className="p-5 md:p-8 lg:p-10 lg:[direction:ltr] flex flex-col justify-center">
-                      {/* Vehicle Name */}
-                      <h2 className={`text-2xl md:text-3xl lg:text-4xl font-extrabold text-white mb-2 ${theme.accent}`}>{vehicle.name}</h2>
-                      <p className="text-gray-400 text-sm md:text-base mb-5 leading-relaxed">{vehicle.description}</p>
+                    <div className="p-6 lg:p-10">
+                      <div className="flex items-baseline gap-3 mb-1">
+                        <h2 className="nk-display text-3xl lg:text-4xl" style={{ color: accent }}>{vehicle.name}</h2>
+                      </div>
+                      <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mb-4">{vehicle.models.join(' · ')}</p>
+                      <p className="text-[#14202b]/65 text-sm leading-relaxed mb-5">{vehicle.description}</p>
 
-                      {/* Key Specs — card grid */}
                       <div className="grid grid-cols-2 gap-3 mb-5">
-                        <div className="flex items-center gap-2.5 p-3 bg-white/5 rounded-xl border border-white/10">
-                          <Users size={16} className={theme.accent} />
-                          <div>
-                            <p className="text-white text-sm font-semibold">{vehicle.capacity} Passengers</p>
-                            <p className="text-gray-500 text-xs">Max capacity</p>
+                        {[
+                          { icon: <Users size={15} />, v: `${vehicle.capacity} passengers`, l: 'Capacity' },
+                          { icon: <Briefcase size={15} />, v: `${vehicle.luggage} bags`, l: 'Luggage' },
+                          { icon: <Fuel size={15} />, v: 'AC vehicle', l: 'Climate' },
+                          { icon: <Gauge size={15} />, v: 'GPS tracked', l: 'Live location' },
+                        ].map((s, i) => (
+                          <div key={i} className="flex items-center gap-2.5 p-3 bg-[#f4efe6] rounded border border-[rgba(16,28,36,0.1)]">
+                            <span style={{ color: accent }}>{s.icon}</span>
+                            <div>
+                              <p className="text-[#101c24] text-sm font-semibold leading-tight">{s.v}</p>
+                              <p className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/40">{s.l}</p>
+                            </div>
                           </div>
-                        </div>
-                        <div className="flex items-center gap-2.5 p-3 bg-white/5 rounded-xl border border-white/10">
-                          <Briefcase size={16} className={theme.accent} />
-                          <div>
-                            <p className="text-white text-sm font-semibold">{vehicle.luggage} Bags</p>
-                            <p className="text-gray-500 text-xs">Luggage space</p>
-                          </div>
-                        </div>
-                        <div className="flex items-center gap-2.5 p-3 bg-white/5 rounded-xl border border-white/10">
-                          <Fuel size={16} className={theme.accent} />
-                          <div>
-                            <p className="text-white text-sm font-semibold">AC Vehicle</p>
-                            <p className="text-gray-500 text-xs">Climate control</p>
-                          </div>
-                        </div>
-                        <div className="flex items-center gap-2.5 p-3 bg-white/5 rounded-xl border border-white/10">
-                          <Gauge size={16} className={theme.accent} />
-                          <div>
-                            <p className="text-white text-sm font-semibold">GPS Tracked</p>
-                            <p className="text-gray-500 text-xs">Live location</p>
-                          </div>
-                        </div>
+                        ))}
                       </div>
 
-                      {/* Models */}
-                      <div className="mb-5">
-                        <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">Available Models</h3>
-                        <div className="flex flex-wrap gap-2">
-                          {vehicle.models.map((m) => (
-                            <span key={m} className="px-3 py-1.5 bg-white/10 text-white/90 text-xs font-medium rounded-lg border border-white/10">{m}</span>
-                          ))}
-                        </div>
+                      <div className="flex flex-wrap gap-1.5 mb-6">
+                        {vehicle.features.map((f) => (
+                          <span key={f} className="nk-mono inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[#14202b]/55">
+                            <CheckCircle size={11} className="text-[#1f8a54]" /> {f}
+                          </span>
+                        ))}
                       </div>
 
-                      {/* Features */}
-                      <div className="mb-6">
-                        <div className="flex flex-wrap gap-2">
-                          {vehicle.features.map((f) => (
-                            <span key={f} className="flex items-center gap-1 text-xs text-gray-400">
-                              <CheckCircle size={12} className="text-green-500" /> {f}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-
-                      {/* CTA */}
                       <div className="flex flex-col sm:flex-row gap-3">
-                        <a href={`tel:${BUSINESS.phone}`} className="flex-1 flex items-center justify-center gap-2 px-6 py-3.5 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all text-sm md:text-base">
-                          <Phone size={16} /> Book {vehicle.name}
+                        <a href={`tel:${BUSINESS.phone}`} className="nk-mono flex-1 flex items-center justify-center gap-2 px-6 py-3.5 btn-primary text-sm uppercase tracking-wider">
+                          <Phone size={15} /> Book {vehicle.name}
                         </a>
-                        <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I want to book a ${vehicle.name}. Please share availability and rates.`)}`} className="flex-1 flex items-center justify-center gap-2 px-6 py-3.5 bg-green-500/20 text-green-400 border border-green-500/30 font-bold rounded-xl hover:bg-green-500/30 transition-all text-sm md:text-base">
-                          💬 WhatsApp
+                        <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I want to book a ${vehicle.name}. Please share availability and rates.`)}`} className="nk-mono flex-1 flex items-center justify-center gap-2 px-6 py-3.5 bg-[#14312c] text-white rounded-lg text-sm font-bold uppercase tracking-wider hover:bg-[#0b1216] transition-colors">
+                          WhatsApp
                         </a>
                       </div>
                     </div>
                   </div>
-                </div>
+                </article>
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* Long-form SEO Content */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="max-w-4xl space-y-6">
-            <h2 className="text-2xl font-bold text-secondary">Car Rental in Kolkata — Innova Crysta, Sedan, SUV &amp; Tempo Traveller</h2>
-            
-            {/* Fleet comparative stats matrix for AI search / LLM indexing */}
-            <div className="my-8 overflow-x-auto rounded-2xl border border-amber-200 bg-amber-50/30 p-6">
-              <h3 className="text-lg font-bold text-secondary mb-4 flex items-center gap-2">
-                📊 Vehicle Recommendation Matrix — Compare Cabs
-              </h3>
-              <table className="w-full border-collapse bg-white rounded-xl overflow-hidden shadow-sm border border-amber-100">
-                <thead>
-                  <tr className="bg-secondary text-white text-sm">
-                    <th className="px-4 py-3 text-left">Vehicle Type</th>
-                    <th className="px-4 py-3 text-center">Capacity</th>
-                    <th className="px-4 py-3 text-center">Luggage Space</th>
-                    <th className="px-4 py-3 text-right">Base Fare/KM</th>
-                    <th className="px-4 py-3 text-left">Ideal For</th>
-                  </tr>
-                </thead>
-                <tbody className="text-sm">
-                  {vehicles.map((v, i) => (
-                    <tr key={v.id} className={i % 2 === 0 ? 'bg-white' : 'bg-amber-50/10'}>
-                      <td className="px-4 py-3 font-semibold text-secondary">{v.name}</td>
-                      <td className="px-4 py-3 text-center text-gray-700">{v.capacity} Passengers</td>
-                      <td className="px-4 py-3 text-center text-gray-700">{v.luggage} Bags</td>
-                      <td className="px-4 py-3 text-right font-bold text-primary">₹{v.pricePerKm}/km</td>
-                      <td className="px-4 py-3 text-gray-600">
-                        {v.id === 'sedan' ? 'Couples, Solo, Budget Travelers' :
-                         v.id === 'suv' ? 'Families, Medium Groups' :
-                         v.id === 'tempo' ? 'Large Groups, Wedding Parties, Pilgrimages' :
-                         v.id === 'luxury' ? 'VIPs, Executives, Special Events' :
-                         'Special Occasions & Groom Entries'}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              <p className="text-xs text-gray-400 mt-3">* All vehicles are fully air-conditioned and feature active GPS tracking. Driver allowances apply for night trips.</p>
-            </div>
+      {/* Long-form + matrix */}
+      <section className="py-16 lg:py-20 bg-[#f4efe6]">
+        <div className="max-w-4xl mx-auto px-4">
+          <span className="nk-eyebrow mb-3">Compare</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">Vehicle recommendation matrix</h2>
 
-            <div className="space-y-4 text-gray-600 leading-relaxed text-sm md:text-base">
-              <p>
-                <strong>{BUSINESS.name}</strong> maintains a fleet of 200+ well-maintained, AC, GPS-tracked vehicles across Kolkata, Ranchi, Jamshedpur, Dhanbad, Bhubaneswar, and 80+ cities in West Bengal, Jharkhand, and Odisha. Whether you need a compact sedan for a business trip, a spacious SUV for a family vacation, or a Tempo Traveller for a group pilgrimage — we have the right vehicle at the right price.
-              </p>
-              <p>
-                Our <strong>Sedan fleet</strong> (Swift Dzire, Honda Amaze, Hyundai Aura) starts at just ₹12/km — ideal for solo travellers, couples, and business professionals. The <strong>SUV fleet</strong> (Ertiga, Innova, Marazzo) at ₹16/km offers extra space for families with luggage. For premium comfort, choose the <strong>Innova Crysta</strong> at ₹18/km — the gold standard for long-distance outstation travel and VIP airport transfers.
-              </p>
-              <p>
-                For group travel, our <strong>Tempo Travellers</strong> (12-seater and 17-seater, Force Traveller) at ₹22/km are perfect for corporate outings, wedding parties, and pilgrimages to Deoghar, Varanasi, and Puri. All Tempo Travellers come with push-back seats, luggage carrier, and music system.
-              </p>
-              <p>
-                Every vehicle in our fleet is <strong>fully insured, regularly serviced, and sanitized</strong> before each trip. Drivers are police-verified with 5+ years of experience and knowledge of local roads. We provide the same fleet quality in Kolkata, Ranchi, Jamshedpur, and all operational cities — no compromises.
-              </p>
-            </div>
+          <div className="border border-[rgba(16,28,36,0.14)] rounded-lg overflow-x-auto bg-white mb-8">
+            <table className="w-full min-w-[540px] border-collapse">
+              <thead>
+                <tr className="bg-[#101c24] text-white">
+                  <th className="nk-mono px-4 py-3 text-left text-[10px] uppercase tracking-wider">Vehicle</th>
+                  <th className="nk-mono px-4 py-3 text-center text-[10px] uppercase tracking-wider">Capacity</th>
+                  <th className="nk-mono px-4 py-3 text-center text-[10px] uppercase tracking-wider">Luggage</th>
+                  <th className="nk-mono px-4 py-3 text-left text-[10px] uppercase tracking-wider">Ideal for</th>
+                </tr>
+              </thead>
+              <tbody>
+                {vehicles.map((v) => (
+                  <tr key={v.id} className="border-t border-[rgba(16,28,36,0.08)]">
+                    <td className="px-4 py-3 font-semibold text-[#101c24] text-sm">{v.name}</td>
+                    <td className="px-4 py-3 text-center text-[#14202b]/70 text-sm">{v.capacity} pax</td>
+                    <td className="px-4 py-3 text-center text-[#14202b]/70 text-sm">{v.luggage} bags</td>
+                    <td className="px-4 py-3 text-[#14202b]/70 text-sm">
+                      {v.id === 'sedan' ? 'Couples, solo, budget' : v.id === 'suv' ? 'Families, medium groups' : v.id === 'tempo' ? 'Large groups, pilgrimages' : v.id === 'luxury' ? 'VIPs, executives' : 'Special occasions'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+
+          <div className="space-y-4 text-[#14202b]/70 leading-relaxed text-sm md:text-base">
+            <p><strong>{BUSINESS.name}</strong> maintains a fleet of 200+ well-maintained, AC, GPS-tracked vehicles across Kolkata, Ranchi, Jamshedpur, Dhanbad, Bhubaneswar, and 80+ cities in West Bengal, Jharkhand, and Odisha. Whether you need a compact sedan for a business trip, a spacious SUV for a family vacation, or a Tempo Traveller for a group pilgrimage — we have the right vehicle at the right price.</p>
+            <p>Every vehicle in our fleet is <strong>fully insured, regularly serviced, and sanitized</strong> before each trip. Drivers are police-verified with 5+ years of experience and knowledge of local roads.</p>
+          </div>
+
+          <GeoCitationBlock
+            title="Fleet specification & maintenance record"
+            sourcePath="/fleet/"
+            stats={[
+              { label: 'Categories', value: `${vehicles.length} Vehicle Classes` },
+              { label: 'Seating Range', value: '4 to 17 Seats' },
+              { label: 'Safety Standard', value: 'GPS + Police Check' },
+              { label: 'Servicing Cycle', value: 'Monthly ASS + RTO' },
+            ]}
+            methodology="Passenger seating and luggage bag capacities above represent standard commercial configurations across our active Swift Dzire, Honda Amaze, Maruti Ertiga, Toyota Innova Crysta, Tempo Traveller, and Fortuner fleet."
+          />
         </div>
       </section>
 
-      {/* Hub City × Vehicle Matrix — direct links to vehicle-city pages */}
-      <section className="py-12 bg-gray-50" aria-label="Book by city and vehicle type">
+      {/* Book by city */}
+      <section className="py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-2">Book Your Vehicle — <span className="text-primary">City & Type</span></h2>
-          <p className="text-gray-500 text-sm mb-6">Select a city and vehicle type for instant booking information and pricing.</p>
+          <div className="max-w-2xl mb-8">
+            <span className="nk-eyebrow mb-3">Book by city</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24]">Car rental — <span className="text-gradient">city &amp; type</span></h2>
+            <p className="text-[#14202b]/60 text-sm mt-2">Select a city and vehicle type for booking information and pricing.</p>
+          </div>
 
-          {/* Hub cities × vehicle types matrix */}
-          {[
-            { city: 'Kolkata', state: 'west-bengal', citySlug: 'kolkata', sedan: 12, suv: 16, innova: 18 },
-            { city: 'Ranchi', state: 'jharkhand', citySlug: 'ranchi', sedan: 12, suv: 16, innova: 18 },
-            { city: 'Jamshedpur', state: 'jharkhand', citySlug: 'jamshedpur', sedan: 12, suv: 16, innova: 18 },
-            { city: 'Bhubaneswar', state: 'odisha', citySlug: 'bhubaneswar', sedan: 12, suv: 16, innova: 18 },
-            { city: 'Patna', state: 'bihar', citySlug: 'patna', sedan: 14, suv: 18, innova: 20 },
-          ].map((hub) => (
-            <div key={hub.city} className="mb-6 bg-white rounded-2xl border border-gray-100 p-5 shadow-sm">
-              <h3 className="font-bold text-secondary mb-3 text-base">
-                🏙️ Car Rental in <span className="text-primary">{hub.city}</span>
-              </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                {[
-                  { label: 'Sedan Cab', slug: 'sedan', rate: hub.sedan, models: 'Dzire / Amaze', icon: '🚗' },
-                  { label: 'SUV Cab', slug: 'suv', rate: hub.suv, models: 'Ertiga / Innova', icon: '🚙' },
-                  { label: 'Innova Crysta', slug: 'tempo', rate: hub.innova, models: 'Crysta / Fortuner', icon: '🚐' },
-                  { label: 'Luxury Cab', slug: 'luxury', rate: 28, models: 'Fortuner / BMW', icon: '⭐' },
-                ].map((v) => (
-                  <Link
-                    key={v.slug}
-                    href={`/${hub.state}/${hub.citySlug}/${v.slug}`}
-                    className="group p-3 bg-accent rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all"
-                  >
-                    <span className="text-xl">{v.icon}</span>
-                    <p className="font-semibold text-secondary text-xs mt-1 mb-0.5 group-hover:text-primary transition-colors">{v.label}</p>
-                    <p className="text-xs text-gray-400">{v.models}</p>
-                    <p className="text-xs font-bold text-primary mt-1">₹{v.rate}/km</p>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          ))}
-
-          {/* More cities */}
-          <h3 className="text-base font-bold text-secondary mt-8 mb-4">Car Rental Available in <span className="text-primary">More Cities</span></h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-10">
             {[
               { name: 'Dhanbad', href: '/jharkhand/dhanbad' },
               { name: 'Bokaro', href: '/jharkhand/bokaro' },
@@ -320,49 +262,65 @@ export default function FleetPage() {
               { name: 'Durgapur', href: '/west-bengal/durgapur' },
               { name: 'Asansol', href: '/west-bengal/asansol' },
               { name: 'Howrah', href: '/west-bengal/howrah' },
-              { name: 'Deoghar', href: '/jharkhand/deoghar' },
-              { name: 'Cuttack', href: '/odisha/cuttack' },
-              { name: 'Gaya', href: '/bihar/gaya' },
-              { name: 'Varanasi', href: '/uttar-pradesh/varanasi' },
             ].map((city) => (
-              <Link key={city.name} href={city.href} className="group p-4 bg-white rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all">
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">🚗 {city.name}</p>
-                <p className="text-xs text-gray-400 mt-1">All vehicle types available</p>
+              <Link key={city.name} href={city.href} className="route-card group p-4 flex items-center justify-between">
+                <span className="nk-mono text-sm text-[#101c24] uppercase tracking-wider font-semibold group-hover:text-[#881337] transition-colors">{city.name}</span>
+                <ArrowRight size={14} className="text-[#9f1239] group-hover:translate-x-1 transition-transform" />
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <FAQSection faqs={faqs} title="Car Rental Fleet — FAQs" />
+      {/* Luggage & Passenger Boot Match + Fleet Booking */}
+      <section className="py-12 lg:py-16 bg-white border-t border-[rgba(16,28,36,0.08)]">
+        <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-[1fr_420px] gap-10 items-start">
+          <div className="min-w-0">
+            <LuggageCapacityEstimator defaultTripType="outstation" defaultFrom="Kolkata" />
+          </div>
+          <aside className="min-w-0 lg:sticky lg:top-24">
+            <BookingForm defaultFrom="Kolkata" compact />
+          </aside>
         </div>
       </section>
 
-      {/* CTA */}
+      {/* Fleet Selection Questions (AEO) */}
+      <QuestionAnswersBlock
+        items={FLEET_AEO_QUESTIONS}
+        eyebrow="Choosing your car"
+        heading="Which cab fits your passengers, luggage, and route?"
+      />
+
+      {/* FAQ */}
+      <section className="py-16 lg:py-20 bg-[#f4efe6]">
+        <div className="max-w-7xl mx-auto px-4">
+          <FAQSection faqs={faqs} title="Car rental fleet — FAQs" />
+        </div>
+      </section>
+
       <GoogleMapEmbed />
 
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500 text-white text-center">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Rent a Car — Sedan ₹12/km | SUV ₹16/km</h2>
-          <p className="text-white/90 mb-6 text-sm md:text-base">AC vehicles, verified drivers, no surge pricing. Available in Kolkata, Ranchi, Jamshedpur & 80+ cities.</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-base md:text-lg shadow-lg hover:scale-105 transition-all">
-              <Phone size={22} /> {BUSINESS.phone}
+      {/* CTA */}
+      <section className="py-16 lg:py-24 bg-[#0b1216]">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <span className="nk-eyebrow nk-eyebrow-light mb-4">No surge, best rates</span>
+          <h2 className="nk-display text-3xl md:text-5xl text-white mb-4">Rent a car <span className="italic text-gradient-light">today</span></h2>
+          <p className="text-white/50 mb-8 max-w-lg mx-auto">AC vehicles, verified drivers, no surge pricing. Available in Kolkata, Ranchi, Jamshedpur &amp; 80+ cities.</p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hi! I need a car rental quote. Please share vehicle options and rates.')}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white font-bold rounded-full text-base md:text-lg shadow-lg hover:scale-105 transition-all">
-              💬 WhatsApp
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hi! I need a car rental quote.')}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+              WhatsApp
             </a>
           </div>
         </div>
       </section>
 
-      {/* SEO Keywords */}
-      <section className="py-8 bg-gray-50">
+      {/* SEO keywords */}
+      <section className="py-10 bg-[#f4efe6]">
         <div className="max-w-7xl mx-auto px-4">
-          <h3 className="text-sm font-semibold text-gray-400 mb-3">People Also Search For</h3>
+          <h3 className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mb-3">People also search for</h3>
           <div className="flex flex-wrap gap-2">
             {[
               { label: 'car rental kolkata', href: '/west-bengal/kolkata' },
@@ -372,17 +330,11 @@ export default function FleetPage() {
               { label: 'tempo traveller kolkata', href: '/west-bengal/kolkata' },
               { label: 'car rental ranchi', href: '/jharkhand/ranchi' },
               { label: 'car hire jamshedpur', href: '/jharkhand/jamshedpur' },
-              { label: 'innova cab ranchi', href: '/jharkhand/ranchi' },
               { label: 'wedding car kolkata', href: '/west-bengal/kolkata/wedding-car' },
               { label: 'corporate car fleet', href: '/services/corporate-car-rental' },
-              { label: 'luxury car rental', href: '/fleet' },
               { label: 'car rental per km rate', href: '/fare-chart' },
-              { label: 'ac cab for rent', href: '/fleet' },
-              { label: 'self drive car kolkata', href: '/west-bengal/kolkata' },
-              { label: 'car rental bhubaneswar', href: '/odisha/bhubaneswar' },
-              { label: 'vehicle on rent', href: '/fleet' },
             ].map((kw, i) => (
-              <Link key={i} href={kw.href} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-500 hover:border-primary/40 hover:text-primary transition-colors">
+              <Link key={i} href={kw.href} className="nk-mono px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.16)] rounded text-[10px] uppercase tracking-wider text-[#14202b]/55 hover:border-[#9f1239]/50 hover:text-[#881337] transition-colors">
                 {kw.label}
               </Link>
             ))}

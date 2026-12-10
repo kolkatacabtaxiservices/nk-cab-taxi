@@ -9,10 +9,7 @@
     "distance": 938,
     "duration": "18-20",
     "slug": "koraput-to-kolkata",
-    "via": [],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 19900
+    "via": []
   },
   {
     "from": "koraput",
@@ -24,10 +21,7 @@
     "distance": 743,
     "duration": "14-16",
     "slug": "koraput-to-ranchi",
-    "via": [],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16400
+    "via": []
   },
   {
     "from": "koraput",
@@ -39,10 +33,7 @@
     "distance": 475,
     "duration": "9-11",
     "slug": "koraput-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    "via": []
   },
   {
     "from": "koraput",
@@ -54,10 +45,7 @@
     "distance": 30,
     "duration": "0-1",
     "slug": "koraput-to-jeypore",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2400,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "koraput",
@@ -72,10 +60,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 17400,
-    "priceSuv": 22400,
-    "priceTempo": 29900
+    ]
   },
   {
     "from": "koraput",
@@ -90,10 +75,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 17800,
-    "priceSuv": 22900,
-    "priceTempo": 30500
+    ]
   },
   {
     "from": "koraput",
@@ -108,10 +90,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "koraput",
@@ -126,10 +105,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "koraput",
@@ -144,10 +120,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   },
   {
     "from": "koraput",
@@ -162,10 +135,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "koraput",
@@ -180,10 +150,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "koraput",
@@ -198,10 +165,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 14700,
-    "priceSuv": 18900,
-    "priceTempo": 25200
+    ]
   },
   {
     "from": "koraput",
@@ -216,10 +180,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 13700,
-    "priceSuv": 17600,
-    "priceTempo": 23500
+    ]
   },
   {
     "from": "koraput",
@@ -234,10 +195,7 @@
     "via": [
       "Malda",
       "Asansol"
-    ],
-    "priceSaloon": 17900,
-    "priceSuv": 23000,
-    "priceTempo": 30700
+    ]
   },
   {
     "from": "koraput",
@@ -252,10 +210,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 17400,
-    "priceSuv": 22400,
-    "priceTempo": 29900
+    ]
   },
   {
     "from": "koraput",
@@ -270,10 +225,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "koraput",
@@ -288,10 +240,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "koraput",
@@ -306,10 +255,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "koraput",
@@ -324,10 +270,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "koraput",
@@ -342,10 +285,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "koraput",
@@ -360,10 +300,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "koraput",
@@ -378,10 +315,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "koraput",
@@ -396,10 +330,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 18300,
-    "priceSuv": 23600,
-    "priceTempo": 31400
+    ]
   },
   {
     "from": "koraput",
@@ -414,10 +345,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "koraput",
@@ -432,10 +360,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "koraput",
@@ -450,10 +375,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "koraput",
@@ -468,10 +390,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "koraput",
@@ -486,10 +405,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12900,
-    "priceSuv": 16600,
-    "priceTempo": 22100
+    ]
   },
   {
     "from": "koraput",
@@ -504,10 +420,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 13000,
-    "priceSuv": 16700,
-    "priceTempo": 22300
+    ]
   },
   {
     "from": "koraput",
@@ -522,10 +435,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "koraput",
@@ -540,10 +450,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "koraput",
@@ -558,10 +465,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "koraput",
@@ -576,10 +480,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18700
+    ]
   },
   {
     "from": "koraput",
@@ -594,10 +495,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 18200,
-    "priceSuv": 23400,
-    "priceTempo": 31200
+    ]
   },
   {
     "from": "koraput",
@@ -612,10 +510,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 15500,
-    "priceSuv": 20000,
-    "priceTempo": 26600
+    ]
   },
   {
     "from": "koraput",
@@ -630,10 +525,7 @@
     "via": [
       "Durgapur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 15700,
-    "priceSuv": 20200,
-    "priceTempo": 26900
+    ]
   },
   {
     "from": "koraput",
@@ -648,10 +540,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 13600,
-    "priceSuv": 17500,
-    "priceTempo": 23300
+    ]
   },
   {
     "from": "koraput",
@@ -666,10 +555,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "koraput",
@@ -684,10 +570,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "koraput",
@@ -702,10 +585,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "koraput",
@@ -720,10 +600,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "koraput",
@@ -738,10 +615,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "koraput",
@@ -756,10 +630,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "koraput",
@@ -774,10 +645,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "koraput",
@@ -792,10 +660,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "koraput",
@@ -810,10 +675,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "koraput",
@@ -828,10 +690,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18700
+    ]
   },
   {
     "from": "koraput",
@@ -846,10 +705,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "koraput",
@@ -864,10 +720,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "koraput",
@@ -882,10 +735,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "koraput",
@@ -900,10 +750,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "koraput",
@@ -918,10 +765,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 13100,
-    "priceSuv": 16800,
-    "priceTempo": 22400
+    ]
   },
   {
     "from": "koraput",
@@ -936,10 +780,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "koraput",
@@ -954,10 +795,7 @@
     "via": [
       "Kolkata",
       "Cuttack"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16400,
-    "priceTempo": 21800
+    ]
   },
   {
     "from": "koraput",
@@ -972,10 +810,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 12100,
-    "priceSuv": 15600,
-    "priceTempo": 20800
+    ]
   },
   {
     "from": "koraput",
@@ -990,10 +825,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "koraput",
@@ -1008,10 +840,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "koraput",
@@ -1026,10 +855,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "koraput",
@@ -1044,10 +870,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "koraput",
@@ -1062,10 +885,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "koraput",
@@ -1080,10 +900,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "koraput",
@@ -1098,10 +915,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "koraput",
@@ -1116,10 +930,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 12800,
-    "priceSuv": 16500,
-    "priceTempo": 22000
+    ]
   },
   {
     "from": "koraput",
@@ -1134,10 +945,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16300,
-    "priceTempo": 21700
+    ]
   },
   {
     "from": "koraput",
@@ -1152,10 +960,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 16500,
-    "priceSuv": 21200,
-    "priceTempo": 28300
+    ]
   },
   {
     "from": "koraput",
@@ -1170,10 +975,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 15600,
-    "priceSuv": 20100,
-    "priceTempo": 26800
+    ]
   },
   {
     "from": "koraput",
@@ -1188,10 +990,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 13700,
-    "priceSuv": 17600,
-    "priceTempo": 23500
+    ]
   },
   {
     "from": "koraput",
@@ -1206,10 +1005,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17200,
-    "priceTempo": 22900
+    ]
   },
   {
     "from": "koraput",
@@ -1224,10 +1020,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 13900,
-    "priceSuv": 17800,
-    "priceTempo": 23800
+    ]
   },
   {
     "from": "koraput",
@@ -1241,10 +1034,7 @@
     "slug": "koraput-to-puri",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "koraput",
@@ -1259,10 +1049,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "koraput",
@@ -1274,10 +1061,7 @@
     "distance": 540,
     "duration": "10-11",
     "slug": "koraput-to-rourkela",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    "via": []
   },
   {
     "from": "koraput",
@@ -1289,10 +1073,7 @@
     "distance": 415,
     "duration": "7-9",
     "slug": "koraput-to-sambalpur",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "koraput",
@@ -1304,10 +1085,7 @@
     "distance": 300,
     "duration": "5-7",
     "slug": "koraput-to-berhampur",
-    "via": [],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "koraput",
@@ -1322,10 +1100,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "koraput",
@@ -1340,10 +1115,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "koraput",
@@ -1355,10 +1127,7 @@
     "distance": 375,
     "duration": "7-8",
     "slug": "koraput-to-chilika",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "koraput",
@@ -1373,10 +1142,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "koraput",
@@ -1388,10 +1154,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "koraput-to-rayagada",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "koraput",
@@ -1403,10 +1166,7 @@
     "distance": 430,
     "duration": "8-9",
     "slug": "koraput-to-angul",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "koraput",
@@ -1418,10 +1178,7 @@
     "distance": 465,
     "duration": "8-10",
     "slug": "koraput-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    "via": []
   },
   {
     "from": "koraput",
@@ -1436,10 +1193,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "koraput",
@@ -1451,10 +1205,7 @@
     "distance": 310,
     "duration": "5-7",
     "slug": "koraput-to-gopalpur",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    "via": []
   },
   {
     "from": "koraput",
@@ -1469,10 +1220,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "koraput",
@@ -1487,10 +1235,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14300,
-    "priceTempo": 19100
+    ]
   },
   {
     "from": "koraput",
@@ -1505,10 +1250,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "koraput",
@@ -1523,10 +1265,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "koraput",
@@ -1541,10 +1280,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16000,
-    "priceTempo": 21400
+    ]
   },
   {
     "from": "koraput",
@@ -1559,10 +1295,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "koraput",
@@ -1577,10 +1310,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "koraput",
@@ -1594,10 +1324,7 @@
     "slug": "koraput-to-palamu",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "koraput",
@@ -1611,10 +1338,7 @@
     "slug": "koraput-to-netarhat",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "koraput",
@@ -1628,10 +1352,7 @@
     "slug": "koraput-to-betla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "koraput",
@@ -1646,10 +1367,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16300,
-    "priceTempo": 21700
+    ]
   },
   {
     "from": "koraput",
@@ -1664,10 +1382,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "koraput",
@@ -1682,10 +1397,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 14500,
-    "priceSuv": 18600,
-    "priceTempo": 24800
+    ]
   },
   {
     "from": "koraput",
@@ -1700,10 +1412,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "koraput",
@@ -1718,10 +1427,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "koraput",
@@ -1736,10 +1442,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "koraput",
@@ -1754,10 +1457,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "koraput",
@@ -1772,10 +1472,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "koraput",
@@ -1789,10 +1486,7 @@
     "slug": "koraput-to-gumla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "koraput",
@@ -1804,10 +1498,7 @@
     "distance": 565,
     "duration": "10-12",
     "slug": "koraput-to-simdega",
-    "via": [],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    "via": []
   },
   {
     "from": "koraput",
@@ -1822,10 +1513,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "koraput",
@@ -1839,10 +1527,7 @@
     "slug": "koraput-to-lohardaga",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "koraput",
@@ -1857,10 +1542,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 13800,
-    "priceSuv": 17700,
-    "priceTempo": 23600
+    ]
   },
   {
     "from": "koraput",
@@ -1875,10 +1557,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "koraput",
@@ -1893,10 +1572,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "koraput",
@@ -1911,10 +1587,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "koraput",
@@ -1929,10 +1602,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 13100,
-    "priceSuv": 16800,
-    "priceTempo": 22400
+    ]
   },
   {
     "from": "koraput",
@@ -1947,10 +1617,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "koraput",
@@ -1965,10 +1632,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "koraput",
@@ -1983,10 +1647,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "koraput",
@@ -2001,10 +1662,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21100
+    ]
   },
   {
     "from": "koraput",
@@ -2019,10 +1677,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 14100,
-    "priceSuv": 18200,
-    "priceTempo": 24200
+    ]
   },
   {
     "from": "koraput",
@@ -2037,10 +1692,7 @@
     "via": [
       "Ranchi",
       "Gaya"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15400,
-    "priceTempo": 20500
+    ]
   },
   {
     "from": "koraput",
@@ -2054,9 +1706,6 @@
     "slug": "koraput-to-prayagraj",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   }
 ]

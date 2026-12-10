@@ -9,10 +9,7 @@
     "distance": 830,
     "duration": "16-18",
     "slug": "rayagada-to-kolkata",
-    "via": [],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 17900
+    "via": []
   },
   {
     "from": "rayagada",
@@ -24,10 +21,7 @@
     "distance": 655,
     "duration": "13-15",
     "slug": "rayagada-to-ranchi",
-    "via": [],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14800
+    "via": []
   },
   {
     "from": "rayagada",
@@ -39,10 +33,7 @@
     "distance": 367,
     "duration": "7-9",
     "slug": "rayagada-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9600
+    "via": []
   },
   {
     "from": "rayagada",
@@ -57,10 +48,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 16200,
-    "priceSuv": 20900,
-    "priceTempo": 27800
+    ]
   },
   {
     "from": "rayagada",
@@ -75,10 +63,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 16600,
-    "priceSuv": 21300,
-    "priceTempo": 28400
+    ]
   },
   {
     "from": "rayagada",
@@ -93,10 +78,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "rayagada",
@@ -111,10 +93,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "rayagada",
@@ -129,10 +108,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "rayagada",
@@ -147,10 +123,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "rayagada",
@@ -165,10 +138,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "rayagada",
@@ -183,10 +153,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 13400,
-    "priceSuv": 17300,
-    "priceTempo": 23000
+    ]
   },
   {
     "from": "rayagada",
@@ -201,10 +168,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 12400,
-    "priceSuv": 15900,
-    "priceTempo": 21200
+    ]
   },
   {
     "from": "rayagada",
@@ -219,10 +183,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 16700,
-    "priceSuv": 21400,
-    "priceTempo": 28600
+    ]
   },
   {
     "from": "rayagada",
@@ -237,10 +198,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 16200,
-    "priceSuv": 20900,
-    "priceTempo": 27800
+    ]
   },
   {
     "from": "rayagada",
@@ -255,10 +213,7 @@
     "via": [
       "Cuttack",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "rayagada",
@@ -273,10 +228,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "rayagada",
@@ -291,10 +243,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "rayagada",
@@ -309,10 +258,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "rayagada",
@@ -327,10 +273,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "rayagada",
@@ -345,10 +288,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "rayagada",
@@ -363,10 +303,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "rayagada",
@@ -381,10 +318,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 17200,
-    "priceSuv": 22100,
-    "priceTempo": 29400
+    ]
   },
   {
     "from": "rayagada",
@@ -399,10 +333,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "rayagada",
@@ -417,10 +348,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "rayagada",
@@ -435,10 +363,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "rayagada",
@@ -453,10 +378,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "rayagada",
@@ -471,10 +393,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "rayagada",
@@ -489,10 +408,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "rayagada",
@@ -507,10 +423,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "rayagada",
@@ -525,10 +438,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "rayagada",
@@ -543,10 +453,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "rayagada",
@@ -561,10 +468,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "rayagada",
@@ -579,10 +483,7 @@
     "via": [
       "Asansol",
       "Malda"
-    ],
-    "priceSaloon": 16900,
-    "priceSuv": 21800,
-    "priceTempo": 29000
+    ]
   },
   {
     "from": "rayagada",
@@ -597,10 +498,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 14300,
-    "priceSuv": 18400,
-    "priceTempo": 24500
+    ]
   },
   {
     "from": "rayagada",
@@ -615,10 +513,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 14400,
-    "priceSuv": 18500,
-    "priceTempo": 24600
+    ]
   },
   {
     "from": "rayagada",
@@ -633,10 +528,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "rayagada",
@@ -651,10 +543,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "rayagada",
@@ -669,10 +558,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "rayagada",
@@ -687,10 +573,7 @@
     "via": [
       "Cuttack",
       "Howrah"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13700,
-    "priceTempo": 18200
+    ]
   },
   {
     "from": "rayagada",
@@ -705,10 +588,7 @@
     "via": [
       "Howrah",
       "Cuttack"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "rayagada",
@@ -723,10 +603,7 @@
     "via": [
       "Kharagpur",
       "Cuttack"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "rayagada",
@@ -741,10 +618,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "rayagada",
@@ -759,10 +633,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "rayagada",
@@ -777,10 +648,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "rayagada",
@@ -795,10 +663,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "rayagada",
@@ -813,10 +678,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "rayagada",
@@ -831,10 +693,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "rayagada",
@@ -849,10 +708,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "rayagada",
@@ -867,10 +723,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   },
   {
     "from": "rayagada",
@@ -885,10 +738,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11100,
-    "priceSuv": 14200,
-    "priceTempo": 19000
+    ]
   },
   {
     "from": "rayagada",
@@ -903,10 +753,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 11700,
-    "priceSuv": 15000,
-    "priceTempo": 20000
+    ]
   },
   {
     "from": "rayagada",
@@ -921,10 +768,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "rayagada",
@@ -939,10 +783,7 @@
     "via": [
       "Kolkata",
       "Cuttack"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "rayagada",
@@ -957,10 +798,7 @@
     "via": [
       "Kharagpur",
       "Howrah"
-    ],
-    "priceSaloon": 10800,
-    "priceSuv": 13900,
-    "priceTempo": 18500
+    ]
   },
   {
     "from": "rayagada",
@@ -975,10 +813,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "rayagada",
@@ -993,10 +828,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "rayagada",
@@ -1011,10 +843,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   },
   {
     "from": "rayagada",
@@ -1029,10 +858,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "rayagada",
@@ -1047,10 +873,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "rayagada",
@@ -1065,10 +888,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "rayagada",
@@ -1083,10 +903,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "rayagada",
@@ -1101,10 +918,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19800
+    ]
   },
   {
     "from": "rayagada",
@@ -1119,10 +933,7 @@
     "via": [
       "Midnapore",
       "Kharagpur"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "rayagada",
@@ -1137,10 +948,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 15300,
-    "priceSuv": 19700,
-    "priceTempo": 26300
+    ]
   },
   {
     "from": "rayagada",
@@ -1155,10 +963,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 14400,
-    "priceSuv": 18500,
-    "priceTempo": 24700
+    ]
   },
   {
     "from": "rayagada",
@@ -1173,10 +978,7 @@
     "via": [
       "Jamshedpur",
       "Durgapur"
-    ],
-    "priceSaloon": 12400,
-    "priceSuv": 15900,
-    "priceTempo": 21200
+    ]
   },
   {
     "from": "rayagada",
@@ -1191,10 +993,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 12000,
-    "priceSuv": 15500,
-    "priceTempo": 20600
+    ]
   },
   {
     "from": "rayagada",
@@ -1209,10 +1008,7 @@
     "via": [
       "Kharagpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "rayagada",
@@ -1226,10 +1022,7 @@
     "slug": "rayagada-to-puri",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "rayagada",
@@ -1244,10 +1037,7 @@
     "via": [
       "Puri",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "rayagada",
@@ -1259,10 +1049,7 @@
     "distance": 475,
     "duration": "9-10",
     "slug": "rayagada-to-rourkela",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1274,10 +1061,7 @@
     "distance": 335,
     "duration": "6-7",
     "slug": "rayagada-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1289,10 +1073,7 @@
     "distance": 200,
     "duration": "3-5",
     "slug": "rayagada-to-berhampur",
-    "via": [],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1307,10 +1088,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "rayagada",
@@ -1325,10 +1103,7 @@
     "via": [
       "Bhubaneswar",
       "Puri"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "rayagada",
@@ -1340,10 +1115,7 @@
     "distance": 275,
     "duration": "5-6",
     "slug": "rayagada-to-chilika",
-    "via": [],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1358,10 +1130,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "rayagada",
@@ -1373,10 +1142,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "rayagada-to-koraput",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1388,10 +1154,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "rayagada-to-angul",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1403,10 +1166,7 @@
     "distance": 390,
     "duration": "7-8",
     "slug": "rayagada-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1421,10 +1181,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "rayagada",
@@ -1436,10 +1193,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "rayagada-to-jeypore",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1451,10 +1205,7 @@
     "distance": 210,
     "duration": "4-5",
     "slug": "rayagada-to-gopalpur",
-    "via": [],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1469,10 +1220,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "rayagada",
@@ -1487,10 +1235,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "rayagada",
@@ -1505,10 +1250,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "rayagada",
@@ -1523,10 +1265,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "rayagada",
@@ -1541,10 +1280,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "rayagada",
@@ -1559,10 +1295,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "rayagada",
@@ -1577,10 +1310,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "rayagada",
@@ -1594,10 +1324,7 @@
     "slug": "rayagada-to-palamu",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "rayagada",
@@ -1611,10 +1338,7 @@
     "slug": "rayagada-to-netarhat",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "rayagada",
@@ -1628,10 +1352,7 @@
     "slug": "rayagada-to-betla",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "rayagada",
@@ -1646,10 +1367,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 11400,
-    "priceSuv": 14700,
-    "priceTempo": 19600
+    ]
   },
   {
     "from": "rayagada",
@@ -1664,10 +1382,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "rayagada",
@@ -1682,10 +1397,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 13300,
-    "priceSuv": 17100,
-    "priceTempo": 22800
+    ]
   },
   {
     "from": "rayagada",
@@ -1700,10 +1412,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 12300,
-    "priceSuv": 15800,
-    "priceTempo": 21000
+    ]
   },
   {
     "from": "rayagada",
@@ -1718,10 +1427,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "rayagada",
@@ -1736,10 +1442,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "rayagada",
@@ -1754,10 +1457,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "rayagada",
@@ -1772,10 +1472,7 @@
     "via": [
       "Ranchi",
       "Cuttack"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "rayagada",
@@ -1787,10 +1484,7 @@
     "distance": 545,
     "duration": "10-11",
     "slug": "rayagada-to-gumla",
-    "via": [],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1802,10 +1496,7 @@
     "distance": 510,
     "duration": "9-11",
     "slug": "rayagada-to-simdega",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    "via": []
   },
   {
     "from": "rayagada",
@@ -1820,10 +1511,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "rayagada",
@@ -1837,10 +1525,7 @@
     "slug": "rayagada-to-lohardaga",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "rayagada",
@@ -1855,10 +1540,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "rayagada",
@@ -1873,10 +1555,7 @@
     "via": [
       "Jamshedpur",
       "Dhanbad"
-    ],
-    "priceSaloon": 10600,
-    "priceSuv": 13600,
-    "priceTempo": 18100
+    ]
   },
   {
     "from": "rayagada",
@@ -1891,10 +1570,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "rayagada",
@@ -1909,10 +1585,7 @@
     "via": [
       "Jamshedpur",
       "Cuttack"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "rayagada",
@@ -1927,10 +1600,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 12200,
-    "priceSuv": 15700,
-    "priceTempo": 20900
+    ]
   },
   {
     "from": "rayagada",
@@ -1945,10 +1615,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "rayagada",
@@ -1963,10 +1630,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "rayagada",
@@ -1981,10 +1645,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "rayagada",
@@ -1999,10 +1660,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14500,
-    "priceTempo": 19300
+    ]
   },
   {
     "from": "rayagada",
@@ -2017,10 +1675,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 17000,
-    "priceTempo": 22700
+    ]
   },
   {
     "from": "rayagada",
@@ -2035,10 +1690,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11300,
-    "priceSuv": 14600,
-    "priceTempo": 19400
+    ]
   },
   {
     "from": "rayagada",
@@ -2053,9 +1705,6 @@
     "via": [
       "Varanasi",
       "Ranchi"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15200,
-    "priceTempo": 20300
+    ]
   }
 ]

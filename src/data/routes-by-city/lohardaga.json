@@ -12,10 +12,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "lohardaga",
@@ -29,10 +26,7 @@
     "slug": "lohardaga-to-ranchi",
     "via": [
       "NH 23"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "lohardaga",
@@ -46,10 +40,7 @@
     "slug": "lohardaga-to-chatra",
     "via": [
       "Ranchi Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "lohardaga",
@@ -64,10 +55,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "lohardaga",
@@ -82,10 +70,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "lohardaga",
@@ -100,10 +85,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "lohardaga",
@@ -118,10 +100,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "lohardaga",
@@ -136,10 +115,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "lohardaga",
@@ -154,10 +130,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "lohardaga",
@@ -172,10 +145,7 @@
     "via": [
       "Durgapur",
       "Ranchi"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "lohardaga",
@@ -190,10 +160,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "lohardaga",
@@ -208,10 +175,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "lohardaga",
@@ -226,10 +190,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12700,
-    "priceTempo": 16900
+    ]
   },
   {
     "from": "lohardaga",
@@ -244,10 +205,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "lohardaga",
@@ -262,10 +220,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "lohardaga",
@@ -280,10 +235,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "lohardaga",
@@ -298,10 +250,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "lohardaga",
@@ -316,10 +265,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "lohardaga",
@@ -334,10 +280,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "lohardaga",
@@ -352,10 +295,7 @@
     "via": [
       "Bokaro",
       "Ranchi"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "lohardaga",
@@ -370,10 +310,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "lohardaga",
@@ -388,10 +325,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "lohardaga",
@@ -406,10 +340,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "lohardaga",
@@ -424,10 +355,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "lohardaga",
@@ -442,10 +370,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "lohardaga",
@@ -460,10 +385,7 @@
     "via": [
       "Ranchi",
       "Durgapur"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "lohardaga",
@@ -478,10 +400,7 @@
     "via": [
       "Ranchi",
       "Durgapur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "lohardaga",
@@ -496,10 +415,7 @@
     "via": [
       "Ranchi",
       "Durgapur"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "lohardaga",
@@ -514,10 +430,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "lohardaga",
@@ -532,10 +445,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "lohardaga",
@@ -550,10 +460,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "lohardaga",
@@ -568,10 +475,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "lohardaga",
@@ -586,10 +490,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17400
+    ]
   },
   {
     "from": "lohardaga",
@@ -604,10 +505,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "lohardaga",
@@ -622,10 +520,7 @@
     "via": [
       "Deoghar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "lohardaga",
@@ -640,10 +535,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "lohardaga",
@@ -658,10 +550,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "lohardaga",
@@ -676,10 +565,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "lohardaga",
@@ -694,10 +580,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "lohardaga",
@@ -712,10 +595,7 @@
     "via": [
       "Howrah",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "lohardaga",
@@ -730,10 +610,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "lohardaga",
@@ -748,10 +625,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "lohardaga",
@@ -766,10 +640,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "lohardaga",
@@ -784,10 +655,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "lohardaga",
@@ -802,10 +670,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "lohardaga",
@@ -820,10 +685,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "lohardaga",
@@ -838,10 +700,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "lohardaga",
@@ -856,10 +715,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "lohardaga",
@@ -874,10 +730,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "lohardaga",
@@ -892,10 +745,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "lohardaga",
@@ -910,10 +760,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "lohardaga",
@@ -928,10 +775,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "lohardaga",
@@ -946,10 +790,7 @@
     "via": [
       "Ranchi",
       "Barasat"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "lohardaga",
@@ -964,10 +805,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "lohardaga",
@@ -982,10 +820,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1000,10 +835,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1018,10 +850,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "lohardaga",
@@ -1036,10 +865,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1054,10 +880,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1072,10 +895,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "lohardaga",
@@ -1090,10 +910,7 @@
     "via": [
       "Ranchi",
       "Bardhaman"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "lohardaga",
@@ -1108,10 +925,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1126,10 +940,7 @@
     "via": [
       "Bardhaman",
       "Ranchi"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "lohardaga",
@@ -1144,10 +955,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1162,10 +970,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1180,10 +985,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "lohardaga",
@@ -1198,10 +1000,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "lohardaga",
@@ -1216,10 +1015,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "lohardaga",
@@ -1234,10 +1030,7 @@
     "via": [
       "Ranchi",
       "Cuttack"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "lohardaga",
@@ -1252,10 +1045,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1270,10 +1060,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1285,10 +1072,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "lohardaga-to-rourkela",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1300,10 +1084,7 @@
     "distance": 305,
     "duration": "5-7",
     "slug": "lohardaga-to-sambalpur",
-    "via": [],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1318,10 +1099,7 @@
     "via": [
       "Bhubaneswar",
       "Ranchi"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "lohardaga",
@@ -1336,10 +1114,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "lohardaga",
@@ -1354,10 +1129,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "lohardaga",
@@ -1372,10 +1144,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1390,10 +1159,7 @@
     "via": [
       "Cuttack",
       "Ranchi"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1407,10 +1173,7 @@
     "slug": "lohardaga-to-koraput",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1424,10 +1187,7 @@
     "slug": "lohardaga-to-rayagada",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "lohardaga",
@@ -1441,10 +1201,7 @@
     "slug": "lohardaga-to-angul",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1456,10 +1213,7 @@
     "distance": 250,
     "duration": "4-6",
     "slug": "lohardaga-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1474,10 +1228,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "lohardaga",
@@ -1491,10 +1242,7 @@
     "slug": "lohardaga-to-jeypore",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1509,10 +1257,7 @@
     "via": [
       "Ranchi",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "lohardaga",
@@ -1526,10 +1271,7 @@
     "slug": "lohardaga-to-jamshedpur",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "lohardaga",
@@ -1544,10 +1286,7 @@
     "via": [
       "Ranchi",
       "Bokaro"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1562,10 +1301,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1577,10 +1313,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "lohardaga-to-hazaribagh",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1595,10 +1328,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "lohardaga",
@@ -1613,10 +1343,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4300,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1630,10 +1357,7 @@
     "slug": "lohardaga-to-ramgarh",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "lohardaga",
@@ -1645,10 +1369,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "lohardaga-to-palamu",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1660,10 +1381,7 @@
     "distance": 65,
     "duration": "1-2",
     "slug": "lohardaga-to-netarhat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1675,10 +1393,7 @@
     "distance": 115,
     "duration": "2-3",
     "slug": "lohardaga-to-betla",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1693,10 +1408,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "lohardaga",
@@ -1710,10 +1422,7 @@
     "slug": "lohardaga-to-chaibasa",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1728,10 +1437,7 @@
     "via": [
       "Deoghar",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1746,10 +1452,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "lohardaga",
@@ -1761,10 +1464,7 @@
     "distance": 60,
     "duration": "1-2",
     "slug": "lohardaga-to-latehar",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1778,10 +1478,7 @@
     "slug": "lohardaga-to-tatanagar",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "lohardaga",
@@ -1795,10 +1492,7 @@
     "slug": "lohardaga-to-adityapur",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "lohardaga",
@@ -1810,10 +1504,7 @@
     "distance": 105,
     "duration": "2-3",
     "slug": "lohardaga-to-khunti",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1825,10 +1516,7 @@
     "distance": 70,
     "duration": "1-2",
     "slug": "lohardaga-to-gumla",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1840,10 +1528,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "lohardaga-to-simdega",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -1858,10 +1543,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "lohardaga",
@@ -1876,10 +1558,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "lohardaga",
@@ -1893,10 +1572,7 @@
     "slug": "lohardaga-to-koderma",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "lohardaga",
@@ -1910,10 +1586,7 @@
     "slug": "lohardaga-to-seraikela",
     "via": [
       "Ranchi"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "lohardaga",
@@ -1928,10 +1601,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "lohardaga",
@@ -1945,10 +1615,7 @@
     "slug": "lohardaga-to-gaya",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "lohardaga",
@@ -1962,10 +1629,7 @@
     "slug": "lohardaga-to-bodh-gaya",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "lohardaga",
@@ -1980,10 +1644,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6500
+    ]
   },
   {
     "from": "lohardaga",
@@ -1998,10 +1659,7 @@
     "via": [
       "Gaya",
       "Hazaribagh"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4600,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "lohardaga",
@@ -2016,10 +1674,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "lohardaga",
@@ -2031,10 +1686,7 @@
     "distance": 350,
     "duration": "6-8",
     "slug": "lohardaga-to-varanasi",
-    "via": [],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "lohardaga",
@@ -2048,9 +1700,6 @@
     "slug": "lohardaga-to-prayagraj",
     "via": [
       "Varanasi"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   }
 ]

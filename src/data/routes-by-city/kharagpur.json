@@ -9,10 +9,7 @@
     "distance": 143,
     "duration": "2-4",
     "slug": "kharagpur-to-kolkata",
-    "via": [],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -24,10 +21,7 @@
     "distance": 306,
     "duration": "6-8",
     "slug": "kharagpur-to-ranchi",
-    "via": [],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8500
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -39,10 +33,7 @@
     "distance": 357,
     "duration": "7-9",
     "slug": "kharagpur-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 5400,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -56,10 +47,7 @@
     "slug": "kharagpur-to-digha",
     "via": [
       "NH 116B"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3700,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "kharagpur",
@@ -71,10 +59,7 @@
     "distance": 20,
     "duration": "0-1",
     "slug": "kharagpur-to-midnapore",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2300,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -88,10 +73,7 @@
     "slug": "kharagpur-to-haldia",
     "via": [
       "Kolaghat"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3100,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "kharagpur",
@@ -105,10 +87,7 @@
     "slug": "kharagpur-to-jhargram",
     "via": [
       "NH 6"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kharagpur",
@@ -122,10 +101,7 @@
     "slug": "kharagpur-to-contai",
     "via": [
       "Midnapore Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kharagpur",
@@ -139,10 +115,7 @@
     "slug": "kharagpur-to-tamluk",
     "via": [
       "Kolaghat"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kharagpur",
@@ -156,10 +129,7 @@
     "slug": "kharagpur-to-mandarmani",
     "via": [
       "Contai Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "kharagpur",
@@ -174,10 +144,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "kharagpur",
@@ -192,10 +159,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "kharagpur",
@@ -207,10 +171,7 @@
     "distance": 185,
     "duration": "3-5",
     "slug": "kharagpur-to-durgapur",
-    "via": [],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -224,10 +185,7 @@
     "slug": "kharagpur-to-asansol",
     "via": [
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kharagpur",
@@ -239,10 +197,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "kharagpur-to-howrah",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -254,10 +209,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "kharagpur-to-bardhaman",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -272,10 +224,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "kharagpur",
@@ -290,10 +239,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "kharagpur",
@@ -308,10 +254,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "kharagpur",
@@ -326,10 +269,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "kharagpur",
@@ -341,10 +281,7 @@
     "distance": 145,
     "duration": "2-4",
     "slug": "kharagpur-to-bankura",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -358,10 +295,7 @@
     "slug": "kharagpur-to-purulia",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kharagpur",
@@ -376,10 +310,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "kharagpur",
@@ -391,10 +322,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "kharagpur-to-bishnupur",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -409,10 +337,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kharagpur",
@@ -427,10 +352,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "kharagpur",
@@ -442,10 +364,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "kharagpur-to-bakkhali",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -457,10 +376,7 @@
     "distance": 150,
     "duration": "2-4",
     "slug": "kharagpur-to-gangasagar",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -475,10 +391,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "kharagpur",
@@ -493,10 +406,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "kharagpur",
@@ -511,10 +421,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "kharagpur",
@@ -526,10 +433,7 @@
     "distance": 130,
     "duration": "2-3",
     "slug": "kharagpur-to-diamond-harbour",
-    "via": [],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -544,10 +448,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "kharagpur",
@@ -562,10 +463,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "kharagpur",
@@ -580,10 +478,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "kharagpur",
@@ -598,10 +493,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "kharagpur",
@@ -616,10 +508,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "kharagpur",
@@ -633,10 +522,7 @@
     "slug": "kharagpur-to-kolkata-airport",
     "via": [
       "Howrah"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "kharagpur",
@@ -651,10 +537,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "kharagpur",
@@ -669,10 +552,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "kharagpur",
@@ -684,10 +564,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "kharagpur-to-satragachhi",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -699,10 +576,7 @@
     "distance": 120,
     "duration": "2-3",
     "slug": "kharagpur-to-uluberia",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -717,10 +591,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "kharagpur",
@@ -735,10 +606,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2400,
-    "priceSuv": 3100,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "kharagpur",
@@ -750,10 +618,7 @@
     "distance": 135,
     "duration": "2-4",
     "slug": "kharagpur-to-tarkeshwar",
-    "via": [],
-    "priceSaloon": 1900,
-    "priceSuv": 2400,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -765,10 +630,7 @@
     "distance": 80,
     "duration": "1-3",
     "slug": "kharagpur-to-kolaghat",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -780,10 +642,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "kharagpur-to-bagnan",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -795,10 +654,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "kharagpur-to-arambagh",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -813,10 +669,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "kharagpur",
@@ -831,10 +684,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3300,
-    "priceTempo": 4400
+    ]
   },
   {
     "from": "kharagpur",
@@ -849,10 +699,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4100,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "kharagpur",
@@ -867,10 +714,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "kharagpur",
@@ -885,10 +729,7 @@
     "via": [
       "Kolkata",
       "Howrah"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "kharagpur",
@@ -903,10 +744,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4000
+    ]
   },
   {
     "from": "kharagpur",
@@ -918,10 +756,7 @@
     "distance": 160,
     "duration": "3-4",
     "slug": "kharagpur-to-dum-dum",
-    "via": [],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 3800
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -936,10 +771,7 @@
     "via": [
       "Barasat",
       "Howrah"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kharagpur",
@@ -954,10 +786,7 @@
     "via": [
       "Howrah",
       "Kolkata"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "kharagpur",
@@ -969,10 +798,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "kharagpur-to-kakdwip",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -987,10 +813,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1005,10 +828,7 @@
     "via": [
       "Bardhaman",
       "Howrah"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1023,10 +843,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "kharagpur",
@@ -1041,10 +858,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "kharagpur",
@@ -1059,10 +873,7 @@
     "via": [
       "Malda",
       "Durgapur"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "kharagpur",
@@ -1077,10 +888,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "kharagpur",
@@ -1095,10 +903,7 @@
     "via": [
       "Bardhaman",
       "Durgapur"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "kharagpur",
@@ -1113,10 +918,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "kharagpur",
@@ -1131,10 +933,7 @@
     "via": [
       "Bardhaman",
       "Krishnanagar"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "kharagpur",
@@ -1149,10 +948,7 @@
     "via": [
       "Bhubaneswar",
       "Cuttack"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1166,10 +962,7 @@
     "slug": "kharagpur-to-cuttack",
     "via": [
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1183,10 +976,7 @@
     "slug": "kharagpur-to-rourkela",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1200,10 +990,7 @@
     "slug": "kharagpur-to-sambalpur",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1218,10 +1005,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "kharagpur",
@@ -1233,10 +1017,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "kharagpur-to-balasore",
-    "via": [],
-    "priceSaloon": 2000,
-    "priceSuv": 2500,
-    "priceTempo": 3400
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -1251,10 +1032,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "kharagpur",
@@ -1269,10 +1047,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1287,10 +1062,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "kharagpur",
@@ -1305,10 +1077,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "kharagpur",
@@ -1323,10 +1092,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "kharagpur",
@@ -1340,10 +1106,7 @@
     "slug": "kharagpur-to-angul",
     "via": [
       "Cuttack"
-    ],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1358,10 +1121,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "kharagpur",
@@ -1373,10 +1133,7 @@
     "distance": 110,
     "duration": "2-3",
     "slug": "kharagpur-to-baripada",
-    "via": [],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -1391,10 +1148,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13300,
-    "priceTempo": 17800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1409,10 +1163,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   },
   {
     "from": "kharagpur",
@@ -1424,10 +1175,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "kharagpur-to-jamshedpur",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -1442,10 +1190,7 @@
     "via": [
       "Asansol",
       "Bokaro"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "kharagpur",
@@ -1460,10 +1205,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1478,10 +1220,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8400
+    ]
   },
   {
     "from": "kharagpur",
@@ -1496,10 +1235,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1514,10 +1250,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "kharagpur",
@@ -1532,10 +1265,7 @@
     "via": [
       "Jamshedpur",
       "Bokaro"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "kharagpur",
@@ -1550,10 +1280,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "kharagpur",
@@ -1568,10 +1295,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "kharagpur",
@@ -1586,10 +1310,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "kharagpur",
@@ -1604,10 +1325,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 4000,
-    "priceSuv": 5100,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1621,10 +1339,7 @@
     "slug": "kharagpur-to-chaibasa",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1639,10 +1354,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "kharagpur",
@@ -1657,10 +1369,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "kharagpur",
@@ -1675,10 +1384,7 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "kharagpur",
@@ -1690,10 +1396,7 @@
     "distance": 175,
     "duration": "3-4",
     "slug": "kharagpur-to-tatanagar",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4200
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -1705,10 +1408,7 @@
     "distance": 180,
     "duration": "3-4",
     "slug": "kharagpur-to-adityapur",
-    "via": [],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    "via": []
   },
   {
     "from": "kharagpur",
@@ -1723,10 +1423,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "kharagpur",
@@ -1741,10 +1438,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "kharagpur",
@@ -1759,10 +1453,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1777,10 +1468,7 @@
     "via": [
       "Hazaribagh",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1795,10 +1483,7 @@
     "via": [
       "Jamshedpur",
       "Ranchi"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "kharagpur",
@@ -1813,10 +1498,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6000,
-    "priceTempo": 8000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1831,10 +1513,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "kharagpur",
@@ -1849,10 +1528,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "kharagpur",
@@ -1866,10 +1542,7 @@
     "slug": "kharagpur-to-seraikela",
     "via": [
       "Jamshedpur"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "kharagpur",
@@ -1884,10 +1557,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "kharagpur",
@@ -1902,10 +1572,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "kharagpur",
@@ -1920,10 +1587,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "kharagpur",
@@ -1938,10 +1602,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6600,
-    "priceSuv": 8500,
-    "priceTempo": 11300
+    ]
   },
   {
     "from": "kharagpur",
@@ -1956,10 +1617,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "kharagpur",
@@ -1974,10 +1632,7 @@
     "via": [
       "Dhanbad",
       "Asansol"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "kharagpur",
@@ -1992,10 +1647,7 @@
     "via": [
       "Hazaribagh",
       "Jamshedpur"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "kharagpur",
@@ -2010,9 +1662,6 @@
     "via": [
       "Ranchi",
       "Jamshedpur"
-    ],
-    "priceSaloon": 10900,
-    "priceSuv": 14000,
-    "priceTempo": 18600
+    ]
   }
 ]

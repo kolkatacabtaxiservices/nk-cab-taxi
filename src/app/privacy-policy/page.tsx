@@ -1,4 +1,5 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
+import { Phone, Mail, MapPin } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import { BUSINESS } from '@/lib/data';
@@ -7,14 +8,99 @@ import { generateBreadcrumbSchema } from '@/lib/seo';
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata: Metadata = {
-  title: `Privacy Policy | ${BUSINESS.name}`,
-  description: `How ${BUSINESS.name} handles your data. Read about what we gather, why we use it, and the steps we take to keep your details safe when booking a cab in Kolkata and East India.`,
+  title: 'Privacy Policy',
+  description: `How ${BUSINESS.name} collects, protects, and uses passenger contact and booking details for cab reservations across Kolkata and East India.`,
   robots: { index: true, follow: true },
+  openGraph: {
+    title: `Privacy Policy | ${BUSINESS.name}`,
+    description: `How ${BUSINESS.name} protects passenger booking details across Kolkata and East India.`,
+    type: 'website',
+    siteName: BUSINESS.name,
+    url: `${BUSINESS.domain}/privacy-policy/`,
+    locale: 'en_IN',
+    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Privacy Policy — ${BUSINESS.name}` }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `Privacy Policy | ${BUSINESS.name}`,
+    description: `How ${BUSINESS.name} handles booking data safely.`,
+    images: [`${BUSINESS.domain}/herobanner.webp`],
+  },
   alternates: { canonical: `${BUSINESS.domain}/privacy-policy/` },
   other: {
     thumbnail: `${BUSINESS.domain}/herobanner.webp`,
   },
 };
+
+const sections: Array<{ title: string; paragraphs?: string[]; bullets?: string[] }> = [
+  {
+    title: 'What information we gather',
+    paragraphs: [`We may ask for the details listed below when you make a booking with ${BUSINESS.name}:`],
+    bullets: [
+      'Your name and how we can reach you (phone number, email address)',
+      'Where you want to be picked up and dropped off',
+      'Travel dates and any preferences you share',
+      'Your preferred vehicle type and passenger count',
+      'Payment details, only when you pay online',
+      'Booking-related communication such as WhatsApp messages and call records',
+    ],
+  },
+  {
+    title: 'How we use what you share',
+    bullets: [
+      'To confirm and manage your cab reservations',
+      'To match you with a suitable driver and vehicle',
+      'To send you booking confirmation, driver details, and trip updates',
+      'To answer your questions and provide support',
+      'To improve our service and tailor it to your needs',
+      'To share offers and promotions, only if you agree',
+      'To meet our legal requirements',
+    ],
+  },
+  {
+    title: 'Who we share data with',
+    paragraphs: ['We never sell, trade, or rent your personal details to anyone else. We may share your information only with:'],
+    bullets: [
+      'Our drivers, who receive only what is essential for the trip, such as your name, pickup point, and phone number',
+      'Payment gateways, so online payments are processed safely',
+      'Authorities, only when the law demands it or safety is at risk',
+    ],
+  },
+  {
+    title: 'How we protect your data',
+    paragraphs: [
+      'We use sensible safeguards to keep your personal information safe from unauthorized access, changes, leaks, or loss. Online payments are encrypted with SSL technology. Still, no internet connection can ever be 100% secure, so we cannot promise absolute protection.',
+    ],
+  },
+  {
+    title: 'Cookies and analytics',
+    paragraphs: [
+      'This site may use cookies and analytics tools such as Google Analytics to understand how visitors use it, improve our services, and make browsing smoother. You can switch off cookies anytime in your browser settings.',
+    ],
+  },
+  {
+    title: 'Your rights over your data',
+    paragraphs: ['As a user, you can:'],
+    bullets: [
+      'View, update, or erase your personal data',
+      'Stop receiving promotional messages',
+      'Ask for a copy of the data we hold on you',
+      'Change your mind and withdraw consent for data processing',
+    ],
+  },
+  {
+    title: 'How long we keep your data',
+    paragraphs: [
+      'We keep your booking details for a reasonable time so we can serve you better on future trips and meet legal obligations. You can ask us to delete your data at any time by getting in touch.',
+    ],
+  },
+  {
+    title: 'Updates to this policy',
+    paragraphs: [
+      'We may revise this Privacy Policy now and then. Any changes will appear on this page with a fresh date, so please check back occasionally.',
+    ],
+  },
+];
 
 export default function PrivacyPolicyPage() {
   return (
@@ -34,94 +120,65 @@ export default function PrivacyPolicyPage() {
       {/* Hero */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
         <HeroBanner hideDots />
-        <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: 'Privacy Policy', href: '/privacy-policy' }]} />
-          <h1 className="text-3xl md:text-4xl font-extrabold mt-4 mb-3">
-            Privacy <span className="text-gradient">Policy</span>
+        <div className="relative z-10 max-w-3xl mx-auto px-4">
+          <Breadcrumbs items={[{ name: 'Privacy Policy', href: '/privacy-policy' }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Legal</span>
+          <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4">
+            Privacy <span className="italic text-gradient-light">policy</span>
           </h1>
-          <p className="text-gray-300 max-w-3xl">
+          <p className="text-white/70">
             We take your privacy seriously. This page explains what data {BUSINESS.name} gathers, why we need it, and how we keep it secure.
           </p>
         </div>
       </section>
 
       {/* Content */}
-      <section className="py-12 bg-white">
-        <div className="max-w-4xl mx-auto px-4 prose prose-gray max-w-none">
-          <p className="text-sm text-gray-500 mb-6">Last Updated: May 2026</p>
+      <section className="py-12 lg:py-16 bg-white">
+        <div className="max-w-3xl mx-auto px-4">
+          <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40 mb-8">Last updated · May 2026</p>
 
-          <h2 className="text-xl font-bold text-secondary mb-3">1. What Information We Gather</h2>
-          <p className="text-gray-600 mb-4">
-            We may ask for the details listed below when you make a booking with {BUSINESS.name}:
-          </p>
-          <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-1">
-            <li>Your name and how we can reach you (phone number, email address)</li>
-            <li>Where you want to be picked up and dropped off</li>
-            <li>Travel dates and any preferences you share</li>
-            <li>Your preferred vehicle type and passenger count</li>
-            <li>Payment details, only when you pay online</li>
-            <li>Booking-related communication such as WhatsApp messages and call records</li>
-          </ul>
+          <div className="space-y-9">
+            {sections.map((section, i) => (
+              <div key={section.title}>
+                <div className="flex items-start gap-3 mb-3">
+                  <span className="nk-mono text-xs text-[#881337] font-bold shrink-0 mt-1.5">
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  <h2 className="nk-display text-xl md:text-2xl text-[#101c24]">{section.title}</h2>
+                </div>
+                <div className="pl-8 space-y-3">
+                  {section.paragraphs?.map((p, j) => (
+                    <p key={j} className="text-[#14202b]/75 leading-relaxed">{p}</p>
+                  ))}
+                  {section.bullets && (
+                    <ul className="space-y-2">
+                      {section.bullets.map((b, j) => (
+                        <li key={j} className="flex items-start gap-2 text-[#14202b]/75">
+                          <span className="w-1.5 h-1.5 bg-[#9f1239] shrink-0 mt-2" /> {b}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
 
-          <h2 className="text-xl font-bold text-secondary mb-3">2. How We Use What You Share</h2>
-          <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-1">
-            <li>To confirm and manage your cab reservations</li>
-            <li>To match you with a suitable driver and vehicle</li>
-            <li>To send you booking confirmation, driver details, and trip updates</li>
-            <li>To answer your questions and provide support</li>
-            <li>To improve our service and tailor it to your needs</li>
-            <li>To share offers and promotions, only if you agree</li>
-            <li>To meet our legal requirements</li>
-          </ul>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">3. Who We Share Data With</h2>
-          <p className="text-gray-600 mb-4">
-            We never sell, trade, or rent your personal details to anyone else. We may share your information only with:
-          </p>
-          <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-1">
-            <li>Our drivers, who receive only what is essential for the trip, such as your name, pickup point, and phone number</li>
-            <li>Payment gateways, so online payments are processed safely</li>
-            <li>Authorities, only when the law demands it or safety is at risk</li>
-          </ul>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">4. How We Protect Your Data</h2>
-          <p className="text-gray-600 mb-6">
-            We use sensible safeguards to keep your personal information safe from unauthorized access, changes, leaks, or loss. Online payments are encrypted with SSL technology. Still, no internet connection can ever be 100% secure, so we cannot promise absolute protection.
-          </p>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">5. Cookies and Analytics</h2>
-          <p className="text-gray-600 mb-6">
-            This site may use cookies and analytics tools such as Google Analytics to understand how visitors use it, improve our services, and make browsing smoother. You can switch off cookies anytime in your browser settings.
-          </p>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">6. Your Rights Over Your Data</h2>
-          <p className="text-gray-600 mb-4">As a user, you can:</p>
-          <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-1">
-            <li>View, update, or erase your personal data</li>
-            <li>Stop receiving promotional messages</li>
-            <li>Ask for a copy of the data we hold on you</li>
-            <li>Change your mind and withdraw consent for data processing</li>
-          </ul>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">7. How Long We Keep Your Data</h2>
-          <p className="text-gray-600 mb-6">
-            We keep your booking details for a reasonable time so we can serve you better on future trips and meet legal obligations. You can ask us to delete your data at any time by getting in touch.
-          </p>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">8. Updates to This Policy</h2>
-          <p className="text-gray-600 mb-6">
-            We may revise this Privacy Policy now and then. Any changes will appear on this page with a fresh date, so please check back occasionally.
-          </p>
-
-          <h2 className="text-xl font-bold text-secondary mb-3">9. Getting in Touch</h2>
-          <p className="text-gray-600 mb-2">
-            If you have any questions about this Privacy Policy, reach out to us:
-          </p>
-          <div className="bg-accent rounded-xl p-4 text-sm text-gray-700">
-            <p><strong>{BUSINESS.name}</strong></p>
-            <p>Phone: <a href={`tel:${BUSINESS.phone}`} className="text-primary font-semibold hover:underline">{BUSINESS.phone}</a></p>
-            <p>Email: <a href={`mailto:${BUSINESS.email}`} className="text-primary hover:underline">{BUSINESS.email}</a></p>
-            <p>Address: Bistupur, Jamshedpur, Jharkhand, India \u2014 831001</p>
+          {/* Contact */}
+          <div className="nk-ticket p-6 mt-10">
+            <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Getting in touch</span>
+            <h2 className="nk-display text-xl text-[#101c24] mt-1 mb-4">{BUSINESS.name}</h2>
+            <div className="space-y-2.5 text-sm">
+              <a href={`tel:${BUSINESS.phone}`} className="flex items-center gap-2 text-[#14202b]/75 hover:text-[#881337] transition-colors">
+                <Phone size={15} className="text-[#9f1239]" /> {BUSINESS.phone}
+              </a>
+              <a href={`mailto:${BUSINESS.email}`} className="flex items-center gap-2 text-[#14202b]/75 hover:text-[#881337] transition-colors">
+                <Mail size={15} className="text-[#9f1239]" /> {BUSINESS.email}
+              </a>
+              <p className="flex items-start gap-2 text-[#14202b]/75">
+                <MapPin size={15} className="text-[#9f1239] shrink-0 mt-0.5" /> Bistupur, Jamshedpur, Jharkhand, India — 831001
+              </p>
+            </div>
           </div>
         </div>
       </section>

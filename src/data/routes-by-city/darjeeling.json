@@ -12,10 +12,7 @@
     "via": [
       "Siliguri",
       "NH 12"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "darjeeling",
@@ -27,10 +24,7 @@
     "distance": 659,
     "duration": "13-15",
     "slug": "darjeeling-to-ranchi",
-    "via": [],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    "via": []
   },
   {
     "from": "darjeeling",
@@ -42,10 +36,7 @@
     "distance": 1026,
     "duration": "20-22",
     "slug": "darjeeling-to-bhubaneswar",
-    "via": [],
-    "priceSaloon": 12800,
-    "priceSuv": 16400,
-    "priceTempo": 21500
+    "via": []
   },
   {
     "from": "darjeeling",
@@ -60,10 +51,7 @@
     "via": [
       "NH 55",
       "Kurseong"
-    ],
-    "priceSaloon": 2300,
-    "priceSuv": 3000,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "darjeeling",
@@ -78,10 +66,7 @@
     "via": [
       "Hill Road",
       "Siliguri"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "darjeeling",
@@ -96,10 +81,7 @@
     "via": [
       "Siliguri",
       "NH 31C"
-    ],
-    "priceSaloon": 2500,
-    "priceSuv": 3200,
-    "priceTempo": 4300
+    ]
   },
   {
     "from": "darjeeling",
@@ -114,10 +96,7 @@
     "via": [
       "Siliguri",
       "NH 27"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "darjeeling",
@@ -132,10 +111,7 @@
     "via": [
       "Siliguri",
       "NH 31C"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "darjeeling",
@@ -150,10 +126,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "darjeeling",
@@ -168,10 +141,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "darjeeling",
@@ -186,10 +156,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "darjeeling",
@@ -204,10 +171,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "darjeeling",
@@ -222,10 +186,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "darjeeling",
@@ -239,10 +200,7 @@
     "slug": "darjeeling-to-malda",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 4200,
-    "priceSuv": 5400,
-    "priceTempo": 7200
+    ]
   },
   {
     "from": "darjeeling",
@@ -257,10 +215,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "darjeeling",
@@ -275,10 +230,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "darjeeling",
@@ -293,10 +245,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "darjeeling",
@@ -311,10 +260,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "darjeeling",
@@ -329,10 +275,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "darjeeling",
@@ -347,10 +290,7 @@
     "via": [
       "Siliguri",
       "Krishnanagar"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "darjeeling",
@@ -365,10 +305,7 @@
     "via": [
       "Durgapur",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "darjeeling",
@@ -383,10 +320,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "darjeeling",
@@ -401,10 +335,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 10200,
-    "priceSuv": 13100,
-    "priceTempo": 17500
+    ]
   },
   {
     "from": "darjeeling",
@@ -419,10 +350,7 @@
     "via": [
       "Howrah",
       "Malda"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "darjeeling",
@@ -437,10 +365,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "darjeeling",
@@ -455,10 +380,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "darjeeling",
@@ -473,10 +395,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "darjeeling",
@@ -491,10 +410,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "darjeeling",
@@ -509,10 +425,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "darjeeling",
@@ -527,10 +440,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "darjeeling",
@@ -545,10 +455,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "darjeeling",
@@ -563,10 +470,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "darjeeling",
@@ -580,10 +484,7 @@
     "slug": "darjeeling-to-raiganj",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "darjeeling",
@@ -597,10 +498,7 @@
     "slug": "darjeeling-to-balurghat",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "darjeeling",
@@ -615,10 +513,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "darjeeling",
@@ -633,10 +528,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "darjeeling",
@@ -651,10 +543,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "darjeeling",
@@ -669,10 +558,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "darjeeling",
@@ -687,10 +573,7 @@
     "via": [
       "Barasat",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "darjeeling",
@@ -705,10 +588,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "darjeeling",
@@ -723,10 +603,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "darjeeling",
@@ -741,10 +618,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "darjeeling",
@@ -759,10 +633,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "darjeeling",
@@ -777,10 +648,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "darjeeling",
@@ -795,10 +663,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "darjeeling",
@@ -813,10 +678,7 @@
     "via": [
       "Malda",
       "Bardhaman"
-    ],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    ]
   },
   {
     "from": "darjeeling",
@@ -831,10 +693,7 @@
     "via": [
       "Bardhaman",
       "Malda"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "darjeeling",
@@ -849,10 +708,7 @@
     "via": [
       "Krishnanagar",
       "Siliguri"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "darjeeling",
@@ -867,10 +723,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9900,
-    "priceTempo": 13200
+    ]
   },
   {
     "from": "darjeeling",
@@ -885,10 +738,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "darjeeling",
@@ -903,10 +753,7 @@
     "via": [
       "Krishnanagar",
       "Siliguri"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "darjeeling",
@@ -921,10 +768,7 @@
     "via": [
       "Siliguri",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "darjeeling",
@@ -939,10 +783,7 @@
     "via": [
       "Malda",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13900
+    ]
   },
   {
     "from": "darjeeling",
@@ -957,10 +798,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "darjeeling",
@@ -975,10 +813,7 @@
     "via": [
       "Krishnanagar",
       "Siliguri"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "darjeeling",
@@ -993,10 +828,7 @@
     "via": [
       "Krishnanagar",
       "Malda"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1011,10 +843,7 @@
     "via": [
       "Malda",
       "Howrah"
-    ],
-    "priceSaloon": 9800,
-    "priceSuv": 12600,
-    "priceTempo": 16800
+    ]
   },
   {
     "from": "darjeeling",
@@ -1029,10 +858,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1047,10 +873,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "darjeeling",
@@ -1065,10 +888,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "darjeeling",
@@ -1083,10 +903,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1101,10 +918,7 @@
     "via": [
       "Krishnanagar",
       "Siliguri"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "darjeeling",
@@ -1118,10 +932,7 @@
     "slug": "darjeeling-to-islampur",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 1800,
-    "priceSuv": 2300,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "darjeeling",
@@ -1135,10 +946,7 @@
     "slug": "darjeeling-to-dalkhola",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3400,
-    "priceTempo": 4600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1153,10 +961,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "darjeeling",
@@ -1171,10 +976,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "darjeeling",
@@ -1189,10 +991,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1207,10 +1006,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 13900,
-    "priceSuv": 17800,
-    "priceTempo": 23800
+    ]
   },
   {
     "from": "darjeeling",
@@ -1225,10 +1021,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 12700,
-    "priceSuv": 16400,
-    "priceTempo": 21800
+    ]
   },
   {
     "from": "darjeeling",
@@ -1243,10 +1036,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 10500,
-    "priceSuv": 13500,
-    "priceTempo": 18000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1261,10 +1051,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "darjeeling",
@@ -1279,10 +1066,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 15300,
-    "priceSuv": 19700,
-    "priceTempo": 26300
+    ]
   },
   {
     "from": "darjeeling",
@@ -1297,10 +1081,7 @@
     "via": [
       "Durgapur",
       "Kharagpur"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "darjeeling",
@@ -1315,10 +1096,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 13700,
-    "priceSuv": 17600,
-    "priceTempo": 23400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1333,10 +1111,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 14400,
-    "priceSuv": 18500,
-    "priceTempo": 24600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1351,10 +1126,7 @@
     "via": [
       "Asansol",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "darjeeling",
@@ -1369,10 +1141,7 @@
     "via": [
       "Deoghar",
       "Bokaro"
-    ],
-    "priceSaloon": 17800,
-    "priceSuv": 22900,
-    "priceTempo": 30500
+    ]
   },
   {
     "from": "darjeeling",
@@ -1387,10 +1156,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 16600,
-    "priceSuv": 21300,
-    "priceTempo": 28400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1405,10 +1171,7 @@
     "via": [
       "Dhanbad",
       "Jamshedpur"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1423,10 +1186,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11900,
-    "priceSuv": 15300,
-    "priceTempo": 20400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1441,10 +1201,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "darjeeling",
@@ -1459,10 +1216,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 17900,
-    "priceSuv": 23000,
-    "priceTempo": 30600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1477,10 +1231,7 @@
     "via": [
       "Jamshedpur",
       "Asansol"
-    ],
-    "priceSaloon": 15400,
-    "priceSuv": 19800,
-    "priceTempo": 26400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1495,10 +1246,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1513,10 +1261,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "darjeeling",
@@ -1531,10 +1276,7 @@
     "via": [
       "Deoghar",
       "Dhanbad"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1549,10 +1291,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "darjeeling",
@@ -1567,10 +1306,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1585,10 +1321,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    ]
   },
   {
     "from": "darjeeling",
@@ -1603,10 +1336,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "darjeeling",
@@ -1621,10 +1351,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16200
+    ]
   },
   {
     "from": "darjeeling",
@@ -1639,10 +1366,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1657,10 +1381,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11900,
-    "priceTempo": 15800
+    ]
   },
   {
     "from": "darjeeling",
@@ -1675,10 +1396,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1693,10 +1411,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 9500,
-    "priceSuv": 12200,
-    "priceTempo": 16300
+    ]
   },
   {
     "from": "darjeeling",
@@ -1710,10 +1425,7 @@
     "slug": "darjeeling-to-sahebganj",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 3900,
-    "priceSuv": 5000,
-    "priceTempo": 6600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1728,10 +1440,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "darjeeling",
@@ -1746,10 +1455,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11600,
-    "priceTempo": 15500
+    ]
   },
   {
     "from": "darjeeling",
@@ -1764,10 +1470,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "darjeeling",
@@ -1782,10 +1485,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 8800,
-    "priceSuv": 11300,
-    "priceTempo": 15100
+    ]
   },
   {
     "from": "darjeeling",
@@ -1800,10 +1500,7 @@
     "via": [
       "Ranchi",
       "Deoghar"
-    ],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1818,10 +1515,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1836,10 +1530,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10300,
-    "priceSuv": 13200,
-    "priceTempo": 17600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1854,10 +1545,7 @@
     "via": [
       "Gaya",
       "Siliguri"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "darjeeling",
@@ -1872,10 +1560,7 @@
     "via": [
       "Hazaribagh",
       "Deoghar"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "darjeeling",
@@ -1890,10 +1575,7 @@
     "via": [
       "Siliguri",
       "Malda"
-    ],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8300
+    ]
   },
   {
     "from": "darjeeling",
@@ -1908,10 +1590,7 @@
     "via": [
       "Deoghar",
       "Siliguri"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "darjeeling",
@@ -1926,10 +1605,7 @@
     "via": [
       "Siliguri",
       "Deoghar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1944,10 +1620,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1961,10 +1634,7 @@
     "slug": "darjeeling-to-patna",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "darjeeling",
@@ -1979,10 +1649,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "darjeeling",
@@ -1997,10 +1664,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "darjeeling",
@@ -2015,10 +1679,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "darjeeling",
@@ -2033,10 +1694,7 @@
     "via": [
       "Siliguri",
       "Patna"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "darjeeling",
@@ -2050,10 +1708,7 @@
     "slug": "darjeeling-to-muzaffarpur",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "darjeeling",
@@ -2068,10 +1723,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 9600,
-    "priceSuv": 12300,
-    "priceTempo": 16400
+    ]
   },
   {
     "from": "darjeeling",
@@ -2086,9 +1738,6 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 11000,
-    "priceSuv": 14100,
-    "priceTempo": 18800
+    ]
   }
 ]

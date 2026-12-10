@@ -12,10 +12,7 @@
     "via": [
       "NH 12",
       "Malda"
-    ],
-    "priceSaloon": 7700,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "kolkata",
@@ -30,10 +27,7 @@
     "via": [
       "NH 12",
       "Siliguri"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "kolkata",
@@ -47,10 +41,7 @@
     "slug": "kolkata-to-durgapur",
     "via": [
       "NH 19"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "kolkata",
@@ -65,10 +56,7 @@
     "via": [
       "NH 19",
       "Durgapur"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6800
+    ]
   },
   {
     "from": "kolkata",
@@ -83,10 +71,7 @@
     "via": [
       "NH 116B",
       "Kolaghat"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4600,
-    "priceTempo": 6300
+    ]
   },
   {
     "from": "kolkata",
@@ -102,10 +87,7 @@
       "NH 116B",
       "Kolaghat",
       "Contai"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "kolkata",
@@ -121,10 +103,7 @@
       "Diamond Harbour Road",
       "Kakdwip",
       "Kachuberia Ghat"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "kolkata",
@@ -139,10 +118,7 @@
     "via": [
       "NH 12",
       "Krishnanagar"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3800,
-    "priceTempo": 5300
+    ]
   },
   {
     "from": "kolkata",
@@ -158,10 +134,7 @@
       "NH 16",
       "Kharagpur",
       "Balasore"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -177,10 +150,7 @@
       "Balasore",
       "Kharagpur",
       "NH 16"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "kolkata",
@@ -195,10 +165,7 @@
     "via": [
       "NH 16",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "kolkata",
@@ -210,10 +177,7 @@
     "distance": 494,
     "duration": "9-11",
     "slug": "kolkata-to-konark",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    "via": []
   },
   {
     "from": "kolkata",
@@ -229,10 +193,7 @@
       "NH 16",
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "ranchi",
@@ -248,10 +209,7 @@
       "Jamshedpur",
       "Kharagpur",
       "NH 16"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "kolkata",
@@ -266,10 +224,7 @@
     "via": [
       "NH 16",
       "Kharagpur"
-    ],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "kolkata",
@@ -284,10 +239,7 @@
     "via": [
       "NH 19",
       "Asansol"
-    ],
-    "priceSaloon": 4700,
-    "priceSuv": 6100,
-    "priceTempo": 8200
+    ]
   },
   {
     "from": "kolkata",
@@ -299,10 +251,7 @@
     "distance": 334,
     "duration": "6-8",
     "slug": "kolkata-to-bokaro",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "kolkata",
@@ -317,10 +266,7 @@
     "via": [
       "NH 19",
       "Dhanbad"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "ranchi",
@@ -332,10 +278,7 @@
     "distance": 634,
     "duration": "12-14",
     "slug": "ranchi-to-siliguri",
-    "via": [],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -347,10 +290,7 @@
     "distance": 659,
     "duration": "13-15",
     "slug": "ranchi-to-darjeeling",
-    "via": [],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -362,10 +302,7 @@
     "distance": 267,
     "duration": "5-7",
     "slug": "ranchi-to-durgapur",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "ranchi",
@@ -377,10 +314,7 @@
     "distance": 225,
     "duration": "4-6",
     "slug": "ranchi-to-asansol",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5200,
-    "priceTempo": 7100
+    "via": []
   },
   {
     "from": "ranchi",
@@ -392,10 +326,7 @@
     "distance": 387,
     "duration": "7-9",
     "slug": "ranchi-to-digha",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7400,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -407,10 +338,7 @@
     "distance": 401,
     "duration": "8-10",
     "slug": "ranchi-to-mandarmani",
-    "via": [],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -422,10 +350,7 @@
     "distance": 445,
     "duration": "8-10",
     "slug": "ranchi-to-gangasagar",
-    "via": [],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 11000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -437,10 +362,7 @@
     "distance": 409,
     "duration": "8-10",
     "slug": "ranchi-to-mayapur",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -455,10 +377,7 @@
     "via": [
       "Jamshedpur",
       "Balasore"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -473,10 +392,7 @@
     "via": [
       "Balasore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "ranchi",
@@ -488,10 +404,7 @@
     "distance": 515,
     "duration": "10-12",
     "slug": "ranchi-to-puri",
-    "via": [],
-    "priceSaloon": 7200,
-    "priceSuv": 9200,
-    "priceTempo": 12300
+    "via": []
   },
   {
     "from": "ranchi",
@@ -503,10 +416,7 @@
     "distance": 511,
     "duration": "10-12",
     "slug": "ranchi-to-konark",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -520,10 +430,7 @@
     "slug": "ranchi-to-jamshedpur",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 4000,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "ranchi",
@@ -537,10 +444,7 @@
     "slug": "ranchi-to-dhanbad",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "ranchi",
@@ -554,10 +458,7 @@
     "slug": "ranchi-to-bokaro",
     "via": [
       "NH 32"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "ranchi",
@@ -571,10 +472,7 @@
     "slug": "ranchi-to-deoghar",
     "via": [
       "Giridih"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7500
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -586,10 +484,7 @@
     "distance": 990,
     "duration": "19-21",
     "slug": "bhubaneswar-to-siliguri",
-    "via": [],
-    "priceSaloon": 12400,
-    "priceSuv": 15900,
-    "priceTempo": 20800
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -601,10 +496,7 @@
     "distance": 1026,
     "duration": "20-22",
     "slug": "bhubaneswar-to-darjeeling",
-    "via": [],
-    "priceSaloon": 12800,
-    "priceSuv": 16400,
-    "priceTempo": 21500
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -616,10 +508,7 @@
     "distance": 507,
     "duration": "10-12",
     "slug": "bhubaneswar-to-durgapur",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -631,10 +520,7 @@
     "distance": 514,
     "duration": "10-12",
     "slug": "bhubaneswar-to-asansol",
-    "via": [],
-    "priceSaloon": 7200,
-    "priceSuv": 9200,
-    "priceTempo": 12300
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -646,10 +532,7 @@
     "distance": 301,
     "duration": "6-8",
     "slug": "bhubaneswar-to-digha",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -661,10 +544,7 @@
     "distance": 322,
     "duration": "6-8",
     "slug": "bhubaneswar-to-mandarmani",
-    "via": [],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8800
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -676,10 +556,7 @@
     "distance": 361,
     "duration": "7-9",
     "slug": "bhubaneswar-to-gangasagar",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -691,10 +568,7 @@
     "distance": 568,
     "duration": "11-13",
     "slug": "bhubaneswar-to-mayapur",
-    "via": [],
-    "priceSaloon": 7700,
-    "priceSuv": 10000,
-    "priceTempo": 13200
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -708,10 +582,7 @@
     "slug": "bhubaneswar-to-puri",
     "via": [
       "NH 316"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2800,
-    "priceTempo": 4100
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -725,10 +596,7 @@
     "slug": "bhubaneswar-to-konark",
     "via": [
       "Marine Drive Road"
-    ],
-    "priceSaloon": 2200,
-    "priceSuv": 2900,
-    "priceTempo": 4200
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -743,10 +611,7 @@
     "via": [
       "NH 16",
       "Balasore"
-    ],
-    "priceSaloon": 5750,
-    "priceSuv": 7400,
-    "priceTempo": 9900
+    ]
   },
   {
     "from": "bhubaneswar",
@@ -758,10 +623,7 @@
     "distance": 512,
     "duration": "10-12",
     "slug": "bhubaneswar-to-dhanbad",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -773,10 +635,7 @@
     "distance": 490,
     "duration": "9-11",
     "slug": "bhubaneswar-to-bokaro",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11800
+    "via": []
   },
   {
     "from": "bhubaneswar",
@@ -788,9 +647,6 @@
     "distance": 616,
     "duration": "12-14",
     "slug": "bhubaneswar-to-deoghar",
-    "via": [],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14100
+    "via": []
   }
 ]

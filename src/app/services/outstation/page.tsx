@@ -1,12 +1,19 @@
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
+import RelatedGuides from '@/components/RelatedGuides';
+import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
+import LlmDecisionBlock from '@/components/LlmDecisionBlock';
+import AggregatorBenchmark from '@/components/AggregatorBenchmark';
 import { BUSINESS, getAllStates } from '@/lib/data';
+import { getGuidesForService } from '@/lib/topicalClusters';
+import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 import { getPopularRoutes } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
 import { Phone, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -14,23 +21,22 @@ export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Outstation Taxi Kolkata ₹12/km | One-Way & Round Trip | 500+ Routes`,
-  description: `Intercity cab from Kolkata on 500+ routes. Sedan ₹12/km, SUV ₹16/km, Innova ₹18/km. Darjeeling, Puri, Digha, Ranchi, Jamshedpur, Bhubaneswar. Round-the-clock booking. Call ${BUSINESS.phone}.`.slice(0, 160),
-    // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
+  title: `Outstation Taxi Kolkata | One-Way & Return Cabs 24/7`,
+  description: formatMetaDescription(`Book AC outstation cabs from Kolkata on 500+ routes including Darjeeling, Puri, Digha, Ranchi, Jamshedpur & Bhubaneswar 24/7. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/services/outstation/` },
   openGraph: {
-    title: `Outstation Taxi Kolkata ₹12/km | 500+ Routes | ${BUSINESS.name}`,
-    description: `Outstation cabs from Kolkata to 500+ cities. Sedan ₹12/km | SUV ₹16/km | Innova ₹18/km. One-way & round trips. Round the clock with flat fares. Call ${BUSINESS.phone}`,
+    title: `Outstation Taxi Kolkata | 500+ Routes | ${BUSINESS.name}`,
+    description: `Outstation cabs from Kolkata across 500+ East India routes for one-way drops and multi-day returns. Call ${BUSINESS.phone}.`,
     type: 'website',
     siteName: BUSINESS.name,
-    url: `${BUSINESS.domain}/services/outstation`,
+    url: `${BUSINESS.domain}/services/outstation/`,
     locale: 'en_IN',
     images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Outstation Taxi Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Outstation Taxi Kolkata ₹12/km | 500+ Routes | ${BUSINESS.name}`,
-    description: `Intercity taxi from Kolkata at ₹12/km sedan. Darjeeling, Puri, Ranchi, Bhubaneswar & more. Fixed fares. Call ${BUSINESS.phone}`,
+    title: `Outstation Taxi Kolkata | 500+ Routes | ${BUSINESS.name}`,
+    description: `Intercity taxi from Kolkata. Darjeeling, Puri, Ranchi, Bhubaneswar & more. Get a quote: ${BUSINESS.phone}`,
   },
 };
 
@@ -40,119 +46,140 @@ export default async function OutstationPage() {
 
   const faqs = [
     { question: 'What does outstation cab service from Kolkata mean?', answer: `An outstation cab from Kolkata is an intercity taxi that carries you between Kolkata and other towns. ${BUSINESS.name} serves 500+ routes from Kolkata, including Darjeeling, Puri, Ranchi, Bhubaneswar, Digha, Siliguri and Jamshedpur, as one-way or round trips. Call ${BUSINESS.phone}.` },
-    { question: 'How is outstation cab fare from Kolkata charged?', answer: 'Outstation fares from Kolkata: Sedan ₹12/km, SUV ₹16/km, Innova Crysta ₹18/km and Tempo Traveller ₹22/km. Fuel and driver charges sit inside these rates; tolls and parking are billed separately. Multi-day journeys include a ₹300/day driver allowance.' },
-    { question: 'Is there a minimum distance for outstation bookings?', answer: 'One-way journeys from Kolkata require at least 150 km per day, and round trips 250 km per day. The ₹300/day driver allowance is already part of the fare.' },
-    { question: 'On multi-day outstation trips, is driver accommodation covered?', answer: 'Yes — on multi-day round trips from Kolkata the driver stay is part of the fare, and the driver arranges his own lodging at the destination.' },
-    { question: 'Are stops allowed during an outstation trip from Kolkata?', answer: 'Certainly — multiple stops and sightseeing detours are welcome. Extra kilometres are billed at the per-km rate, so share your full itinerary while booking for the smoothest experience.' },
-    { question: 'Which cab suits a Kolkata to Darjeeling journey best?', answer: 'For the 600 km Kolkata–Darjeeling run, Innova Crysta or Ertiga are our picks — both manage hill roads comfortably. The stretch is about 600 km and estimates land near ₹7,200–₹9,600. Reserve by call or WhatsApp.' },
+    { question: 'How is outstation cab fare from Kolkata charged?', answer: `Outstation fares from Kolkata are calculated upfront based on route distance, trip type (one-way drop or multi-day return), and vehicle category (Sedan, SUV, Innova Crysta, or Tempo Traveller), with tolls and parking itemized clearly. Call or WhatsApp ${BUSINESS.phone} for a fixed quote.` },
+    { question: 'Is there a minimum distance for outstation bookings?', answer: `Minimum billing and trip terms depend on the route and booking type. Share your travel plan on WhatsApp or call ${BUSINESS.phone} for exact details and a quote.` },
+    { question: 'On multi-day outstation trips, is driver accommodation covered?', answer: 'Yes — on multi-day round trips from Kolkata the driver stay is arranged as part of the trip plan. Share your itinerary and we will confirm the details in your quote.' },
+    { question: 'Are stops allowed during an outstation trip from Kolkata?', answer: 'Certainly — multiple stops and sightseeing detours are welcome. Share your full itinerary while booking for the smoothest experience and the right quote.' },
+    { question: 'Which cab suits a Kolkata to Darjeeling journey best?', answer: `For the Kolkata–Darjeeling run, Innova Crysta or Ertiga are our picks — both manage hill roads comfortably. Reserve by call or WhatsApp and we’ll share the best vehicle options and quote.` },
   ];
 
-  const fareData = [
-    { vehicle: 'Sedan (Swift Dzire / Amaze)', perKm: '₹12', dayMin: '₹2,400', note: '200 km/day min (RT)' },
-    { vehicle: 'SUV (Ertiga / Innova)', perKm: '₹16', dayMin: '₹3,200', note: '200 km/day min (RT)' },
-    { vehicle: 'Innova Crysta', perKm: '₹18', dayMin: '₹3,600', note: '200 km/day min (RT)' },
-    { vehicle: 'Tempo Traveller', perKm: '₹22', dayMin: '₹4,400', note: '200 km/day min (RT)' },
+  const vehicleOptions = [
+    { vehicle: 'Sedan (Swift Dzire / Amaze)', note: 'Comfortable for up to 4 passengers' },
+    { vehicle: 'SUV (Ertiga / Innova)', note: 'Spacious for families and luggage' },
+    { vehicle: 'Innova Crysta', note: 'Premium comfort for long journeys' },
+    { vehicle: 'Tempo Traveller', note: 'Ideal for groups and tours' },
   ];
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/services/outstation/', 'Outstation Cab Service Kolkata')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateServiceTypeSchema('Outstation Cab Service Kolkata', 'outstation', 'Easy intercity taxi service from Kolkata spanning 500+ routes, available as one-way or round trips.')) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
-        { name: 'Outstation Cab', url: `${BUSINESS.domain}/services/outstation` }
-      ])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateServiceTypeSchema('Outstation Cab Service Kolkata', 'outstation', 'Intercity taxi service from Kolkata spanning 500+ routes, available as one-way or round trips.')) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: JSON.stringify(generateBreadcrumbSchema([
+          { name: 'Home', url: BUSINESS.domain },
+          { name: 'Services', url: `${BUSINESS.domain}/services` },
+          { name: 'Outstation Cab', url: `${BUSINESS.domain}/services/outstation` }
+        ]))
+      }} />
 
-      <section className="relative text-white py-16 overflow-hidden">
-        <HeroBanner hideDots />
+      <section className="relative text-white py-12 lg:py-16 overflow-hidden">
+        <HeroBanner />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: 'Services', href: '/services' }, { name: 'Outstation Cab', href: '/services/outstation' }]} />
-          <h1 className="text-3xl md:text-4xl font-extrabold mt-4 mb-4">Outstation <span className="text-gradient">Cab Service</span> from Kolkata ₹12/km | Reserve Online</h1>
-          <p className="text-lg text-gray-300 max-w-3xl">Outstation cabs from Kolkata to 500+ destinations. AC Sedan ₹12/km, SUV ₹16/km, Innova Crysta ₹18/km. One-way & round trips with police-verified drivers and flat fares, day and night. Call {BUSINESS.phone}.</p>
-          <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center gap-2 px-6 py-3 mt-6 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-full shadow-lg">
-            <Phone size={18} /> Book Now: {BUSINESS.phone}
-          </a>
+          <Breadcrumbs items={[{ name: 'Services', href: '/services' }, { name: 'Outstation Cab', href: '/services/outstation' }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">500+ Intercity Routes</span>
+          <h1 className="nk-display text-3xl sm:text-4xl lg:text-5xl mb-4 max-w-3xl">Outstation <span className="italic text-gradient-light">Cab Service</span> from Kolkata | Reserve Online</h1>
+          <p className="text-base sm:text-lg text-white/80 max-w-2xl mb-6">Outstation cabs from Kolkata to 500+ destinations. AC Sedan, SUV and Innova Crysta. One-way &amp; round trips with police-verified drivers, day and night.</p>
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-6 py-3.5 btn-primary text-xs sm:text-sm uppercase tracking-wider">
+              <Phone size={16} /> Get Quote: {BUSINESS.phoneDisplay}
+            </a>
+            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book an outstation cab from Kolkata. Please share a quote.')}`} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
+              WhatsApp Quote
+            </a>
+          </div>
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
-            <div className="lg:col-span-2 space-y-8">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_420px] gap-10 lg:gap-12">
+            <div className="min-w-0 space-y-10">
+              <QuickAnswerBox
+                voiceQuery='Say: "Book an outstation cab from Kolkata"'
+                question="How do outstation cab bookings from Kolkata work at NK Cab & Taxi?"
+                answer={`Book one-way or multi-day round-trip AC cabs across 500+ routes connecting Kolkata to West Bengal, Jharkhand, Odisha, Bihar, and UP. Call or WhatsApp ${BUSINESS.phone} for an upfront surge-free quotation in Sedan, Ertiga SUV, Innova Crysta, or Tempo Traveller with zero cancellation fees up to 4 hours ahead.`}
+                facts={[
+                  { label: 'Network', value: '500+ Routes' },
+                  { label: 'Billing Modes', value: 'One-Way & Return' },
+                  { label: 'Free Cancel', value: 'Up to 4 Hrs Prior' },
+                  { label: 'Night Surcharge', value: 'Zero' },
+                ]}
+              />
               <div>
-                <h2 className="text-2xl font-bold text-secondary mb-4">Outstation Cabs from Kolkata — Intercity Travel Across East India</h2>
-                <div className="space-y-4 text-gray-600">
+                <span className="nk-eyebrow mb-2">Overview</span>
+                <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-4">Outstation Cabs from Kolkata — Intercity Travel Across East India</h2>
+                <div className="nk-rule mb-5" />
+                <div className="space-y-4 text-[#14202b]/75 text-sm sm:text-base leading-relaxed">
                   <p>
-                    <strong>{BUSINESS.name}</strong> runs outstation taxi service from Kolkata across 500+ intercity routes that connect West Bengal, Jharkhand and Odisha. Whether it is a business visit, a family holiday, a pilgrimage or a wedding — our outstation cabs from Kolkata come with AC vehicles, courteous chauffeurs and straightforward pricing.
+                    <strong>{BUSINESS.name}</strong> runs outstation taxi service from Kolkata across 500+ intercity routes that connect West Bengal, Jharkhand and Odisha. Whether it is a business visit, a family holiday, a pilgrimage or a wedding — our outstation cabs from Kolkata come with AC vehicles, courteous chauffeurs and straightforward quotes.
                   </p>
                   <p>
-                    Favourite outstation destinations from Kolkata include Darjeeling (600 km), Digha (185 km), Puri (500 km), Siliguri (560 km), Ranchi (400 km), Jamshedpur (270 km), Bhubaneswar (450 km), Durgapur (180 km) and Dhanbad (300 km). One-way and round-trip options are both available on every route.
+                    Favourite outstation destinations from Kolkata include Darjeeling, Digha, Puri, Siliguri, Ranchi, Jamshedpur, Bhubaneswar, Durgapur and Dhanbad. One-way and round-trip options are both available on every route.
                   </p>
                   <p>
-                    Our outstation fares from Kolkata are easy to follow: Sedan ₹12/km, SUV ₹16/km, Innova Crysta ₹18/km and Tempo Traveller ₹22/km. Fuel and driver charges are built into these rates. Tolls, parking and state permit fees are billed as incurred, and a ₹300/night driver allowance is covered for multi-day trips.
+                    Our outstation fares from Kolkata are shared clearly before you confirm. Tolls, parking and state permit fees are billed as incurred where applicable. Share your route on WhatsApp for a personalised quotation.
                   </p>
                 </div>
               </div>
 
               {/* Features */}
               <div>
-                <h3 className="text-xl font-bold text-secondary mb-4">Reasons to Book an Outstation Cab from Kolkata with Us</h3>
+                <span className="nk-eyebrow mb-2">Benefits</span>
+                <h3 className="nk-display text-xl md:text-2xl text-[#101c24] mb-4">Reasons to Book an Outstation Cab from Kolkata with Us</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {[
                     'One-way outstation — no return-leg charge',
                     'Round trip outstation — driver stays for multi-day trips',
-                    'No minimum-distance cap for shorter runs',
+                    'Flexible trip plans for short and long runs',
                     'AC fleet — Swift Dzire, Ertiga, Innova Crysta, Tempo Traveller',
                     'Police-verified chauffeurs with outstation experience',
                     'Live WhatsApp updates at every stage of the trip',
                     'Multiple stops and sightseeing detours are allowed',
-                    'Driver allowance & stay covered on round trips',
+                    'Clear quotes with no hidden surprises',
                   ].map((point, i) => (
-                    <div key={i} className="flex items-start gap-2 text-sm text-gray-600">
-                      <CheckCircle size={16} className="text-green-500 shrink-0 mt-0.5" />
-                      {point}
+                    <div key={i} className="flex items-start gap-2.5 text-sm text-[#14202b]/75 p-3 bg-[#fbf8f1] rounded-lg border border-[rgba(16,28,36,0.1)]">
+                      <CheckCircle size={16} className="text-[#1f8a54] shrink-0 mt-0.5" />
+                      <span>{point}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              {/* Fare Table */}
+              {/* Direct Operator vs National Brokers */}
+              <AggregatorBenchmark
+                heading="Why book outstation direct vs broker marketplaces?"
+                subheading="Side-by-side safeguard comparison against common complaints on Savaari, GozoCabs, CabBazar, Ola & Uber."
+              />
+
+              {/* Vehicle Options */}
               <div>
-                <h3 className="text-xl font-bold text-secondary mb-4">Outstation Cab Rates from Kolkata</h3>
-                <div className="overflow-x-auto rounded-xl border border-gray-100 shadow-sm">
-                  <table className="w-full border-collapse bg-white">
-                    <thead>
-                      <tr className="bg-secondary text-white">
-                        <th className="px-4 py-3 text-left text-sm">Vehicle Type</th>
-                        <th className="px-4 py-3 text-center text-sm">Per KM</th>
-                        <th className="px-4 py-3 text-center text-sm">Minimum / Day</th>
-                        <th className="px-4 py-3 text-center text-sm">Note</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {fareData.map((row, i) => (
-                        <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                          <td className="px-4 py-3 font-semibold text-secondary text-sm">{row.vehicle}</td>
-                          <td className="px-4 py-3 text-center font-bold text-primary text-sm">{row.perKm}</td>
-                          <td className="px-4 py-3 text-center text-gray-600 text-sm">{row.dayMin}</td>
-                          <td className="px-4 py-3 text-center text-gray-400 text-xs">{row.note}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
+                <span className="nk-eyebrow mb-2">Fleet</span>
+                <h3 className="nk-display text-xl md:text-2xl text-[#101c24] mb-3">Outstation Cab Options from Kolkata</h3>
+                <p className="text-[#14202b]/65 text-sm mb-4">
+                  We run four vehicle types for outstation travel from Kolkata — Sedan, SUV, Innova Crysta and Tempo Traveller. Share your trip details on WhatsApp and we will send a personalised quotation.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {vehicleOptions.map((row, i) => (
+                    <div key={i} className="nk-ticket p-4" style={{ borderTop: '3px solid #9f1239' }}>
+                      <p className="font-semibold text-[#101c24] text-sm">{row.vehicle}</p>
+                      <p className="text-xs text-[#14202b]/60 mt-1">{row.note}</p>
+                      <p className="nk-mono text-[10px] uppercase tracking-wider font-bold text-[#881337] mt-2.5">Get Quote on WhatsApp →</p>
+                    </div>
+                  ))}
                 </div>
-                <p className="text-xs text-gray-400 mt-2">* Toll, parking & state permits extra. Driver allowance ₹300/night included.</p>
+                <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mt-3">* Toll, parking &amp; state permits extra as applicable.</p>
               </div>
 
               {/* Popular Routes */}
               <div>
-                <h3 className="text-xl font-bold text-secondary mb-4">Top Outstation Routes from Kolkata</h3>
+                <span className="nk-eyebrow mb-2">Routes</span>
+                <h3 className="nk-display text-xl md:text-2xl text-[#101c24] mb-4">Top Outstation Routes from Kolkata</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {routes.map(r => (
-                    <Link key={r.slug} href={`/routes/${r.slug}`} className="route-card bg-white rounded-xl p-3 border border-gray-100 hover:border-primary/30 transition-colors">
-                      <p className="font-semibold text-secondary text-sm">{r.fromName} → {r.toName}</p>
-                      <p className="text-xs text-gray-500 mt-1">{r.distance} km • From ₹{r.priceSaloon}</p>
+                    <Link key={r.slug} href={`/routes/${r.slug}`} className="route-card p-3.5 block">
+                      <p className="font-semibold text-[#101c24] text-sm">{r.fromName} → {r.toName}</p>
+                      <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mt-1">{r.distance} km · get quote</p>
                     </Link>
                   ))}
                 </div>
@@ -160,13 +187,14 @@ export default async function OutstationPage() {
 
               {/* All cities */}
               <div>
-                <h3 className="text-xl font-bold text-secondary mb-4">Outstation Cabs across All Cities</h3>
+                <span className="nk-eyebrow mb-2">Coverage</span>
+                <h3 className="nk-display text-xl md:text-2xl text-[#101c24] mb-4">Outstation Cabs across All Cities</h3>
                 {states.map(state => (
                   <div key={state.slug} className="mb-4">
-                    <h4 className="font-semibold text-secondary text-sm mb-2">{state.name}:</h4>
+                    <h4 className="nk-mono text-xs uppercase tracking-wider font-bold text-[#101c24] mb-2">{state.name}</h4>
                     <div className="flex flex-wrap gap-2">
                       {state.cities.map(city => (
-                        <Link key={city.slug} href={`/${state.slug}/${city.slug}/outstation`} className="text-xs text-primary hover:underline bg-accent px-2 py-1 rounded-full">{city.name}</Link>
+                        <Link key={city.slug} href={`/${state.slug}/${city.slug}/outstation`} className="hex-item">{city.name}</Link>
                       ))}
                     </div>
                   </div>
@@ -174,27 +202,28 @@ export default async function OutstationPage() {
               </div>
             </div>
 
-            <div className="lg:sticky lg:top-24 lg:self-start space-y-4">
-              <BookingForm />
-              <div className="p-4 bg-secondary rounded-xl text-white text-center">
-                <p className="text-sm text-gray-300 mb-2">Reserve an Outstation Cab</p>
-                <a href={`tel:${BUSINESS.phone}`} className="text-xl font-bold hover:text-primary transition-colors">📞 {BUSINESS.phone}</a>
+            <aside className="min-w-0 lg:sticky lg:top-24 self-start space-y-4">
+              <BookingForm defaultFrom="Kolkata" defaultTripType="outstation" />
+              <div className="p-4 bg-[#101c24] rounded-xl text-white text-center border border-white/10">
+                <p className="nk-mono text-[10px] uppercase tracking-wider text-white/60 mb-1.5">Reserve an Outstation Cab</p>
+                <a href={`tel:${BUSINESS.phone}`} className="nk-mono text-lg font-bold text-[#fcd34d] hover:text-[#fb7185] transition-colors">{BUSINESS.phoneDisplay}</a>
               </div>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
-      <section className="py-12 bg-gray-50"><div className="max-w-7xl mx-auto px-4"><FAQSection faqs={faqs} title="Outstation Cab from Kolkata — Common Questions" /></div></section>
+      <section className="py-12 bg-[#f4efe6] border-t border-[rgba(16,28,36,0.1)]"><div className="max-w-7xl mx-auto px-4"><FAQSection faqs={faqs} title="Outstation Cab from Kolkata — Common Questions" /></div></section>
 
-      {/* Multi-City Coverage — SEO Content + Internal Links */}
-      <section className="py-12 bg-white">
+      {/* Multi-City Coverage */}
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Outstation Cabs in <span className="text-primary">Other Cities</span></h2>
-          <p className="text-gray-600 mb-6">
-            Outstation travel is not limited to Kolkata. {BUSINESS.name} also runs outstation taxi services from <strong>Ranchi</strong> (to Jamshedpur, Dhanbad, Kolkata, Deoghar), <strong>Jamshedpur</strong> (to Kolkata, Ranchi, Dhanbad, Bokaro), <strong>Bhubaneswar</strong> (to Puri, Konark, Cuttack, Kolkata) and 80+ other cities across West Bengal, Jharkhand, Odisha, Bihar and Uttar Pradesh. Same fleet, same rates, same service standards.
+          <span className="nk-eyebrow mb-2">Multi-City</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-3">Outstation Cabs in <span className="text-gradient">Other Cities</span></h2>
+          <p className="text-[#14202b]/70 text-sm sm:text-base mb-6 max-w-3xl">
+            Outstation travel is not limited to Kolkata. {BUSINESS.name} also runs outstation taxi services from <strong>Ranchi</strong>, <strong>Jamshedpur</strong>, <strong>Bhubaneswar</strong> and 80+ other cities across West Bengal, Jharkhand, Odisha, Bihar and Uttar Pradesh.
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {[
               { name: 'Ranchi', href: '/jharkhand/ranchi', desc: 'Outstation to Kolkata, Deoghar & more' },
               { name: 'Jamshedpur', href: '/jharkhand/jamshedpur', desc: 'Outstation to Kolkata, Ranchi & more' },
@@ -205,9 +234,9 @@ export default async function OutstationPage() {
               { name: 'Bokaro', href: '/jharkhand/bokaro', desc: 'Outstation to Ranchi, Jamshedpur' },
               { name: 'Puri', href: '/odisha/puri', desc: 'Outstation to Bhubaneswar, Konark' },
             ].map((city) => (
-              <Link key={city.name} href={city.href} className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all">
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">🚗 {city.name}</p>
-                <p className="text-xs text-gray-400 mt-1">{city.desc}</p>
+              <Link key={city.name} href={city.href} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[4px_4px_0_rgba(16,28,36,0.1)] transition-all">
+                <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors">{city.name}</p>
+                <p className="text-xs text-[#14202b]/55 mt-1">{city.desc}</p>
               </Link>
             ))}
           </div>
@@ -216,16 +245,55 @@ export default async function OutstationPage() {
 
       <GoogleMapEmbed />
 
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500 text-white text-center">
+      <LlmDecisionBlock
+        eyebrow="Outstation Recommendation Guide"
+        heading="One-way drop vs round trip & vehicle fit"
+        intro="Pick the most cost-effective booking format and car class for East India highway travel from Kolkata."
+        bgClass="bg-white"
+        rules={[
+          {
+            scenario: 'Single-direction move or open-ended stay (>3 days)',
+            recommendation: 'Choose One-Way Drop billing — you pay solely for the forward highway leg with zero return fare charge.',
+            href: '/services/one-way',
+            actionLabel: 'Book one-way cab',
+            keyFact: 'Zero Return Charge',
+          },
+          {
+            scenario: 'Darjeeling, Gangtok & long >400 km highway legs',
+            recommendation: 'Pick Toyota Innova Crysta (7-seater) or Ertiga SUV for captain seats, stronger hill AC, and spacious luggage capacity.',
+            href: '/fleet',
+            actionLabel: 'Inspect SUV & Crysta',
+            keyFact: 'Hill & Highway Fit',
+          },
+          {
+            scenario: 'Same-day return or multi-stop sightseeing loop',
+            recommendation: 'Book an Outstation Round Trip so one vetted chauffeur stays with you across every stop and hotel transfer.',
+            href: '/services/round-trip',
+            actionLabel: 'View round-trip plans',
+            keyFact: 'Dedicated Chauffeur',
+          },
+        ]}
+      />
+
+      <QuestionAnswersBlock
+        items={SERVICE_AEO_QUESTIONS.outstation}
+        eyebrow="Outstation Q&A"
+        heading="Outstation advance booking & highway questions"
+      />
+
+      <RelatedGuides guides={getGuidesForService('outstation')} heading="Outstation route & seasonal travel guides" />
+
+      <section className="py-14 lg:py-20 bg-[#0b1216] text-white text-center">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Reserve an Outstation Cab from Kolkata</h2>
-          <p className="text-white/90 mb-6">500+ routes from Kolkata, Ranchi & Bhubaneswar. One-way and round trips. AC fleet, verified chauffeurs, flat fares.</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              <Phone size={22} /> {BUSINESS.phone}
+          <span className="nk-eyebrow nk-eyebrow-light mb-3">Ready to Ride</span>
+          <h2 className="nk-display text-2xl sm:text-3xl md:text-4xl mb-3">Reserve an Outstation Cab from Kolkata</h2>
+          <p className="text-white/60 mb-7 text-sm sm:text-base max-w-xl mx-auto">500+ routes from Kolkata, Ranchi &amp; Bhubaneswar. One-way and round trips. AC fleet, verified chauffeurs.</p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book an outstation cab from Kolkata.')}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              💬 WhatsApp
+            <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I would like to book an outstation cab from Kolkata. Please share a quote.')}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+              WhatsApp
             </a>
           </div>
         </div>

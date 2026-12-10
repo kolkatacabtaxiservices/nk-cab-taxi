@@ -1,700 +1,616 @@
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { MapPin, Clock, Phone, Navigation, ArrowLeftRight, Info, Route as RouteIcon } from 'lucide-react';
+import {
+  MapPin, Clock, Route, Phone, ArrowRight, ArrowLeft, CheckCircle,
+  XCircle, ShieldCheck, Sun, Luggage, Car, Users, CalendarClock,
+} from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import HeroBanner from '@/components/HeroBanner';
-
-import nextDynamic from 'next/dynamic';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
-import FleetSection from '@/components/FleetSection';
-
-const GoogleMapEmbed = nextDynamic(() => import('@/components/GoogleMapEmbed'), {
-  loading: () => (
-    <div className="py-16 text-center">
-      <div className="inline-flex items-center gap-3 px-6 py-3 bg-gray-50 rounded-full text-gray-400 text-sm border border-gray-100">
-        <div className="w-4 h-4 border-2 border-primary/30 border-t-primary rounded-full animate-spin" />
-        Preparing map&hellip;
-      </div>
-    </div>
-  ),
-});
-const FareCalculator = nextDynamic(() => import('@/components/FareCalculator'), {
-  loading: () => (
-    <div className="py-20 text-center">
-      <div className="inline-flex items-center gap-3 px-6 py-3 bg-gray-50 rounded-full text-gray-400 text-sm border border-gray-100">
-        <div className="w-4 h-4 border-2 border-primary/30 border-t-primary rounded-full animate-spin" />
-        Estimating fares&hellip;
-      </div>
-    </div>
-  ),
-});
+import HeroBanner from '@/components/HeroBanner';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
+import AioKeyTakeaways from '@/components/AioKeyTakeaways';
+import GeoCitationBlock from '@/components/GeoCitationBlock';
+import LlmDecisionBlock from '@/components/LlmDecisionBlock';
+import RelatedGuides from '@/components/RelatedGuides';
+import IntentCabMatcher from '@/components/IntentCabMatcher';
+import RouteBookmarkButton from '@/components/RouteBookmarkButton';
+import TransparentFareBreakdown from '@/components/TransparentFareBreakdown';
 import { getCity, getState, BUSINESS } from '@/lib/data';
-import { getRoute, getRoutesFrom, getPopularLocalRoutes, isHubRoute } from '@/lib/routeData';
-import { getAllRouteSlugs } from '@/lib/routeDataStatic';
-import { generateRouteMetadata, generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateRouteTripActionSchema } from '@/lib/seo';
+import { getGuidesForRoute } from '@/lib/topicalClusters';
+import { getRoute, getRoutesFrom } from '@/lib/routeData';
+import { getAllRouteSlugs, isIndexableRouteSlug } from '@/lib/routeDataStatic';
 import { generateRoutePageContent } from '@/lib/routeContent';
-import { formatBoldText, parseParagraphsWithBold } from '@/lib/textHelper';
+import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { parseParagraphsWithBold } from '@/lib/textHelper';
 
-// Pre-build TOP 2000 priority routes as static HTML at build time.
-// Kolkata routes first, then hub-city routes, then tourist destinations.
-// Quality > quantity: fewer pages = Google trusts them more = better rankings.
-export const dynamicParams = false;
 export const dynamic = 'force-static';
+export const dynamicParams = false;
+export const revalidate = false;
 
-export async function generateStaticParams() {
-  return getAllRouteSlugs().map(slug => ({ route: slug }));
+export function generateStaticParams() {
+  return getAllRouteSlugs().map(route => ({ route }));
 }
 
-
 export async function generateMetadata({ params }: { params: Promise<{ route: string }> }): Promise<Metadata> {
-  const { route: routeSlug } = await params;
-  const route = await getRoute(routeSlug);
+  const route = await getRoute((await params).route);
   if (!route) return {};
-  const fromCity = getCity(route.fromState, route.from);
-  const toCity = getCity(route.toState, route.to);
-  const baseMetadata = generateRouteMetadata(
-    route.fromName,
-    route.toName,
-    route.distance,
-    route.priceSaloon,
-    route.slug,
-    fromCity?.alternateNames,
-    toCity?.alternateNames,
-    route.priceSuv  // Pass actual priceSuv — prevents meta/body price inconsistency
+  const pairLen = route.fromName.length + route.toName.length;
+  const title = pairLen <= 22
+    ? `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental | One-Way`
+    : `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental`;
+  const description = formatMetaDescription(
+    `Book AC cab, taxi or car rental from ${route.fromName} to ${route.toName} (${route.distance} km, ${route.duration}). Budget Sedan, Innova & Tempo 24/7. Call ${BUSINESS.phone}.`
   );
+  const canonicalUrl = `${BUSINESS.domain}/routes/${route.slug}/`;
   return {
-    ...baseMetadata,
-    // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
+    title,
+    description,
+    openGraph: {
+      title: `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental | ${BUSINESS.name}`,
+      description,
+      type: 'website',
+      siteName: BUSINESS.name,
+      url: canonicalUrl,
+      locale: 'en_IN',
+      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Cab, taxi and car rental from ${route.fromName} to ${route.toName} — ${BUSINESS.name}` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental | ${BUSINESS.name}`,
+      description,
+      images: [`${BUSINESS.domain}/herobanner.webp`],
+    },
+    alternates: { canonical: canonicalUrl },
+    robots: isIndexableRouteSlug(route.slug)
+      ? undefined
+      : { index: false, follow: true },
   };
 }
 
+function SectionHead({ index, label, title }: { index: string; label: string; title: string }) {
+  return (
+    <div className="mb-4">
+      <div className="flex items-center gap-3 mb-2">
+        <span className="nk-mono text-[11px] font-semibold text-[#881337]">{index}</span>
+        <span className="nk-eyebrow">{label}</span>
+      </div>
+      <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] text-balance">{title}</h2>
+      <div className="nk-rule mt-3" />
+    </div>
+  );
+}
+
 export default async function RoutePage({ params }: { params: Promise<{ route: string }> }) {
-  const { route: routeSlug } = await params;
-  const route = await getRoute(routeSlug);
+  const route = await getRoute((await params).route);
   if (!route) notFound();
 
-  const toCity = getCity(route.toState, route.to);
   const fromCity = getCity(route.fromState, route.from);
+  const toCity = getCity(route.toState, route.to);
   const fromState = getState(route.fromState);
   const toState = getState(route.toState);
-  const relatedRoutes = (await getRoutesFrom(route.from)).filter(r => r.slug !== route.slug).slice(0, 8);
-  const localRoutesFrom = await getPopularLocalRoutes(route.from, 6);
-  const localRoutesTo = await getPopularLocalRoutes(route.to, 6);
-
-  // Generate rich, unique content for this route
   const content = generateRoutePageContent({
     route,
-    fromCity: fromCity || undefined,
-    toCity: toCity || undefined,
+    fromCity,
+    toCity,
     fromStateName: fromState?.name,
     toStateName: toState?.name,
   });
 
-  // Check if reverse route exists — prevents 404 links (some routes are one-directional)
-  const reverseRoute = await getRoute(content.reverseRouteSlug);
-  const hasReverseRoute = !!reverseRoute;
-
+  const popularSearches = content.popularKeywords.slice(0, 8);
+  const canonicalRouteOverrides: Record<string, string> = {
+    'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
+    'jamshedpur-to-kolkata': '/jamshedpur-to-kolkata-cab',
+  };
+  const getRouteHref = (slug: string) => canonicalRouteOverrides[slug] || `/routes/${slug}`;
+  const rawOnward = (await getRoutesFrom(route.to)).filter((r) => r.to !== route.from);
+  const preferredOnward = rawOnward.filter((r) => isIndexableRouteSlug(r.slug) || Boolean(canonicalRouteOverrides[r.slug]));
+  const onwardRoutes = (preferredOnward.length >= 4 ? preferredOnward : [...preferredOnward, ...rawOnward.filter((r) => !isIndexableRouteSlug(r.slug))]).slice(0, 6);
 
   return (
     <>
-      {/* Geo Meta Tags — target source city for local ranking */}
-      {fromCity && (
-        <>
-          <meta name="geo.region" content={
-            route.fromState === 'west-bengal' ? 'IN-WB' :
-            route.fromState === 'jharkhand' ? 'IN-JH' :
-            route.fromState === 'odisha' ? 'IN-OR' :
-            route.fromState === 'bihar' ? 'IN-BR' :
-            route.fromState === 'uttar-pradesh' ? 'IN-UP' : 'IN-WB'
-          } />
-          <meta name="geo.placename" content={route.fromName} />
-          <meta name="geo.position" content={`${fromCity.lat};${fromCity.lng}`} />
-          <meta name="ICBM" content={`${fromCity.lat}, ${fromCity.lng}`} />
-        </>
-      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(generateEnhancedRouteSchema(route.fromName, route.toName, route.distance, route.duration, route.slug, undefined, route.via)) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/routes/${route.slug}/`, `${route.fromName} to ${route.toName} Cab Service`)) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            generateBreadcrumbSchema([
+              { name: 'Home', url: `${BUSINESS.domain}/` },
+              { name: 'Routes', url: `${BUSINESS.domain}/routes/` },
+              { name: `${route.fromName} to ${route.toName}`, url: `${BUSINESS.domain}/routes/${route.slug}/` },
+            ])
+          ),
+        }}
+      />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateEnhancedRouteSchema(route.fromName, route.toName, route.priceSaloon, route.priceSuv, route.priceTempo, route.distance, route.duration, route.slug)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Routes', url: `${BUSINESS.domain}/routes` },
-        ...(route.fromState !== route.toState && toState
-          ? [{ name: toState.name, url: `${BUSINESS.domain}/${route.toState}` }]
-          : []),
-        { name: `${route.fromName} to ${route.toName}`, url: `${BUSINESS.domain}/routes/${route.slug}` },
-      ])) }} />
-      {/* Service schema with pricing — improves route-specific rich results */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateRouteTripActionSchema(route.fromName, route.toName, route.distance, route.priceSaloon)) }} />
-
-      {/* Hero */}
+      {/* ── Hero ── */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
-        <HeroBanner hideDots />
+        <HeroBanner />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[
-            { name: fromState?.name || '', href: `/${route.fromState}` },
-            ...(route.fromState !== route.toState && toState
-              ? [{ name: toState.name, href: `/${route.toState}` }]
-              : []),
-            { name: `${route.fromName} to ${route.toName}`, href: `/routes/${route.slug}` },
-          ]} />
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold mt-4 mb-4">
-            {route.fromName} to {route.toName} <span className="text-gradient">One-Way Taxi Fare ₹{route.priceSaloon}</span> — Fixed Price Drop Service
+          <Breadcrumbs items={[{ name: `${route.fromName} to ${route.toName}`, href: `/routes/${route.slug}` }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Outstation cab · Taxi · Car rental</span>
+          <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-3xl">
+            {route.fromName} <span className="italic text-gradient-light">to</span> {route.toName} Cab, Taxi &amp; Car Rental
           </h1>
-          {((fromCity?.alternateNames && fromCity.alternateNames.length > 0) || (toCity?.alternateNames && toCity.alternateNames.length > 0)) && (
-            <p className="text-xs text-gray-300 font-medium mb-3 italic">
-              {fromCity?.alternateNames && fromCity.alternateNames.length > 0 && `Aliases: ${fromCity.alternateNames.join(', ')} (pickup point)`}
-              {fromCity?.alternateNames && fromCity.alternateNames.length > 0 && toCity?.alternateNames && toCity.alternateNames.length > 0 && ` | `}
-              {toCity?.alternateNames && toCity.alternateNames.length > 0 && `Aliases: ${toCity.alternateNames.join(', ')} (drop-off point)`}
+          <p className="text-white/75 max-w-2xl mb-6">
+            Door-to-door AC cab, taxi and car rental from {route.fromName} to {route.toName} ({route.distance} km, {route.duration}). Book budget Sedan, Ertiga SUV, Innova Crysta or Tempo Traveller for one-way drops or round trips 24/7.
+          </p>
+
+          {/* Route line visual */}
+          <div className="flex items-center gap-3 max-w-md nk-mono text-xs uppercase tracking-wider">
+            <span className="flex items-center gap-1.5 text-[#fcd34d]">
+              <span className="w-2 h-2 rounded-full bg-[#9f1239]" /> {route.fromName}
+            </span>
+            <span className="flex-1 h-px bg-white/20 relative">
+              <span className="absolute right-0 -top-[3px] w-1.5 h-1.5 rounded-full bg-[#f59e0b]" />
+            </span>
+            <span className="flex items-center gap-1.5 text-[#fcd34d]">
+              {route.toName} <span className="w-2 h-2 rounded-full bg-[#f59e0b]" />
+            </span>
+          </div>
+
+          <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
+            {[
+              { icon: <Route size={15} />, label: 'Distance', value: `${route.distance} km` },
+              { icon: <Clock size={15} />, label: 'Duration', value: route.duration },
+              { icon: <Car size={15} />, label: 'Vehicles', value: 'Sedan · SUV · Tempo' },
+              { icon: <CalendarClock size={15} />, label: 'Availability', value: '24/7, 365 days' },
+            ].map((s, i) => (
+              <div key={i} className="border border-white/12 bg-white/[0.04] rounded-lg px-3 py-2.5">
+                <dt className="flex items-center gap-1.5 nk-mono text-[10px] uppercase tracking-wider text-white/45">
+                  {s.icon} {s.label}
+                </dt>
+                <dd className="text-white text-sm font-semibold mt-1">{s.value}</dd>
+              </div>
+            ))}
+          </dl>
+
+          {/* Above-the-fold Transactional Intent Bar */}
+          <div className="flex flex-wrap gap-3 mt-7">
+            <a
+              href="#booking-form"
+              className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 btn-primary text-xs sm:text-sm uppercase tracking-wider"
+            >
+              Get {route.fromName}–{route.toName} Quote <ArrowRight size={15} />
+            </a>
+            <a
+              href={`tel:${BUSINESS.phone}`}
+              className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/25 rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors"
+            >
+              <Phone size={15} /> Call {BUSINESS.phoneDisplay}
+            </a>
+            <a
+              href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab from ${route.fromName} to ${route.toName}.`)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors"
+            >
+              WhatsApp Quote
+            </a>
+            <RouteBookmarkButton
+              slug={route.slug}
+              fromName={route.fromName}
+              toName={route.toName}
+              distance={route.distance}
+              duration={route.duration}
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ── Body ── */}
+      <section className="max-w-7xl mx-auto px-4 py-12 lg:py-16 grid lg:grid-cols-[1fr_420px] gap-10 lg:gap-12">
+        <div className="min-w-0">
+          <div className="mb-10">
+            <QuickAnswerBox
+              voiceQuery={`Say: "Book a cab or car rental from ${route.fromName} to ${route.toName}"`}
+              question={`What is the distance, drive time, and cab or car rental option from ${route.fromName} to ${route.toName}?`}
+              answer={`The road distance from ${route.fromName} to ${route.toName} is approximately ${route.distance} km, taking ${route.duration} by AC cab${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''}. NK Cab & Taxi provides economical one-way drops, round-trip taxis, and outstation car rentals in Sedan, Ertiga SUV, Innova Crysta, and Tempo Traveller with verified drivers 24/7.`}
+              facts={[
+                { label: 'Road Distance', value: `${route.distance} km` },
+                { label: 'Drive Time', value: route.duration },
+                { label: 'Trip Options', value: 'One-Way & Return' },
+                { label: 'Fleet', value: 'Budget Sedan · Innova' },
+              ]}
+            />
+          </div>
+
+          <AioKeyTakeaways
+            title={`${route.fromName} to ${route.toName} cab summary`}
+            items={[
+              { label: 'Distance & duration', value: `${route.distance} km road journey averaging ${route.duration}${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''}.` },
+              { label: 'Booking flexibility', value: '24/7 pickup from home, hotel, airport, or railway station with zero midnight surcharge.' },
+              { label: 'Fare transparency', value: 'Upfront directional quote via WhatsApp; highway tolls and parking billed strictly at actuals.' },
+            ]}
+          />
+
+          {/* Overview */}
+          <div className="mb-10">
+            <SectionHead index="01" label="Plan your trip" title={`Book cab, taxi or car rental from ${route.fromName} to ${route.toName}`} />
+            <p className="text-[#14202b]/75 leading-relaxed">
+              We serve travellers booking a cab, taxi, or car rental from {fromCity?.name || route.fromName}
+              {fromState ? `, ${fromState.name}` : ''} to {toCity?.name || route.toName}
+              {toState ? `, ${toState.name}` : ''}. Choose an economical AC Sedan, Ertiga SUV, Innova Crysta, or Tempo Traveller for a one-way drop or round trip, and our team will share an upfront WhatsApp quotation.
             </p>
+          </div>
+
+          {/* About the route */}
+          <article className="mb-10">
+            <SectionHead index="02" label="Route guide" title={`${route.fromName} to ${route.toName} taxi & car rental guide`} />
+            <div className="space-y-4">
+              {content.aboutContent.map((paragraph, index) => (
+                <p key={index} className="text-[#14202b]/75 leading-relaxed">{paragraph}</p>
+              ))}
+            </div>
+            <GeoCitationBlock
+              title={`${route.fromName} to ${route.toName} route verification`}
+              sourcePath={`/routes/${route.slug}/`}
+              stats={[
+                { label: 'Road Distance', value: `${route.distance} km` },
+                { label: 'Est. Drive Time', value: route.duration },
+                { label: 'Trip Format', value: 'One-Way / Return' },
+                { label: 'Surge Policy', value: 'Zero' },
+              ]}
+              methodology={`Distance (${route.distance} km) and average drive duration (${route.duration}) from ${route.fromName} to ${route.toName}${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''} reflect active chauffeur dispatch records with pre-confirmed directional quotes.`}
+            />
+          </article>
+
+          {/* Road + tips */}
+          <div className="grid sm:grid-cols-2 gap-6 mb-10">
+            <div className="nk-ticket p-5" style={{ borderTop: '3px solid #9f1239' }}>
+              <span className="nk-eyebrow mb-2">The road</span>
+              <h3 className="nk-display text-xl text-[#101c24] mb-2">Road &amp; route conditions</h3>
+              <p className="text-[#14202b]/70 text-sm leading-relaxed">{content.roadDescription}</p>
+            </div>
+            <div className="nk-ticket p-5" style={{ borderTop: '3px solid #f59e0b' }}>
+              <span className="nk-eyebrow mb-2">Planning tips</span>
+              <h3 className="nk-display text-xl text-[#101c24] mb-2">Before you leave</h3>
+              <ul className="space-y-2">
+                {content.travelTips.map((tip, i) => (
+                  <li key={i} className="flex gap-2 text-[#14202b]/70 text-sm leading-relaxed">
+                    <span className="nk-mono text-[10px] font-bold text-[#881337] shrink-0 mt-1">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <span>{tip}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* Deep guide */}
+          <div className="mb-10">
+            <SectionHead index="03" label="In depth" title={`The ${route.fromName}–${route.toName} journey explained`} />
+            <div className="space-y-4">
+              {content.deepGuide.map((paragraph, index) => (
+                <p key={index} className="text-[#14202b]/75 leading-relaxed">{paragraph}</p>
+              ))}
+            </div>
+          </div>
+
+          {/* Vehicle comparison */}
+          <div className="mb-10">
+            <SectionHead index="04" label="Choose your ride" title="Which vehicle suits this trip?" />
+            <div className="overflow-x-auto nk-ticket">
+              <table className="w-full border-collapse text-sm">
+                <thead>
+                  <tr className="bg-[#101c24] text-white">
+                    <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Vehicle</th>
+                    <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Models</th>
+                    <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Seats</th>
+                    <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Luggage</th>
+                    <th className="px-4 py-3 text-left nk-mono text-[10px] uppercase tracking-wider font-semibold">Best for</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {content.vehicleGuide.map((v, i) => (
+                    <tr key={v.name} className={i % 2 === 0 ? 'bg-white' : 'bg-[#fbf8f1]'}>
+                      <td className="px-4 py-3 font-semibold text-[#101c24] whitespace-nowrap">{v.name}</td>
+                      <td className="px-4 py-3 text-[#14202b]/65">{v.models}</td>
+                      <td className="px-4 py-3 text-[#14202b]/65 whitespace-nowrap">{v.seats}</td>
+                      <td className="px-4 py-3 text-[#14202b]/65 whitespace-nowrap">{v.bags}</td>
+                      <td className="px-4 py-3 text-[#14202b]/65">{v.bestFor}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40 mt-3">
+              All vehicles are air-conditioned, cleaned before departure and GPS-tracked.
+            </p>
+          </div>
+
+          {/* Inclusions + Competitor Transparent Billing */}
+          <div className="mb-10">
+            <TransparentFareBreakdown fromName={route.fromName} toName={route.toName} distance={route.distance} />
+          </div>
+
+          <div className="grid sm:grid-cols-2 gap-6 mb-10">
+            <div className="nk-ticket p-5">
+              <span className="nk-eyebrow mb-3">Included</span>
+              <ul className="space-y-2">
+                {content.inclusions.included.map((item, i) => (
+                  <li key={i} className="flex items-start gap-2 text-[#14202b]/75 text-sm leading-relaxed">
+                    <CheckCircle size={15} className="text-[#1f8a54] shrink-0 mt-0.5" /> {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="nk-ticket p-5">
+              <span className="nk-eyebrow mb-3">Not included</span>
+              <ul className="space-y-2">
+                {content.inclusions.excluded.map((item, i) => (
+                  <li key={i} className="flex items-start gap-2 text-[#14202b]/65 text-sm leading-relaxed">
+                    <XCircle size={15} className="text-[#14202b]/30 shrink-0 mt-0.5" /> {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* Why book */}
+          <div className="mb-10">
+            <SectionHead index="05" label="Why NK Cab & Taxi" title="Reasons to book this route with us" />
+            <div className="space-y-4">
+              {content.whyBook.map((paragraph, index) => (
+                <p key={index} className="text-[#14202b]/75 leading-relaxed">{paragraph}</p>
+              ))}
+            </div>
+          </div>
+
+          {/* Trip types */}
+          <div className="nk-ticket p-6 mb-10" style={{ borderTop: '3px solid #9f1239' }}>
+            <span className="nk-eyebrow mb-2">One-way, round-trip or multi-day</span>
+            <h3 className="nk-display text-xl text-[#101c24] mb-3">Choose how you travel</h3>
+            <p className="text-[#14202b]/75 leading-relaxed">{content.tripTypes}</p>
+          </div>
+
+          {/* Safety + best time */}
+          <div className="grid sm:grid-cols-2 gap-6 mb-10">
+            <div className="nk-ticket p-5" style={{ borderTop: '3px solid #14312c' }}>
+              <span className="w-9 h-9 bg-[#14312c] text-white rounded grid place-items-center mb-3"><ShieldCheck size={18} /></span>
+              <h3 className="nk-display text-lg text-[#101c24] mb-2">Safety on this route</h3>
+              <p className="text-[#14202b]/70 text-sm leading-relaxed">{content.safety}</p>
+            </div>
+            <div className="nk-ticket p-5" style={{ borderTop: '3px solid #f59e0b' }}>
+              <span className="w-9 h-9 bg-[#f59e0b] text-[#101c24] rounded grid place-items-center mb-3"><Sun size={18} /></span>
+              <h3 className="nk-display text-lg text-[#101c24] mb-2">Best time to travel</h3>
+              <p className="text-[#14202b]/70 text-sm leading-relaxed">{content.bestTime}</p>
+            </div>
+          </div>
+
+          {/* Seasonal */}
+          {content.seasonalContent && (
+            <div className="nk-ticket p-6 mb-10" style={{ borderTop: '3px solid #9f1239' }}>
+              <span className="nk-eyebrow mb-2">Seasonal guide</span>
+              <h3 className="nk-display text-xl text-[#101c24] mb-3">When to travel on this route</h3>
+              <div className="space-y-3 text-[#14202b]/75 text-sm leading-relaxed">
+                {parseParagraphsWithBold(content.seasonalContent, 'mb-3 last:mb-0')}
+              </div>
+            </div>
           )}
 
-          {/* Key Highlights Bar */}
-          <div className="flex flex-wrap gap-3 text-sm text-gray-300 mb-6">
-            <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full"><MapPin size={14} /> {route.distance} km</span>
-            <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full"><Clock size={14} /> {route.duration} hours</span>
-            <span className="flex items-center gap-1.5 bg-primary/30 px-3 py-1.5 rounded-full font-semibold">Starts at ₹{route.priceSaloon}</span>
-            {route.via.length > 0 && (
-              <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full"><Navigation size={14} /> via {route.via[0]}</span>
-            )}
-          </div>
-
-          {/* Reverse Route Link */}
-          <div className="flex flex-wrap gap-3 items-center mb-4">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-full shadow-lg">
-              <Phone size={18} /> Call to Book: {BUSINESS.phone}
-            </a>
-            {hasReverseRoute && (
-            <Link href={`/routes/${content.reverseRouteSlug}`} className="inline-flex items-center gap-2 px-4 py-2.5 bg-white/10 text-white/90 text-sm rounded-full hover:bg-white/20 transition-colors border border-white/20">
-              <ArrowLeftRight size={14} /> {content.reverseRouteLabel} Cab →
-            </Link>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* Route Overview + Sidebar */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <article className="lg:col-span-2" itemScope itemType="https://schema.org/Article">
-
-              {/* ── QUICK ANSWER BOX — targets AI Overviews / Featured Snippets ── */}
-              <div className="mb-6 p-5 bg-amber-50 border border-amber-200 rounded-2xl flex flex-col md:flex-row gap-4 items-center" itemProp="description">
-                <div className="flex-1 w-full">
-                  <h3 className="text-base font-bold text-secondary mb-3 flex items-center gap-2">
-                    ⚡ Fast Facts — {route.fromName} to {route.toName} Cab
-                  </h3>
-                  <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
-                    <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                      <dt className="text-xs text-gray-400 mb-1">Route Length</dt>
-                      <dd className="font-bold text-secondary">{route.distance} km</dd>
-                    </div>
-                    <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                      <dt className="text-xs text-gray-400 mb-1">Journey Time</dt>
-                      <dd className="font-bold text-secondary">{route.duration} hrs</dd>
-                    </div>
-                    <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                      <dt className="text-xs text-gray-400 mb-1">Sedan Cost</dt>
-                      <dd className="font-bold text-primary">₹{route.priceSaloon}</dd>
-                    </div>
-                    <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                      <dt className="text-xs text-gray-400 mb-1">SUV Cost</dt>
-                      <dd className="font-bold text-primary">₹{route.priceSuv}</dd>
-                    </div>
-                  </dl>
-                  {route.via.length > 0 && (
-                    <p className="text-xs text-gray-500 mt-3">
-                      📍 Pathway: {route.fromName} → {route.via.join(' → ')} → {route.toName}
-                    </p>
-                  )}
-                  <p className="text-xs text-gray-500 mt-1">
-                    📞 Reserve right away: <a href={`tel:${BUSINESS.phone}`} className="text-primary font-semibold hover:underline">{BUSINESS.phone}</a> | One-way and round-trip options open 24/7
-                  </p>
-                </div>
-                <div className="relative w-full md:w-48 h-32 rounded-xl overflow-hidden shrink-0 border border-amber-200 shadow-sm">
-                  <Image
-                    src="/navbanner.webp"
-                    alt={`${route.fromName} to ${route.toName} taxi hire by NK Cab & Taxi`}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 192px"
-                    priority
-                  />
-                </div>
-              </div>
-
-              {/* Rich About Content */}
-              <h2 className="text-2xl font-bold text-secondary mb-4">{route.fromName} to {route.toName} — Taxi Fare Guide, Distance &amp; Booking</h2>
-              {content.aboutContent.map((para, i) => (
-                <p key={i} className="text-gray-600 mb-4 leading-relaxed">{formatBoldText(para)}</p>
+          {/* Local tips */}
+          <div className="mb-10">
+            <SectionHead index="06" label="Good to know" title="Local tips for the drive" />
+            <ul className="grid sm:grid-cols-2 gap-3">
+              {content.localTips.map((tip, i) => (
+                <li key={i} className="flex gap-3 p-4 bg-white border border-[rgba(16,28,36,0.12)] rounded-lg">
+                  <Luggage size={16} className="text-[#881337] shrink-0 mt-0.5" />
+                  <span className="text-[#14202b]/70 text-sm leading-relaxed">{tip}</span>
+                </li>
               ))}
+            </ul>
+          </div>
 
-              {/* Pricing Table */}
-              <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Pricing for the {route.fromName} to {route.toName} Trip</h3>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
-                  <thead>
-                    <tr className="bg-secondary text-white">
-                      <th className="px-4 py-3 text-left text-sm">Car</th>
-                      <th className="px-4 py-3 text-left text-sm">Model Names</th>
-                      <th className="px-4 py-3 text-center text-sm">Seats</th>
-                      <th className="px-4 py-3 text-right text-sm">One-Way Price</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="bg-white">
-                      <td className="px-4 py-3 font-semibold text-sm">🚗 Sedan</td>
-                      <td className="px-4 py-3 text-gray-500 text-sm">Swift Dzire, Honda Amaze</td>
-                      <td className="px-4 py-3 text-center text-sm">4</td>
-                      <td className="px-4 py-3 text-right font-bold text-primary text-sm">₹{route.priceSaloon}</td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="px-4 py-3 font-semibold text-sm">🚙 SUV</td>
-                      <td className="px-4 py-3 text-gray-500 text-sm">Ertiga, Innova Crysta</td>
-                      <td className="px-4 py-3 text-center text-sm">6</td>
-                      <td className="px-4 py-3 text-right font-bold text-primary text-sm">₹{route.priceSuv}</td>
-                    </tr>
-                    <tr className="bg-white">
-                      <td className="px-4 py-3 font-semibold text-sm">🚐 Tempo</td>
-                      <td className="px-4 py-3 text-gray-500 text-sm">Tempo Traveller 12-Seater</td>
-                      <td className="px-4 py-3 text-center text-sm">12</td>
-                      <td className="px-4 py-3 text-right font-bold text-primary text-sm">₹{route.priceTempo}</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-xs text-gray-400 mt-2">* Quoted rates cover fuel and driver fees; tolls and parking are billed separately.</p>
-
-              {/* Cab vs Train vs Bus Comparison Table */}
-              <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Cab, Train or Bus? Comparison for {route.fromName} to {route.toName}</h3>
-              <div className="overflow-x-auto rounded-xl border border-gray-100 shadow-sm">
-                <table className="w-full border-collapse bg-white">
-                  <thead>
-                    <tr className="bg-secondary text-white text-sm">
-                      <th className="px-4 py-3 text-left">Aspect</th>
-                      <th className="px-4 py-3 text-center">NK Cab & Taxi</th>
-                      <th className="px-4 py-3 text-center">Train</th>
-                      <th className="px-4 py-3 text-center">Bus / Public Transit</th>
-                    </tr>
-                  </thead>
-                  <tbody className="text-sm text-gray-600">
-                    <tr className="border-b border-gray-100">
-                      <td className="px-4 py-3 font-semibold text-secondary">Privacy and Comfort</td>
-                      <td className="px-4 py-3 text-center text-green-600 font-medium bg-green-50/30 font-semibold">✅ Fully private, AC, sanitised, halt anywhere</td>
-                      <td className="px-4 py-3 text-center">❌ Shared coaches, packed station crowds</td>
-                      <td className="px-4 py-3 text-center">❌ Shared seating, predetermined stops</td>
-                    </tr>
-                    <tr className="border-b border-gray-100 bg-gray-50/50">
-                      <td className="px-4 py-3 font-semibold text-secondary">Door-to-Door Pickup</td>
-                      <td className="px-4 py-3 text-center text-green-600 font-medium bg-green-50/30 font-semibold">✅ Yes — doorstep pickups and drops, day or night</td>
-                      <td className="px-4 py-3 text-center">❌ Terminus to terminus only; add auto fare</td>
-                      <td className="px-4 py-3 text-center">❌ Depot to depot only; few autos at stops</td>
-                    </tr>
-                    <tr className="border-b border-gray-100">
-                      <td className="px-4 py-3 font-semibold text-secondary">Flexible Scheduling</td>
-                      <td className="px-4 py-3 text-center text-green-600 font-medium bg-green-50/30 font-semibold">✅ Depart on your schedule, detour and pause freely</td>
-                      <td className="px-4 py-3 text-center">❌ Rigid timetables, frequent delays</td>
-                      <td className="px-4 py-3 text-center">❌ Fixed bus runs, late-running risk</td>
-                    </tr>
-                    <tr className="border-b border-gray-100 bg-gray-50/50">
-                      <td className="px-4 py-3 font-semibold text-secondary">Baggage Handling</td>
-                      <td className="px-4 py-3 text-center text-green-600 font-medium bg-green-50/30 font-semibold">✅ Spacious boot for all your bags, no worries</td>
-                      <td className="px-4 py-3 text-center">❌ Heavy luggage is hard to manage; theft risk</td>
-                      <td className="px-4 py-3 text-center">❌ Restricted baggage allowance, safety concerns</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              {/* Road Conditions */}
-              <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Driving Conditions on the {route.fromName} to {route.toName} Route</h3>
-              <p className="text-gray-600 mb-4 leading-relaxed">{content.roadDescription}</p>
-
-              {/* Travel Tips */}
-              <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Handy Tips for Your {route.fromName} to {route.toName} Trip</h3>
-              <div className="space-y-3">
-                {content.travelTips.map((tip, i) => (
-                  <div key={i} className="flex items-start gap-3 p-3 bg-amber-50 rounded-xl border border-amber-100">
-                    <Info size={18} className="text-amber-500 shrink-0 mt-0.5" />
-                    <p className="text-gray-700 text-sm leading-relaxed">{tip}</p>
+          {/* How to book */}
+          <div className="mb-10">
+            <SectionHead index="07" label="How it works" title="Book in five simple steps" />
+            <ol className="space-y-4">
+              {content.bookingSteps.map((step) => (
+                <li key={step.step} className="flex gap-4">
+                  <span className="shrink-0 w-9 h-9 rounded-full bg-[#101c24] text-white nk-mono text-sm font-bold grid place-items-center">
+                    {step.step}
+                  </span>
+                  <div className="pt-1">
+                    <h3 className="nk-display text-lg text-[#101c24]">{step.title}</h3>
+                    <p className="text-[#14202b]/70 text-sm leading-relaxed mt-1">{step.description}</p>
                   </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+
+          {/* Reverse route */}
+          <div className="nk-ticket p-5 mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <span className="nk-eyebrow mb-1">Travelling the other way?</span>
+              <p className="text-[#14202b]/70 text-sm">Looking for a cab on the return leg instead?</p>
+            </div>
+            <Link
+              href={getRouteHref(content.reverseRouteSlug)}
+              className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-dark text-[11px] uppercase tracking-wider shrink-0"
+            >
+              <ArrowLeft size={14} /> {content.reverseRouteLabel}
+            </Link>
+          </div>
+
+          {/* Onward Corridors from Destination */}
+          {onwardRoutes.length > 0 && (
+            <div className="nk-ticket p-5 mb-8" style={{ borderTop: '3px solid #f59e0b' }}>
+              <span className="nk-eyebrow mb-1">Continue your journey</span>
+              <h3 className="nk-display text-xl text-[#101c24] mb-3">
+                Explore onward cab routes from {route.toName}
+              </h3>
+              <div className="grid sm:grid-cols-2 gap-2.5">
+                {onwardRoutes.map((onward) => (
+                  <Link
+                    key={onward.slug}
+                    href={getRouteHref(onward.slug)}
+                    className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-lg bg-[#fbf8f1] border border-[rgba(16,28,36,0.12)] hover:border-[#9f1239] transition-colors group"
+                  >
+                    <span className="text-sm font-medium text-[#101c24] group-hover:text-[#881337] truncate">
+                      {onward.fromName} → {onward.toName}
+                    </span>
+                    <span className="nk-mono text-[10px] text-[#14202b]/55 shrink-0">
+                      {onward.distance} km · {onward.duration}
+                    </span>
+                  </Link>
                 ))}
               </div>
+            </div>
+          )}
 
-              {/* Seasonal & Festival Travel Guide */}
-              {content.seasonalContent && (
-                <>
-                  <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Festival and Seasonal Trip Notes</h3>
-                  <div className="p-5 bg-blue-50/50 border border-blue-100 rounded-2xl text-sm text-gray-600 leading-relaxed">
-                    {parseParagraphsWithBold(content.seasonalContent)}
-                  </div>
-                </>
-              )}
-
-              {/* Why Choose Us */}
-              <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Why Take {route.fromName} to {route.toName} with {BUSINESS.name}?</h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {[
-                  'Around-the-clock service with instant booking confirmation',
-                  'Route-savvy drivers who are verified and experienced',
-                  'Spotless AC cars, cleaned before every journey',
-                  'Live GPS tracking — keep your family posted on your location',
-                  'Pickup wherever you like: home, hotel, airport, or station',
-                  `Assured lowest rates — Sedan from ₹${route.priceSaloon}`,
-                  'Cancel at no cost up to 4 hours before pickup',
-                  'No surge pricing — stable fares all 365 days',
-                ].map((item, i) => (
-                  <div key={i} className="flex items-center gap-2 text-sm text-gray-600">
-                    <span className="w-5 h-5 bg-green-100 text-green-600 rounded-full flex items-center justify-center shrink-0 text-xs">✓</span>
-                    {item}
-                  </div>
-                ))}
-              </div>
-
-              {/* How to Book — Step by Step */}
-              <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Booking Your {route.fromName} to {route.toName} Cab</h3>
-              <div className="space-y-4">
-                {content.bookingSteps.map((step) => (
-                  <div key={step.step} className="flex items-start gap-4 p-4 bg-gray-50 rounded-xl border border-gray-100">
-                    <div className="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0">
-                      {step.step}
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-secondary text-sm">{step.title}</h4>
-                      <p className="text-gray-500 text-sm mt-1">{step.description}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              {/* Pickup/Drop Points */}
-              {(fromCity?.landmarks || toCity?.landmarks) && (
-                <>
-                  <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Pickup and Drop Locations</h3>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {fromCity?.landmarks && (
-                      <div className="p-4 bg-blue-50 rounded-xl border border-blue-100">
-                        <h4 className="font-semibold text-secondary mb-3 flex items-center gap-2"><MapPin size={16} className="text-primary" /> Boarding in {route.fromName}</h4>
-                        <div className="flex flex-wrap gap-2">
-                          {fromCity.landmarks.map((l) => (
-                            <span key={l} className="px-3 py-1 bg-white rounded-full text-xs text-gray-700 border border-gray-200">{l}</span>
-                          ))}
-                          {fromCity.airport && <span className="px-3 py-1 bg-primary/10 rounded-full text-xs text-primary font-medium">✈️ {fromCity.airport}</span>}
-                          {fromCity.railway && <span className="px-3 py-1 bg-primary/10 rounded-full text-xs text-primary font-medium">🚂 {fromCity.railway}</span>}
-                        </div>
-                      </div>
-                    )}
-                    {toCity?.landmarks && (
-                      <div className="p-4 bg-green-50 rounded-xl border border-green-100">
-                        <h4 className="font-semibold text-secondary mb-3 flex items-center gap-2"><MapPin size={16} className="text-green-600" /> Alighting in {route.toName}</h4>
-                        <div className="flex flex-wrap gap-2">
-                          {toCity.landmarks.map((l) => (
-                            <span key={l} className="px-3 py-1 bg-white rounded-full text-xs text-gray-700 border border-gray-200">{l}</span>
-                          ))}
-                          {toCity.airport && <span className="px-3 py-1 bg-green-100 rounded-full text-xs text-green-700 font-medium">✈️ {toCity.airport}</span>}
-                          {toCity.railway && <span className="px-3 py-1 bg-green-100 rounded-full text-xs text-green-700 font-medium">🚂 {toCity.railway}</span>}
-                        </div>
-                      </div>
-                    )}
-                  </div>
-                </>
-              )}
-
-              {/* About Destination */}
-              {toCity && toCity.tourist && (
-                <>
-                  <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Visiting {route.toName} — Quick Travel Guide</h3>
-                  <p className="text-gray-600 mb-3">{toCity.description}</p>
-                  {toCity.landmarks && (
-                    <div>
-                      <h4 className="font-semibold text-secondary text-sm mb-2">Top Attractions in {route.toName}:</h4>
-                      <div className="flex flex-wrap gap-2">
-                        {toCity.landmarks.map((l) => (
-                          <span key={l} className="px-3 py-1.5 bg-accent rounded-full text-sm text-gray-700">{l}</span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </>
-              )}
-
-              {/* About Source City */}
-              {fromCity && fromCity.tourist && (
-                <>
-                  <h3 className="text-xl font-bold text-secondary mt-8 mb-4">Getting to Know {route.fromName}</h3>
-                  <p className="text-gray-600 mb-3">{fromCity.description}</p>
-                </>
-              )}
-            </article>
-
-            {/* Sidebar */}
-            <div className="lg:sticky lg:top-24 lg:self-start space-y-4">
-              {/* Key Highlights */}
-              <div className="p-4 bg-accent rounded-xl space-y-3">
-                <h4 className="font-bold text-secondary text-sm">Trip Snapshot</h4>
-                {content.keyHighlights.map((h, i) => (
-                  <div key={i} className="flex justify-between text-sm">
-                    <span className="text-gray-500">{h.label}</span>
-                    <span className="font-semibold text-secondary">{h.value}</span>
-                  </div>
-                ))}
-              </div>
-
-              {/* Quick call */}
-              <div className="p-4 bg-secondary rounded-xl text-white text-center">
-                <p className="text-sm text-gray-300 mb-2">Need assistance? Ring us anytime</p>
-                <a href={`tel:${BUSINESS.phone}`} className="text-xl font-bold hover:text-primary transition-colors">
-                  📞 {BUSINESS.phone}
-                </a>
-              </div>
-
-              {/* WhatsApp CTA */}
-              <a
-                href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I want to book a cab from ${route.fromName} to ${route.toName}.`)}`}
-                className="block w-full p-4 bg-green-500 text-white text-center rounded-xl font-bold hover:bg-green-600 transition-colors"
-              >
-                💬 Chat on WhatsApp
-              </a>
+          {/* Popular searches */}
+          <div>
+            <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/40 mb-3">People also search for</h3>
+            <div className="flex flex-wrap gap-2">
+              {popularSearches.map((keyword) => (
+                <span
+                  key={keyword}
+                  className="px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/55"
+                >
+                  {keyword}
+                </span>
+              ))}
             </div>
           </div>
         </div>
-      </section>
 
-      {/* Fleet Section — Vehicle Selection for This Route */}
-      <FleetSection
-        fromName={route.fromName}
-        toName={route.toName}
-        routeSlug={route.slug}
-        priceSaloon={route.priceSaloon}
-        priceSuv={route.priceSuv}
-        priceTempo={route.priceTempo}
-        distance={route.distance}
-      />
-
-      {/* Booking Form — Full Width like Homepage */}
-      <section className="py-12 bg-gray-50" id="booking-form">
-        <div className="max-w-2xl mx-auto px-4">
+        {/* Sticky booking */}
+        <aside className="min-w-0 lg:sticky lg:top-24 self-start space-y-4">
           <BookingForm defaultFrom={route.fromName} defaultTo={route.toName} />
-        </div>
-      </section>
-
-      {/* Related Routes from Source */}
-      {relatedRoutes.length > 0 && (
-        <section className="py-12 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">More Outstation Routes from <span className="text-primary">{route.fromName}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">Find budget-friendly trips from {route.fromName} beyond the city</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {relatedRoutes.map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="group bg-white rounded-xl p-4 border border-gray-100 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
-                  <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">{r.fromName} → {r.toName}</p>
-                  <p className="text-xs text-gray-500 mt-1">{r.distance} km • {r.duration} hrs</p>
-                  <p className="text-primary font-bold mt-2">From ₹{r.priceSaloon}</p>
-                </Link>
+          <a
+            href={`tel:${BUSINESS.phone}`}
+            className="nk-mono flex items-center justify-center gap-2 px-4 py-3 btn-dark text-[11px] uppercase tracking-wider"
+          >
+            <Phone size={14} /> Prefer to call? {BUSINESS.phoneDisplay} <ArrowRight size={13} />
+          </a>
+          <div className="nk-ticket p-4" style={{ borderTop: '3px solid #9f1239' }}>
+            <span className="nk-eyebrow mb-2">At a glance</span>
+            <ul className="space-y-1.5">
+              {content.keyHighlights.map((h) => (
+                <li key={h.label} className="flex items-center justify-between gap-3 text-xs">
+                  <span className="nk-mono uppercase tracking-wider text-[#14202b]/40">{h.label}</span>
+                  <span className="text-[#14202b]/80 font-semibold text-right">{h.value}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
-        </section>
-      )}
-
-      {/* Popular Local Routes from Source City */}
-      {localRoutesFrom.length > 0 && (
-        <section className="py-12 bg-white">
-          <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Top Short-Haul Routes from <span className="text-primary">{route.fromName}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">See close-by getaways from {route.fromName} at easy rates</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {localRoutesFrom.filter(r => r.slug !== route.slug).slice(0, 6).map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="group bg-white rounded-xl border border-gray-100 p-4 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className="w-8 h-8 bg-accent rounded-lg flex items-center justify-center shrink-0">
-                      <RouteIcon size={14} className="text-primary" />
-                    </div>
-                    <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">{r.fromName} → {r.toName}</p>
-                  </div>
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="text-gray-500">{r.distance} km • {r.duration} hrs</span>
-                    <span className="text-primary font-bold">₹{r.priceSaloon}</span>
-                  </div>
-                </Link>
-              ))}
+          {route.via.length > 0 && (
+            <div className="nk-ticket p-4">
+              <span className="nk-eyebrow mb-2">Via</span>
+              <p className="text-[#14202b]/70 text-sm">{route.via.join(' · ')}</p>
             </div>
-          </div>
-        </section>
-      )}
-
-      {/* Popular Local Routes from Destination City */}
-      {localRoutesTo.length > 0 && (
-        <section className="py-12 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-2xl font-bold text-secondary mb-2">Extend Your Trip from <span className="text-primary">{route.toName}</span></h2>
-            <p className="text-gray-500 text-sm mb-6">Carry on travelling — check out nearby towns from {route.toName}</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {localRoutesTo.filter(r => r.slug !== route.slug).slice(0, 6).map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="group bg-white rounded-xl border border-gray-100 p-4 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className="w-8 h-8 bg-accent rounded-lg flex items-center justify-center shrink-0">
-                      <RouteIcon size={14} className="text-primary" />
-                    </div>
-                    <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">{r.fromName} → {r.toName}</p>
-                  </div>
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="text-gray-500">{r.distance} km • {r.duration} hrs</span>
-                    <span className="text-primary font-bold">₹{r.priceSaloon}</span>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* FAQ  — Now with 12+ FAQs */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <FAQSection faqs={content.faqs} title={`Common Questions — ${route.fromName} to ${route.toName} Cab`} />
-        </div>
-      </section>
-
-      {/* Instant Fare Calculator */}
-      <FareCalculator defaultFrom={route.fromName} defaultTo={route.toName} />
-
-      {/* Google Maps — Route Directions */}
-      <GoogleMapEmbed
-        fromCity={route.fromName}
-        toCity={route.toName}
-        fromLat={fromCity?.lat}
-        fromLng={fromCity?.lng}
-        toLat={toCity?.lat}
-        toLng={toCity?.lng}
-        title={`${route.fromName} to ${route.toName} — Driving Map and Directions`}
-        subtitle={`See the ${route.distance} km road path from ${route.fromName} to ${route.toName}. Approximate drive time: ${route.duration} hours.`}
-      />
-
-      {/* Popular Searches — SEO Keyword Links (internal, crawlable) */}
-      <section className="py-8 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <h3 className="text-sm font-semibold text-gray-400 mb-3">Popular Search Terms</h3>
-          <div className="flex flex-wrap gap-2">
-            {/* Route-specific internal links (first 15) — crawlable for SEO */}
-            <Link href={`/routes/${route.from}-to-${route.to}`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.fromName} to {route.toName} taxi
-            </Link>
-            <Link href={`/routes/${route.to}-to-${route.from}`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.toName} to {route.fromName} taxi
-            </Link>
-            <Link href={`/${route.fromState}/${route.from}/outstation`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              outstation taxi from {route.fromName}
-            </Link>
-            <Link href={`/${route.fromState}/${route.from}/one-way`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              one-way taxi from {route.fromName}
-            </Link>
-            <Link href={`/${route.toState}/${route.to}/outstation`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              outstation taxi from {route.toName}
-            </Link>
-            <Link href={`/${route.toState}/${route.to}/one-way`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              one-way taxi from {route.toName}
-            </Link>
-            <Link href={`/${route.fromState}/${route.from}`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              taxi service in {route.fromName}
-            </Link>
-            <Link href={`/${route.toState}/${route.to}`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              taxi service in {route.toName}
-            </Link>
-            <Link href={`/${route.fromState}/${route.from}/airport-transfer`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.fromName} airport taxi
-            </Link>
-            <Link href={`/${route.toState}/${route.to}/airport-transfer`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.toName} airport taxi
-            </Link>
-            <Link href={`/${route.fromState}/${route.from}/round-trip`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              round-trip taxi from {route.fromName}
-            </Link>
-            <Link href={`/${route.toState}/${route.to}/round-trip`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              round-trip taxi from {route.toName}
-            </Link>
-            {/* Vehicle-specific route links — hub routes get detail pages, others scroll to booking */}
-            <Link href={isHubRoute(route.slug) ? `/routes/${route.slug}/sedan` : `/routes/${route.slug}#booking-form`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.fromName} to {route.toName} sedan taxi
-            </Link>
-            <Link href={isHubRoute(route.slug) ? `/routes/${route.slug}/suv` : `/routes/${route.slug}#booking-form`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.fromName} to {route.toName} SUV taxi
-            </Link>
-            <Link href={isHubRoute(route.slug) ? `/routes/${route.slug}/tempo` : `/routes/${route.slug}#booking-form`} className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              {route.fromName} to {route.toName} tempo traveller hire
-            </Link>
-            <Link href="/services/outstation" className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              outstation taxi hire
-            </Link>
-            <Link href="/services/one-way" className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              one-way cab reservation
-            </Link>
-            <Link href="/services/airport-transfer" className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors">
-              airport transfer service
-            </Link>
-            {/* Remaining keywords — booking intent → WhatsApp */}
-            {content.popularKeywords.slice(18, 30).map((kw, i) => (
+          )}
+          <div className="nk-ticket p-4" style={{ borderTop: '3px solid #f59e0b' }}>
+            <span className="nk-eyebrow mb-2">Talk to us</span>
+            <div className="space-y-2 text-sm">
+              <a href={`tel:${BUSINESS.phone}`} className="flex items-center gap-2 text-[#14202b]/75 hover:text-[#881337]">
+                <Phone size={14} /> {BUSINESS.phoneDisplay}
+              </a>
               <a
-                key={i}
-                href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I want to book a cab. Query: ${kw}`)}`}
+                href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab from ${route.fromName} to ${route.toName}.`)}`}
+                className="flex items-center gap-2 text-[#14202b]/75 hover:text-[#881337]"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs text-gray-600 hover:border-primary/40 hover:text-primary hover:bg-primary/5 transition-colors cursor-pointer"
               >
-                {kw}
+                <Users size={14} /> WhatsApp us
               </a>
-            ))}
+              <span className="flex items-center gap-2 text-[#14202b]/75">
+                <MapPin size={14} /> {fromCity?.name || route.fromName} → {toCity?.name || route.toName}
+              </span>
+            </div>
           </div>
-        </div>
+        </aside>
       </section>
 
-      {/* Cross-Linking Mesh — Reverse Route + City Pages */}
-      <section className="py-10 bg-white border-t border-gray-100">
+      {/* ── Interactive Cab & Trip Intent Matcher ── */}
+      <section className="bg-white py-10 border-t border-[rgba(16,28,36,0.08)]">
         <div className="max-w-7xl mx-auto px-4">
-          <h3 className="text-lg font-bold text-secondary mb-4">Related Links</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {/* Reverse Route */}
-            {hasReverseRoute && (
-              <Link href={`/routes/${content.reverseRouteSlug}`} className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all">
-                <p className="text-xs text-gray-400 mb-1">Return Direction</p>
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">🔄 {content.reverseRouteLabel} Cab</p>
-                <p className="text-xs text-gray-400 mt-1">One-way and round-trip options offered</p>
-              </Link>
-            )}
-            {/* Source City Page — cross-link to city page from route page for PageRank flow */}
-            {fromState && (
-              <Link href={`/${route.fromState}/${route.from}`} className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all">
-                <p className="text-xs text-gray-400 mb-1">Taxi Service In</p>
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">📍 {route.fromName}</p>
-                <p className="text-xs text-gray-400 mt-1">City, outstation and airport taxi</p>
-              </Link>
-            )}
-            {/* Destination City Page — cross-link to city page for PageRank flow */}
-            {toState && (
-              <Link href={`/${route.toState}/${route.to}`} className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all">
-                <p className="text-xs text-gray-400 mb-1">Taxi Service In</p>
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">📍 {route.toName}</p>
-                <p className="text-xs text-gray-400 mt-1">City, outstation and airport taxi</p>
-              </Link>
-            )}
-          </div>
+          <IntentCabMatcher
+            contextLabel={`${route.fromName} → ${route.toName}`}
+            defaultFrom={route.fromName}
+            defaultTo={route.toName}
+            heading={`Configure your ${route.fromName} to ${route.toName} ride`}
+            subheading={`Choose one-way or round trip plus passenger count for the ${route.distance} km highway run (${route.duration}).`}
+          />
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500">
-        <div className="max-w-4xl mx-auto px-4 text-center text-white">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Reserve Your {route.fromName} to {route.toName} Cab Today!</h2>
-          <p className="text-white/90 mb-6">Fares begin at ₹{route.priceSaloon} • {route.distance} km • {route.duration} hours</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              <Phone size={22} /> {BUSINESS.phone}
+      {/* ── FAQ ── */}
+      <section className="bg-[#f4efe6] border-t border-[rgba(16,28,36,0.1)]">
+        <div className="max-w-7xl mx-auto px-4">
+          <FAQSection faqs={content.faqs} title={`${route.fromName} to ${route.toName} cab — common questions`} />
+        </div>
+      </section>
+
+      {/* ── Vehicle & Trip Mode Recommendation Guide ── */}
+      <LlmDecisionBlock
+        eyebrow="Cab & Trip Selection"
+        heading={`Which option should you pick from ${route.fromName} to ${route.toName}?`}
+        intro={`Match your passenger count, luggage, and return timing across the ${route.distance} km ${route.fromName}–${route.toName} corridor.`}
+        bgClass="bg-white"
+        rules={[
+          {
+            scenario: `Solo or 2–4 passengers on a single-leg ${route.fromName} to ${route.toName} trip`,
+            recommendation: `Pick an AC Sedan (Swift Dzire / Honda Amaze) one-way drop — billed for one direction only with zero empty return fee.`,
+            href: `/routes/${route.slug}/sedan`,
+            actionLabel: `View ${route.fromName}–${route.toName} Sedan`,
+            keyFact: '1–4 Pax · One-Way',
+          },
+          {
+            scenario: `Family of 5–6 or heavy luggage (${route.distance} km highway)`,
+            recommendation: `Upgrade to Maruti Ertiga SUV or Toyota Innova Crysta for captain-seat highway comfort, rear boot space, and stronger AC.`,
+            href: `/routes/${route.slug}/suv`,
+            actionLabel: `View ${route.fromName}–${route.toName} SUV`,
+            keyFact: '5–7 Pax · Family',
+          },
+          {
+            scenario: `Returning within 1–3 days or group of 12–17 passengers`,
+            recommendation: `Book a dedicated Round-Trip SUV/Innova Crysta or Tempo Traveller so the same driver and car stay with your group throughout.`,
+            href: '/services/round-trip',
+            actionLabel: 'Round-trip & group packages',
+            keyFact: 'Same Car & Driver',
+          },
+        ]}
+      />
+
+      {/* ── CTA ── */}
+      <RelatedGuides guides={getGuidesForRoute(route.from, route.to)} heading={`${route.fromName} to ${route.toName} corridor guides`} bgClass="bg-[#f4efe6]" />
+
+      <section className="bg-[#0b1216] py-16 lg:py-20">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <span className="nk-eyebrow nk-eyebrow-light mb-4">Reserve today</span>
+          <h2 className="nk-display text-3xl md:text-5xl text-white mb-4">
+            {route.fromName} to {route.toName} — <span className="italic text-gradient-light">book in minutes</span>
+          </h2>
+          <p className="text-white/50 mb-8 max-w-lg mx-auto">
+            One call and you are set. Available day and night on this route.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I want to book a cab from ${route.fromName} to ${route.toName}.`)}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              💬 WhatsApp
+            <a
+              href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab from ${route.fromName} to ${route.toName}.`)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors"
+            >
+              WhatsApp us
             </a>
           </div>
         </div>

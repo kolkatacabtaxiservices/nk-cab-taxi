@@ -47,11 +47,6 @@ const nextConfig: NextConfig = {
       {
         source: "/(.*)",
         headers: [
-          {
-            key: "X-Robots-Tag",
-            value:
-              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-          },
           // FIX #12: X-XSS-Protection removed — deprecated header, CSP handles XSS now
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -69,7 +64,7 @@ const nextConfig: NextConfig = {
             // FIX #14: Removed unsafe-eval — not required by Next.js/React 19 in production.
             key: "Content-Security-Policy",
             value:
-              "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://maps.googleapis.com https://maps.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://wa.me; frame-src https://www.google.com https://maps.google.com https://maps.googleapis.com https://www.googletagmanager.com; frame-ancestors 'self';",
+              `default-src 'self'; script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://www.google-analytics.com https://maps.googleapis.com https://maps.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://wa.me; frame-src https://www.google.com https://maps.google.com https://maps.googleapis.com https://www.googletagmanager.com; frame-ancestors 'self';`,
           },
           { key: "Content-Language", value: "en-IN" },
         ],
@@ -142,55 +137,55 @@ const nextConfig: NextConfig = {
       // Duplicate page consolidation — Salt Lake & New Town
       {
         source: "/west-bengal/salt-lake-kolkata",
-        destination: "/kolkata/salt-lake",
+        destination: "/kolkata/salt-lake/",
         permanent: true,
       },
       {
         source: "/west-bengal/salt-lake-kolkata/:path*",
-        destination: "/kolkata/salt-lake",
+        destination: "/kolkata/salt-lake/",
         permanent: true,
       },
       {
         source: "/west-bengal/new-town-kolkata",
-        destination: "/kolkata/new-town",
+        destination: "/kolkata/new-town/",
         permanent: true,
       },
       {
         source: "/west-bengal/new-town-kolkata/:path*",
-        destination: "/kolkata/new-town",
+        destination: "/kolkata/new-town/",
         permanent: true,
       },
       // Two-Way → Round Trip
       {
         source: "/services/two-way",
-        destination: "/services/round-trip",
+        destination: "/services/round-trip/",
         permanent: true,
       },
       {
         source: "/:state/:city/two-way",
-        destination: "/:state/:city/round-trip",
+        destination: "/:state/:city/round-trip/",
         permanent: true,
       },
       // Duplicate route pages → dedicated hand-built landing pages (canonical).
       // Production parity lives in public/_redirects (Cloudflare CDN).
       {
         source: "/routes/kolkata-to-jamshedpur",
-        destination: "/kolkata-to-jamshedpur-cab",
+        destination: "/kolkata-to-jamshedpur-cab/",
         permanent: true,
       },
       {
         source: "/routes/kolkata-to-jamshedpur/:path*",
-        destination: "/kolkata-to-jamshedpur-cab",
+        destination: "/kolkata-to-jamshedpur-cab/",
         permanent: true,
       },
       {
         source: "/routes/jamshedpur-to-kolkata",
-        destination: "/jamshedpur-to-kolkata-cab",
+        destination: "/jamshedpur-to-kolkata-cab/",
         permanent: true,
       },
       {
         source: "/routes/jamshedpur-to-kolkata/:path*",
-        destination: "/jamshedpur-to-kolkata-cab",
+        destination: "/jamshedpur-to-kolkata-cab/",
         permanent: true,
       },
       // Delhi-NCR, Uttarakhand, MP remain redirected (no content yet)

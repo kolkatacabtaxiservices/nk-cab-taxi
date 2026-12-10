@@ -1,258 +1,287 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
 import { Phone, MapPin, Clock, Car, ArrowRight, Route, Shield, CreditCard, Star } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
+import AioKeyTakeaways from '@/components/AioKeyTakeaways';
+import GeoCitationBlock from '@/components/GeoCitationBlock';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
+import RelatedGuides from '@/components/RelatedGuides';
 import { BUSINESS, getVehicles } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, generateRouteSchema } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema } from '@/lib/seo';
+import { getGuidesForRoute } from '@/lib/topicalClusters';
 
-const FROM = 'Jamshedpur';
-const TO = 'Kolkata';
 const DISTANCE = 270;
 const DURATION = '4-5';
-const PRICE_SEDAN = 4500;
-const PRICE_SUV = 5800;
-const PRICE_TEMPO = 7800;
 const VIA = ['Baharagora', 'Kharagpur', 'Kolaghat', 'NH 16'];
 
 export const dynamic = 'force-static';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: `Jamshedpur to Kolkata Cab from ₹${PRICE_SEDAN} | One-Way Taxi & Round Trip | ${BUSINESS.name}`,
-  description: `Hire a Jamshedpur to Kolkata taxi starting ₹${PRICE_SEDAN}. One-way drop, round trips, budget-friendly AC sedan & SUV. ${DISTANCE} km journey. Book anytime at ${BUSINESS.phone}.`,
-    // keywords meta tag removed — Google ignores it (ignored since 2009), signals spam
+  title: `Jamshedpur to Kolkata Cab | One-Way Drop & Round Trip`,
+  description: `Book a 24/7 Jamshedpur to Kolkata AC cab via NH 16 (${DISTANCE} km, ${DURATION} hrs). One-way drops, round trips & CCU airport transfers. Call ${BUSINESS.phone}.`,
   openGraph: {
-    title: `Jamshedpur to Kolkata Taxi ₹${PRICE_SEDAN} | ${BUSINESS.name}`,
-    description: `Reserve your Jamshedpur to Kolkata ride. ${DISTANCE} km, starting ₹${PRICE_SEDAN}. One-way and round trip. Call ${BUSINESS.phone}`,
+    title: `Jamshedpur to Kolkata Taxi | ${BUSINESS.name}`,
+    description: `Reserve your Jamshedpur to Kolkata ride. ${DISTANCE} km, AC vehicles. One-way and round trip. Call ${BUSINESS.phone}`,
     type: 'website',
     siteName: BUSINESS.name,
-    url: `${BUSINESS.domain}/jamshedpur-to-kolkata-cab`,
+    url: `${BUSINESS.domain}/jamshedpur-to-kolkata-cab/`,
     locale: 'en_IN',
     images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'Jamshedpur to Kolkata cab booking with NK Cab & Taxi' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Jamshedpur to Kolkata Taxi ₹${PRICE_SEDAN}`,
+    title: `Jamshedpur to Kolkata Taxi`,
     description: `Jamshedpur to Kolkata taxi reserved in minutes. ${DISTANCE} km, AC vehicles. Call ${BUSINESS.phone}`,
     images: [`${BUSINESS.domain}/herobanner.webp`],
   },
   alternates: {
-    // This page has richer, hand-crafted content for the flagship route.
-    // Canonical points here (not to /routes/jamshedpur-to-kolkata) to signal
-    // this is the authoritative version. The dynamic route page links back here.
-    canonical: `${BUSINESS.domain}/jamshedpur-to-kolkata-cab`,
+    canonical: `${BUSINESS.domain}/jamshedpur-to-kolkata-cab/`,
   },
   other: {
     thumbnail: `${BUSINESS.domain}/herobanner.webp`,
   },
 };
 
+const faqs = [
+  { question: 'How much does a Jamshedpur to Kolkata cab cost?', answer: `Jamshedpur to Kolkata cab fares depend on your vehicle category — Sedan (Swift Dzire or Honda Amaze), SUV (Ertiga or Innova Crysta), or Tempo Traveller — and whether you choose one-way drop or return billing. Call or message ${BUSINESS.phone} on WhatsApp for an exact upfront quote; tolls and parking are billed separately at actuals.` },
+  { question: 'What is the road distance between Jamshedpur and Kolkata?', answer: `Driving over NH 16, the gap between Jamshedpur and Kolkata is ${DISTANCE} km. The ride normally takes around ${DURATION} hours, passing Baharagora, Kharagpur, and Kolaghat en route.` },
+  { question: 'Can I take a one-way cab from Jamshedpur to Kolkata?', answer: `Certainly. On a one-way sedan from Jamshedpur to Kolkata you pay for a single leg only, with no return fare. WhatsApp us for a quote, or dial ${BUSINESS.phone} to reserve it.` },
+  { question: 'Which is the most budget-friendly cab option on this route?', answer: `Our Sedan (Swift Dzire) is the lowest-cost option, covering fuel and driver charges with nothing hidden. WhatsApp ${BUSINESS.phone} for the exact fare and to book.` },
+  { question: 'Do you run cabs from Tatanagar to Kolkata?', answer: `Absolutely — Tatanagar (Jamshedpur) to Kolkata rides run round the clock. We collect you from Tatanagar Junction, Jubilee Park, Bistupur, Sakchi, or wherever you are in Jamshedpur. Message us on WhatsApp for a fare quote.` },
+  { question: 'Can you drop me at Kolkata Airport from Jamshedpur?', answer: 'Yes — we serve Kolkata Airport (CCU) from Jamshedpur over 285 km. You are dropped straight at the departure gate, perfect for flight connections. WhatsApp us for the exact fare.' },
+  { question: 'Do you offer a Jamshedpur to Howrah ride?', answer: 'Yes — Howrah-bound cabs from Jamshedpur deliver you at Howrah Station or anywhere in Howrah. The NH 16 route takes roughly 4 hours. Get a quote on WhatsApp for the best fare.' },
+  { question: 'Do you accommodate group travel on this route?', answer: `For larger parties we provide Tempo Travellers (12-17 seats). Extra sedans and SUVs can be lined up for weddings, office teams, and family outings. WhatsApp ${BUSINESS.phone} for a group quote.` },
+  { question: 'Can I travel overnight from Jamshedpur to Kolkata?', answer: 'Our fleet never stops — late-night and pre-dawn departures run without any extra fee, and every chauffeur knows NH 16 thoroughly.' },
+  { question: 'Which payment options do you accept?', answer: `We take cash, UPI (Google Pay, Paytm, PhonePe), debit/credit cards, and online bank transfers. GST invoices are issued for business bookings.` },
+];
+
+const relatedRoutes = [
+  { name: 'Kolkata to Jamshedpur', slug: 'kolkata-to-jamshedpur', distance: 270 },
+  { name: 'Jamshedpur to Ranchi', slug: 'jamshedpur-to-ranchi', distance: 140 },
+  { name: 'Jamshedpur to Dhanbad', slug: 'jamshedpur-to-dhanbad', distance: 170 },
+  { name: 'Jamshedpur to Bokaro', slug: 'jamshedpur-to-bokaro', distance: 130 },
+  { name: 'Jamshedpur to Patna', slug: 'jamshedpur-to-patna', distance: 427 },
+  { name: 'Jamshedpur to Howrah', slug: 'jamshedpur-to-howrah', distance: 260 },
+  { name: 'Ranchi to Kolkata', slug: 'ranchi-to-kolkata', distance: 410 },
+  { name: 'Jamshedpur to Kolkata Airport', slug: 'jamshedpur-to-kolkata-airport', distance: 285 },
+];
+
+const advantages = [
+  { icon: <CreditCard size={20} />, title: 'Lowest fare', desc: 'Get a quote on WhatsApp. Nothing to pay on return.' },
+  { icon: <Shield size={20} />, title: 'Safe and dependable', desc: 'Screened chauffeurs. GPS-monitored cars.' },
+  { icon: <Clock size={20} />, title: 'Round-the-clock', desc: 'Mornings, evenings, late nights — we are always on.' },
+  { icon: <Star size={20} />, title: 'Many pickup spots', desc: 'Tatanagar, Bistupur, Sakchi, Telco, Sonari, Kadma and more.' },
+];
+
 export default function JamshedpurToKolkataCabPage() {
   const vehicles = getVehicles();
 
-  const faqs = [
-    { question: 'How much does a Jamshedpur to Kolkata cab cost?', answer: `A sedan (Swift Dzire or Honda Amaze) ride from Jamshedpur to Kolkata starts at ₹${PRICE_SEDAN}, an SUV (Ertiga or Innova Crysta) at ₹${PRICE_SUV}, and a Tempo Traveller at ₹${PRICE_TEMPO}. Toll and parking are billed separately. Reach us at ${BUSINESS.phone}.` },
-    { question: 'What is the road distance between Jamshedpur and Kolkata?', answer: `Driving over NH 16, the gap between Jamshedpur and Kolkata is ${DISTANCE} km. The ride normally takes around ${DURATION} hours, passing Baharagora, Kharagpur, and Kolaghat en route.` },
-    { question: 'Can I take a one-way cab from Jamshedpur to Kolkata?', answer: `Certainly. A one-way sedan from Jamshedpur to Kolkata costs ₹${PRICE_SEDAN}; you pay for a single leg only, with no return fare. Dial ${BUSINESS.phone} to reserve it.` },
-    { question: 'Which is the most budget-friendly cab option on this route?', answer: `Our Sedan (Swift Dzire) is the lowest-cost option at ₹${PRICE_SEDAN}, covering fuel and driver charges with nothing hidden. Call ${BUSINESS.phone} to book.` },
-    { question: 'Do you run cabs from Tatanagar to Kolkata?', answer: `Absolutely — Tatanagar (Jamshedpur) to Kolkata rides run round the clock. We collect you from Tatanagar Junction, Jubilee Park, Bistupur, Sakchi, or wherever you are in Jamshedpur. Sedans begin at ₹${PRICE_SEDAN}.` },
-    { question: 'Can you drop me at Kolkata Airport from Jamshedpur?', answer: 'Yes — we serve Kolkata Airport (CCU) from Jamshedpur over 285 km, with sedans from ₹4,750. You are dropped straight at the departure gate, perfect for flight connections.' },
-    { question: 'Do you offer a Jamshedpur to Howrah ride?', answer: 'Yes — Howrah-bound sedans from Jamshedpur are ₹4,350, delivering you at Howrah Station or anywhere in Howrah. The NH 16 route takes roughly 4 hours.' },
-    { question: 'Do you accommodate group travel on this route?', answer: `For larger parties we provide Tempo Travellers (12-17 seats) from ₹${PRICE_TEMPO}. Extra sedans and SUVs can be lined up for weddings, office teams, and family outings. Call ${BUSINESS.phone}.` },
-    { question: 'Can I travel overnight from Jamshedpur to Kolkata?', answer: 'Our fleet never stops — late-night and pre-dawn departures run without any extra fee, and every chauffeur knows NH 16 thoroughly.' },
-    { question: 'Which payment options do you accept?', answer: `We take cash, UPI (Google Pay, Paytm, PhonePe), debit/credit cards, and online bank transfers. GST invoices are issued for business bookings.` },
-  ];
-
-  const relatedRoutes = [
-    { name: 'Kolkata to Jamshedpur', slug: 'kolkata-to-jamshedpur', distance: 270, price: 4500 },
-    { name: 'Jamshedpur to Ranchi', slug: 'jamshedpur-to-ranchi', distance: 140, price: 3000 },
-    { name: 'Jamshedpur to Dhanbad', slug: 'jamshedpur-to-dhanbad', distance: 170, price: 3400 },
-    { name: 'Jamshedpur to Bokaro', slug: 'jamshedpur-to-bokaro', distance: 130, price: 2900 },
-    { name: 'Jamshedpur to Patna', slug: 'jamshedpur-to-patna', distance: 427, price: 6200 },
-    { name: 'Jamshedpur to Howrah', slug: 'jamshedpur-to-howrah', distance: 260, price: 4350 },
-    { name: 'Ranchi to Kolkata', slug: 'ranchi-to-kolkata', distance: 410, price: 5900 },
-    { name: 'Jamshedpur to Kolkata Airport', slug: 'jamshedpur-to-kolkata-airport', distance: 285, price: 4750 },
-  ];
-
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateEnhancedRouteSchema('Jamshedpur', 'Kolkata', DISTANCE, DURATION, 'jamshedpur-to-kolkata', `${BUSINESS.domain}/jamshedpur-to-kolkata-cab/`, VIA)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/jamshedpur-to-kolkata-cab/', 'Jamshedpur to Kolkata Cab Service')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateRouteSchema(FROM, TO, PRICE_SEDAN)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Jamshedpur to Kolkata Cab', url: `${BUSINESS.domain}/jamshedpur-to-kolkata-cab` },
-      ])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: JSON.stringify(generateBreadcrumbSchema([
+          { name: 'Home', url: `${BUSINESS.domain}/` },
+          { name: 'Jamshedpur to Kolkata Cab', url: `${BUSINESS.domain}/jamshedpur-to-kolkata-cab/` },
+        ]))
+      }} />
 
       {/* Hero */}
-      <section className="relative text-white py-14 lg:py-20 overflow-hidden">
+      <section className="relative text-white py-12 lg:py-16 overflow-hidden">
         <HeroBanner hideDots />
-        <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: 'Jamshedpur to Kolkata Cab', href: '/jamshedpur-to-kolkata-cab' }]} />
-          <h1 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-            Jamshedpur to Kolkata <span className="text-gradient">Cab & Taxi Hire</span>
+        <div className="relative z-10 max-w-5xl mx-auto px-4">
+          <Breadcrumbs items={[{ name: 'Jamshedpur to Kolkata Cab', href: '/jamshedpur-to-kolkata-cab' }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Flagship route</span>
+          <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-3xl">
+            Jamshedpur to Kolkata <span className="italic text-gradient-light">cab &amp; taxi hire</span>
           </h1>
-          <p className="text-lg md:text-xl text-gray-300 max-w-3xl mb-6">
-            Reserve an economical one-way or round-trip cab from Jamshedpur to Kolkata. {DISTANCE} km, roughly {DURATION} hours, from <strong className="text-primary">₹{PRICE_SEDAN}</strong>. Available around the clock.
+          <p className="text-white/70 max-w-2xl mb-6">
+            Reserve an economical one-way or round-trip cab from Jamshedpur to Kolkata. {DISTANCE} km, roughly {DURATION}
+            hours, at competitive rates. Available around the clock.
           </p>
-          <div className="flex flex-wrap gap-4 text-sm text-gray-300">
-            <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full"><MapPin size={14} /> {DISTANCE} km</span>
-            <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full"><Clock size={14} /> {DURATION} hours</span>
-            <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-full"><Route size={14} /> Route: {VIA.join(', ')}</span>
-            <span className="flex items-center gap-1.5 bg-primary/20 border border-primary/30 px-3 py-1.5 rounded-full text-primary font-bold"><Car size={14} /> Starting ₹{PRICE_SEDAN}</span>
+          <div className="flex flex-wrap gap-3 nk-mono text-[10px] uppercase tracking-wider">
+            <span className="flex items-center gap-1.5 border border-white/20 bg-white/5 px-3 py-1.5 rounded"><MapPin size={13} /> {DISTANCE} km</span>
+            <span className="flex items-center gap-1.5 border border-white/20 bg-white/5 px-3 py-1.5 rounded"><Clock size={13} /> {DURATION} hours</span>
+            <span className="flex items-center gap-1.5 border border-white/20 bg-white/5 px-3 py-1.5 rounded"><Route size={13} /> Route: {VIA.join(', ')}</span>
+            <span className="flex items-center gap-1.5 border border-[#f59e0b]/40 bg-[#f59e0b]/15 px-3 py-1.5 rounded text-[#fcd34d]"><Car size={13} /> Quote on WhatsApp</span>
+          </div>
+          <div className="flex flex-wrap gap-3 mt-6">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={16} /> {BUSINESS.phoneDisplay}
+            </a>
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hello! I need a cab from Jamshedpur to Kolkata. Please send me the fare details.')}`} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider">
+              WhatsApp
+            </a>
           </div>
         </div>
       </section>
 
-      {/* Pricing */}
-      <section className="py-12 bg-white">
+      {/* Vehicle options */}
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6">Jamshedpur to Kolkata Cab Rates — One-Way & Round Trip</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          <span className="nk-eyebrow mb-3">Options</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">Jamshedpur to Kolkata cab options</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {vehicles.slice(0, 4).map((v) => (
-              <div key={v.id} className="p-6 bg-gradient-to-br from-accent/50 to-white rounded-2xl border border-primary/10 card-hover text-center">
-                <h3 className="font-bold text-secondary text-lg mb-1">{v.name}</h3>
-                <p className="text-xs text-gray-400 mb-3">{v.models.slice(0, 2).join(', ')}</p>
-                <p className="text-3xl font-extrabold text-primary mb-1">₹{v.id === 'sedan' ? PRICE_SEDAN : v.id === 'suv' ? PRICE_SUV : v.id === 'tempo' ? PRICE_TEMPO : Math.round(DISTANCE * v.pricePerKm * 1.1)}</p>
-                <p className="text-xs text-gray-400">One-Way • {DISTANCE} km</p>
+              <div key={v.id} className="nk-ticket p-5 text-center">
+                <h3 className="nk-display text-lg text-[#101c24] mb-1">{v.name}</h3>
+                <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/40 mb-3">{v.models.slice(0, 2).join(', ')}</p>
+                <p className="nk-mono text-xs font-bold text-[#881337] uppercase tracking-wider mb-1">Quote on WhatsApp</p>
+                <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45">One-way · {DISTANCE} km</p>
               </div>
             ))}
           </div>
-          <div className="bg-green-50 border border-green-200 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="nk-ticket p-5 mt-4 flex flex-col sm:flex-row items-center justify-between gap-4" style={{ borderTop: '3px solid #1f8a54' }}>
             <div>
-              <h3 className="font-bold text-secondary text-lg">🎯 Lowest Fare Promise</h3>
-              <p className="text-gray-500 text-sm">Upfront rates with no surprise costs. Toll and parking billed separately.</p>
+              <h3 className="nk-display text-lg text-[#101c24]">Lowest fare promise</h3>
+              <p className="text-[#14202b]/60 text-sm">Upfront rates with no surprise costs. Toll and parking billed separately.</p>
             </div>
-            <a href={`tel:${BUSINESS.phone}`} className="px-8 py-3 bg-gradient-to-r from-primary to-amber-500 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-all whitespace-nowrap">
-              <Phone size={16} className="inline mr-2" />Book on {BUSINESS.phone}
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3 btn-primary text-xs uppercase tracking-wider whitespace-nowrap">
+              <Phone size={15} /> Book on {BUSINESS.phoneDisplay}
             </a>
           </div>
         </div>
       </section>
 
       {/* Content */}
-      <section className="py-12 bg-gray-50">
+      <section className="py-12 lg:py-16 bg-[#f4efe6]">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-4">Jamshedpur to Kolkata Cab — The Complete Guide</h2>
-          
-          {/* ── QUICK ANSWER BOX — targets AI Overviews / Featured Snippets ── */}
-          <div className="mb-6 p-5 bg-amber-50 border border-amber-200 rounded-2xl flex flex-col md:flex-row gap-4 items-center">
-            <div className="flex-1 w-full">
-              <h3 className="text-base font-bold text-secondary mb-3 flex items-center gap-2">
-                ⚡ Quick Facts — Jamshedpur to Kolkata Cab Route
-              </h3>
-              <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
-                <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                  <dt className="text-xs text-gray-400 mb-1">Distance</dt>
-                  <dd className="font-bold text-secondary">{DISTANCE} km</dd>
-                </div>
-                <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                  <dt className="text-xs text-gray-400 mb-1">Travel Time</dt>
-                  <dd className="font-bold text-secondary">{DURATION} hrs</dd>
-                </div>
-                <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                  <dt className="text-xs text-gray-400 mb-1">Sedan Fare</dt>
-                  <dd className="font-bold text-primary">₹{PRICE_SEDAN}</dd>
-                </div>
-                <div className="bg-white rounded-xl p-3 text-center border border-amber-100">
-                  <dt className="text-xs text-gray-400 mb-1">SUV Fare</dt>
-                  <dd className="font-bold text-primary">₹{PRICE_SUV}</dd>
-                </div>
-              </dl>
-              <p className="text-xs text-gray-500 mt-3">
-                📍 Suggested Route: Jamshedpur → Baharagora → Kharagpur → Kolaghat → Kolkata (NH 18 and NH 16)
-              </p>
-              <p className="text-xs text-gray-500 mt-1">
-                📞 Always-On Help: <a href={`tel:${BUSINESS.phone}`} className="text-primary font-semibold hover:underline">{BUSINESS.phone}</a> | Fixed fares, no surge pricing, ever.
-              </p>
-            </div>
-            <div className="relative w-full md:w-48 h-32 rounded-xl overflow-hidden shrink-0 border border-amber-200 shadow-sm">
-              <Image
-                src="/herobanner.webp"
-                alt="Jamshedpur to Kolkata Cab booking - AC sedan and SUV taxi"
-                fill
-                className="object-cover"
-                sizes="(max-width: 768px) 100vw, 192px"
-                priority
-              />
-            </div>
+          <div className="mb-8">
+            <QuickAnswerBox
+              voiceQuery='Say: "Book a taxi from Jamshedpur to Kolkata"'
+              question="What is the distance and travel time from Jamshedpur to Kolkata by taxi?"
+              answer={`Jamshedpur (Tatanagar) to Kolkata is ${DISTANCE} km via NH 18 and NH 16 through Baharagora, Kharagpur, and Kolaghat, taking ${DURATION} hours by AC cab. Direct drops to Howrah Station and Kolkata Airport (CCU, ~285 km) run 24/7 with zero night surcharge.`}
+              facts={[
+                { label: 'City Distance', value: `${DISTANCE} km` },
+                { label: 'CCU Airport', value: '285 km' },
+                { label: 'Drive Time', value: `${DURATION} hours` },
+                { label: 'Pickups', value: 'Bistupur · Sakchi · Telco' },
+              ]}
+            />
           </div>
-          <p className="text-gray-600 mb-4">
-            Searching for the <strong>best cab from Jamshedpur to Kolkata</strong>? {BUSINESS.name} is a dependable, budget-friendly option connecting Jamshedpur (Tatanagar) with Kolkata. Be it a <strong>one-way taxi from Jamshedpur to Kolkata</strong>, a round trip, or a direct ride to Kolkata Airport or Howrah Station — you get a <strong>value-for-money cab</strong> with air-conditioned cars and veteran highway drivers.
+
+          <span className="nk-eyebrow mb-3">Travel guide</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-5">Jamshedpur to Kolkata cab — the complete guide</h2>
+
+          <div className="nk-ticket p-5 mb-6">
+            <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#881337] mb-4">Quick facts — route</h3>
+            <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              {[
+                { dt: 'Distance', dd: `${DISTANCE} km` },
+                { dt: 'Travel time', dd: `${DURATION} hrs` },
+                { dt: 'Sedan', dd: 'Get quote' },
+                { dt: 'SUV', dd: 'Get quote' },
+              ].map((f) => (
+                <div key={f.dt} className="bg-[#f4efe6] rounded-lg p-3">
+                  <dt className="nk-mono text-[9px] uppercase tracking-wider text-[#14202b]/40 mb-1">{f.dt}</dt>
+                  <dd className="nk-display text-base text-[#101c24]">{f.dd}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50 mt-4">
+              Suggested route: Jamshedpur → Baharagora → Kharagpur → Kolaghat → Kolkata (NH 18 and NH 16)
+            </p>
+            <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50 mt-1">
+              Always-on help: <a href={`tel:${BUSINESS.phone}`} className="text-[#881337] font-bold">{BUSINESS.phone}</a> — fixed fares, no surge pricing, ever.
+            </p>
+          </div>
+
+          <p className="text-[#14202b]/75 leading-relaxed mb-4">
+            Searching for the <strong className="text-[#101c24]">best cab from Jamshedpur to Kolkata</strong>? {BUSINESS.name} is a dependable, budget-friendly option connecting Jamshedpur (Tatanagar) with Kolkata. Be it a <strong className="text-[#101c24]">one-way taxi from Jamshedpur to Kolkata</strong>, a round trip, or a direct ride to Kolkata Airport or Howrah Station — you get a <strong className="text-[#101c24]">value-for-money cab</strong> with air-conditioned cars and veteran highway drivers.
           </p>
-          <p className="text-gray-600 mb-4">
-            The <strong>Jamshedpur to Kolkata distance is {DISTANCE} km</strong> along NH 16. Cabs roll through Baharagora, Kharagpur, and Kolaghat on the approach to Kolkata. Expect about {DURATION} hours inside spotless, well-kept AC vehicles steered by drivers familiar with every mile of this corridor.
+          <p className="text-[#14202b]/75 leading-relaxed mb-6">
+            The <strong className="text-[#101c24]">Jamshedpur to Kolkata distance is {DISTANCE} km</strong> along NH 16. Cabs roll through Baharagora, Kharagpur, and Kolaghat on the approach to Kolkata. Expect about {DURATION} hours inside spotless, well-kept AC vehicles steered by drivers familiar with every mile of this corridor.
           </p>
 
-          <h3 className="text-xl font-bold text-secondary mt-8 mb-3">Jamshedpur to Kolkata One-Way Taxi</h3>
-          <p className="text-gray-600 mb-4">
-            Our <strong>Jamshedpur to Kolkata one-way cab</strong> is the thriftiest way to move between these cities. You settle only the single-leg fare of ₹{PRICE_SEDAN} (sedan) — no return charges, nothing concealed. Pickups happen anywhere in Jamshedpur: Tatanagar Junction, Bistupur, Sakchi, Telco, Sonari, Kadma, Adityapur, or Gamharia.
+          <h3 className="nk-display text-xl text-[#101c24] mb-3">Jamshedpur to Kolkata one-way taxi</h3>
+          <p className="text-[#14202b]/75 leading-relaxed mb-4">
+            Our <strong className="text-[#101c24]">Jamshedpur to Kolkata one-way cab</strong> is the thriftiest way to move between these cities. You pay for the single leg only — no return charges, nothing concealed. WhatsApp us for the exact fare. Pickups happen anywhere in Jamshedpur: Tatanagar Junction, Bistupur, Sakchi, Telco, Sonari, Kadma, Adityapur, or Gamharia.
           </p>
 
-          <h3 className="text-xl font-bold text-secondary mt-8 mb-3">Direct Cabs to Kolkata Airport or Howrah</h3>
-          <p className="text-gray-600 mb-4">
-            Have a flight or train to board? Book a direct <strong>Jamshedpur to Kolkata Airport (CCU)</strong> cab at ₹4,750 or a <strong>Jamshedpur to Howrah Station</strong> ride at ₹4,350. Dawn departures are available so you never miss an early connection.
+          <h3 className="nk-display text-xl text-[#101c24] mt-6 mb-3">Direct cabs to Kolkata airport or Howrah</h3>
+          <p className="text-[#14202b]/75 leading-relaxed mb-4">
+            Have a flight or train to board? Book a direct <strong className="text-[#101c24]">Jamshedpur to Kolkata Airport (CCU)</strong> cab or a <strong className="text-[#101c24]">Jamshedpur to Howrah Station</strong> ride — WhatsApp us for the fare and we will confirm your booking. Dawn departures are available so you never miss an early connection.
           </p>
 
-          <h3 className="text-xl font-bold text-secondary mt-8 mb-3">Route Stops — NH 16</h3>
-          <div className="flex flex-wrap gap-2 mb-6">
+          <h3 className="nk-display text-xl text-[#101c24] mt-6 mb-3">Route stops — NH 16</h3>
+          <div className="flex flex-wrap items-center gap-2 mb-6">
             {['Jamshedpur (Tatanagar)', 'Baharagora', 'Kharagpur', 'Kolaghat', 'Kolkata'].map((stop, i, arr) => (
               <span key={stop} className="flex items-center gap-1">
-                <span className="px-3 py-1.5 bg-white border border-gray-200 rounded-full text-sm font-medium text-secondary">{stop}</span>
-                {i < arr.length - 1 && <ArrowRight size={14} className="text-primary" />}
+                <span className="px-3 py-1.5 bg-white border border-[rgba(16,28,36,0.12)] rounded-full nk-mono text-[10px] uppercase tracking-wider text-[#101c24]">{stop}</span>
+                {i < arr.length - 1 && <ArrowRight size={14} className="text-[#9f1239]" />}
               </span>
             ))}
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-            {[
-              { icon: <CreditCard size={20} />, title: 'Lowest Fare', desc: `From ₹${PRICE_SEDAN}. Nothing to pay on return.` },
-              { icon: <Shield size={20} />, title: 'Safe and Dependable', desc: 'Screened chauffeurs. GPS-monitored cars.' },
-              { icon: <Clock size={20} />, title: 'Round-the-Clock Availability', desc: 'Mornings, evenings, late nights — we are always on.' },
-              { icon: <Star size={20} />, title: 'Many Pickup Spots', desc: 'Tatanagar, Bistupur, Sakchi, Telco, Sonari, Kadma and more.' },
-            ].map((item, i) => (
-              <div key={i} className="flex gap-3 p-4 bg-white rounded-xl border border-gray-100">
-                <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center text-primary shrink-0">{item.icon}</div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+            {advantages.map((a, i) => (
+              <div key={i} className="nk-ticket p-4 flex gap-3">
+                <span className="inline-flex w-9 h-9 bg-[#101c24] text-[#f59e0b] rounded items-center justify-center shrink-0">{a.icon}</span>
                 <div>
-                  <h4 className="font-bold text-secondary text-sm">{item.title}</h4>
-                  <p className="text-gray-500 text-xs">{item.desc}</p>
+                  <h4 className="nk-display text-base text-[#101c24] mb-1">{a.title}</h4>
+                  <p className="text-[#14202b]/60 text-sm">{a.desc}</p>
                 </div>
               </div>
             ))}
           </div>
+
+          <AioKeyTakeaways
+            title="Jamshedpur to Kolkata key cab facts"
+            items={[
+              { label: 'Road corridor', value: `${DISTANCE} km (285 km to CCU Airport) via NH 18 & NH 16 through Baharagora, Kharagpur & Kolaghat.` },
+              { label: 'Jamshedpur hubs', value: 'Doorstep pickups from Tatanagar Junction, Bistupur, Sakchi, Telco, Sonari, Kadma & Adityapur.' },
+              { label: 'Billing model', value: 'Single-direction one-way fare with zero night surcharge and corporate GST invoice option.' },
+            ]}
+          />
+          <GeoCitationBlock
+            title="Jamshedpur–Kolkata corridor citation"
+            sourcePath="/jamshedpur-to-kolkata-cab/"
+            stats={[
+              { label: 'Distance', value: `${DISTANCE} km` },
+              { label: 'CCU Drop', value: '285 km' },
+              { label: 'Travel Time', value: `${DURATION} hrs` },
+              { label: 'Night Surcharge', value: 'Zero' },
+            ]}
+            methodology="Distance and 4–5 hour NH 18/NH 16 drive time between Tatanagar/Jamshedpur zones and Kolkata/Howrah/CCU Airport are compiled from active two-way East India chauffeur logs."
+          />
         </div>
       </section>
 
-      {/* Related Routes */}
-      <section className="py-12 bg-white">
+      {/* Related routes */}
+      <section className="py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6">Other Routes from Jamshedpur</h2>
-          {/* Cross-link to dynamic route page to avoid cannibalization confusion */}
-          <div className="mb-6 p-4 bg-blue-50 border border-blue-100 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <span className="nk-eyebrow mb-3">Related routes</span>
+          <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-4">Other routes from Jamshedpur &amp; Kolkata</h2>
+          <Link href="/kolkata-to-jamshedpur-cab" className="nk-ticket group flex items-center gap-2.5 p-4 mb-6 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+            <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
             <div>
-              <p className="font-semibold text-secondary text-sm">📍 Full Route Guide: Jamshedpur → Kolkata</p>
-              <p className="text-xs text-gray-500 mt-0.5">Distance, fare list, map, halts, and much more</p>
+              <p className="nk-mono font-semibold text-[#101c24] text-sm">Reverse route: Kolkata → Jamshedpur cab</p>
+              <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45">CCU Airport, Salt Lake &amp; Howrah pickups to Jamshedpur</p>
             </div>
-            <Link href="/routes/jamshedpur-to-kolkata" className="text-sm font-bold text-primary hover:underline whitespace-nowrap">See Route Details →</Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {relatedRoutes.map((route) => (
-              <Link key={route.slug} href={`/routes/${route.slug}`} className="group route-card bg-white rounded-xl p-4">
-                <p className="font-semibold text-secondary text-sm group-hover:text-primary transition-colors">{route.name}</p>
-                <p className="text-xs text-gray-500 mt-1">{route.distance} km</p>
-                <p className="text-primary font-bold mt-2">From ₹{route.price}</p>
-              </Link>
-            ))}
+          </Link>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            {relatedRoutes.map((route) => {
+              const href = route.slug === 'kolkata-to-jamshedpur' ? '/kolkata-to-jamshedpur-cab' : `/routes/${route.slug}`;
+              return (
+                <Link key={route.slug} href={href} className="route-card group p-4">
+                  <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors">{route.name}</p>
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mt-1">{route.distance} km</p>
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
 
       {/* Booking */}
-      <section className="py-12 bg-gray-50">
+      <section className="py-12 bg-[#f4efe6]">
         <div className="max-w-2xl mx-auto px-4">
           <BookingForm defaultFrom="Jamshedpur" defaultTo="Kolkata" />
         </div>
@@ -261,23 +290,26 @@ export default function JamshedpurToKolkataCabPage() {
       {/* FAQ */}
       <section className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <FAQSection faqs={faqs} title="Jamshedpur to Kolkata Cab — Frequently Asked Questions" />
+          <FAQSection faqs={faqs} title="Jamshedpur to Kolkata cab — frequently asked questions" />
         </div>
       </section>
 
       {/* CTA */}
       <GoogleMapEmbed />
 
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500">
-        <div className="max-w-4xl mx-auto px-4 text-center text-white">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Reserve Your Jamshedpur to Kolkata Cab Today!</h2>
-          <p className="text-white/90 mb-6">Lowest fares. AC vehicles. Instant booking at any hour.</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              <Phone size={22} /> Call {BUSINESS.phone} Now
+      <RelatedGuides guides={getGuidesForRoute('jamshedpur', 'kolkata')} heading="Jamshedpur – Kolkata highway & airport guides" />
+
+      <section className="py-14 lg:py-20 bg-[#0b1216]">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <span className="nk-eyebrow nk-eyebrow-light mb-4">Reserve today</span>
+          <h2 className="nk-display text-3xl md:text-4xl text-white mb-3">Jamshedpur to Kolkata cab</h2>
+          <p className="text-white/50 mb-8">Lowest fares. AC vehicles. Instant booking at any hour.</p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 btn-primary text-sm uppercase tracking-wider">
+              <Phone size={18} /> {BUSINESS.phoneDisplay}
             </a>
-            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hello! I need a cab from Jamshedpur to Kolkata. Please send me the fare details.')}`} className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-              💬 WhatsApp Us to Book
+            <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent('Hello! I need a cab from Jamshedpur to Kolkata. Please send me the fare details.')}`} target="_blank" rel="noopener noreferrer" className="nk-mono inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#1f8a54] hover:bg-[#177045] text-white font-bold rounded-lg text-sm uppercase tracking-wider transition-colors">
+              WhatsApp
             </a>
           </div>
         </div>

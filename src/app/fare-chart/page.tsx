@@ -1,270 +1,148 @@
-﻿import { Metadata } from 'next';
-import Link from 'next/link';
-import { Phone } from 'lucide-react';
-import HeroBanner from '@/components/HeroBanner';
-import GoogleMapEmbed from '@/components/GoogleMapEmbed';
+import type { Metadata } from 'next';
+import { CheckCircle, Phone, ArrowRight, Shield, Clock, CreditCard } from 'lucide-react';
+import BookingForm from '@/components/BookingForm';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import { BUSINESS, getVehicles } from '@/lib/data';
-import { getPopularRoutes } from '@/lib/routeData';
-import { generateBreadcrumbSchema, generateItemListSchema, generateCabPriceSchema, generateWebPageSchema } from '@/lib/seo';
+import HeroBanner from '@/components/HeroBanner';
+import RelatedGuides from '@/components/RelatedGuides';
+import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
+import QuickAnswerBox from '@/components/QuickAnswerBox';
+import GeoCitationBlock from '@/components/GeoCitationBlock';
+import IntentCabMatcher from '@/components/IntentCabMatcher';
+import RecentTripResume from '@/components/RecentTripResume';
+import TransparentFareBreakdown from '@/components/TransparentFareBreakdown';
+import { BUSINESS } from '@/lib/data';
+import { generateBreadcrumbSchema, generateFareChartPageSchema, generateFaqSchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
+import { FARE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
+import { getGuidesForService } from '@/lib/topicalClusters';
 
-export const dynamic = 'force-static';
-export const revalidate = false;
 export const metadata: Metadata = {
-  title: `Kolkata Cab Fare Chart 2026 — Taxi Rate Per KM | Local & Outstation`,
-  description: `The full Kolkata taxi price list for 2026 — sedans ₹12/km, SUVs ₹16/km, Innova Crysta ₹18/km. Local hire from ₹1,800, airport fares, and outstation pricing. Fixed rates with no surge. Ring ${BUSINESS.phone}.`,
+  title: { absolute: 'Cab Fare & Taxi Rates Kolkata | Custom Quote | NK Cab & Taxi' },
+  description: 'Get a personalised cab fare quote for Kolkata outstation, airport transfers & local taxi. No surge pricing ever. AC Innova Crysta, Ertiga, Sedan. WhatsApp for instant rates.',
+  alternates: { canonical: `${BUSINESS.domain}/fare-chart/` },
   openGraph: {
-    title: `Kolkata Taxi Rates 2026 | Sedan ₹12/km, SUV ₹16/km`,
-    description: `Everything you need to price a ride — outstation ₹12/km sedan, local 4hr ₹1,800, airport from ₹800+. Transparent, no surge. Call ${BUSINESS.phone}`,
+    title: 'Cab Fare & Taxi Rates | NK Cab & Taxi Kolkata',
+    description: 'Personalised cab fare quotes — no surge, no surprises. Outstation, airport, local & wedding cars across East India. WhatsApp for instant rates.',
     type: 'website',
     siteName: 'NK Cab & Taxi',
-    url: `${BUSINESS.domain}/fare-chart`,
+    url: `${BUSINESS.domain}/fare-chart/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'Kolkata Cab Fare Chart 2026' }],
+    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi fare chart and cab rates in Kolkata' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Kolkata Taxi Rates 2026 | From ₹12/km Sedan`,
-    description: `Outstation ₹12/km | Local 4hr ₹1,800 | Airport from ₹800. Surge-free. Call ${BUSINESS.phone}`,
+    title: 'Cab Fare & Taxi Rates | NK Cab & Taxi',
+    description: 'No surge pricing ever. Get a personalised quotation for outstation, airport & local cab in Kolkata.',
     images: [`${BUSINESS.domain}/herobanner.webp`],
-  },
-  alternates: { canonical: `${BUSINESS.domain}/fare-chart/` },
-  other: {
-    thumbnail: `${BUSINESS.domain}/herobanner.webp`,
   },
 };
 
-export default async function FareChartPage() {
-  const vehicles = getVehicles();
-  const popularRoutes = await getPopularRoutes(20);
+export const dynamic = 'force-static';
+export const revalidate = false;
 
-  const localPackages = [
-    { name: '4 Hours / 40 KM', sedan: 1800, suv: 2500, crysta: 3000, tempo: 3500 },
-    { name: '8 Hours / 80 KM', sedan: 2800, suv: 3800, crysta: 4500, tempo: 5500 },
-    { name: '12 Hours / 120 KM', sedan: 3800, suv: 5200, crysta: 6000, tempo: 7500 },
-    { name: 'Full Day / 200 KM', sedan: 5000, suv: 7000, crysta: 8500, tempo: 10000 },
-  ];
-
-  const extraCharges = [
-    { item: 'Extra KM (Sedan)', rate: '₹12/km' },
-    { item: 'Extra KM (SUV)', rate: '₹16/km' },
-    { item: 'Extra KM (Innova Crysta)', rate: '₹18/km' },
-    { item: 'Extra KM (Tempo Traveller)', rate: '₹22/km' },
-    { item: 'Extra Hour (Sedan)', rate: '₹150/hr' },
-    { item: 'Extra Hour (SUV)', rate: '₹200/hr' },
-    { item: 'Driver Night Allowance', rate: '₹300/night' },
-    { item: 'Outstation Daily Minimum', rate: '250 km' },
-  ];
-
-  const airportFares = [
-    { area: 'Salt Lake / New Town', sedan: 800, suv: 1200 },
-    { area: 'Park Street / Central Kolkata', sedan: 900, suv: 1400 },
-    { area: 'Howrah / Shibpur', sedan: 1000, suv: 1500 },
-    { area: 'South Kolkata (Gariahat/Ballygunge)', sedan: 1000, suv: 1500 },
-    { area: 'Tollygunge / Behala', sedan: 1100, suv: 1600 },
-    { area: 'Barasat / North Suburbs', sedan: 700, suv: 1000 },
-  ];
-
+export default function FareChartPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFareChartPageSchema()) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(FARE_AEO_QUESTIONS)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/fare-chart/', 'Cab Fare & Custom Quotation Guide')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Fare Chart', url: `${BUSINESS.domain}/fare-chart` },
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Fare Chart & Custom Quote', url: `${BUSINESS.domain}/fare-chart/` },
       ])) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCabPriceSchema()) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWebPageSchema(
-        'Kolkata Taxi Fare Guide 2026',
-        'Per-km rates, local hire plans, and airport transfer fares in one place.',
-        `${BUSINESS.domain}/fare-chart`
-      )) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateItemListSchema(
-        popularRoutes.slice(0, 20).map((r, i) => ({
-          name: `${r.fromName} to ${r.toName} Cab — ₹${r.priceSaloon}`,
-          url: `${BUSINESS.domain}/routes/${r.slug}`,
-          position: i + 1,
-        }))
-      )) }} />
-
       {/* Hero */}
-      <section className="relative text-white py-12 lg:py-16 overflow-hidden">
-        <HeroBanner hideDots />
+      <section className="relative text-white py-14 lg:py-20 overflow-hidden">
+        <HeroBanner />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: 'Fare Chart', href: '/fare-chart' }]} />
-          <h1 className="text-3xl md:text-4xl font-extrabold mt-4 mb-3">
-            Kolkata Taxi <span className="text-gradient">Fare Guide</span>
-          </h1>
-          <p className="text-gray-300 max-w-3xl">Full price list — honest per-km rates, no add-on surprises, and the same fare all day, every day of the year.</p>
+          <Breadcrumbs items={[{ name: 'Request a Quote', href: '/fare-chart' }]} light />
+          <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Personalised quotation</span>
+          <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-2xl">Request a <span className="italic text-gradient-light">custom quote</span></h1>
+          <p className="text-white/70 max-w-xl">Tell us about your trip. Our team reviews your requirements and sends a personalised quotation on WhatsApp — no surge, no surprises.</p>
         </div>
       </section>
 
-      {/* Per KM Rates */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-2">Outstation Pricing — Per Kilometre</h2>
-          <p className="text-gray-500 text-sm mb-6">Applies to every outstation journey starting from Kolkata and nearby towns</p>
-          <div className="overflow-x-auto rounded-2xl shadow-sm border border-gray-100">
-            <table className="w-full border-collapse bg-white">
-              <thead>
-                <tr className="bg-secondary text-white">
-                  <th className="px-5 py-4 text-left text-sm font-semibold">Car Class</th>
-                  <th className="px-5 py-4 text-left text-sm font-semibold">Models</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">Capacity</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">Luggage</th>
-                  <th className="px-5 py-4 text-right text-sm font-semibold">Per KM</th>
-                </tr>
-              </thead>
-              <tbody>
-                {vehicles.map((v, i) => (
-                  <tr key={v.id} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                    <td className="px-5 py-3.5 font-semibold text-secondary text-sm">{v.name}</td>
-                    <td className="px-5 py-3.5 text-gray-500 text-sm">{v.models.join(', ')}</td>
-                    <td className="px-5 py-3.5 text-center text-sm">{v.capacity} persons</td>
-                    <td className="px-5 py-3.5 text-center text-sm">{v.luggage} bags</td>
-                    <td className="px-5 py-3.5 text-right font-bold text-primary text-lg">₹{v.pricePerKm}/km</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+      {/* Form + info */}
+      <section className="max-w-6xl mx-auto px-4 py-14 lg:py-20 grid lg:grid-cols-[1fr_420px] gap-10 bg-[#f4efe6]">
+        <div className="order-2 lg:order-1 space-y-6">
+          <QuickAnswerBox
+            voiceQuery='Say: "How are NK Cab fares calculated in Kolkata?"'
+            question="How are cab fares and custom quotes calculated at NK Cab & Taxi?"
+            answer={`NK Cab & Taxi confirms a fixed upfront quotation via WhatsApp or ${BUSINESS.phone} covering vehicle, fuel, and chauffeur allowance before departure. Local city slabs run 4hr/40km, 8hr/80km, 10hr/100km, and 12hr/120km; one-way intercity drops exclude empty return fees; highway tolls and parking are settled at actuals.`}
+            facts={[
+              { label: 'Surge Policy', value: 'Zero (24/7 Flat)' },
+              { label: 'Local Tiers', value: '4h · 8h · 10h · 12h' },
+              { label: 'One-Way Billing', value: 'Single Leg Only' },
+              { label: 'GST Invoices', value: 'Within 24 Hours' },
+            ]}
+          />
+          <RecentTripResume compact />
+          <IntentCabMatcher
+            heading="Build your fare request in 2 taps"
+            subheading="Choose whether you want a One-Way drop, Local hour/km slab, Airport pickup, or Round Trip — then pre-fill the booking form directly."
+          />
+          <TransparentFareBreakdown />
+          <div>
+            <span className="nk-eyebrow mb-3">What happens next</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-4">A quote, not a calculation</h2>
+            <div className="nk-rule mb-4" />
+            <p className="text-[#14202b]/70 leading-relaxed text-sm md:text-base">
+              Every NK Cab fare is prepared personally after we review your route, travel date, vehicle and passenger needs. That is how we keep pricing clear and consistent — the number you accept is the number you pay.
+            </p>
           </div>
-        </div>
-      </section>
 
-      {/* Local Packages */}
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-2">Local Hire Plans — Kolkata</h2>
-          <p className="text-gray-500 text-sm mb-6">Hourly deals for sightseeing, shopping runs, hospital visits, and trips around town</p>
-          <div className="overflow-x-auto rounded-2xl shadow-sm border border-gray-100">
-            <table className="w-full border-collapse bg-white">
-              <thead>
-                <tr className="bg-secondary text-white">
-                  <th className="px-5 py-4 text-left text-sm font-semibold">Plan</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">Sedan</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">SUV</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">Innova Crysta</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">Tempo Traveller</th>
-                </tr>
-              </thead>
-              <tbody>
-                {localPackages.map((pkg, i) => (
-                  <tr key={pkg.name} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                    <td className="px-5 py-3.5 font-semibold text-secondary text-sm">{pkg.name}</td>
-                    <td className="px-5 py-3.5 text-center font-bold text-primary text-sm">₹{pkg.sedan.toLocaleString()}</td>
-                    <td className="px-5 py-3.5 text-center font-bold text-primary text-sm">₹{pkg.suv.toLocaleString()}</td>
-                    <td className="px-5 py-3.5 text-center font-bold text-primary text-sm">₹{pkg.crysta.toLocaleString()}</td>
-                    <td className="px-5 py-3.5 text-center font-bold text-primary text-sm">₹{pkg.tempo.toLocaleString()}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      {/* Airport Fares */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-2">Airport Transfer Rates — Kolkata (CCU)</h2>
-          <p className="text-gray-500 text-sm mb-6">Flat airport fares with live flight tracking — never a surge, ever.</p>
-          <div className="overflow-x-auto rounded-2xl shadow-sm border border-gray-100">
-            <table className="w-full border-collapse bg-white">
-              <thead>
-                <tr className="bg-secondary text-white">
-                  <th className="px-5 py-4 text-left text-sm font-semibold">Zone (Airport ↔ City)</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">Sedan</th>
-                  <th className="px-5 py-4 text-center text-sm font-semibold">SUV</th>
-                </tr>
-              </thead>
-              <tbody>
-                {airportFares.map((fare, i) => (
-                  <tr key={fare.area} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                    <td className="px-5 py-3.5 font-semibold text-secondary text-sm">{fare.area}</td>
-                    <td className="px-5 py-3.5 text-center font-bold text-primary text-sm">₹{fare.sedan.toLocaleString()}</td>
-                    <td className="px-5 py-3.5 text-center font-bold text-primary text-sm">₹{fare.suv.toLocaleString()}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      {/* Extra Charges */}
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-6">Add-Ons & Billing Rules</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {extraCharges.map((charge) => (
-              <div key={charge.item} className="p-4 bg-white rounded-xl border border-gray-100 shadow-sm">
-                <p className="text-sm text-gray-500">{charge.item}</p>
-                <p className="text-lg font-bold text-primary mt-1">{charge.rate}</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {[
+              { icon: <Shield size={18} />, title: 'No surge — ever', desc: 'Same approach at 3 AM, on a festival, or on a holiday.' },
+              { icon: <CreditCard size={18} />, title: 'Upfront clarity', desc: 'Toll and parking flagged before you travel.' },
+              { icon: <Clock size={18} />, title: 'Confirmed in 2 min', desc: 'Driver name and number sent to your phone.' },
+              { icon: <CheckCircle size={18} />, title: 'Token advance confirms cab', desc: 'Small token advance locks driver dispatch; balance paid at trip end.' },
+            ].map((f, i) => (
+              <div key={i} className="nk-ticket p-4">
+                <span className="w-9 h-9 bg-[#101c24] text-white rounded grid place-items-center mb-3">{f.icon}</span>
+                <h3 className="nk-display text-base text-[#101c24] mb-1">{f.title}</h3>
+                <p className="text-[#14202b]/55 text-xs leading-relaxed">{f.desc}</p>
               </div>
             ))}
           </div>
-          <div className="mt-8 p-6 bg-green-50 rounded-2xl border border-green-100">
-            <h3 className="font-bold text-secondary mb-2">✅ Covered in Your Fare</h3>
-            <p className="text-gray-600 text-sm">Fuel, driver, air conditioning, and vehicle upkeep</p>
-            <h3 className="font-bold text-secondary mt-4 mb-2">❌ Extra, Payable as Incurred</h3>
-            <p className="text-gray-600 text-sm">Tolls, parking fees, and state border permit where applicable</p>
-            <p className="text-xs text-gray-400 mt-3">* Every extra is told to you before the booking is confirmed. We add no margin on tolls or parking.</p>
+
+          <div className="bg-[#14312c] rounded-lg p-6 text-white">
+            <p className="nk-display text-lg mb-1">Rather talk to a person?</p>
+            <p className="text-white/60 text-sm mb-4">Our team picks up 24/7 — no bot, no IVR.</p>
+            <div className="flex flex-wrap gap-3">
+              <a href={`tel:${BUSINESS.phone}`} className="nk-mono inline-flex items-center gap-2 px-5 py-2.5 btn-primary text-xs uppercase tracking-wider">
+                <Phone size={14} /> {BUSINESS.phoneDisplay}
+              </a>
+              <a href={`${BUSINESS.whatsappLink}?text=${encodeURIComponent('Hi! I want a cab quote.')}`} className="nk-mono inline-flex items-center gap-2 px-5 py-2.5 bg-[#1f8a54] hover:bg-[#177045] text-white rounded text-xs font-bold uppercase tracking-wider transition-colors">
+                WhatsApp <ArrowRight size={13} />
+              </a>
+            </div>
           </div>
+
+          <GeoCitationBlock
+            title="Quotation & GST billing specification"
+            sourcePath="/fare-chart/"
+            stats={[
+              { label: 'Surge Policy', value: 'Zero Multiplier' },
+              { label: 'Local Packages', value: '4h · 8h · 10h · 12h' },
+              { label: 'Tolls & Parking', value: 'Billed at Actuals' },
+              { label: 'Corporate GST', value: 'Within 24 Hours' },
+            ]}
+            methodology="All cab quotations include vehicle, fuel, and chauffeur allowance for the confirmed itinerary; FASTag highway tolls, Vidyasagar Setu charges, parking slips, and commercial state border permits are passed through at receipt value with zero hidden markup."
+          />
+        </div>
+
+        <div className="min-w-0 order-1 lg:order-2 lg:sticky lg:top-24 self-start">
+          <BookingForm />
         </div>
       </section>
 
-      {/* Route-wise Fares */}
-      <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-secondary mb-2">Route-Wise Fares From Kolkata</h2>
-          <p className="text-gray-500 text-sm mb-6">One-way pricing for our most-booked routes</p>
-          <div className="overflow-x-auto rounded-2xl shadow-sm border border-gray-100">
-            <table className="w-full border-collapse bg-white">
-              <thead>
-                <tr className="bg-secondary text-white">
-                  <th className="px-4 py-3 text-left text-sm font-semibold">Route</th>
-                  <th className="px-4 py-3 text-center text-sm font-semibold">Distance</th>
-                  <th className="px-4 py-3 text-center text-sm font-semibold">Sedan</th>
-                  <th className="px-4 py-3 text-center text-sm font-semibold">SUV</th>
-                  <th className="px-4 py-3 text-center text-sm font-semibold">Tempo</th>
-                  <th className="px-4 py-3 text-center text-sm font-semibold">Book</th>
-                </tr>
-              </thead>
-              <tbody>
-                {popularRoutes.map((r, i) => (
-                  <tr key={r.slug} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                    <td className="px-4 py-3 text-sm">
-                      <Link href={`/routes/${r.slug}`} className="font-semibold text-secondary hover:text-primary transition-colors">
-                        {r.fromName} → {r.toName}
-                      </Link>
-                    </td>
-                    <td className="px-4 py-3 text-center text-gray-500 text-sm">{r.distance} km</td>
-                    <td className="px-4 py-3 text-center font-bold text-primary text-sm">₹{r.priceSaloon}</td>
-                    <td className="px-4 py-3 text-center font-bold text-primary text-sm">₹{r.priceSuv}</td>
-                    <td className="px-4 py-3 text-center font-bold text-primary text-sm">₹{r.priceTempo}</td>
-                    <td className="px-4 py-3 text-center">
-                      <Link href={`/routes/${r.slug}`} className="text-xs text-primary font-semibold hover:underline">
-                        Book →
-                      </Link>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
+      <QuestionAnswersBlock
+        items={FARE_AEO_QUESTIONS}
+        eyebrow="Pricing & billing Q&A"
+        heading="How cab quotes, tolls, advances, and GST bills work"
+      />
 
-      {/* CTA */}
-      <GoogleMapEmbed />
-
-      <section className="py-12 bg-gradient-to-r from-primary to-amber-500">
-        <div className="max-w-4xl mx-auto px-4 text-center text-white">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">Lock In These Rates — Call Today</h2>
-          <p className="text-white/90 mb-6">The price you see here is the price you pay — over the phone or online.</p>
-          <a href={`tel:${BUSINESS.phone}`} className="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-full text-lg shadow-lg hover:scale-105 transition-all">
-            <Phone size={22} /> {BUSINESS.phone}
-          </a>
-        </div>
-      </section>
+      <RelatedGuides guides={getGuidesForService('local-taxi')} heading="Fare, airport & one-way pricing guides" />
     </>
   );
 }

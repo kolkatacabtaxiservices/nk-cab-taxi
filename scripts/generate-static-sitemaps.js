@@ -188,6 +188,8 @@ const sitemap0Urls = [
   { url: `${DOMAIN}/about`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
   { url: `${DOMAIN}/contact`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
   { url: `${DOMAIN}/fleet`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
+  { url: `${DOMAIN}/routes`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.9 },
+  { url: `${DOMAIN}/kolkata`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.85 },
   { url: `${DOMAIN}/tours`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.85 },
   { url: `${DOMAIN}/services`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.9 },
   { url: `${DOMAIN}/services/local-taxi`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
@@ -228,17 +230,25 @@ const cityPages = cities
 fs.writeFileSync(path.join(sitemapDir, '1.xml'), buildSitemapXml([...statePages, ...cityPages]));
 console.log('✓ Generated public/sitemap/1.xml');
 
-// --- Sitemap 2+: Routes — priority-ordered, capped at 2000 (quality > quantity) ---
-// SEO strategy: Google's "Scaled Content Abuse" filter penalizes sites with thousands
-// of near-identical programmatic pages. We submit only our BEST 2000 routes.
-const MAX_SITEMAP_ROUTES = 2000;
-const primaryHub = new Set(['kolkata']);
-const hubSlugsSet = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna', 'siliguri', 'dhanbad', 'durgapur', 'asansol']);
-const touristSlugsSet = new Set([
-  'digha', 'mandarmani', 'darjeeling', 'puri', 'konark', 'sundarbans', 'mayapur',
+// --- Sitemap 2+: Routes — priority-ordered, synced with src/lib/routeDataStatic.ts ---
+// Synced MAX_INDEXABLE_ROUTES=800 so top commercial & tourist corridors across all 5 states stay indexable.
+const MAX_SITEMAP_ROUTES = 800;
+const popularRoutesData = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/popular-routes.json'), 'utf8'));
+const redirectedCitySet = new Set(REDIRECTED_CITIES);
+const coreHubsSet = new Set([
+  'kolkata', 'siliguri', 'durgapur', 'asansol',
+  'ranchi', 'jamshedpur', 'dhanbad', 'bokaro', 'deoghar',
+  'bhubaneswar', 'puri', 'cuttack',
+  'patna', 'gaya',
+  'varanasi', 'prayagraj',
+]);
+const touristAndRegionalSet = new Set([
+  'digha', 'mandarmani', 'darjeeling', 'konark', 'sundarbans', 'mayapur',
   'gangasagar', 'bishnupur', 'shantiniketan', 'bolpur-shantiniketan', 'murshidabad',
-  'deoghar', 'netarhat', 'hazaribagh', 'betla', 'bodh-gaya', 'gaya', 'rajgir',
-  'nalanda', 'varanasi', 'prayagraj', 'tajpur', 'bakkhali', 'kolkata-airport',
+  'netarhat', 'hazaribagh', 'betla', 'bodh-gaya', 'rajgir', 'nalanda',
+  'tajpur', 'bakkhali', 'kolkata-airport', 'ayodhya', 'agra', 'mathura',
+  'chilika', 'kalimpong', 'mirik', 'dooars', 'haldia', 'kharagpur', 'bardhaman',
+  'howrah', 'rourkela', 'berhampur', 'muzaffarpur', 'cooch-behar', 'malda',
 ]);
 
 const seenSlugs = new Set();
@@ -249,11 +259,17 @@ const priorityRoutes = [];
 // already listed in sitemap 0) which are canonical. The /routes/<slug> variants
 // 301-redirect to them via public/_redirects — never list redirects in a sitemap.
 const EXCLUDED_ROUTE_SLUGS = new Set(['kolkata-to-jamshedpur', 'jamshedpur-to-kolkata']);
+const routeBySlug = new Map(
+  routes
+    .filter(r => !EXCLUDED_ROUTE_SLUGS.has(r.slug) && !redirectedCitySet.has(r.from) && !redirectedCitySet.has(r.to))
+    .map(r => [r.slug, r])
+);
 
 function addRoute(route, priority) {
   if (
+    route &&
     !seenSlugs.has(route.slug) &&
-    !EXCLUDED_ROUTE_SLUGS.has(route.slug) &&
+    routeBySlug.has(route.slug) &&
     priorityRoutes.length < MAX_SITEMAP_ROUTES
   ) {
     seenSlugs.add(route.slug);
@@ -261,30 +277,50 @@ function addRoute(route, priority) {
   }
 }
 
-// Tier 1: All Kolkata routes (both directions) — highest search volume
-routes.filter(r => primaryHub.has(r.from) || primaryHub.has(r.to))
+// Tier 1: Curated popular corridors (both directions)
+for (const pr of popularRoutesData) {
+  addRoute(routeBySlug.get(pr.slug), 0.94);
+  const parts = pr.slug.split('-to-');
+  if (parts.length === 2) {
+    addRoute(routeBySlug.get(`${parts[1]}-to-${parts[0]}`), 0.92);
+  }
+}
+
+// Tier 2: Core Hub ↔ Core Hub routes
+[...routeBySlug.values()]
+  .filter(r => coreHubsSet.has(r.from) && coreHubsSet.has(r.to))
   .sort((a, b) => a.distance - b.distance)
-  .forEach(r => addRoute(r, 0.92));
+  .forEach(r => addRoute(r, 0.88));
 
-// Tier 2: Hub ↔ Hub routes
-routes.filter(r => hubSlugsSet.has(r.from) && hubSlugsSet.has(r.to))
+// Tier 3: Hub ↔ Tourist / Regional Hub routes (Siliguri↔Darjeeling, Bhubaneswar↔Puri, Durgapur↔Digha, etc.)
+[...routeBySlug.values()]
+  .filter(r =>
+    (coreHubsSet.has(r.from) && touristAndRegionalSet.has(r.to)) ||
+    (touristAndRegionalSet.has(r.from) && coreHubsSet.has(r.to)) ||
+    (touristAndRegionalSet.has(r.from) && touristAndRegionalSet.has(r.to))
+  )
   .sort((a, b) => a.distance - b.distance)
-  .forEach(r => addRoute(r, 0.85));
+  .forEach(r => addRoute(r, 0.84));
 
-// Tier 3: Hub → Tourist city routes
-routes.filter(r =>
-  (hubSlugsSet.has(r.from) && touristSlugsSet.has(r.to)) ||
-  (touristSlugsSet.has(r.from) && hubSlugsSet.has(r.to))
-).sort((a, b) => a.distance - b.distance)
-  .forEach(r => addRoute(r, 0.80));
+// Tier 4: Remaining Kolkata routes (35km+ intercity trips before suburbs)
+[...routeBySlug.values()]
+  .filter(r => (r.from === 'kolkata' || r.to === 'kolkata') && !seenSlugs.has(r.slug))
+  .sort((a, b) => {
+    const aLong = a.distance >= 35 ? 0 : 1;
+    const bLong = b.distance >= 35 ? 0 : 1;
+    if (aLong !== bLong) return aLong - bLong;
+    return a.distance - b.distance;
+  })
+  .forEach(r => addRoute(r, 0.78));
 
-// Tier 4: Short routes < 200km
-routes.filter(r => r.distance < 200 && !seenSlugs.has(r.slug))
+// Tier 5: Short routes < 200km, then remaining routes by distance
+[...routeBySlug.values()]
+  .filter(r => r.distance < 200 && !seenSlugs.has(r.slug))
   .sort((a, b) => a.distance - b.distance)
   .forEach(r => addRoute(r, 0.72));
 
-// Tier 5: Remaining routes by distance
-routes.filter(r => !seenSlugs.has(r.slug))
+[...routeBySlug.values()]
+  .filter(r => !seenSlugs.has(r.slug))
   .sort((a, b) => a.distance - b.distance)
   .forEach(r => addRoute(r, 0.65));
 
@@ -296,7 +332,7 @@ const sitemap2Urls = priorityRoutes.slice(0, MAX_SITEMAP_ROUTES).map(({ route, p
 }));
 console.log(`✓ Selected ${sitemap2Urls.length} priority routes for sitemap (from ${routes.length} total)`);
 
-const ROUTE_CHUNK_SIZE = 500;
+const ROUTE_CHUNK_SIZE = 800;
 const routeChunks = [];
 for (let i = 0; i < sitemap2Urls.length; i += ROUTE_CHUNK_SIZE) {
   routeChunks.push(sitemap2Urls.slice(i, i + ROUTE_CHUNK_SIZE));
@@ -312,7 +348,7 @@ console.log(`✓ Routes split into ${routeChunks.length} sitemap chunks`);
 
 
 
-// --- Sitemap 3: Tours + Blogs + Kolkata areas ---
+// --- Sitemap 3: Tours + Blogs (indexable editorial pages; noindex /kolkata/[area] excluded) ---
 const tourPages = tourSlugs.map(slug => ({
   url: `${DOMAIN}/tours/${slug}`,
   lastModified: LAST_MODIFIED,
@@ -325,118 +361,54 @@ const blogPages = blogsData.map(blog => ({
   changeFrequency: 'monthly',
   priority: 0.75
 }));
-const areaPages = areasData.map(area => ({
-  url: `${DOMAIN}/kolkata/${area.slug}`,
-  lastModified: LAST_MODIFIED,
-  changeFrequency: 'weekly',
-  priority: 0.90
-}));
-fs.writeFileSync(path.join(sitemapDir, '3.xml'), buildSitemapXml([...tourPages, ...blogPages, ...areaPages]));
+fs.writeFileSync(path.join(sitemapDir, '3.xml'), buildSitemapXml([...tourPages, ...blogPages]));
 console.log('✓ Generated public/sitemap/3.xml');
 
-// --- Sitemap 4: City service sub-pages ---
-const HUB_CITY_SLUGS = ['kolkata', 'ranchi', 'jamshedpur', 'dhanbad', 'bokaro', 'deoghar',
+// --- Sitemap 4: City service sub-pages (strictly matches isCityServiceIndexable rules) ---
+const HUB_CITY_SLUGS = [
+  'kolkata', 'ranchi', 'jamshedpur', 'dhanbad', 'bokaro', 'deoghar',
   'bhubaneswar', 'puri', 'siliguri', 'darjeeling', 'howrah', 'durgapur', 'asansol',
-  'patna', 'varanasi'];
+  'patna', 'varanasi',
+];
+const PRIORITY_SERVICE_CITY_SET = new Set([
+  'kolkata', 'howrah', 'kolkata-airport', 'siliguri', 'darjeeling', 'kalimpong',
+  'durgapur', 'asansol', 'bardhaman', 'kharagpur', 'haldia', 'malda', 'digha',
+  'mandarmani', 'bolpur-shantiniketan', 'shantiniketan', 'murshidabad', 'kalyani',
+  'krishnanagar', 'barasat', 'midnapore', 'bankura', 'purulia', 'cooch-behar',
+  'jalpaiguri', 'mayapur', 'gangasagar', 'ranchi', 'jamshedpur', 'dhanbad',
+  'bokaro', 'deoghar', 'hazaribagh', 'bhubaneswar', 'puri', 'cuttack', 'rourkela',
+  'sambalpur', 'konark', 'berhampur', 'patna', 'gaya', 'bodh-gaya', 'rajgir',
+  'muzaffarpur', 'varanasi', 'prayagraj',
+]);
+const AIRPORT_CATCHMENT_SET = new Set([
+  'kolkata', 'howrah', 'kolkata-airport', 'dum-dum', 'barasat', 'siliguri',
+  'darjeeling', 'durgapur', 'asansol', 'ranchi', 'jamshedpur', 'deoghar',
+  'bhubaneswar', 'puri', 'cuttack', 'patna', 'gaya', 'bodh-gaya', 'varanasi', 'prayagraj',
+]);
 const sitemap4Urls = [];
 for (const city of cities) {
   if (REDIRECTED_CITIES.includes(city.slug)) continue;
   const isTopCity = TOP_PRIORITY_CITIES.includes(city.slug);
   const isHubCity = HUB_CITY_SLUGS.includes(city.slug);
+  const isPriorityServiceCity = city.type === 'hub' || PRIORITY_SERVICE_CITY_SET.has(city.slug);
+  const isAirportCity = Boolean(city.airport) || AIRPORT_CATCHMENT_SET.has(city.slug);
+
   for (const serviceType of CITY_SERVICE_TYPES) {
+    const indexable = serviceType === 'airport-transfer' ? isAirportCity : isPriorityServiceCity;
+    if (!indexable) continue;
     sitemap4Urls.push({
       url: `${DOMAIN}/${city.state}/${city.slug}/${serviceType}`,
       lastModified: LAST_MODIFIED,
       changeFrequency: 'monthly',
-      priority: isHubCity ? 0.82 : isTopCity ? 0.75 : 0.6
+      priority: isHubCity ? 0.82 : isTopCity ? 0.75 : 0.68,
     });
   }
 }
 fs.writeFileSync(path.join(sitemapDir, '4.xml'), buildSitemapXml(sitemap4Urls));
 console.log(`✓ Generated public/sitemap/4.xml (${sitemap4Urls.length} links)`);
 
-// Helper to replicate getStaticVehicleRouteSlugs(300) from routeDataStatic.ts
-function getStaticVehicleRouteSlugsJs(limit = 300) {
-  const hubSlugs = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);
-  const tier1 = routes.filter(r => hubSlugs.has(r.from) && hubSlugs.has(r.to));
-  const tier2 = routes
-    .filter(r => hubSlugs.has(r.from) && !hubSlugs.has(r.to))
-    .sort((a, b) => a.distance - b.distance);
-  const tier3 = routes
-    .filter(r => !hubSlugs.has(r.from) && hubSlugs.has(r.to))
-    .sort((a, b) => a.distance - b.distance);
-
-  const seen = new Set();
-  const result = [];
-
-  for (const r of [...tier1, ...tier2, ...tier3]) {
-    if (result.length >= limit) break;
-    if (!seen.has(r.slug)) {
-      seen.add(r.slug);
-      result.push(r.slug);
-    }
-  }
-
-  const withReverse = [...result];
-  for (const slug of result) {
-    if (withReverse.length >= limit) break;
-    const parts = slug.split('-to-');
-    if (parts.length === 2) {
-      const rev = `${parts[1]}-to-${parts[0]}`;
-      const hasReverse = routes.some(r => r.slug === rev);
-      if (hasReverse && !seen.has(rev)) {
-        seen.add(rev);
-        withReverse.push(rev);
-      }
-    }
-  }
-
-  return withReverse.slice(0, limit).filter(slug => {
-    const parts = slug.split('-to-');
-    return parts.length === 2 && (hubSlugs.has(parts[0]) || hubSlugs.has(parts[1]));
-  });
-}
-
-// --- Sitemap 5: Vehicle route pages (exactly matching pre-built routes) ---
-const linkedVehicleSlugs = getStaticVehicleRouteSlugsJs(300);
-const sitemap5Urls = [];
-for (const slug of linkedVehicleSlugs) {
-  if (EXCLUDED_ROUTE_SLUGS.has(slug)) continue; // parent /routes/<slug> is 301'd
-  const route = routes.find(r => r.slug === slug);
-  const isHighPriority = (
-    (HUB_SLUGS.includes(route.from) && POPULAR_DESTINATIONS.includes(route.to)) ||
-    (HUB_SLUGS.includes(route.to) && POPULAR_DESTINATIONS.includes(route.from))
-  );
-  for (const vehicleSlug of VEHICLE_SLUGS) {
-    sitemap5Urls.push({
-      url: `${DOMAIN}/routes/${route.slug}/${vehicleSlug}`,
-      lastModified: LAST_MODIFIED,
-      changeFrequency: 'monthly',
-      priority: isHighPriority ? 0.5 : 0.3
-    });
-  }
-}
-fs.writeFileSync(path.join(sitemapDir, '5.xml'), buildSitemapXml(sitemap5Urls));
-console.log(`✓ Generated public/sitemap/5.xml (${sitemap5Urls.length} links)`);
-
-// --- Sitemap 6: Service city pages (/services/[service]/[city]) ---
-const SERVICE_SLUGS = ['local-taxi', 'outstation', 'one-way', 'round-trip', 'airport-transfer', 'wedding-car-rental', 'corporate-car-rental'];
-const HUB_CITY_SLUGS_FOR_SERVICES = ['kolkata', 'ranchi', 'bhubaneswar'];
-const sitemap6Urls = [];
-for (const city of cities) {
-  if (HUB_CITY_SLUGS_FOR_SERVICES.includes(city.slug)) {
-    for (const serviceSlug of SERVICE_SLUGS) {
-      sitemap6Urls.push({
-        url: `${DOMAIN}/services/${serviceSlug}/${city.slug}`,
-        lastModified: LAST_MODIFIED,
-        changeFrequency: 'monthly',
-        priority: 0.82
-      });
-    }
-  }
-}
-fs.writeFileSync(path.join(sitemapDir, '6.xml'), buildSitemapXml(sitemap6Urls));
-console.log(`✓ Generated public/sitemap/6.xml (${sitemap6Urls.length} links)`);
+// --- Sitemap 5 omitted: /routes/[route]/[vehicle] pages are marked noindex,follow ---
+// Excluding them prevents Google Search Console "Submitted URL marked 'noindex'" errors.
 
 // ─── 6. Generate sitemap_index.xml (auto-discover all generated sitemaps) ───
 // Dynamically scan the sitemapDir for all .xml files so we never miss any.

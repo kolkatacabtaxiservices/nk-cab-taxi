@@ -12,10 +12,7 @@
     "via": [
       "Patna",
       "NH 19"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -29,10 +26,7 @@
     "slug": "muzaffarpur-to-patna",
     "via": [
       "NH 57"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -46,10 +40,7 @@
     "slug": "muzaffarpur-to-rajgir",
     "via": [
       "Patna Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -63,10 +54,7 @@
     "slug": "muzaffarpur-to-gaya",
     "via": [
       "Patna Road"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2800,
-    "priceTempo": 3800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -80,10 +68,7 @@
     "slug": "muzaffarpur-to-varanasi",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5800,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -95,10 +80,7 @@
     "distance": 395,
     "duration": "7-9",
     "slug": "muzaffarpur-to-siliguri",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    "via": []
   },
   {
     "from": "muzaffarpur",
@@ -112,10 +94,7 @@
     "slug": "muzaffarpur-to-darjeeling",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -130,10 +109,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -148,10 +124,7 @@
     "via": [
       "Dhanbad",
       "Deoghar"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -166,10 +139,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -184,10 +154,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -202,10 +169,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -220,10 +184,7 @@
     "via": [
       "Deoghar",
       "Patna"
-    ],
-    "priceSaloon": 5400,
-    "priceSuv": 6900,
-    "priceTempo": 9200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -238,10 +199,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -256,10 +214,7 @@
     "via": [
       "Malda",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -273,10 +228,7 @@
     "slug": "muzaffarpur-to-jalpaiguri",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -291,10 +243,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -309,10 +258,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -327,10 +273,7 @@
     "via": [
       "Asansol",
       "Dhanbad"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10000,
-    "priceTempo": 13300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -345,10 +288,7 @@
     "via": [
       "Dhanbad",
       "Kharagpur"
-    ],
-    "priceSaloon": 9300,
-    "priceSuv": 12000,
-    "priceTempo": 16000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -363,10 +303,7 @@
     "via": [
       "Kolkata",
       "Bardhaman"
-    ],
-    "priceSaloon": 9900,
-    "priceSuv": 12800,
-    "priceTempo": 17000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -381,10 +318,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -399,10 +333,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 10900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -417,10 +348,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -435,10 +363,7 @@
     "via": [
       "Kharagpur",
       "Midnapore"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -453,10 +378,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 10000,
-    "priceSuv": 12900,
-    "priceTempo": 17200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -471,10 +393,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 9700,
-    "priceSuv": 12500,
-    "priceTempo": 16700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -489,10 +408,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -507,10 +423,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -525,10 +438,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -543,10 +453,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -561,10 +468,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 9000,
-    "priceSuv": 11500,
-    "priceTempo": 15400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -579,10 +483,7 @@
     "via": [
       "Asansol",
       "Midnapore"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -597,10 +498,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 8600,
-    "priceSuv": 11100,
-    "priceTempo": 14800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -615,10 +513,7 @@
     "via": [
       "Patna",
       "Siliguri"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -630,10 +525,7 @@
     "distance": 355,
     "duration": "6-8",
     "slug": "muzaffarpur-to-raiganj",
-    "via": [],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    "via": []
   },
   {
     "from": "muzaffarpur",
@@ -648,10 +540,7 @@
     "via": [
       "Patna",
       "Malda"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -666,10 +555,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -684,10 +570,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -702,10 +585,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -720,10 +600,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -738,10 +615,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -756,10 +630,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -774,10 +645,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -792,10 +660,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -810,10 +675,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -828,10 +690,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9800,
-    "priceTempo": 13100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -846,10 +705,7 @@
     "via": [
       "Deoghar",
       "Asansol"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -864,10 +720,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -882,10 +735,7 @@
     "via": [
       "Deoghar",
       "Durgapur"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -900,10 +750,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -918,10 +765,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -936,10 +780,7 @@
     "via": [
       "Deoghar",
       "Krishnanagar"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10700,
-    "priceTempo": 14300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -954,10 +795,7 @@
     "via": [
       "Deoghar",
       "Krishnanagar"
-    ],
-    "priceSaloon": 7800,
-    "priceSuv": 10100,
-    "priceTempo": 13400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -972,10 +810,7 @@
     "via": [
       "Krishnanagar",
       "Deoghar"
-    ],
-    "priceSaloon": 8900,
-    "priceSuv": 11400,
-    "priceTempo": 15200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -990,10 +825,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8200,
-    "priceSuv": 10500,
-    "priceTempo": 14000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1008,10 +840,7 @@
     "via": [
       "Deoghar",
       "Bardhaman"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1026,10 +855,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8400,
-    "priceSuv": 10800,
-    "priceTempo": 14400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1044,10 +870,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 8100,
-    "priceSuv": 10400,
-    "priceTempo": 13800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1062,10 +885,7 @@
     "via": [
       "Durgapur",
       "Asansol"
-    ],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1080,10 +900,7 @@
     "via": [
       "Bokaro",
       "Dhanbad"
-    ],
-    "priceSaloon": 7500,
-    "priceSuv": 9600,
-    "priceTempo": 12800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1098,10 +915,7 @@
     "via": [
       "Asansol",
       "Deoghar"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1116,10 +930,7 @@
     "via": [
       "Bardhaman",
       "Deoghar"
-    ],
-    "priceSaloon": 7600,
-    "priceSuv": 9700,
-    "priceTempo": 13000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1134,10 +945,7 @@
     "via": [
       "Durgapur",
       "Deoghar"
-    ],
-    "priceSaloon": 7000,
-    "priceSuv": 9000,
-    "priceTempo": 12000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1152,10 +960,7 @@
     "via": [
       "Krishnanagar",
       "Deoghar"
-    ],
-    "priceSaloon": 7900,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1169,10 +974,7 @@
     "slug": "muzaffarpur-to-islampur",
     "via": [
       "Siliguri"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1184,10 +986,7 @@
     "distance": 325,
     "duration": "6-7",
     "slug": "muzaffarpur-to-dalkhola",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "muzaffarpur",
@@ -1202,10 +1001,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1220,10 +1016,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1238,10 +1031,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1256,10 +1046,7 @@
     "via": [
       "Cuttack",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10700,
-    "priceSuv": 13800,
-    "priceTempo": 18400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1274,10 +1061,7 @@
     "via": [
       "Cuttack",
       "Bhubaneswar"
-    ],
-    "priceSaloon": 11600,
-    "priceSuv": 14900,
-    "priceTempo": 19900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1292,10 +1076,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10400,
-    "priceSuv": 13400,
-    "priceTempo": 17900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1310,10 +1091,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1328,10 +1106,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1346,10 +1121,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 12500,
-    "priceSuv": 16100,
-    "priceTempo": 21500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1364,10 +1136,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 9200,
-    "priceSuv": 11800,
-    "priceTempo": 15700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1382,10 +1151,7 @@
     "via": [
       "Hazaribagh",
       "Cuttack"
-    ],
-    "priceSaloon": 11500,
-    "priceSuv": 14800,
-    "priceTempo": 19700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1400,10 +1166,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 11800,
-    "priceSuv": 15100,
-    "priceTempo": 20200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1418,10 +1181,7 @@
     "via": [
       "Ranchi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1436,10 +1196,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 14100,
-    "priceSuv": 18200,
-    "priceTempo": 24200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1454,10 +1211,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 13200,
-    "priceSuv": 17000,
-    "priceTempo": 22700
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1472,10 +1226,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 10100,
-    "priceSuv": 13000,
-    "priceTempo": 17300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1490,10 +1241,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1508,10 +1256,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 8300,
-    "priceSuv": 10600,
-    "priceTempo": 14200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1526,10 +1271,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 14100,
-    "priceSuv": 18200,
-    "priceTempo": 24200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1544,10 +1286,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 12600,
-    "priceSuv": 16200,
-    "priceTempo": 21600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1562,10 +1301,7 @@
     "via": [
       "Patna",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1580,10 +1316,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1598,10 +1331,7 @@
     "via": [
       "Deoghar",
       "Patna"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1616,10 +1346,7 @@
     "via": [
       "Dhanbad",
       "Patna"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1634,10 +1361,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1651,10 +1375,7 @@
     "slug": "muzaffarpur-to-deoghar",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1669,10 +1390,7 @@
     "via": [
       "Deoghar",
       "Patna"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5600,
-    "priceTempo": 7400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1687,10 +1405,7 @@
     "via": [
       "Patna",
       "Hazaribagh"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1705,10 +1420,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1723,10 +1435,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1741,10 +1450,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1759,10 +1465,7 @@
     "via": [
       "Patna",
       "Deoghar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1777,10 +1480,7 @@
     "via": [
       "Patna",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1794,10 +1494,7 @@
     "slug": "muzaffarpur-to-sahebganj",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1812,10 +1509,7 @@
     "via": [
       "Deoghar",
       "Patna"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7300
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1830,10 +1524,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1848,10 +1539,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1866,10 +1554,7 @@
     "via": [
       "Patna",
       "Bokaro"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1884,10 +1569,7 @@
     "via": [
       "Hazaribagh",
       "Ranchi"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1902,10 +1584,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1920,10 +1599,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 6900,
-    "priceSuv": 8800,
-    "priceTempo": 11800
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1938,10 +1614,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 4100,
-    "priceSuv": 5200,
-    "priceTempo": 7000
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1956,10 +1629,7 @@
     "via": [
       "Patna",
       "Gaya"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1974,10 +1644,7 @@
     "via": [
       "Malda",
       "Deoghar"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -1992,10 +1659,7 @@
     "via": [
       "Patna",
       "Deoghar"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6400,
-    "priceTempo": 8500
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -2010,10 +1674,7 @@
     "via": [
       "Gaya",
       "Patna"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -2028,10 +1689,7 @@
     "via": [
       "Bokaro",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12100
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -2045,10 +1703,7 @@
     "slug": "muzaffarpur-to-bodh-gaya",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -2062,10 +1717,7 @@
     "slug": "muzaffarpur-to-nalanda",
     "via": [
       "Patna"
-    ],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "muzaffarpur",
@@ -2080,9 +1732,6 @@
     "via": [
       "Varanasi",
       "Patna"
-    ],
-    "priceSaloon": 6500,
-    "priceSuv": 8400,
-    "priceTempo": 11200
+    ]
   }
 ]

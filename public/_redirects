@@ -33,12 +33,11 @@
 /routes/*-service /routes/:splat/ 301
 /routes/*-booking /routes/:splat/ 301
 
-# ── Fix: 404 tour pages → /tours/ (19 GSC 404 errors from old tour slugs) ────
+# ── Fix: Legacy removed tour slugs → /tours/ (preserve live /tours/<slug>/ pages!) ────
 /tours/kolkata-beach-tour-digha-mandarmani /tours/ 301
 /tours/dehradun-mussoorie-weekend-tour /tours/ 301
 /tours/puri-konark-temple-tour /tours/ 301
 /tours/north-bengal-complete-tour /tours/ 301
-/tours/* /tours/ 301
 
 # ── Fix: 403 route pages (no trailing slash → Netlify serves 403) ─────────────
 /routes/barrackpore-to-angul /routes/barrackpore-to-angul/ 301

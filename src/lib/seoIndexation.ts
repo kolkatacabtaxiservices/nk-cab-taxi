@@ -1,0 +1,95 @@
+import type { City } from './data';
+
+export type CityServiceType =
+  | 'local'
+  | 'outstation'
+  | 'one-way'
+  | 'round-trip'
+  | 'airport-transfer'
+  | 'wedding-car';
+
+/**
+ * Top commercial, metro, and tourist cities whose dedicated service sub-pages
+ * have genuine standalone search demand and unique local context.
+ * Secondary towns keep their main /[state]/[city]/ page indexable while
+ * marking repetitive service sub-pages noindex,follow to prevent scaled content dilution.
+ */
+export const PRIORITY_SERVICE_CITY_SLUGS = new Set([
+  'kolkata',
+  'howrah',
+  'kolkata-airport',
+  'siliguri',
+  'darjeeling',
+  'kalimpong',
+  'durgapur',
+  'asansol',
+  'bardhaman',
+  'kharagpur',
+  'haldia',
+  'malda',
+  'digha',
+  'mandarmani',
+  'bolpur-shantiniketan',
+  'shantiniketan',
+  'murshidabad',
+  'kalyani',
+  'krishnanagar',
+  'barasat',
+  'midnapore',
+  'bankura',
+  'purulia',
+  'cooch-behar',
+  'jalpaiguri',
+  'mayapur',
+  'gangasagar',
+  'ranchi',
+  'jamshedpur',
+  'dhanbad',
+  'bokaro',
+  'deoghar',
+  'hazaribagh',
+  'bhubaneswar',
+  'puri',
+  'cuttack',
+  'rourkela',
+  'sambalpur',
+  'konark',
+  'berhampur',
+  'patna',
+  'gaya',
+  'bodh-gaya',
+  'rajgir',
+  'muzaffarpur',
+  'varanasi',
+  'prayagraj',
+]);
+
+export const AIRPORT_CATCHMENT_CITY_SLUGS = new Set([
+  'kolkata',
+  'howrah',
+  'kolkata-airport',
+  'dum-dum',
+  'barasat',
+  'siliguri',
+  'darjeeling',
+  'durgapur',
+  'asansol',
+  'ranchi',
+  'jamshedpur',
+  'deoghar',
+  'bhubaneswar',
+  'puri',
+  'cuttack',
+  'patna',
+  'gaya',
+  'bodh-gaya',
+  'varanasi',
+  'prayagraj',
+]);
+
+export function isCityServiceIndexable(city: City, service: CityServiceType): boolean {
+  if (service === 'airport-transfer') {
+    return Boolean(city.airport) || AIRPORT_CATCHMENT_CITY_SLUGS.has(city.slug);
+  }
+  return city.type === 'hub' || PRIORITY_SERVICE_CITY_SLUGS.has(city.slug);
+}

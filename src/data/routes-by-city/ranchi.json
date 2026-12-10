@@ -13,10 +13,7 @@
       "Jamshedpur",
       "Kharagpur",
       "NH 16"
-    ],
-    "priceSaloon": 6100,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "ranchi",
@@ -28,10 +25,7 @@
     "distance": 634,
     "duration": "12-14",
     "slug": "ranchi-to-siliguri",
-    "via": [],
-    "priceSaloon": 8500,
-    "priceSuv": 10900,
-    "priceTempo": 14400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -43,10 +37,7 @@
     "distance": 659,
     "duration": "13-15",
     "slug": "ranchi-to-darjeeling",
-    "via": [],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -58,10 +49,7 @@
     "distance": 267,
     "duration": "5-7",
     "slug": "ranchi-to-durgapur",
-    "via": [],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7800
+    "via": []
   },
   {
     "from": "ranchi",
@@ -73,10 +61,7 @@
     "distance": 225,
     "duration": "4-6",
     "slug": "ranchi-to-asansol",
-    "via": [],
-    "priceSaloon": 4000,
-    "priceSuv": 5200,
-    "priceTempo": 7100
+    "via": []
   },
   {
     "from": "ranchi",
@@ -88,10 +73,7 @@
     "distance": 408,
     "duration": "8-10",
     "slug": "ranchi-to-howrah",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "ranchi",
@@ -103,10 +85,7 @@
     "distance": 306,
     "duration": "6-8",
     "slug": "ranchi-to-kharagpur",
-    "via": [],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -118,10 +97,7 @@
     "distance": 339,
     "duration": "6-8",
     "slug": "ranchi-to-bardhaman",
-    "via": [],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 9100
+    "via": []
   },
   {
     "from": "ranchi",
@@ -133,10 +109,7 @@
     "distance": 445,
     "duration": "8-10",
     "slug": "ranchi-to-malda",
-    "via": [],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 11000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -148,10 +121,7 @@
     "distance": 410,
     "duration": "8-10",
     "slug": "ranchi-to-murshidabad",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -163,10 +133,7 @@
     "distance": 694,
     "duration": "13-15",
     "slug": "ranchi-to-cooch-behar",
-    "via": [],
-    "priceSaloon": 9100,
-    "priceSuv": 11700,
-    "priceTempo": 15500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -178,10 +145,7 @@
     "distance": 643,
     "duration": "12-14",
     "slug": "ranchi-to-jalpaiguri",
-    "via": [],
-    "priceSaloon": 8600,
-    "priceSuv": 11000,
-    "priceTempo": 14600
+    "via": []
   },
   {
     "from": "ranchi",
@@ -193,10 +157,7 @@
     "distance": 234,
     "duration": "4-6",
     "slug": "ranchi-to-bankura",
-    "via": [],
-    "priceSaloon": 4100,
-    "priceSuv": 5300,
-    "priceTempo": 7200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -208,10 +169,7 @@
     "distance": 140,
     "duration": "2-4",
     "slug": "ranchi-to-purulia",
-    "via": [],
-    "priceSaloon": 3000,
-    "priceSuv": 4000,
-    "priceTempo": 5500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -223,10 +181,7 @@
     "distance": 299,
     "duration": "5-7",
     "slug": "ranchi-to-midnapore",
-    "via": [],
-    "priceSaloon": 4800,
-    "priceSuv": 6200,
-    "priceTempo": 8400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -238,10 +193,7 @@
     "distance": 387,
     "duration": "7-9",
     "slug": "ranchi-to-digha",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7400,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -253,10 +205,7 @@
     "distance": 518,
     "duration": "10-12",
     "slug": "ranchi-to-sundarbans",
-    "via": [],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12300
+    "via": []
   },
   {
     "from": "ranchi",
@@ -268,10 +217,7 @@
     "distance": 270,
     "duration": "5-7",
     "slug": "ranchi-to-bishnupur",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5800,
-    "priceTempo": 7900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -283,10 +229,7 @@
     "distance": 320,
     "duration": "6-8",
     "slug": "ranchi-to-bolpur-shantiniketan",
-    "via": [],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8800
+    "via": []
   },
   {
     "from": "ranchi",
@@ -298,10 +241,7 @@
     "distance": 721,
     "duration": "14-16",
     "slug": "ranchi-to-dooars",
-    "via": [],
-    "priceSaloon": 9400,
-    "priceSuv": 12100,
-    "priceTempo": 16000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -313,10 +253,7 @@
     "distance": 401,
     "duration": "8-10",
     "slug": "ranchi-to-mandarmani",
-    "via": [],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -328,10 +265,7 @@
     "distance": 470,
     "duration": "9-11",
     "slug": "ranchi-to-bakkhali",
-    "via": [],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -343,10 +277,7 @@
     "distance": 445,
     "duration": "8-10",
     "slug": "ranchi-to-gangasagar",
-    "via": [],
-    "priceSaloon": 6400,
-    "priceSuv": 8200,
-    "priceTempo": 11000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -358,10 +289,7 @@
     "distance": 409,
     "duration": "8-10",
     "slug": "ranchi-to-mayapur",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -373,10 +301,7 @@
     "distance": 406,
     "duration": "8-10",
     "slug": "ranchi-to-nabadwip",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "ranchi",
@@ -388,10 +313,7 @@
     "distance": 426,
     "duration": "8-10",
     "slug": "ranchi-to-krishnanagar",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    "via": []
   },
   {
     "from": "ranchi",
@@ -403,10 +325,7 @@
     "distance": 419,
     "duration": "8-10",
     "slug": "ranchi-to-diamond-harbour",
-    "via": [],
-    "priceSaloon": 6100,
-    "priceSuv": 7900,
-    "priceTempo": 10500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -418,10 +337,7 @@
     "distance": 412,
     "duration": "8-10",
     "slug": "ranchi-to-haldia",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -433,10 +349,7 @@
     "distance": 396,
     "duration": "7-9",
     "slug": "ranchi-to-contai",
-    "via": [],
-    "priceSaloon": 5900,
-    "priceSuv": 7500,
-    "priceTempo": 10100
+    "via": []
   },
   {
     "from": "ranchi",
@@ -448,10 +361,7 @@
     "distance": 383,
     "duration": "7-9",
     "slug": "ranchi-to-tamluk",
-    "via": [],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -463,10 +373,7 @@
     "distance": 716,
     "duration": "14-16",
     "slug": "ranchi-to-alipurduar",
-    "via": [],
-    "priceSaloon": 9400,
-    "priceSuv": 12000,
-    "priceTempo": 15900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -478,10 +385,7 @@
     "distance": 495,
     "duration": "9-11",
     "slug": "ranchi-to-raiganj",
-    "via": [],
-    "priceSaloon": 6900,
-    "priceSuv": 8900,
-    "priceTempo": 11900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -493,10 +397,7 @@
     "distance": 530,
     "duration": "10-12",
     "slug": "ranchi-to-balurghat",
-    "via": [],
-    "priceSaloon": 7300,
-    "priceSuv": 9400,
-    "priceTempo": 12500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -508,10 +409,7 @@
     "distance": 404,
     "duration": "8-10",
     "slug": "ranchi-to-baharampur",
-    "via": [],
-    "priceSaloon": 5900,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    "via": []
   },
   {
     "from": "ranchi",
@@ -523,10 +421,7 @@
     "distance": 415,
     "duration": "8-10",
     "slug": "ranchi-to-hooghly",
-    "via": [],
-    "priceSaloon": 6100,
-    "priceSuv": 7800,
-    "priceTempo": 10500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -538,10 +433,7 @@
     "distance": 429,
     "duration": "8-10",
     "slug": "ranchi-to-kolkata-airport",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    "via": []
   },
   {
     "from": "ranchi",
@@ -553,10 +445,7 @@
     "distance": 427,
     "duration": "8-10",
     "slug": "ranchi-to-salt-lake-kolkata",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    "via": []
   },
   {
     "from": "ranchi",
@@ -568,10 +457,7 @@
     "distance": 433,
     "duration": "8-10",
     "slug": "ranchi-to-new-town-kolkata",
-    "via": [],
-    "priceSaloon": 6300,
-    "priceSuv": 8100,
-    "priceTempo": 10800
+    "via": []
   },
   {
     "from": "ranchi",
@@ -586,10 +472,7 @@
     "via": [
       "Jamshedpur",
       "Balasore"
-    ],
-    "priceSaloon": 7100,
-    "priceSuv": 9100,
-    "priceTempo": 12200
+    ]
   },
   {
     "from": "ranchi",
@@ -601,10 +484,7 @@
     "distance": 515,
     "duration": "10-12",
     "slug": "ranchi-to-puri",
-    "via": [],
-    "priceSaloon": 7200,
-    "priceSuv": 9200,
-    "priceTempo": 12300
+    "via": []
   },
   {
     "from": "ranchi",
@@ -616,10 +496,7 @@
     "distance": 424,
     "duration": "8-10",
     "slug": "ranchi-to-cuttack",
-    "via": [],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    "via": []
   },
   {
     "from": "ranchi",
@@ -631,10 +508,7 @@
     "distance": 172,
     "duration": "3-5",
     "slug": "ranchi-to-rourkela",
-    "via": [],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    "via": []
   },
   {
     "from": "ranchi",
@@ -646,10 +520,7 @@
     "distance": 325,
     "duration": "6-8",
     "slug": "ranchi-to-sambalpur",
-    "via": [],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 8900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -661,10 +532,7 @@
     "distance": 587,
     "duration": "11-13",
     "slug": "ranchi-to-berhampur",
-    "via": [],
-    "priceSaloon": 8000,
-    "priceSuv": 10200,
-    "priceTempo": 13600
+    "via": []
   },
   {
     "from": "ranchi",
@@ -676,10 +544,7 @@
     "distance": 344,
     "duration": "6-8",
     "slug": "ranchi-to-balasore",
-    "via": [],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -691,10 +556,7 @@
     "distance": 511,
     "duration": "10-12",
     "slug": "ranchi-to-konark",
-    "via": [],
-    "priceSaloon": 7100,
-    "priceSuv": 9200,
-    "priceTempo": 12200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -706,10 +568,7 @@
     "distance": 524,
     "duration": "10-12",
     "slug": "ranchi-to-chilika",
-    "via": [],
-    "priceSaloon": 7300,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -721,10 +580,7 @@
     "distance": 391,
     "duration": "7-9",
     "slug": "ranchi-to-dhenkanal",
-    "via": [],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -736,10 +592,7 @@
     "distance": 743,
     "duration": "14-16",
     "slug": "ranchi-to-koraput",
-    "via": [],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -751,10 +604,7 @@
     "distance": 655,
     "duration": "13-15",
     "slug": "ranchi-to-rayagada",
-    "via": [],
-    "priceSaloon": 8700,
-    "priceSuv": 11200,
-    "priceTempo": 14800
+    "via": []
   },
   {
     "from": "ranchi",
@@ -766,10 +616,7 @@
     "distance": 364,
     "duration": "7-9",
     "slug": "ranchi-to-angul",
-    "via": [],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9600
+    "via": []
   },
   {
     "from": "ranchi",
@@ -781,10 +628,7 @@
     "distance": 277,
     "duration": "5-7",
     "slug": "ranchi-to-jharsuguda",
-    "via": [],
-    "priceSaloon": 4500,
-    "priceSuv": 5900,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -796,10 +640,7 @@
     "distance": 278,
     "duration": "5-7",
     "slug": "ranchi-to-baripada",
-    "via": [],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 8000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -811,10 +652,7 @@
     "distance": 746,
     "duration": "14-16",
     "slug": "ranchi-to-jeypore",
-    "via": [],
-    "priceSaloon": 9700,
-    "priceSuv": 12400,
-    "priceTempo": 16400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -826,10 +664,7 @@
     "distance": 593,
     "duration": "11-13",
     "slug": "ranchi-to-gopalpur",
-    "via": [],
-    "priceSaloon": 8000,
-    "priceSuv": 10300,
-    "priceTempo": 13700
+    "via": []
   },
   {
     "from": "ranchi",
@@ -843,10 +678,7 @@
     "slug": "ranchi-to-jamshedpur",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 4000,
-    "priceTempo": 5500
+    ]
   },
   {
     "from": "ranchi",
@@ -860,10 +692,7 @@
     "slug": "ranchi-to-dhanbad",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 6100
+    ]
   },
   {
     "from": "ranchi",
@@ -877,10 +706,7 @@
     "slug": "ranchi-to-bokaro",
     "via": [
       "NH 32"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3500,
-    "priceTempo": 5000
+    ]
   },
   {
     "from": "ranchi",
@@ -894,10 +720,7 @@
     "slug": "ranchi-to-hazaribagh",
     "via": [
       "NH 33"
-    ],
-    "priceSaloon": 2600,
-    "priceSuv": 3400,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "ranchi",
@@ -911,10 +734,7 @@
     "slug": "ranchi-to-deoghar",
     "via": [
       "Giridih"
-    ],
-    "priceSaloon": 4300,
-    "priceSuv": 5500,
-    "priceTempo": 7500
+    ]
   },
   {
     "from": "ranchi",
@@ -926,10 +746,7 @@
     "distance": 178,
     "duration": "3-5",
     "slug": "ranchi-to-giridih",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -941,10 +758,7 @@
     "distance": 50,
     "duration": "1-2",
     "slug": "ranchi-to-ramgarh",
-    "via": [],
-    "priceSaloon": 2100,
-    "priceSuv": 2700,
-    "priceTempo": 3900
+    "via": []
   },
   {
     "from": "ranchi",
@@ -956,10 +770,7 @@
     "distance": 180,
     "duration": "3-5",
     "slug": "ranchi-to-palamu",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -973,10 +784,7 @@
     "slug": "ranchi-to-netarhat",
     "via": [
       "Lohardaga"
-    ],
-    "priceSaloon": 3200,
-    "priceSuv": 4200,
-    "priceTempo": 5800
+    ]
   },
   {
     "from": "ranchi",
@@ -988,10 +796,7 @@
     "distance": 178,
     "duration": "3-5",
     "slug": "ranchi-to-betla",
-    "via": [],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6200
+    "via": []
   },
   {
     "from": "ranchi",
@@ -1006,10 +811,7 @@
     "via": [
       "Giridih",
       "Deoghar"
-    ],
-    "priceSaloon": 4900,
-    "priceSuv": 6300,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "ranchi",
@@ -1023,10 +825,7 @@
     "slug": "ranchi-to-chaibasa",
     "via": [
       "NH 75"
-    ],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5400
+    ]
   },
   {
     "from": "ranchi",
@@ -1038,10 +837,7 @@
     "distance": 412,
     "duration": "8-10",
     "slug": "ranchi-to-sahebganj",
-    "via": [],
-    "priceSaloon": 6000,
-    "priceSuv": 7800,
-    "priceTempo": 10400
+    "via": []
   },
   {
     "from": "ranchi",
@@ -1053,10 +849,7 @@
     "distance": 331,
     "duration": "6-8",
     "slug": "ranchi-to-godda",
-    "via": [],
-    "priceSaloon": 5100,
-    "priceSuv": 6600,
-    "priceTempo": 9000
+    "via": []
   },
   {
     "from": "ranchi",
@@ -1070,10 +863,7 @@
     "slug": "ranchi-to-latehar",
     "via": [
       "Lohardaga"
-    ],
-    "priceSaloon": 2800,
-    "priceSuv": 3700,
-    "priceTempo": 5200
+    ]
   },
   {
     "from": "ranchi",
@@ -1085,10 +875,7 @@
     "distance": 144,
     "duration": "2-4",
     "slug": "ranchi-to-tatanagar",
-    "via": [],
-    "priceSaloon": 3100,
-    "priceSuv": 4000,
-    "priceTempo": 5600
+    "via": []
   },
   {
     "from": "ranchi",
@@ -1100,10 +887,7 @@
     "distance": 139,
     "duration": "2-4",
     "slug": "ranchi-to-adityapur",
-    "via": [],
-    "priceSaloon": 3000,
-    "priceSuv": 3900,
-    "priceTempo": 5500
+    "via": []
   },
   {
     "from": "ranchi",
@@ -1117,10 +901,7 @@
     "slug": "ranchi-to-patna",
     "via": [
       "NH 139"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 9000
+    ]
   },
   {
     "from": "ranchi",
@@ -1134,10 +915,7 @@
     "slug": "ranchi-to-gaya",
     "via": [
       "NH 2"
-    ],
-    "priceSaloon": 4400,
-    "priceSuv": 5700,
-    "priceTempo": 7700
+    ]
   },
   {
     "from": "ranchi",
@@ -1151,10 +929,7 @@
     "slug": "ranchi-to-khunti",
     "via": [
       "Khunti Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "ranchi",
@@ -1168,10 +943,7 @@
     "slug": "ranchi-to-gumla",
     "via": [
       "Lohardaga Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "ranchi",
@@ -1185,10 +957,7 @@
     "slug": "ranchi-to-simdega",
     "via": [
       "Gumla Road"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3500
+    ]
   },
   {
     "from": "ranchi",
@@ -1202,10 +971,7 @@
     "slug": "ranchi-to-lohardaga",
     "via": [
       "NH 23"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "ranchi",
@@ -1219,10 +985,7 @@
     "slug": "ranchi-to-chatra",
     "via": [
       "Hazaribagh Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "ranchi",
@@ -1237,10 +1000,7 @@
     "via": [
       "NH 33",
       "Hazaribagh"
-    ],
-    "priceSaloon": 2000,
-    "priceSuv": 2600,
-    "priceTempo": 3600
+    ]
   },
   {
     "from": "ranchi",
@@ -1254,10 +1014,7 @@
     "slug": "ranchi-to-seraikela",
     "via": [
       "Jamshedpur Road"
-    ],
-    "priceSaloon": 1700,
-    "priceSuv": 2200,
-    "priceTempo": 3300
+    ]
   },
   {
     "from": "ranchi",
@@ -1271,10 +1028,7 @@
     "slug": "ranchi-to-pakur",
     "via": [
       "Dumka Road"
-    ],
-    "priceSaloon": 3800,
-    "priceSuv": 4900,
-    "priceTempo": 6700
+    ]
   },
   {
     "from": "ranchi",
@@ -1288,10 +1042,7 @@
     "slug": "ranchi-to-jamtara",
     "via": [
       "Giridih Road"
-    ],
-    "priceSaloon": 2700,
-    "priceSuv": 3600,
-    "priceTempo": 4800
+    ]
   },
   {
     "from": "ranchi",
@@ -1306,10 +1057,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "ranchi",
@@ -1324,10 +1072,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "ranchi",
@@ -1342,10 +1087,7 @@
     "via": [
       "Howrah",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "ranchi",
@@ -1360,10 +1102,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "ranchi",
@@ -1378,10 +1117,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "ranchi",
@@ -1396,10 +1132,7 @@
     "via": [
       "Jamshedpur",
       "Midnapore"
-    ],
-    "priceSaloon": 5000,
-    "priceSuv": 6500,
-    "priceTempo": 8600
+    ]
   },
   {
     "from": "ranchi",
@@ -1414,10 +1147,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5300,
-    "priceSuv": 6800,
-    "priceTempo": 9100
+    ]
   },
   {
     "from": "ranchi",
@@ -1432,10 +1162,7 @@
     "via": [
       "Bokaro",
       "Jamshedpur"
-    ],
-    "priceSaloon": 4600,
-    "priceSuv": 5900,
-    "priceTempo": 7900
+    ]
   },
   {
     "from": "ranchi",
@@ -1450,10 +1177,7 @@
     "via": [
       "Jamshedpur",
       "Howrah"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "ranchi",
@@ -1468,10 +1192,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "ranchi",
@@ -1486,10 +1207,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6400,
-    "priceSuv": 8300,
-    "priceTempo": 11000
+    ]
   },
   {
     "from": "ranchi",
@@ -1504,10 +1222,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10200
+    ]
   },
   {
     "from": "ranchi",
@@ -1522,10 +1237,7 @@
     "via": [
       "Howrah",
       "Barasat"
-    ],
-    "priceSaloon": 6700,
-    "priceSuv": 8600,
-    "priceTempo": 11400
+    ]
   },
   {
     "from": "ranchi",
@@ -1540,10 +1252,7 @@
     "via": [
       "Bardhaman",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "ranchi",
@@ -1558,10 +1267,7 @@
     "via": [
       "Midnapore",
       "Jamshedpur"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "ranchi",
@@ -1576,10 +1282,7 @@
     "via": [
       "Barasat",
       "Bardhaman"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 8000,
-    "priceTempo": 10700
+    ]
   },
   {
     "from": "ranchi",
@@ -1594,10 +1297,7 @@
     "via": [
       "Jamshedpur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7400,
-    "priceTempo": 9800
+    ]
   },
   {
     "from": "ranchi",
@@ -1612,10 +1312,7 @@
     "via": [
       "Jamshedpur",
       "Kharagpur"
-    ],
-    "priceSaloon": 6000,
-    "priceSuv": 7700,
-    "priceTempo": 10300
+    ]
   },
   {
     "from": "ranchi",
@@ -1630,10 +1327,7 @@
     "via": [
       "Kharagpur",
       "Jamshedpur"
-    ],
-    "priceSaloon": 3600,
-    "priceSuv": 4700,
-    "priceTempo": 6200
+    ]
   },
   {
     "from": "ranchi",
@@ -1648,10 +1342,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 3500,
-    "priceSuv": 4500,
-    "priceTempo": 6000
+    ]
   },
   {
     "from": "ranchi",
@@ -1666,10 +1357,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5600,
-    "priceSuv": 7200,
-    "priceTempo": 9600
+    ]
   },
   {
     "from": "ranchi",
@@ -1684,10 +1372,7 @@
     "via": [
       "Asansol",
       "Durgapur"
-    ],
-    "priceSaloon": 5200,
-    "priceSuv": 6700,
-    "priceTempo": 8900
+    ]
   },
   {
     "from": "ranchi",
@@ -1702,10 +1387,7 @@
     "via": [
       "Durgapur",
       "Bardhaman"
-    ],
-    "priceSaloon": 5900,
-    "priceSuv": 7600,
-    "priceTempo": 10100
+    ]
   },
   {
     "from": "ranchi",
@@ -1720,10 +1402,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 7400,
-    "priceSuv": 9500,
-    "priceTempo": 12700
+    ]
   },
   {
     "from": "ranchi",
@@ -1738,10 +1417,7 @@
     "via": [
       "Bokaro",
       "Deoghar"
-    ],
-    "priceSaloon": 6800,
-    "priceSuv": 8700,
-    "priceTempo": 11600
+    ]
   },
   {
     "from": "ranchi",
@@ -1756,10 +1432,7 @@
     "via": [
       "Dhanbad",
       "Bokaro"
-    ],
-    "priceSaloon": 5700,
-    "priceSuv": 7300,
-    "priceTempo": 9700
+    ]
   },
   {
     "from": "ranchi",
@@ -1774,10 +1447,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7000,
-    "priceTempo": 9400
+    ]
   },
   {
     "from": "ranchi",
@@ -1792,10 +1462,7 @@
     "via": [
       "Bokaro",
       "Asansol"
-    ],
-    "priceSaloon": 6200,
-    "priceSuv": 7900,
-    "priceTempo": 10600
+    ]
   },
   {
     "from": "ranchi",
@@ -1809,10 +1476,7 @@
     "slug": "ranchi-to-bodh-gaya",
     "via": [
       "Hazaribagh"
-    ],
-    "priceSaloon": 2900,
-    "priceSuv": 3700,
-    "priceTempo": 4900
+    ]
   },
   {
     "from": "ranchi",
@@ -1827,10 +1491,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 3700,
-    "priceSuv": 4800,
-    "priceTempo": 6400
+    ]
   },
   {
     "from": "ranchi",
@@ -1845,10 +1506,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 3400,
-    "priceSuv": 4400,
-    "priceTempo": 5900
+    ]
   },
   {
     "from": "ranchi",
@@ -1863,10 +1521,7 @@
     "via": [
       "Hazaribagh",
       "Patna"
-    ],
-    "priceSaloon": 5500,
-    "priceSuv": 7100,
-    "priceTempo": 9500
+    ]
   },
   {
     "from": "ranchi",
@@ -1881,10 +1536,7 @@
     "via": [
       "Hazaribagh",
       "Gaya"
-    ],
-    "priceSaloon": 5800,
-    "priceSuv": 7500,
-    "priceTempo": 10000
+    ]
   },
   {
     "from": "ranchi",
@@ -1899,9 +1551,6 @@
     "via": [
       "Varanasi",
       "Hazaribagh"
-    ],
-    "priceSaloon": 7200,
-    "priceSuv": 9300,
-    "priceTempo": 12400
+    ]
   }
 ]

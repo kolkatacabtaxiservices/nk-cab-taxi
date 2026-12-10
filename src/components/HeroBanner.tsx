@@ -1,47 +1,41 @@
-﻿'use client';
+'use client';
 
 import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 
 const bannerImages = [
-  { src: '/herobanner.webp', alt: 'NK Cab & Taxi — Premium Innova Crysta on Kolkata highway, Howrah Bridge backdrop, est. 2019' },
-  { src: '/herobanner1.webp', alt: 'NK Cab & Taxi Outstation One-Way Drop — No return charges, fixed fare East India' },
-  { src: '/herobanner2.webp', alt: 'NK Cab & Taxi Wedding Car Rental Kolkata — Decorated Innova Crysta with professional chauffeur' },
-  { src: '/herobanner3.webp', alt: 'NK Cab & Taxi CCU Airport Transfer — Police-verified driver with name board, 24/7' },
+  { src: '/herobanner1.webp', alt: 'NK Cab & Taxi Outstation One-Way Drop — No return charges, personalised quotes across East India' },
+  { src: '/herobanner2.webp', alt: 'NK Cab & Taxi CCU Airport Transfer — Police-verified driver with name board, 24/7' },
+  { src: '/herobanner3.webp', alt: 'NK Cab & Taxi Wedding Car Rental Kolkata — Decorated luxury car with professional chauffeur' },
 ];
-
 
 interface HeroBannerProps {
   hideDots?: boolean;
 }
 
-export default function HeroBanner({ hideDots = false }: HeroBannerProps) {
+export default function HeroBanner({ hideDots }: HeroBannerProps) {
+  void hideDots;
   const [current, setCurrent] = useState(0);
-  const [loadOthers, setLoadOthers] = useState(false);
 
   const goToNext = useCallback(() => {
     setCurrent((prev) => (prev + 1) % bannerImages.length);
   }, []);
 
   useEffect(() => {
-    // Delay loading of other images by 3 seconds to optimize LCP and initial page speed
-    const timer = setTimeout(() => {
-      setLoadOthers(true);
-    }, 3000);
+    const reducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion) return;
 
-    const interval = setInterval(goToNext, 5000);
-
-    return () => {
-      clearTimeout(timer);
-      clearInterval(interval);
-    };
+    const interval = setInterval(() => {
+      if (typeof document !== 'undefined' && document.hidden) return;
+      goToNext();
+    }, 2000);
+    return () => clearInterval(interval);
   }, [goToNext]);
 
   return (
     <>
-      {/* Accessible carousel container — aria-live announces slide changes to screen readers.
-          will-change:opacity on active slide promotes to GPU compositing layer,
-          avoiding forced reflow on every slide transition. */}
       <div
         role="region"
         aria-label="Hero carousel"
@@ -49,62 +43,38 @@ export default function HeroBanner({ hideDots = false }: HeroBannerProps) {
         aria-atomic="false"
         className="absolute inset-0"
       >
-        {bannerImages.map((img, index) => {
-          const shouldRenderImage = index === 0 || loadOthers;
-          return (
-            <div
-              key={img.src}
-              role="img"
-              aria-label={img.alt}
-              aria-hidden={index !== current}
-              className="absolute inset-0 transition-opacity duration-700 ease-in-out"
-              style={{
-                opacity: index === current ? 1 : 0,
-                willChange: index === current ? 'opacity' : 'auto',
-                // Ensure first image is painted immediately for LCP
-                zIndex: index === current ? 1 : 0,
-              }}
-            >
-              {shouldRenderImage && (
-                <Image
-                  src={img.src}
-                  alt={img.alt}
-                  fill
-                  className="object-cover"
-                  // Only the first (LCP) image gets priority + eager loading
-                  priority={index === 0}
-                  loading={index === 0 ? 'eager' : 'lazy'}
-                  fetchPriority={index === 0 ? 'high' : 'low'}
-                  sizes="100vw"
-                />
-              )}
-            </div>
-          );
-        })}
+        {bannerImages.map((img, index) => (
+          <div
+            key={img.src}
+            role="img"
+            aria-label={img.alt}
+            aria-hidden={index !== current}
+            className="absolute inset-0 transition-opacity duration-700 ease-in-out"
+            style={{
+              opacity: index === current ? 1 : 0,
+              willChange: index === current ? 'opacity' : 'auto',
+              zIndex: index === current ? 1 : 0,
+            }}
+          >
+            <Image
+              src={img.src}
+              alt={img.alt}
+              fill
+              className="object-cover"
+              priority={index === 0}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              fetchPriority={index === 0 ? 'high' : 'low'}
+              sizes="100vw"
+            />
+          </div>
+        ))}
       </div>
 
-      {/* Overlays */}
-      <div className="absolute inset-0 bg-secondary/50" style={{ zIndex: 2 }} />
-      <div className="absolute inset-0 bg-gradient-to-r from-secondary/60 via-transparent to-secondary/30" style={{ zIndex: 2 }} />
-
-      {/* Dots indicator */}
-      {!hideDots && (
-        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2" style={{ zIndex: 20 }}>
-          {bannerImages.map((_, index) => (
-            <button
-              key={index}
-              type="button"
-              aria-label={`Jump to slide ${index + 1}`}
-              onClick={() => setCurrent(index)}
-              className={`h-2 rounded-full transition-all duration-500 ${
-                index === current
-                  ? 'bg-primary w-6 shadow-md shadow-primary/50'
-                  : 'bg-white/40 w-2'
-              }`}
-            />
-          ))}
-        </div>
-      )}
+      {/* Subtle transparent tint so background images stay crystal clear while hero text remains readable */}
+      <div
+        className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/25 pointer-events-none"
+        style={{ zIndex: 2 }}
+      />
     </>
   );
 }
