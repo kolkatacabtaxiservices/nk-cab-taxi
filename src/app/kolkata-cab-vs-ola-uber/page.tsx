@@ -40,8 +40,7 @@ export const metadata: Metadata = {
   other: {
     thumbnail: HERO_BANNER_IMAGES.default.url,
   },
-  // Yield Kolkata city app-cab comparison targeting to kolkatacabservice.com
-  robots: { index: false, follow: true },
+  robots: { index: true, follow: true },
 };
 
 const features = [

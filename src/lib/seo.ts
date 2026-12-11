@@ -76,6 +76,21 @@ export function fitTitle(candidates: string[], maxLen = 60): { absolute: string 
 }
 
 export const BUSINESS_ENTITY_ID = `${DOMAIN}/#nk-cab-taxi`;
+export const PROVIDER_LOCAL_BUSINESS = {
+  '@type': 'LocalBusiness',
+  '@id': BUSINESS_ENTITY_ID,
+  name: BUSINESS.name,
+  telephone: BUSINESS.phone,
+  url: `${DOMAIN}/`,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Salt Lake Sector V Area',
+    addressLocality: 'Kolkata',
+    addressRegion: 'West Bengal',
+    addressCountry: 'IN',
+    postalCode: '700091',
+  },
+};
 export const ORG_ENTITY_ID = `${DOMAIN}/#organization`;
 export const BRAND_ENTITY_ID = `${DOMAIN}/#brand`;
 export const WEBSITE_ENTITY_ID = `${DOMAIN}/#website`;
@@ -1439,7 +1454,7 @@ export function generateRouteSchema(
     brand: {
       '@id': BRAND_ENTITY_ID,
     },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getCityEntity(fromName),
       getCityEntity(toName),
@@ -1468,7 +1483,7 @@ export function generateCityServiceSchema(cityName: string, stateName: string, a
     image: OG_IMAGE_URL,
     description: `AC cab, taxi and car rental in and from ${cityName}, ${stateName}. Local hourly packages (4hr/40km, 8hr/80km, 10hr/100km), one-way drops, outstation tours, Innova Crysta & wedding cars 24/7 with transparent upfront pricing.`,
     alternateName: mergedAlternateNames,
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getCityEntity(cityName, stateName, alternateNames),
     ],
@@ -1590,7 +1605,7 @@ export function generateFleetSchema(vehicles: { name: string; models: string[]; 
         name: v.name,
         image: `${DOMAIN}${v.image}`,
         description: `${v.name} — ${v.models.join(', ')}. ${v.capacity} passengers. AC, well-maintained.`,
-        provider: { '@id': BUSINESS_ENTITY_ID },
+        provider: PROVIDER_LOCAL_BUSINESS,
       },
     })),
   };
@@ -1608,7 +1623,7 @@ export function generateFleetSchema(vehicles: { name: string; models: string[]; 
     ],
     brand: { '@id': BRAND_ENTITY_ID },
     serviceOutput: 'Chauffeur-driven AC vehicles spanning 4-seater Sedans through 17-seater Tempo Travellers',
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     hasOfferCatalog: serviceList,
   };
 }
@@ -1630,7 +1645,7 @@ export function generateServiceTypeSchema(serviceName: string, serviceSlug: stri
         ? 'Business Travelers, IT Teams & Corporate Procurement'
         : 'Outstation Travelers, Families & Daily City Commuters',
     },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getStateEntity('West Bengal'),
       getStateEntity('Jharkhand'),
@@ -1658,7 +1673,7 @@ export function generateAirportTransferSchema() {
       '@type': 'Audience',
       audienceType: 'Domestic & International Air Passengers arriving or departing East India',
     },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       ...EAST_INDIA_AIRPORTS.map((airport) => ({
         '@type': 'Airport',
@@ -1688,7 +1703,7 @@ export function generateWeddingCarSchema() {
       '@type': 'Audience',
       audienceType: 'Wedding Families, Baraat Processions & VIP Event Guests',
     },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getCityEntity('Kolkata', 'West Bengal'),
       getCityEntity('Howrah', 'West Bengal'),
@@ -1720,7 +1735,7 @@ export function generateCitySubServiceSchema(
     image: HERO_BANNER_IMAGES[imageVariant].url,
     url: `${DOMAIN}/${stateSlug}/${citySlug}/${serviceSlug}/`,
     brand: { '@id': BRAND_ENTITY_ID },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: {
       ...getCityEntity(cityName, stateName),
     },
@@ -1787,7 +1802,7 @@ export function generateTourSchema(
     url: canonicalUrl,
     touristType: ['Family', 'Leisure', 'Pilgrimage'],
     brand: { '@id': BRAND_ENTITY_ID },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     itinerary: {
       '@type': 'ItemList',
       itemListElement: [
@@ -1810,7 +1825,7 @@ export function generateTaxiServiceSchema() {
     name: BUSINESS.name,
     url: DOMAIN,
     brand: { '@id': BRAND_ENTITY_ID },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getStateEntity('West Bengal'),
       getStateEntity('Jharkhand'),
@@ -1880,7 +1895,7 @@ export function generateVehicleRentalSchema(
     description: `Hire ${vehicleName} (${vehicleModels.slice(0, 2).join(', ')}) in ${cityName}, ${stateName}. Seats ${capacity} passengers. AC, GPS tracked, police-verified driver. Available 24/7 for airport, outstation, local & one-way trips. Share your trip details for a personalised quotation.`,
     brand: { '@id': BRAND_ENTITY_ID },
     image: imageUrl || OG_IMAGE_URL,
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getCityEntity(cityName, stateName),
     ],
@@ -2030,13 +2045,7 @@ export function generateRouteTripActionSchema(
     name: `${fromName} to ${toName} Cab`,
     description: `Book ${fromName} to ${toName} cab online. ${distance ? `${distance} km journey.` : ''} Sedan, SUV and Tempo Traveller options. AC, GPS tracked, 24/7 available.`,
     serviceType: 'Taxi/Cab Service',
-    provider: {
-      '@type': 'LocalBusiness',
-      '@id': BUSINESS_ENTITY_ID,
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-      url: DOMAIN,
-    },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       { '@type': 'Place', name: fromName },
       { '@type': 'Place', name: toName },
@@ -2112,7 +2121,7 @@ export function generateEnhancedRouteSchema(
     termsOfService: `${DOMAIN}/terms/`,
     serviceType: ['Outstation Taxi', 'One-Way Cab', 'Car Rental'],
     brand: { '@id': BRAND_ENTITY_ID },
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: [
       getCityEntity(fromName),
       getCityEntity(toName),
@@ -2302,20 +2311,6 @@ export function generateCityGeoCircleSchema(cityName: string, stateName: string,
       addressRegion: stateName,
       addressCountry: 'IN',
     },
-    availableChannel: [
-      { '@type': 'ServiceChannel', serviceUrl: DOMAIN, name: 'Website' },
-      {
-        '@type': 'ServiceChannel',
-        name: 'Phone',
-        servicePhone: {
-          '@type': 'ContactPoint',
-          telephone: BUSINESS.phone,
-          contactType: 'reservations',
-          availableLanguage: ['en', 'hi', 'bn'],
-        },
-      },
-      { '@type': 'ServiceChannel', serviceUrl: `https://wa.me/${BUSINESS.whatsapp}`, name: 'WhatsApp' },
-    ],
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
@@ -2503,7 +2498,7 @@ export function generateKolkataAreaSchema(area: {
     serviceType: 'Local Taxi & Airport Transfer Service',
     url: `${DOMAIN}/kolkata/${area.slug}/`,
     description: area.description,
-    provider: { '@id': BUSINESS_ENTITY_ID },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: {
       '@type': 'Place',
       name: `${area.name}, Kolkata`,
@@ -2665,7 +2660,7 @@ export function generateOfferCatalogSchema() {
         '@type': 'Service',
         name: item.name,
         url: item.url,
-        provider: { '@id': BUSINESS_ENTITY_ID },
+        provider: PROVIDER_LOCAL_BUSINESS,
       },
     })),
   };

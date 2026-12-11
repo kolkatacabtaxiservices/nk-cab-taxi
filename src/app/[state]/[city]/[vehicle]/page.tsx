@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, CheckCircle, Luggage, Users, Snowflake, Phone, ArrowRight } from 'lucide-react';
@@ -5,7 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import BookingForm from '@/components/BookingForm';
 import HeroBanner from '@/components/HeroBanner';
 import { BUSINESS, getCity, getState, getVehicle } from '@/lib/data';
-import { generateBreadcrumbSchema, generateVehicleRentalSchema } from '@/lib/seo';
+import { fitTitle, generateBreadcrumbSchema, generateVehicleRentalSchema } from '@/lib/seo';
 
 const HUB_CITY_VEHICLE_PARAMS = [
   { state: 'west-bengal', city: 'kolkata' },
@@ -30,7 +31,11 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const vehicle = getVehicle(vehicleSlug);
   if (!city || !vehicle) return {};
   return {
-    title: `${vehicle.name} Taxi in ${city.name} | Request a Quote`,
+    title: fitTitle([
+      `${vehicle.name} Taxi in ${city.name} | ${BUSINESS.name}`,
+      `${vehicle.name} Cab in ${city.name} | ${BUSINESS.name}`,
+      `${vehicle.name} Taxi in ${city.name}`,
+    ]),
     description: `Book a ${vehicle.name} in ${city.name}. Share your date, route and passenger details for a personalised quotation.`,
     alternates: { canonical: `${BUSINESS.domain}/${stateSlug}/${citySlug}/${vehicleSlug}/` },
     robots: { index: false, follow: true },
@@ -154,12 +159,12 @@ export default async function CityVehiclePage({ params }: { params: Promise<{ st
             </p>
           </div>
 
-          <a
-            href={`/${state.slug}/${city.slug}`}
+          <Link
+            href={`/${state.slug}/${city.slug}/`}
             className="nk-mono inline-flex items-center gap-2 px-5 py-3 btn-dark text-[11px] uppercase tracking-wider"
           >
             <ArrowLeft size={14} /> Back to {city.name} taxi service
-          </a>
+          </Link>
         </div>
 
         <aside className="min-w-0 lg:sticky lg:top-24 self-start space-y-4">

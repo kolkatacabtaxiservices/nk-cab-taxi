@@ -20,7 +20,7 @@ import { Route } from './data';
  */
 const EXCLUDED_ROUTE_SLUGS = new Set(['kolkata-to-jamshedpur', 'jamshedpur-to-kolkata']);
 const REDIRECTED_CITY_SLUGS = new Set(['salt-lake-kolkata', 'new-town-kolkata']);
-const MAX_INDEXABLE_ROUTES = 150;
+const MAX_INDEXABLE_ROUTES = 300;
 
 export const CANONICAL_ROUTE_OVERRIDES: Record<string, string> = {
   'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
@@ -105,8 +105,23 @@ function getPrioritizedRouteSlugs(): string[] {
     'netarhat', 'hazaribagh', 'betla', 'bodh-gaya', 'rajgir', 'nalanda',
     'tajpur', 'bakkhali', 'kolkata-airport', 'ayodhya', 'agra', 'mathura',
     'chilika', 'kalimpong', 'mirik', 'dooars', 'haldia', 'kharagpur', 'bardhaman',
-    'howrah', 'rourkela', 'berhampur', 'muzaffarpur', 'cooch-behar', 'malda',
+    'howrah', 'cuttack', 'rourkela', 'berhampur', 'muzaffarpur', 'cooch-behar', 'malda',
   ]);
+
+  const PRIORITY_CORRIDOR_SLUGS = [
+    'bhubaneswar-to-cuttack',
+    'cuttack-to-bhubaneswar',
+    'darjeeling-to-ranchi',
+    'ranchi-to-darjeeling',
+    'howrah-to-ranchi',
+    'rourkela-to-bhubaneswar',
+    'ranchi-to-hazaribagh',
+    'hazaribagh-to-ranchi',
+    'jamshedpur-to-howrah',
+    'howrah-to-jamshedpur',
+    'jamshedpur-to-kolkata-airport',
+    'kolkata-airport-to-jamshedpur',
+  ];
 
   const seen = new Set<string>();
   const result: string[] = [];
@@ -118,8 +133,9 @@ function getPrioritizedRouteSlugs(): string[] {
     }
   }
 
-  // Tier 1: Curated popular routes + reverse directions
+  // Tier 1: Curated popular routes + high-demand regional corridors + reverse directions
   loadPopularSlugsSync().forEach(addSlug);
+  PRIORITY_CORRIDOR_SLUGS.forEach(addSlug);
 
   // Tier 2: Core Hub ↔ Core Hub
   routes.filter(r => coreHubs.has(r.from) && coreHubs.has(r.to))

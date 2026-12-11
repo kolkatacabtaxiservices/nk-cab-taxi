@@ -10,7 +10,7 @@ import FAQSection from '@/components/FAQSection';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import areas from '@/data/kolkata-areas.json';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema, generateFaqSchema, generateKolkataAreaSchema, generateSpeakableSchema } from '@/lib/seo';
+import { fitTitle, generateBreadcrumbSchema, generateFaqSchema, generateKolkataAreaSchema, generateSpeakableSchema, INDEXABLE_ROBOTS } from '@/lib/seo';
 
 type Area = (typeof areas)[number];
 export const dynamic = 'force-static';
@@ -25,11 +25,16 @@ export async function generateMetadata({ params }: { params: Promise<{ area: str
   const { area: areaSlug } = await params;
   const area = areas.find(item => item.slug === areaSlug);
   if (!area) return {};
+  const landmarkHint = area.landmarks?.[0] ? ` near ${area.landmarks[0]}` : '';
   return {
-    title: `Cab Service in ${area.shortName}, Kolkata | Request a Quote`,
-    description: `Book a reliable cab in ${area.name}, Kolkata. Share your pickup, destination and travel details for a personalised quotation.`,
+    title: fitTitle([
+      `Cab Service in ${area.shortName}, Kolkata | ${BUSINESS.name}`,
+      `Cab in ${area.shortName}, Kolkata | ${BUSINESS.name}`,
+      `${area.shortName} Cab Service, Kolkata`,
+    ]),
+    description: `Book 24/7 cab in ${area.shortName}, Kolkata (${area.airportDistance} from CCU Airport${landmarkHint}). Local hourly packages, airport & outstation cabs. Call ${BUSINESS.phone}.`,
     alternates: { canonical: `${BUSINESS.domain}/kolkata/${area.slug}/` },
-    robots: { index: false, follow: true },
+    robots: INDEXABLE_ROBOTS,
   };
 }
 

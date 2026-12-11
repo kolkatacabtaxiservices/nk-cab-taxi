@@ -111,6 +111,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.nkcabtaxi.com/services/airport-transfer/</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner2.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — 24/7 Airport Pickup &amp; Drop Taxi Service</image:title>
+      <image:caption>On-time flight-tracked airport cabs at Kolkata CCU, Ranchi IXR, Bhubaneswar BBI &amp; Patna PAT airports.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.nkcabtaxi.com/services/local-taxi/</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.nkcabtaxi.com/services/round-trip/</loc>
     <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -134,6 +156,28 @@
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/corporate-car-rental/</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.nkcabtaxi.com/kolkata/</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.nkcabtaxi.com/kolkata-cab-vs-ola-uber/</loc>
     <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>

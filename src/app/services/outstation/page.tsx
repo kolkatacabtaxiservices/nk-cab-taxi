@@ -10,6 +10,7 @@ import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
 import LlmDecisionBlock from '@/components/LlmDecisionBlock';
 import AggregatorBenchmark from '@/components/AggregatorBenchmark';
 import { BUSINESS, getAllStates } from '@/lib/data';
+import { DELEGATED_CITY_PAGE_SLUGS, isCityServiceIndexable } from '@/lib/seoIndexation';
 import { getGuidesForService } from '@/lib/topicalClusters';
 import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 import { getPopularRoutes } from '@/lib/routeData';
@@ -195,8 +196,14 @@ export default async function OutstationPage() {
                   <div key={state.slug} className="mb-4">
                     <h4 className="nk-mono text-xs uppercase tracking-wider font-bold text-[#101c24] mb-2">{state.name}</h4>
                     <div className="flex flex-wrap gap-2">
-                      {state.cities.map(city => (
-                        <Link key={city.slug} href={`/${state.slug}/${city.slug}/outstation`} className="hex-item">{city.name}</Link>
+                      {state.cities.filter(city => !DELEGATED_CITY_PAGE_SLUGS.has(city.slug)).map(city => (
+                        <Link
+                          key={city.slug}
+                          href={isCityServiceIndexable(city, 'outstation') ? `/${state.slug}/${city.slug}/outstation/` : `/${state.slug}/${city.slug}/`}
+                          className="hex-item"
+                        >
+                          {city.name}
+                        </Link>
                       ))}
                     </div>
                   </div>

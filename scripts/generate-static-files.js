@@ -117,19 +117,19 @@ Disallow: /routes/*/luxury
 Disallow: /routes/*/innova
 
 User-agent: Amazonbot
-Disallow: /
+Allow: /
 
 User-agent: Applebot-Extended
-Disallow: /
+Allow: /
 
 User-agent: Bytespider
 Disallow: /
 
 User-agent: CCBot
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
 
 User-agent: FacebookBot
 Disallow: /
@@ -141,10 +141,10 @@ User-agent: Google-CloudVertexBot
 Allow: /
 
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: Meta-ExternalAgent
-Disallow: /
+Allow: /
 
 User-agent: Meta-ExternalFetcher
 Disallow: /

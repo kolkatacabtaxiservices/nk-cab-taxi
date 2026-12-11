@@ -9,7 +9,7 @@ import FAQSection from '@/components/FAQSection';
 import { getState, getCity, getAllCities, getVehicles, formatDuration, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
 import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, PROVIDER_LOCAL_BUSINESS, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateOutstationServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -71,12 +71,7 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
     serviceType: 'Taxi Service',
     description: `Intercity ride out of ${city.name}, ${state.name}. Sedan and SUV options, one-way or return, at any hour.`,
     url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/outstation/`,
-    provider: {
-      '@type': 'LocalBusiness',
-      '@id': BUSINESS_ENTITY_ID,
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-    },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: {
       '@type': 'City',
       name: city.name,

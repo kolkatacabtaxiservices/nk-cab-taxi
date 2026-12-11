@@ -10,7 +10,7 @@ import GeoCitationBlock from '@/components/GeoCitationBlock';
 import { getState, getCity, getAllCities, getVehicles, formatDuration, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
 import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, PROVIDER_LOCAL_BUSINESS, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { getCityAreas } from '@/lib/cityContent';
 import { generateLocalServiceContent } from '@/lib/serviceContent';
@@ -89,12 +89,7 @@ export default async function LocalPage({ params }: { params: Promise<{ state: s
     serviceType: 'Taxi Service',
     description: `Hourly city taxi hire in ${city.name}, ${state.name}. Hospital, airport and shopping runs at any hour.`,
     url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/local/`,
-    provider: {
-      '@type': 'LocalBusiness',
-      '@id': BUSINESS_ENTITY_ID,
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-    },
+    provider: PROVIDER_LOCAL_BUSINESS,
     areaServed: {
       '@type': 'City',
       name: city.name,

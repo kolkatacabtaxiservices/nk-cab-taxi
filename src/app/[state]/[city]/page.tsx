@@ -43,9 +43,9 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const isKolkata = city.slug === 'kolkata';
   const title = isKolkata
     ? fitTitle([
-        `Outstation Cab from Kolkata | Intercity & One-Way | NK Cab`,
-        `Kolkata Outstation Cab & One-Way Taxi | NK Cab`,
-        `Outstation Taxi Kolkata | NK Cab`,
+        `Cab Service in Kolkata | Local & Outstation | NK Cab`,
+        `Kolkata Outstation & Local Cab | NK Cab`,
+        `Cab Service Kolkata | NK Cab`,
       ])
     : fitTitle([
         `Cab Service in ${city.name} | Outstation & One-Way | NK Cab`,

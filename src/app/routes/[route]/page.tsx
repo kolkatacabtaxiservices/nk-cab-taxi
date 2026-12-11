@@ -22,7 +22,7 @@ import TransparentFareBreakdown from '@/components/TransparentFareBreakdown';
 import { getCity, getState, formatDuration, BUSINESS } from '@/lib/data';
 import { getGuidesForRoute } from '@/lib/topicalClusters';
 import { getRoute, getRoutesFrom } from '@/lib/routeData';
-import { getAllRouteSlugs, getRouteCanonicalHref, isCrawlableRouteSlug, isIndexableRouteSlug } from '@/lib/routeDataStatic';
+import { getIndexableRouteSlugs, getRouteCanonicalHref, isCrawlableRouteSlug, isIndexableRouteSlug } from '@/lib/routeDataStatic';
 import { generateRoutePageContent } from '@/lib/routeContent';
 import { getRouteEnrichment } from '@/lib/routeEnrichment';
 import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
@@ -33,7 +33,7 @@ export const dynamicParams = false;
 export const revalidate = false;
 
 export function generateStaticParams() {
-  return getAllRouteSlugs().map(route => ({ route }));
+  return getIndexableRouteSlugs().map(route => ({ route }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ route: string }> }): Promise<Metadata> {

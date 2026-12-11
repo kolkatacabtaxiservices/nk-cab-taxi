@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ service: 
   const city = findCity(citySlug);
   if (!city || !SERVICES[service]) return {};
   return {
-    title: `${SERVICES[service]} in ${city.name} | Request a Quote`,
+    title: `${SERVICES[service]} in ${city.name}`,
     description: `Book ${SERVICES[service].toLowerCase()} in ${city.name}. Share your requirements and receive a personalised quotation on WhatsApp.`,
     alternates: { canonical: `${BUSINESS.domain}/services/${service}/${citySlug}/` },
     robots: { index: false, follow: true },

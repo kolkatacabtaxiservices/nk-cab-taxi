@@ -87,17 +87,9 @@ export const AIRPORT_CATCHMENT_CITY_SLUGS = new Set([
   'prayagraj',
 ]);
 
-export const KOLKATA_LOCAL_DELEGATED_CITIES = new Set([
-  'kolkata',
-  'howrah',
-  'kolkata-airport',
-  'dum-dum',
-  'barasat',
-]);
+export const KOLKATA_LOCAL_DELEGATED_CITIES = new Set<string>();
 
 export const DELEGATED_CITY_PAGE_SLUGS = new Set([
-  'kolkata-airport',
-  'dum-dum',
   'salt-lake-kolkata',
   'new-town-kolkata',
 ]);
@@ -107,9 +99,7 @@ export function isCityPageIndexable(citySlug: string): boolean {
 }
 
 export function isCityServiceIndexable(city: City, service: CityServiceType): boolean {
-  // Yield Kolkata local city taxi & CCU airport keywords to kolkatacabservice.com
-  // to eliminate cross-domain keyword cannibalization; nkcabtaxi.com owns East India outstation/intercity.
-  if ((service === 'local' || service === 'airport-transfer') && KOLKATA_LOCAL_DELEGATED_CITIES.has(city.slug)) {
+  if (DELEGATED_CITY_PAGE_SLUGS.has(city.slug)) {
     return false;
   }
   if (service === 'airport-transfer') {

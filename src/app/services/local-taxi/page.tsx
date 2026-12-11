@@ -36,8 +36,7 @@ export const metadata: Metadata = {
     images: [HERO_BANNER_IMAGES.default.url],
   },
   other: { thumbnail: HERO_BANNER_IMAGES.default.url },
-  // Yield Kolkata local taxi SERP targeting to kolkatacabservice.com
-  robots: { index: false, follow: true },
+  robots: { index: true, follow: true },
 };
 
 export default function LocalTaxiPage() {

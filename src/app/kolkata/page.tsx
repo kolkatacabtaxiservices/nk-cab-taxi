@@ -42,8 +42,7 @@ export const metadata: Metadata = {
     'geo.position': '22.5726;88.3639',
     'ICBM': '22.5726, 88.3639',
   },
-  // Yield Kolkata neighbourhood/local pickup zone targeting to kolkatacabservice.com
-  robots: { index: false, follow: true },
+  robots: { index: true, follow: true },
 };
 
 export default function KolkataZonesPage() {

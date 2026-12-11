@@ -261,9 +261,13 @@ const sitemap0Urls = [
   { url: `${DOMAIN}/services`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.9 },
   { url: `${DOMAIN}/services/outstation`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
   { url: `${DOMAIN}/services/one-way`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
+  { url: `${DOMAIN}/services/airport-transfer`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
+  { url: `${DOMAIN}/services/local-taxi`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
   { url: `${DOMAIN}/services/round-trip`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
   { url: `${DOMAIN}/services/wedding-car-rental`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
   { url: `${DOMAIN}/services/corporate-car-rental`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
+  { url: `${DOMAIN}/kolkata`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.90 },
+  { url: `${DOMAIN}/kolkata-cab-vs-ola-uber`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
   { url: `${DOMAIN}/kolkata-to-jamshedpur-cab`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.9 },
   { url: `${DOMAIN}/jamshedpur-to-kolkata-cab`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.9 },
   { url: `${DOMAIN}/faq`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
@@ -275,10 +279,10 @@ const sitemap0Urls = [
 fs.writeFileSync(path.join(sitemapDir, '0.xml'), buildSitemapXml(sitemap0Urls));
 console.log('✓ Generated public/sitemap/0.xml');
 
-// --- Sitemap 1: States + Cities (excludes 301-redirected and Kolkata-local delegated slugs) ---
+// --- Sitemap 1: States + Cities + Kolkata Pickup Zones (excludes 301-redirected slugs) ---
 const REDIRECTED_CITIES = ['salt-lake-kolkata', 'new-town-kolkata'];
-const DELEGATED_CITIES = new Set(['kolkata-airport', 'dum-dum']);
-const KOLKATA_LOCAL_DELEGATED = new Set(['kolkata', 'howrah', 'kolkata-airport', 'dum-dum', 'barasat']);
+const DELEGATED_CITIES = new Set();
+const KOLKATA_LOCAL_DELEGATED = new Set();
 const statePages = stateSlugs.map(slug => ({
   url: `${DOMAIN}/${slug}`,
   lastModified: LAST_MODIFIED,
@@ -297,11 +301,18 @@ const cityPages = cities
       ? `Outstation Cab from Kolkata | East India Intercity — NK Cab & Taxi`
       : `Cab & Taxi Service in ${city.name}, ${city.stateName} — NK Cab & Taxi`,
   }));
-fs.writeFileSync(path.join(sitemapDir, '1.xml'), buildSitemapXml([...statePages, ...cityPages]));
+const kolkataAreaPages = areasData.map(area => ({
+  url: `${DOMAIN}/kolkata/${area.slug}`,
+  lastModified: LAST_MODIFIED,
+  changeFrequency: 'monthly',
+  priority: 0.82,
+  imageTitle: `Cab Service in ${area.shortName}, Kolkata — NK Cab & Taxi`,
+}));
+fs.writeFileSync(path.join(sitemapDir, '1.xml'), buildSitemapXml([...statePages, ...cityPages, ...kolkataAreaPages]));
 console.log('✓ Generated public/sitemap/1.xml');
 
-// --- Sitemap 2+: Routes — strict high-demand top 150 corridors synced with src/lib/routeDataStatic.ts ---
-const MAX_SITEMAP_ROUTES = 150;
+// --- Sitemap 2+: Routes — high-demand top 300 corridors synced with src/lib/routeDataStatic.ts ---
+const MAX_SITEMAP_ROUTES = 300;
 const popularRoutesData = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/popular-routes.json'), 'utf8'));
 const redirectedCitySet = new Set(REDIRECTED_CITIES);
 const coreHubsSet = new Set([
@@ -317,8 +328,23 @@ const touristAndRegionalSet = new Set([
   'netarhat', 'hazaribagh', 'betla', 'bodh-gaya', 'rajgir', 'nalanda',
   'tajpur', 'bakkhali', 'kolkata-airport', 'ayodhya', 'agra', 'mathura',
   'chilika', 'kalimpong', 'mirik', 'dooars', 'haldia', 'kharagpur', 'bardhaman',
-  'howrah', 'rourkela', 'berhampur', 'muzaffarpur', 'cooch-behar', 'malda',
+  'howrah', 'cuttack', 'rourkela', 'berhampur', 'muzaffarpur', 'cooch-behar', 'malda',
 ]);
+
+const PRIORITY_CORRIDOR_SLUGS = [
+  'bhubaneswar-to-cuttack',
+  'cuttack-to-bhubaneswar',
+  'darjeeling-to-ranchi',
+  'ranchi-to-darjeeling',
+  'howrah-to-ranchi',
+  'rourkela-to-bhubaneswar',
+  'ranchi-to-hazaribagh',
+  'hazaribagh-to-ranchi',
+  'jamshedpur-to-howrah',
+  'howrah-to-jamshedpur',
+  'jamshedpur-to-kolkata-airport',
+  'kolkata-airport-to-jamshedpur',
+];
 
 const seenSlugs = new Set();
 const priorityRoutes = [];
@@ -346,13 +372,16 @@ function addRoute(route, priority) {
   }
 }
 
-// Tier 1: Curated popular corridors (both directions)
+// Tier 1: Curated popular corridors (both directions) + priority regional corridors
 for (const pr of popularRoutesData) {
   addRoute(routeBySlug.get(pr.slug), 0.94);
   const parts = pr.slug.split('-to-');
   if (parts.length === 2) {
     addRoute(routeBySlug.get(`${parts[1]}-to-${parts[0]}`), 0.92);
   }
+}
+for (const pSlug of PRIORITY_CORRIDOR_SLUGS) {
+  addRoute(routeBySlug.get(pSlug), 0.90);
 }
 
 // Tier 2: Core Hub ↔ Core Hub routes

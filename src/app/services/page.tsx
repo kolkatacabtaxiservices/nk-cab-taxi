@@ -8,6 +8,7 @@ import FAQSection from '@/components/FAQSection';
 import LlmDecisionBlock from '@/components/LlmDecisionBlock';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import { BUSINESS, getAllCities } from '@/lib/data';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateFaqSchema, generateBreadcrumbSchema, generateSpeakableSchema, generateOfferCatalogSchema, generateOperationsDatasetSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
@@ -78,16 +79,23 @@ function HubCitiesSection() {
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-2">
-                {HUB_CITY_SERVICES.map(svc => (
+                {HUB_CITY_SERVICES.map(svc => {
+                  const href = svc.slug === 'corporate-car-rental'
+                    ? '/services/corporate-car-rental/'
+                    : isCityServiceIndexable(city, svc.slug as CityServiceType)
+                      ? `/${city.state}/${city.slug}/${svc.slug}/`
+                      : `/services/${svc.serviceHub}/`;
+                  return (
                   <Link
                     key={svc.slug}
-                    href={svc.slug === 'corporate-car-rental' ? '/services/corporate-car-rental' : `/${city.state}/${city.slug}/${svc.slug}`}
+                    href={href}
                     className="flex items-center gap-2 px-3 py-2 bg-[#f4efe6] rounded border border-[rgba(16,28,36,0.1)] hover:border-[#9f1239]/40 hover:bg-white transition-all text-xs text-[#14202b]/70 hover:text-[#881337]"
                   >
                     <svc.icon size={12} />
                     <span className="truncate">{svc.name}</span>
                   </Link>
-                ))}
+                  );
+                })}
               </div>
             </div>
           ))}

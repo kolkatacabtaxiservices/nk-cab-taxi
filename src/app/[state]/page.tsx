@@ -146,7 +146,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
       <meta name="geo.position" content={`${hubCity.lat};${hubCity.lng}`} />
       <meta name="ICBM" content={`${hubCity.lat}, ${hubCity.lng}`} />
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateStateEntitySchema(state.name, state.slug, state.cities)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateStateEntitySchema(state.name, state.slug, visibleCities)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${state.slug}/`, `Cab Service in ${state.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />

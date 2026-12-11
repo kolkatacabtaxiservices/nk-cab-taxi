@@ -44,8 +44,10 @@
 /tours/north-bengal-complete-tour/ /tours/north-bengal-tour/ 301
 
 # ── Fix: 403 / legacy vehicle route variants → canonical route page ────────────
-/routes/barrackpore-to-angul /routes/barrackpore-to-angul/ 301
-/routes/ranaghat-to-ranchi /routes/ranaghat-to-ranchi/ 301
+/routes/barrackpore-to-angul /routes/ 301
+/routes/barrackpore-to-angul/ /routes/ 301
+/routes/ranaghat-to-ranchi /routes/ 301
+/routes/ranaghat-to-ranchi/ /routes/ 301
 /routes/*/sedan /routes/:splat/ 301
 /routes/*/suv /routes/:splat/ 301
 /routes/*/tempo /routes/:splat/ 301
