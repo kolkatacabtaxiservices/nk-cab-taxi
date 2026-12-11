@@ -20,7 +20,26 @@ import { Route } from './data';
  */
 const EXCLUDED_ROUTE_SLUGS = new Set(['kolkata-to-jamshedpur', 'jamshedpur-to-kolkata']);
 const REDIRECTED_CITY_SLUGS = new Set(['salt-lake-kolkata', 'new-town-kolkata']);
-const MAX_INDEXABLE_ROUTES = 800;
+const MAX_INDEXABLE_ROUTES = 150;
+
+export const CANONICAL_ROUTE_OVERRIDES: Record<string, string> = {
+  'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
+  'jamshedpur-to-kolkata': '/jamshedpur-to-kolkata-cab',
+};
+
+export function getRouteCanonicalHref(slug: string): string {
+  return CANONICAL_ROUTE_OVERRIDES[slug] || `/routes/${slug}`;
+}
+
+export function isCrawlableRouteSlug(slug: string): boolean {
+  return isIndexableRouteSlug(slug) || Boolean(CANONICAL_ROUTE_OVERRIDES[slug]);
+}
+
+export function filterIndexableRoutes<T extends { from: string; to: string; slug: string }>(routes: T[]): T[] {
+  return routes.filter(
+    r => !REDIRECTED_CITY_SLUGS.has(r.from) && !REDIRECTED_CITY_SLUGS.has(r.to) && isCrawlableRouteSlug(r.slug)
+  );
+}
 
 function loadAllSync(): Route[] {
   // eslint-disable-next-line @typescript-eslint/no-require-imports

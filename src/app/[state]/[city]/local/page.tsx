@@ -7,10 +7,11 @@ import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
-import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
+import { getState, getCity, getAllCities, getVehicles, formatDuration, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle } from '@/lib/seo';
-import { isCityServiceIndexable } from '@/lib/seoIndexation';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { getCityAreas } from '@/lib/cityContent';
 import { generateLocalServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
@@ -47,17 +48,17 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
       siteName: BUSINESS.name,
       url: canonicalUrl,
       locale: 'en_IN',
-      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `City taxi service in ${city.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `City taxi service in ${city.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `Local Cab in ${city.name} | ${BUSINESS.name}`,
       description: `Hourly taxi hire in ${city.name}. Get a quote on WhatsApp. Ring ${BUSINESS.phone}`,
-      images: [`${BUSINESS.domain}/herobanner.webp`],
+      images: [HERO_BANNER_IMAGES.default.url],
     },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
-    robots: isCityServiceIndexable(city, 'local') ? undefined : { index: false, follow: true },
+    other: { thumbnail: HERO_BANNER_IMAGES.default.url },
+    robots: isCityServiceIndexable(city, 'local') ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -68,7 +69,7 @@ export default async function LocalPage({ params }: { params: Promise<{ state: s
   if (!state || !city) notFound();
 
   const vehicles = getVehicles();
-  const routes = (await getRoutesFrom(citySlug)).slice(0, 6);
+  const routes = filterIndexableRoutes(await getRoutesFrom(citySlug)).slice(0, 6);
   const localAreas = getCityAreas(city);
 
   const content = generateLocalServiceContent({
@@ -87,7 +88,7 @@ export default async function LocalPage({ params }: { params: Promise<{ state: s
     name: `City Taxi Service in ${city.name}`,
     serviceType: 'Taxi Service',
     description: `Hourly city taxi hire in ${city.name}, ${state.name}. Hospital, airport and shopping runs at any hour.`,
-    url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/local`,
+    url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/local/`,
     provider: {
       '@type': 'LocalBusiness',
       '@id': BUSINESS_ENTITY_ID,
@@ -126,10 +127,10 @@ export default async function LocalPage({ params }: { params: Promise<{ state: s
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/local/`, `City Taxi in ${city.name}, ${state.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: state.name, url: `${BUSINESS.domain}/${state.slug}` },
-        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` },
-        { name: 'City Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/local` },
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` },
+        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` },
+        { name: 'City Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/local/` },
       ])) }} />
 
       {/* Hero */}
@@ -394,14 +395,14 @@ export default async function LocalPage({ params }: { params: Promise<{ state: s
             <p className="text-[#14202b]/60 text-sm mb-6">Heading beyond {city.name}? Share your details for a personalised quotation on an outstation ride.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {routes.map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="route-card group p-4">
+                <Link key={r.slug} href={getRouteCanonicalHref(r.slug)} className="route-card group p-4">
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
                     <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{r.fromName} → {r.toName}</p>
                   </div>
                   <div className="flex items-center justify-between nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 pl-[2.6rem]">
                     <span>{r.distance} km</span>
-                    <span>{r.duration}</span>
+                    <span>{formatDuration(r.duration)}</span>
                     <span className="text-[#881337] font-bold">Quote</span>
                   </div>
                 </Link>
@@ -420,13 +421,13 @@ export default async function LocalPage({ params }: { params: Promise<{ state: s
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {[
-              { name: 'Outstation Ride', slug: 'outstation' },
-              { name: 'One-Way Hire', slug: 'one-way' },
-              { name: 'Return Tour', slug: 'round-trip' },
-              { name: 'Airport Pickup', slug: 'airport-transfer' },
-              { name: 'Wedding Vehicle', slug: 'wedding-car' },
+              { name: 'Outstation Ride', slug: 'outstation' as CityServiceType, hub: '/services/outstation' },
+              { name: 'One-Way Hire', slug: 'one-way' as CityServiceType, hub: '/services/one-way' },
+              { name: 'Return Tour', slug: 'round-trip' as CityServiceType, hub: '/services/round-trip' },
+              { name: 'Airport Pickup', slug: 'airport-transfer' as CityServiceType, hub: '/services/airport-transfer' },
+              { name: 'Wedding Vehicle', slug: 'wedding-car' as CityServiceType, hub: '/services/wedding-car-rental' },
             ].map((srv, i) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={isCityServiceIndexable(city, srv.slug) ? `/${stateSlug}/${citySlug}/${srv.slug}` : srv.hub} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors mt-1">{srv.name}</p>
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Quote →</span>

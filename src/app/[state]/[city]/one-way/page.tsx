@@ -8,8 +8,9 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
-import { isCityServiceIndexable } from '@/lib/seoIndexation';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateOneWayServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
 
@@ -40,12 +41,12 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
       title: `One-Way Taxi from ${city.name} | One-Side Billing | ${BUSINESS.name}`,
       description: `One-direction ride from ${city.name}; no return fare is added. Request a personalised quotation. Dial ${BUSINESS.phone}`,
       type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN',
-      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `One-Way Taxi from ${city.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `One-Way Taxi from ${city.name}` }],
     },
-    twitter: { card: 'summary_large_image', title: `One-Way Car Hire from ${city.name} | ${BUSINESS.name}`, images: [`${BUSINESS.domain}/herobanner.webp`] },
+    twitter: { card: 'summary_large_image', title: `One-Way Car Hire from ${city.name} | ${BUSINESS.name}`, images: [HERO_BANNER_IMAGES.default.url] },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
-    robots: isCityServiceIndexable(city, 'one-way') ? undefined : { index: false, follow: true },
+    other: { thumbnail: HERO_BANNER_IMAGES.default.url },
+    robots: isCityServiceIndexable(city, 'one-way') ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -55,7 +56,7 @@ export default async function OneWayPage({ params }: { params: Promise<{ state: 
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) notFound();
 
-  const routes = (await getRoutesFrom(citySlug)).slice(0, 10);
+  const routes = filterIndexableRoutes(await getRoutesFrom(citySlug)).slice(0, 10);
   const vehicles = getVehicles();
   const content = generateOneWayServiceContent({ cityName: city.name, stateName: state.name, stateSlug: state.slug, citySlug: city.slug, landmarks: city.landmarks, airport: city.airport, railway: city.railway });
 
@@ -73,9 +74,9 @@ export default async function OneWayPage({ params }: { params: Promise<{ state: 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/one-way/`, `One-Way Taxi from ${city.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}` },
-        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` },
-        { name: 'One-Way Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/one-way` },
+        { name: 'Home', url: `${BUSINESS.domain}/` }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` },
+        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` },
+        { name: 'One-Way Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/one-way/` },
       ])) }} />
 
       {/* Hero */}
@@ -281,7 +282,7 @@ export default async function OneWayPage({ params }: { params: Promise<{ state: 
             <p className="text-[#14202b]/60 text-sm mb-6">You pay only the outward fare; nothing for the way back.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
               {routes.map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="route-card group p-4">
+                <Link key={r.slug} href={getRouteCanonicalHref(r.slug)} className="route-card group p-4">
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
                     <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{r.fromName} → {r.toName}</p>
@@ -306,13 +307,13 @@ export default async function OneWayPage({ params }: { params: Promise<{ state: 
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {[
-              { name: 'City Taxi', slug: 'local' },
-              { name: 'Outstation Ride', slug: 'outstation' },
-              { name: 'Return Tour', slug: 'round-trip' },
-              { name: 'Airport Pickup', slug: 'airport-transfer' },
-              { name: 'Wedding Vehicle', slug: 'wedding-car' },
+              { name: 'City Taxi', slug: 'local' as CityServiceType, hub: '/services/local-taxi' },
+              { name: 'Outstation Ride', slug: 'outstation' as CityServiceType, hub: '/services/outstation' },
+              { name: 'Return Tour', slug: 'round-trip' as CityServiceType, hub: '/services/round-trip' },
+              { name: 'Airport Pickup', slug: 'airport-transfer' as CityServiceType, hub: '/services/airport-transfer' },
+              { name: 'Wedding Vehicle', slug: 'wedding-car' as CityServiceType, hub: '/services/wedding-car-rental' },
             ].map((srv, i) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={isCityServiceIndexable(city, srv.slug) ? `/${stateSlug}/${citySlug}/${srv.slug}` : srv.hub} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors mt-1">{srv.name}</p>
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Quote →</span>

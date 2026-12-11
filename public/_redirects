@@ -43,10 +43,14 @@
 /tours/north-bengal-complete-tour /tours/north-bengal-tour/ 301
 /tours/north-bengal-complete-tour/ /tours/north-bengal-tour/ 301
 
-# ── Fix: 403 route pages (no trailing slash → Netlify serves 403) ─────────────
+# ── Fix: 403 / legacy vehicle route variants → canonical route page ────────────
 /routes/barrackpore-to-angul /routes/barrackpore-to-angul/ 301
 /routes/ranaghat-to-ranchi /routes/ranaghat-to-ranchi/ 301
+/routes/*/sedan /routes/:splat/ 301
+/routes/*/suv /routes/:splat/ 301
 /routes/*/tempo /routes/:splat/ 301
+/routes/*/luxury /routes/:splat/ 301
+/routes/*/innova /routes/:splat/ 301
 
 # ── Fix: GSC 404 errors — route slugs removed from data → redirect to routes/ ──
 # These routes were previously indexed but no longer have pages (both slash & non-slash).

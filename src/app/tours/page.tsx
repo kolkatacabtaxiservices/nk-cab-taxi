@@ -7,7 +7,7 @@ import QuickAnswerBox from '@/components/QuickAnswerBox';
 import FAQSection from '@/components/FAQSection';
 import LlmDecisionBlock from '@/components/LlmDecisionBlock';
 import { BUSINESS, getTours } from '@/lib/data';
-import { generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema, generateToursItemListSchema, generateWebPageSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema, generateToursItemListSchema, generateWebPageSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -22,15 +22,16 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/tours/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `East India Cab Tours — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `East India Cab Tours — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `East India Cab Tours | ${BUSINESS.name}`,
     description: `Multi-day AC cab tours for Darjeeling, Puri, Sundarbans & Varanasi. Call ${BUSINESS.phone}.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/tours/` },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 export default function ToursPage() {

@@ -8,7 +8,7 @@ import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import BlogDirectoryFilter from '@/components/BlogDirectoryFilter';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema, generateBlogListingSchema, generateWebPageSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateBlogListingSchema, generateWebPageSchema, generateSpeakableSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { TOPICAL_PILLARS } from '@/lib/topicalClusters';
 import blogsData from '@/data/blogs.json';
 
@@ -24,16 +24,16 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     locale: 'en_IN',
     type: 'website',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Kolkata Travel Blog — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Kolkata Travel Blog — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Kolkata Travel Blog — ${BUSINESS.name} | Route Guides & Cab Tips`,
     description: `Practical travel guides, fare guides, and booking tips for cab trips in Kolkata and East India.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/blog/` },
-  other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 export default function BlogListPage() {

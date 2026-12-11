@@ -8,7 +8,7 @@ import FAQSection from '@/components/FAQSection';
 import LlmDecisionBlock from '@/components/LlmDecisionBlock';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import { BUSINESS, getAllCities } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, generateSpeakableSchema, generateOfferCatalogSchema, generateOperationsDatasetSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateSpeakableSchema, generateOfferCatalogSchema, generateOperationsDatasetSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -22,16 +22,16 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Cab Services by ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Cab Services by ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Our Services | ${BUSINESS.name}`,
     description: `Every cab service — local, outstation, airport, wedding. Get a quote on WhatsApp: ${BUSINESS.phone}`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/services/` },
-  other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 const serviceCards = [
@@ -45,13 +45,13 @@ const serviceCards = [
 ];
 
 const HUB_CITY_SERVICES = [
-  { slug: 'local-taxi', name: 'Local Taxi', icon: MapPin },
-  { slug: 'outstation', name: 'Outstation Cab', icon: Route },
-  { slug: 'one-way', name: 'One-Way Taxi', icon: ArrowRight },
-  { slug: 'round-trip', name: 'Round Trip', icon: Repeat },
-  { slug: 'airport-transfer', name: 'Airport Transfer', icon: Plane },
-  { slug: 'wedding-car-rental', name: 'Wedding Car', icon: Heart },
-  { slug: 'corporate-car-rental', name: 'Corporate Car', icon: Building },
+  { slug: 'local', serviceHub: 'local-taxi', name: 'Local Taxi', icon: MapPin },
+  { slug: 'outstation', serviceHub: 'outstation', name: 'Outstation Cab', icon: Route },
+  { slug: 'one-way', serviceHub: 'one-way', name: 'One-Way Taxi', icon: ArrowRight },
+  { slug: 'round-trip', serviceHub: 'round-trip', name: 'Round Trip', icon: Repeat },
+  { slug: 'airport-transfer', serviceHub: 'airport-transfer', name: 'Airport Transfer', icon: Plane },
+  { slug: 'wedding-car', serviceHub: 'wedding-car-rental', name: 'Wedding Car', icon: Heart },
+  { slug: 'corporate-car-rental', serviceHub: 'corporate-car-rental', name: 'Corporate Car', icon: Building },
 ];
 
 function HubCitiesSection() {
@@ -79,8 +79,11 @@ function HubCitiesSection() {
               </div>
               <div className="grid grid-cols-2 gap-2">
                 {HUB_CITY_SERVICES.map(svc => (
-                  <Link key={svc.slug} href={`/services/${svc.slug}/${city.slug}`}
-                    className="flex items-center gap-2 px-3 py-2 bg-[#f4efe6] rounded border border-[rgba(16,28,36,0.1)] hover:border-[#9f1239]/40 hover:bg-white transition-all text-xs text-[#14202b]/70 hover:text-[#881337]">
+                  <Link
+                    key={svc.slug}
+                    href={svc.slug === 'corporate-car-rental' ? '/services/corporate-car-rental' : `/${city.state}/${city.slug}/${svc.slug}`}
+                    className="flex items-center gap-2 px-3 py-2 bg-[#f4efe6] rounded border border-[rgba(16,28,36,0.1)] hover:border-[#9f1239]/40 hover:bg-white transition-all text-xs text-[#14202b]/70 hover:text-[#881337]"
+                  >
                     <svc.icon size={12} />
                     <span className="truncate">{svc.name}</span>
                   </Link>
@@ -110,8 +113,8 @@ export default function ServicesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Services', url: `${BUSINESS.domain}/services/` },
       ])) }} />
 
       {/* Hero */}

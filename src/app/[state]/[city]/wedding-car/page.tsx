@@ -7,8 +7,8 @@ import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { BUSINESS, getAllCities, getCity, getState } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
-import { isCityServiceIndexable } from '@/lib/seoIndexation';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateWeddingCarServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
 
@@ -33,11 +33,11 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
     description: formatMetaDescription(
       `Decorated wedding car rental, cab & taxi in ${city.name} — Innova Crysta, Fortuner & luxury sedans for baraat, vidaai & guest shuttles. Call ${BUSINESS.phone}.`
     ),
-    openGraph: { title: `Wedding Car Hire ${city.name} | ${BUSINESS.name}`, type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN', images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Wedding car hire in ${city.name}` }] },
-    twitter: { card: 'summary_large_image', title: `Wedding Car ${city.name} | ${BUSINESS.name}`, images: [`${BUSINESS.domain}/herobanner.webp`] },
+    openGraph: { title: `Wedding Car Hire ${city.name} | ${BUSINESS.name}`, type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN', images: [{ url: HERO_BANNER_IMAGES.wedding.url, width: HERO_BANNER_IMAGES.wedding.width, height: HERO_BANNER_IMAGES.wedding.height, alt: `Wedding car hire in ${city.name}` }] },
+    twitter: { card: 'summary_large_image', title: `Wedding Car ${city.name} | ${BUSINESS.name}`, images: [HERO_BANNER_IMAGES.wedding.url] },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
-    robots: isCityServiceIndexable(city, 'wedding-car') ? undefined : { index: false, follow: true },
+    other: { thumbnail: HERO_BANNER_IMAGES.wedding.url },
+    robots: isCityServiceIndexable(city, 'wedding-car') ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -67,13 +67,13 @@ export default async function WeddingCarPage({ params }: { params: Promise<{ sta
     <>
       {(() => { const geo = getCityGeoMeta(city.name, state.slug, city.lat, city.lng); return (<><meta name="geo.region" content={geo['geo.region']} /><meta name="geo.placename" content={geo['geo.placename']} /><meta name="geo.position" content={geo['geo.position']} /><meta name="ICBM" content={geo['ICBM']} /></>); })()}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCitySubServiceSchema(city.name, state.name, state.slug, city.slug, 'Wedding Car Service', 'wedding-car', `Decorated wedding cars in ${city.name} — baraat car, vidaai car and guest shuttles with professional chauffeurs and a coordinator for your big day.`)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/wedding-car/`, `Wedding Car Hire in ${city.name}`)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/wedding-car/`, `Wedding Car Hire in ${city.name}`, 'wedding')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}` }, { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` }, { name: 'Wedding Car', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/wedding-car` }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: `${BUSINESS.domain}/` }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` }, { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` }, { name: 'Wedding Car', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/wedding-car/` }])) }} />
 
       {/* Hero */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
-        <HeroBanner hideDots />
+        <HeroBanner hideDots variant="wedding" />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
           <Breadcrumbs items={[{ name: state.name, href: `/${state.slug}` }, { name: city.name, href: `/${state.slug}/${city.slug}` }, { name: 'Wedding Car', href: `/${state.slug}/${city.slug}/wedding-car` }]} light />
           <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Wedding transport</span>
@@ -218,13 +218,13 @@ export default async function WeddingCarPage({ params }: { params: Promise<{ sta
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {[
-              { name: 'City Taxi', slug: 'local' },
-              { name: 'Outstation Ride', slug: 'outstation' },
-              { name: 'One-Way Hire', slug: 'one-way' },
-              { name: 'Return Tour', slug: 'round-trip' },
-              { name: 'Airport Pickup', slug: 'airport-transfer' },
+              { name: 'City Taxi', slug: 'local' as CityServiceType, hub: '/services/local-taxi' },
+              { name: 'Outstation Ride', slug: 'outstation' as CityServiceType, hub: '/services/outstation' },
+              { name: 'One-Way Hire', slug: 'one-way' as CityServiceType, hub: '/services/one-way' },
+              { name: 'Return Tour', slug: 'round-trip' as CityServiceType, hub: '/services/round-trip' },
+              { name: 'Airport Pickup', slug: 'airport-transfer' as CityServiceType, hub: '/services/airport-transfer' },
             ].map((srv, i) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={isCityServiceIndexable(city, srv.slug) ? `/${stateSlug}/${citySlug}/${srv.slug}` : srv.hub} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors mt-1">{srv.name}</p>
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Quote →</span>

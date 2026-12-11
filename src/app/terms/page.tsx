@@ -3,14 +3,14 @@ import { Phone, Mail, MapPin } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata: Metadata = {
   title: 'Terms & Conditions',
   description: `Booking terms, cancellation policy, toll & parking rules, and outstation fare guidelines for ${BUSINESS.name} across East India. Call ${BUSINESS.phone}.`,
-  robots: { index: true, follow: true },
+  robots: INDEXABLE_ROBOTS,
   openGraph: {
     title: `Terms & Conditions | ${BUSINESS.name}`,
     description: `Booking, cancellation, and payment guidelines for ${BUSINESS.name} cab services.`,
@@ -18,17 +18,17 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/terms/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Terms & Conditions — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Terms & Conditions — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Terms & Conditions | ${BUSINESS.name}`,
     description: `Booking and service terms for ${BUSINESS.name}.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/terms/` },
   other: {
-    thumbnail: `${BUSINESS.domain}/herobanner.webp`,
+    thumbnail: HERO_BANNER_IMAGES.default.url,
   },
 };
 
@@ -129,8 +129,8 @@ export default function TermsPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             generateBreadcrumbSchema([
-              { name: 'Home', url: BUSINESS.domain },
-              { name: 'Terms & Conditions', url: `${BUSINESS.domain}/terms` },
+              { name: 'Home', url: `${BUSINESS.domain}/` },
+              { name: 'Terms & Conditions', url: `${BUSINESS.domain}/terms/` },
             ])
           ),
         }}

@@ -6,10 +6,11 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
-import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
+import { getState, getCity, getAllCities, getVehicles, formatDuration, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle } from '@/lib/seo';
-import { isCityServiceIndexable } from '@/lib/seoIndexation';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateSpeakableSchema, formatMetaDescription, BUSINESS_ENTITY_ID, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateOutstationServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
 
@@ -44,12 +45,12 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
       title: `Outstation Taxi from ${city.name} | ${BUSINESS.name}`,
       description: `Intercity ride out of ${city.name}. Air-conditioned sedan and SUV, screened chauffeurs. Dial ${BUSINESS.phone}`,
       type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN',
-      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Outstation taxi hire from ${city.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Outstation taxi hire from ${city.name}` }],
     },
-    twitter: { card: 'summary_large_image', title: `Outstation Taxi from ${city.name} | ${BUSINESS.name}`, images: [`${BUSINESS.domain}/herobanner.webp`] },
+    twitter: { card: 'summary_large_image', title: `Outstation Taxi from ${city.name} | ${BUSINESS.name}`, images: [HERO_BANNER_IMAGES.default.url] },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
-    robots: isCityServiceIndexable(city, 'outstation') ? undefined : { index: false, follow: true },
+    other: { thumbnail: HERO_BANNER_IMAGES.default.url },
+    robots: isCityServiceIndexable(city, 'outstation') ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -59,7 +60,7 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) notFound();
 
-  const routes = (await getRoutesFrom(citySlug)).slice(0, 12);
+  const routes = filterIndexableRoutes(await getRoutesFrom(citySlug)).slice(0, 12);
   const vehicles = getVehicles();
   const content = generateOutstationServiceContent({ cityName: city.name, stateName: state.name, stateSlug: state.slug, citySlug: city.slug, landmarks: city.landmarks, airport: city.airport, railway: city.railway });
 
@@ -69,7 +70,7 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
     name: `Outstation Taxi Service in ${city.name}`,
     serviceType: 'Taxi Service',
     description: `Intercity ride out of ${city.name}, ${state.name}. Sedan and SUV options, one-way or return, at any hour.`,
-    url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/outstation`,
+    url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/outstation/`,
     provider: {
       '@type': 'LocalBusiness',
       '@id': BUSINESS_ENTITY_ID,
@@ -97,9 +98,9 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/outstation/`, `Outstation Taxi from ${city.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}` },
-        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` },
-        { name: 'Outstation Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/outstation` },
+        { name: 'Home', url: `${BUSINESS.domain}/` }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` },
+        { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` },
+        { name: 'Outstation Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/outstation/` },
       ])) }} />
 
       {/* Hero */}
@@ -268,14 +269,14 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
             <p className="text-[#14202b]/60 text-sm mb-6">One-way and return available. Share your details for a personalised quotation.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
               {routes.map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="route-card group p-4">
+                <Link key={r.slug} href={getRouteCanonicalHref(r.slug)} className="route-card group p-4">
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
                     <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{r.fromName} → {r.toName}</p>
                   </div>
                   <div className="flex items-center justify-between nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 pl-[2.6rem]">
                     <span>{r.distance} km</span>
-                    <span>{r.duration}</span>
+                    <span>{formatDuration(r.duration)}</span>
                     <span className="text-[#881337] font-bold">Quote</span>
                   </div>
                 </Link>
@@ -294,13 +295,13 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {[
-              { name: 'City Taxi', slug: 'local' },
-              { name: 'One-Way Hire', slug: 'one-way' },
-              { name: 'Return Tour', slug: 'round-trip' },
-              { name: 'Airport Pickup', slug: 'airport-transfer' },
-              { name: 'Wedding Vehicle', slug: 'wedding-car' },
+              { name: 'City Taxi', slug: 'local' as CityServiceType, hub: '/services/local-taxi' },
+              { name: 'One-Way Hire', slug: 'one-way' as CityServiceType, hub: '/services/one-way' },
+              { name: 'Return Tour', slug: 'round-trip' as CityServiceType, hub: '/services/round-trip' },
+              { name: 'Airport Pickup', slug: 'airport-transfer' as CityServiceType, hub: '/services/airport-transfer' },
+              { name: 'Wedding Vehicle', slug: 'wedding-car' as CityServiceType, hub: '/services/wedding-car-rental' },
             ].map((srv, i) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={isCityServiceIndexable(city, srv.slug) ? `/${stateSlug}/${citySlug}/${srv.slug}` : srv.hub} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors mt-1">{srv.name}</p>
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Quote →</span>
@@ -323,15 +324,15 @@ export default async function OutstationPage({ params }: { params: Promise<{ sta
           <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/40 mb-3">Related searches</h3>
           <div className="flex flex-wrap gap-2">
             {routes.slice(0, 8).map((r) => (
-              <Link key={r.slug} href={`/routes/${r.slug}`} className="px-3 py-1.5 bg-[#f4efe6] border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/60 hover:border-[#9f1239] hover:text-[#881337] transition-colors">
+              <Link key={r.slug} href={getRouteCanonicalHref(r.slug)} className="px-3 py-1.5 bg-[#f4efe6] border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/60 hover:border-[#9f1239] hover:text-[#881337] transition-colors">
                 {city.name} to {r.toName} taxi
               </Link>
             ))}
             {[
-              { label: `one-way taxi from ${city.name}`, href: `/${stateSlug}/${citySlug}/one-way` },
-              { label: `return-trip car ${city.name}`, href: `/${stateSlug}/${citySlug}/round-trip` },
-              { label: `${city.name} airport taxi`, href: `/${stateSlug}/${citySlug}/airport-transfer` },
-              { label: `innova outstation ${city.name}`, href: `/${stateSlug}/${citySlug}/outstation` },
+              { label: `one-way taxi from ${city.name}`, href: isCityServiceIndexable(city, 'one-way') ? `/${stateSlug}/${citySlug}/one-way` : '/services/one-way' },
+              { label: `return-trip car ${city.name}`, href: isCityServiceIndexable(city, 'round-trip') ? `/${stateSlug}/${citySlug}/round-trip` : '/services/round-trip' },
+              { label: `${city.name} airport taxi`, href: isCityServiceIndexable(city, 'airport-transfer') ? `/${stateSlug}/${citySlug}/airport-transfer` : '/services/airport-transfer' },
+              { label: `innova outstation ${city.name}`, href: isCityServiceIndexable(city, 'outstation') ? `/${stateSlug}/${citySlug}/outstation` : '/services/outstation' },
               { label: `${city.name} taxi service`, href: `/${stateSlug}/${citySlug}` },
             ].map((item) => (
               <Link key={item.label} href={item.href} className="px-3 py-1.5 bg-[#f4efe6] border border-[rgba(16,28,36,0.12)] rounded-full text-xs text-[#14202b]/60 hover:border-[#9f1239] hover:text-[#881337] transition-colors">

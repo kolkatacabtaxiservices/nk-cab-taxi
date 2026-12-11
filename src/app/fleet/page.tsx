@@ -12,7 +12,7 @@ import LuggageCapacityEstimator from '@/components/LuggageCapacityEstimator';
 import BookingForm from '@/components/BookingForm';
 
 import { BUSINESS, getVehicles } from '@/lib/data';
-import { generateFleetSchema, generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
+import { generateFleetSchema, generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema, generateOperationsDatasetSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { FLEET_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 
 export const dynamic = 'force-static';
@@ -27,16 +27,16 @@ export const metadata = {
     siteName: 'NK Cab & Taxi',
     url: `${BUSINESS.domain}/fleet/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi Fleet — Innova Crysta, Ertiga, Dzire, Tempo Traveller' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi Fleet — Innova Crysta, Ertiga, Dzire, Tempo Traveller' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Car Rental Kolkata | NK Cab & Taxi`,
     description: `Driver-included. AC fleet. No surge. Kolkata, Ranchi, 80+ cities. Call ${BUSINESS.phone}`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/fleet/` },
-  other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 const ACCENT: Record<string, string> = {
@@ -64,7 +64,7 @@ export default function FleetPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFleetSchema(vehicles)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/fleet/', 'Car Rental Fleet Kolkata — Sedan, SUV, Innova & Tempo')) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: 'Our Fleet', url: `${BUSINESS.domain}/fleet` }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: `${BUSINESS.domain}/` }, { name: 'Our Fleet', url: `${BUSINESS.domain}/fleet/` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
 
       <meta name="geo.region" content="IN-WB" />

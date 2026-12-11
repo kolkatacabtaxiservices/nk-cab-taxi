@@ -8,7 +8,7 @@ import FloatingButtons from '@/components/FloatingButtons';
 import ScrollToTop from '@/components/ScrollToTop';
 import AiSearchAnalytics from '@/components/AiSearchAnalytics';
 import { BUSINESS } from '@/lib/data';
-import { generateLocalBusinessSchema, generateOrganizationSchema, generateBrandSchema, generateWebsiteSchema, generateTaxiServiceSchema, generateHowToBookSchema } from '@/lib/seo';
+import { generateLocalBusinessSchema, generateOrganizationSchema, generateBrandSchema, generateWebsiteSchema, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 
 // Body / UI face — Manrope (warm geometric, distinctly not the generic Inter look)
 const manrope = Manrope({
@@ -55,10 +55,16 @@ export const metadata: Metadata = {
     siteName: 'NK Cab & Taxi',
     images: [
       {
-        url: `${BUSINESS.domain}/herobanner.webp`,
-        width: 1200,
-        height: 630,
-        alt: 'NK Cab & Taxi — Premium Innova Crysta cab on Kolkata highway with Howrah Bridge backdrop',
+        url: HERO_BANNER_IMAGES.default.url,
+        width: HERO_BANNER_IMAGES.default.width,
+        height: HERO_BANNER_IMAGES.default.height,
+        alt: HERO_BANNER_IMAGES.default.alt,
+      },
+      {
+        url: HERO_BANNER_IMAGES.airport.url,
+        width: HERO_BANNER_IMAGES.airport.width,
+        height: HERO_BANNER_IMAGES.airport.height,
+        alt: HERO_BANNER_IMAGES.airport.alt,
       },
     ],
   },
@@ -66,20 +72,10 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'NK Cab & Taxi | One-Way Drop Taxi Specialist | East India Since 2019',
     description: `East India one-way drop specialist since 2019. Kolkata airport taxi, outstation to Darjeeling, Puri, Ranchi. AC Innova Crysta, Ertiga, Sedan. No surge 24/7. Call ${BUSINESS.phone}`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   // Page-level metadata declares self-referencing canonicals (and homepage sets hreflang)
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
+  robots: INDEXABLE_ROBOTS,
   // ─── Google Search Console Verification ────────────────────────────────────
   // IMPORTANT: Uncomment and fill in your verification code below to enable
   // meta-tag ownership verification for Google Search Console.
@@ -119,8 +115,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const orgSchema = generateOrganizationSchema();
   const brandSchema = generateBrandSchema();
   const websiteSchema = generateWebsiteSchema();
-  const taxiServiceSchema = generateTaxiServiceSchema();
-  const howToBookSchema = generateHowToBookSchema();
 
   return (
     <html lang="en-IN" dir="ltr" className={`${manrope.variable} ${fraunces.variable} ${jetbrains.variable}`} suppressHydrationWarning>
@@ -165,11 +159,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
 
-        {/* ═══ CRITICAL: Preload LCP hero image ═══
-            This eliminates the 2,000ms "Element render delay" in PageSpeed.
-            Without this, browser waits for React hydration before discovering the image. */}
-        <link rel="preload" as="image" type="image/webp" href="/herobanner1.webp" fetchPriority="high" />
-        
         {/* Content-Language for SEO */}
         <meta httpEquiv="Content-Language" content="en-IN" />
         {/* hrefLang is handled per-page via Next.js metadata.alternates — not here */}
@@ -205,14 +194,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(taxiServiceSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(howToBookSchema) }}
         />
       </head>
       <body className={`${manrope.className} antialiased`} suppressHydrationWarning>

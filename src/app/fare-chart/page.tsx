@@ -11,13 +11,13 @@ import IntentCabMatcher from '@/components/IntentCabMatcher';
 import RecentTripResume from '@/components/RecentTripResume';
 import TransparentFareBreakdown from '@/components/TransparentFareBreakdown';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema, generateFareChartPageSchema, generateFaqSchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateFareChartPageSchema, generateFaqSchema, generateOperationsDatasetSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { FARE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 import { getGuidesForService } from '@/lib/topicalClusters';
 
 export const metadata: Metadata = {
   title: { absolute: 'Cab Fare & Taxi Rates Kolkata | Quote | NK Cab' },
-  description: `Get a personalised cab fare quote for Kolkata outstation, CCU airport & local 4hr/8hr hire. Zero surge pricing, AC Sedan, Ertiga & Innova. Call ${BUSINESS.phone}.`,
+  description: formatMetaDescription(`Get a personalised outstation & one-way cab quote across East India. Zero surge pricing, AC Sedan, Ertiga & Innova 24/7. Call ${BUSINESS.phone}.`),
   alternates: { canonical: `${BUSINESS.domain}/fare-chart/` },
   openGraph: {
     title: 'Cab Fare & Taxi Rates | NK Cab & Taxi Kolkata',
@@ -26,14 +26,15 @@ export const metadata: Metadata = {
     siteName: 'NK Cab & Taxi',
     url: `${BUSINESS.domain}/fare-chart/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi fare chart and cab rates in Kolkata' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi fare chart and cab rates in Kolkata' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Cab Fare & Taxi Rates | NK Cab & Taxi',
     description: 'No surge pricing ever. Get a personalised quotation for outstation, airport & local cab in Kolkata.',
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 export const dynamic = 'force-static';
@@ -45,7 +46,6 @@ export default function FareChartPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFareChartPageSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(FARE_AEO_QUESTIONS)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/fare-chart/', 'Cab Fare & Custom Quotation Guide')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
         { name: 'Home', url: `${BUSINESS.domain}/` },
         { name: 'Fare Chart & Custom Quote', url: `${BUSINESS.domain}/fare-chart/` },

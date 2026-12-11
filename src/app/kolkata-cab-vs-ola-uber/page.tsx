@@ -12,7 +12,7 @@ import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import RelatedGuides from '@/components/RelatedGuides';
 import AggregatorBenchmark from '@/components/AggregatorBenchmark';
 import { BUSINESS } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, generateComparisonArticleSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateComparisonArticleSchema, generateSpeakableSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { getGuidesForService } from '@/lib/topicalClusters';
 
 export const dynamic = 'force-static';
@@ -28,18 +28,20 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     locale: 'en_IN',
     type: 'article',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi compared against Ola and Uber' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi compared against Ola and Uber' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'NK Cab & Taxi vs Ola vs Uber — Straight-Talk Comparison',
     description: 'Flat fares, zero surge, vetted drivers. Discover why riders move away from Ola and Uber.',
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/kolkata-cab-vs-ola-uber/` },
   other: {
-    thumbnail: `${BUSINESS.domain}/herobanner.webp`,
+    thumbnail: HERO_BANNER_IMAGES.default.url,
   },
+  // Yield Kolkata city app-cab comparison targeting to kolkatacabservice.com
+  robots: { index: false, follow: true },
 };
 
 const features = [

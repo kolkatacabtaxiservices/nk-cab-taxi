@@ -19,7 +19,7 @@ import { getPopularRoutes } from '@/lib/routeData';
 import {
   generateFaqSchema,
   generatePopularRoutesItemListSchema, generateHomePageMetadata, generateSpeakableSchema,
-  generateOfferCatalogSchema, generateOperationsDatasetSchema,
+  generateOfferCatalogSchema, generateOperationsDatasetSchema, HERO_BANNER_IMAGES,
 } from '@/lib/seo';
 
 const GoogleMapEmbed = nextDynamic(() => import('@/components/GoogleMapEmbed'), {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   ...generateHomePageMetadata(),
   other: {
     'format-detection': 'telephone=yes',
-    'thumbnail': `${BUSINESS.domain}/herobanner.webp`,
+    'thumbnail': HERO_BANNER_IMAGES.default.url,
     'geo.region': 'IN-WB',
     'geo.placename': 'Kolkata, West Bengal, India',
     'geo.position': '22.5726;88.3639',
@@ -155,15 +155,15 @@ export default async function HomePage() {
             <div className="text-white animate-slideUp">
               <div className="nk-mono inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-[#fcd34d] mb-5 border border-[#f59e0b]/40 px-3 py-1.5 rounded">
                 <span className="w-1.5 h-1.5 bg-[#f59e0b] animate-pulse" />
-                One-way drop specialist · 4.8★ Google rated since 2019
+                One-way &amp; outstation cab specialist · East India since 2019
               </div>
 
               <h1 className="nk-display text-4xl sm:text-5xl lg:text-[4.1rem] leading-[1.04] mb-5">
-                Best cab &amp; taxi service in <span className="italic text-gradient-light">Kolkata</span> — one-way, airport &amp; local.
+                Outstation &amp; one-way cab service across <span className="italic text-gradient-light">East India</span>.
               </h1>
 
               <p className="text-white/75 text-base sm:text-lg leading-relaxed mb-7 max-w-xl">
-                Pay only for your direction with zero return fare, zero rain or festival surge, and 24/7 CCU airport, Howrah &amp; Sealdah station pickups. Police-verified drivers and clean AC Sedans, Ertigas &amp; Innovas confirmed in two minutes.
+                Pay only for your direction with zero return fare and zero festival or monsoon surge across West Bengal, Jharkhand, Odisha, Bihar &amp; UP. Police-verified highway chauffeurs and clean AC Sedans, Ertigas &amp; Innovas confirmed in two minutes.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 mb-7">

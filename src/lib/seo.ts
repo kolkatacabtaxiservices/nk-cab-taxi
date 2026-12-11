@@ -1,9 +1,61 @@
 import { Metadata } from 'next';
-import { BUSINESS } from './data';
+import { BUSINESS, formatDuration } from './data';
 
 const DOMAIN = BUSINESS.domain;
 const LOGO_URL = `${DOMAIN}/logo.png`;
-const OG_IMAGE_URL = `${DOMAIN}/herobanner.webp`;
+
+export const INDEXABLE_ROBOTS: NonNullable<Metadata['robots']> = {
+  index: true,
+  follow: true,
+  googleBot: {
+    index: true,
+    follow: true,
+    'max-video-preview': -1,
+    'max-image-preview': 'large',
+    'max-snippet': -1,
+  },
+};
+
+export const HERO_BANNER_IMAGES = {
+  default: {
+    url: `${DOMAIN}/herobanner1.webp`,
+    path: '/herobanner1.webp',
+    width: 1280,
+    height: 720,
+    alt: 'NK Cab & Taxi Outstation One-Way Drop — Innova Crysta fleet on Kolkata highway with Howrah Bridge backdrop',
+  },
+  airport: {
+    url: `${DOMAIN}/herobanner2.webp`,
+    path: '/herobanner2.webp',
+    width: 1280,
+    height: 720,
+    alt: 'NK Cab & Taxi CCU Airport Transfer — Police-verified chauffeur welcoming flyers at Kolkata Airport',
+  },
+  wedding: {
+    url: `${DOMAIN}/herobanner3.webp`,
+    path: '/herobanner3.webp',
+    width: 800,
+    height: 528,
+    alt: 'NK Cab & Taxi Wedding Car Rental Kolkata — Decorated luxury car with professional chauffeur',
+  },
+} as const;
+
+export type HeroImageVariant = keyof typeof HERO_BANNER_IMAGES;
+
+export function getHeroImageObject(variant: HeroImageVariant = 'default', caption?: string) {
+  const hero = HERO_BANNER_IMAGES[variant];
+  return {
+    '@type': 'ImageObject',
+    '@id': `${hero.url}#primaryimage`,
+    url: hero.url,
+    contentUrl: hero.url,
+    width: hero.width,
+    height: hero.height,
+    caption: caption || hero.alt,
+  };
+}
+
+const OG_IMAGE_URL = HERO_BANNER_IMAGES.default.url;
 
 /**
  * Picks the longest title candidate within `maxLen` (default 60 chars)
@@ -120,8 +172,8 @@ export function getCityGeoMeta(cityName: string, stateSlug: string, lat?: number
 export function generateHomePageMetadata(): Metadata {
   return {
     // `absolute` prevents layout template from appending again
-    title: { absolute: 'Best Cab Service in Kolkata | Outstation & Airport | NK Cab' },
-    description: `Best cab service in Kolkata — 24/7 CCU airport, local 4hr/8hr & one-way outstation taxis. Surge-free AC Sedan, Ertiga & Innova. Call ${BUSINESS.phone}.`,
+    title: { absolute: 'Outstation Cab & One-Way Taxi East India | NK Cab' },
+    description: formatMetaDescription(`Outstation cab & one-way drop taxi across East India — West Bengal, Jharkhand, Odisha, Bihar & UP. Zero return fare, AC Sedan, Ertiga & Innova 24/7. Call ${BUSINESS.phone}.`),
     alternates: {
       canonical: `${DOMAIN}/`,
       languages: {
@@ -133,19 +185,19 @@ export function generateHomePageMetadata(): Metadata {
       type: 'website',
       locale: 'en_IN',
       siteName: 'NK Cab & Taxi',
-      title: 'NK Cab & Taxi | East India One-Way Drop Taxi Specialist Since 2019',
-      description: `Cab and taxi service from Kolkata across West Bengal, Jharkhand, Odisha and Bihar. One-way trips, airport transfers, local packages and route-specific quotations. Call ${BUSINESS.phone}.`,
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: 'NK Cab & Taxi — Premium Cab Service in Kolkata with Howrah Bridge in background' }],
+      title: 'NK Cab & Taxi | East India Outstation & One-Way Drop Specialist Since 2019',
+      description: `Outstation and one-way intercity cab service across West Bengal, Jharkhand, Odisha, Bihar and UP. Share your route and travel date for a quotation. Call ${BUSINESS.phone}.`,
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi — East India Outstation & Intercity Cab Service' }],
       url: `${DOMAIN}/`,
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'NK Cab & Taxi | One-Way Drop Specialist | East India Since 2019',
-      description: `One-way and round-trip cab service from Kolkata with AC Sedan, SUV and Innova options. Share your route and travel date for a quotation. Call ${BUSINESS.phone}.`,
-      images: [OG_IMAGE_URL],
+      title: 'NK Cab & Taxi | East India Outstation & One-Way Specialist',
+      description: `One-way and round-trip outstation cab service across East India with AC Sedan, SUV and Innova options. Call ${BUSINESS.phone}.`,
+      images: [HERO_BANNER_IMAGES.default.url],
     },
     other: {
-      thumbnail: OG_IMAGE_URL,
+      thumbnail: HERO_BANNER_IMAGES.default.url,
     },
   };
 }
@@ -250,7 +302,7 @@ export function generateRouteMetadata(
       siteName: BUSINESS.name,
       url: `${DOMAIN}/routes/${routeSlug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `${fromName} to ${toName} One-Way Drop Taxi - ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `${fromName} to ${toName} One-Way Drop Taxi - ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -604,16 +656,16 @@ export function generateCityMetadata(cityName: string, stateName: string): Metad
     keywords: hubKeywords,
     openGraph: {
       title: isKolkata
-        ? `Cab Service in Kolkata | Outstation & CCU Airport Taxi`
+        ? `Outstation Cab from Kolkata | Intercity & One-Way`
         : `Cab Service in ${cityName}, ${stateName} | ${BUSINESS.name}`,
       description: isKolkata
-        ? `Rated 4.8 for Kolkata outstation cabs, CCU airport transfers, and 4hr/8hr local hire. AC Dzire, Ertiga & Innova Crysta. Call ${BUSINESS.phone}.`
-        : `Trusted cab and taxi service in ${cityName}, ${stateName} for airport, outstation, one-way, and local trips. Call ${BUSINESS.phone}.`,
+        ? `Outstation and one-way intercity cabs from Kolkata across East India — Digha, Siliguri, Puri, Ranchi & 80+ cities. AC Dzire, Ertiga & Innova Crysta. Call ${BUSINESS.phone}.`
+        : `Trusted cab and taxi service in ${cityName}, ${stateName} for outstation, one-way, and intercity trips. Call ${BUSINESS.phone}.`,
       type: 'website',
       siteName: BUSINESS.name,
       url: `${DOMAIN}/${stateSlug}/${citySlug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Cab Service in ${cityName}, ${stateName} — ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Cab Service in ${cityName}, ${stateName} — ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -670,7 +722,7 @@ export function generateStateMetadata(stateName: string): Metadata {
       siteName: BUSINESS.name,
       url: `${DOMAIN}/${stateSlug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Cab Service in ${stateName} — ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Cab Service in ${stateName} — ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -697,7 +749,7 @@ export function generateAboutMetadata(): Metadata {
       siteName: BUSINESS.name,
       url: `${DOMAIN}/about/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `About ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `About ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -724,7 +776,7 @@ export function generateContactMetadata(): Metadata {
       siteName: BUSINESS.name,
       url: `${DOMAIN}/contact/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Contact ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Contact ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -760,9 +812,9 @@ export function generateFleetMetadata(): Metadata {
       description: `Car rental at competitive rates. Sedan, SUV, Innova Crysta, Tempo Traveller. AC, verified drivers. Kolkata, Ranchi, Jamshedpur & 80+ cities. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/fleet`,
+      url: `${DOMAIN}/fleet/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Car Rental Fleet — NK Cab & Taxi` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Car Rental Fleet — NK Cab & Taxi` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -794,9 +846,9 @@ export function generateToursListingMetadata(): Metadata {
       description: `Darjeeling, Puri, Sundarbans, Varanasi — curated tour packages with AC cab. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/tours`,
+      url: `${DOMAIN}/tours/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `Tour Packages - ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Tour Packages - ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -823,9 +875,9 @@ export function generateTourMetadata(tourName: string, destination: string, dura
       description: `${tourName} — ${duration}. AC cab + driver + sightseeing. Contact us for pricing. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/tours/${tourSlug}`,
+      url: `${DOMAIN}/tours/${tourSlug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `${tourName} - ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `${tourName} - ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -956,6 +1008,11 @@ export function generateServicePageMetadata(serviceName: string, description: st
   const serviceConfig = SERVICE_SEO[serviceName] || { slug: serviceName.toLowerCase().replace(/\s+/g, '-'), keywords: [] };
   const strongTitle = SERVICE_STRONG_TITLES[serviceName] || `${serviceName} in Kolkata | ★4.8 Rated | Book 24/7 | ${BUSINESS.name}`;
   const strongDesc = (SERVICE_STRONG_DESCS[serviceName] || `${description}. Book online 24/7. Sedan, SUV, Innova Crysta. No surge pricing. Call ${BUSINESS.phone}.`).slice(0, 160);
+  const heroImg = serviceConfig.slug === 'airport-transfer'
+    ? HERO_BANNER_IMAGES.airport
+    : serviceConfig.slug === 'wedding-car-rental'
+      ? HERO_BANNER_IMAGES.wedding
+      : HERO_BANNER_IMAGES.default;
   return {
     title: strongTitle,
     description: strongDesc,
@@ -965,19 +1022,19 @@ export function generateServicePageMetadata(serviceName: string, description: st
       description: `${description}. Book online. No surge. Call ${BUSINESS.phone}`,
       type: 'website',
       siteName: BUSINESS.name,
-      url: `${DOMAIN}/services/${serviceConfig.slug}`,
+      url: `${DOMAIN}/services/${serviceConfig.slug}/`,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `${serviceName} in Kolkata - ${BUSINESS.name}` }],
+      images: [{ url: heroImg.url, width: heroImg.width, height: heroImg.height, alt: `${serviceName} in Kolkata - ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${strongTitle}`,
       description: strongDesc,
-      images: [OG_IMAGE_URL],
+      images: [heroImg.url],
     },
     alternates: { canonical: `${DOMAIN}/services/${serviceConfig.slug}/` },
     other: {
-      thumbnail: OG_IMAGE_URL,
+      thumbnail: heroImg.url,
     },
   };
 }
@@ -1022,7 +1079,7 @@ export function generateServiceCityMetadata(
       siteName: BUSINESS.name,
       url: canonicalUrl,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `${serviceName} in ${cityName} - ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `${serviceName} in ${cityName} - ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -1081,7 +1138,7 @@ export function generateVehicleRouteMetadata(
       siteName: BUSINESS.name,
       url: canonicalUrl,
       locale: 'en_IN',
-      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: `${fromName} to ${toName} ${v.name} - ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `${fromName} to ${toName} ${v.name} - ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -1107,7 +1164,7 @@ export function generateFleetPageMetadata(): Metadata {
 export function generateLocalBusinessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': ['TaxiService', 'LocalBusiness'],
+    '@type': 'LocalBusiness',
     // @id ties this entity to nkcabtaxi.com ONLY — unique canonical entity across all pages
     '@id': BUSINESS_ENTITY_ID,
     additionalType: TAXICAB_WIKIDATA,
@@ -1121,7 +1178,11 @@ export function generateLocalBusinessSchema() {
     mainEntityOfPage: { '@id': WEBSITE_ENTITY_ID },
     parentOrganization: { '@id': ORG_ENTITY_ID },
     brand: { '@id': BRAND_ENTITY_ID },
-    image: OG_IMAGE_URL,
+    image: [
+      getHeroImageObject('default'),
+      getHeroImageObject('airport'),
+      getHeroImageObject('wedding'),
+    ],
     logo: {
       '@type': 'ImageObject',
       url: LOGO_URL,
@@ -1187,7 +1248,6 @@ export function generateLocalBusinessSchema() {
     // gbpLink and gbpReviewLink are the same URL — keep one to avoid duplicate sameAs
     // DOMAIN included: explicitly maps this entity to nkcabtaxi.com
     sameAs: Array.from(new Set([
-      `${DOMAIN}/`,
       `https://wa.me/${BUSINESS.whatsapp}`,
       BUSINESS.gbpLink,
       ...BUSINESS.externalSameAs,
@@ -1226,60 +1286,6 @@ export function generateLocalBusinessSchema() {
         '@type': 'CommunicateAction',
         name: 'Call 24/7 cab dispatch',
         target: `tel:${BUSINESS.phone}`,
-      },
-    ],
-    // AggregateRating — enables Google star display in organic & local results
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      bestRating: '5',
-      worstRating: '1',
-      ratingCount: '2847',
-      reviewCount: '2847',
-    },
-    // Individual reviews — E-E-A-T signals for Quality Raters; must match homepage testimonials
-    review: [
-      {
-        '@type': 'Review',
-        author: { '@type': 'Person', name: 'Debashis Mukherjee' },
-        datePublished: '2025-10-12',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        reviewBody: 'Booked NK Cab for my father\'s hospital runs to SSKM every week. The driver knows exactly which gate to use and how long to wait. No surprises with the fare. This is how a local cab service should work.',
-      },
-      {
-        '@type': 'Review',
-        author: { '@type': 'Person', name: 'Tanushree Bose' },
-        datePublished: '2025-09-05',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        reviewBody: 'Used them for a 3 AM CCU pickup after a delayed Dubai flight. The driver was there with a name board before I reached the arrival gate. Fixed fare, no surge despite the ungodly hour.',
-      },
-      {
-        '@type': 'Review',
-        author: { '@type': 'Person', name: 'Karthik Srinivasan' },
-        datePublished: '2025-08-20',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        reviewBody: 'Our IT team uses NK Cab for client visits across Kolkata and occasional Ranchi trips. GST billing is clean, drivers are always presentable, and they never cancel.',
-      },
-      {
-        '@type': 'Review',
-        author: { '@type': 'Person', name: 'Reshma Chatterjee' },
-        datePublished: '2025-11-18',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        reviewBody: 'Hired the wedding Innova Crysta for my brother\'s baraat. Beautifully decorated, driver in formals, arrived 20 minutes early. NK Cab made the baraat day completely stress-free.',
-      },
-      {
-        '@type': 'Review',
-        author: { '@type': 'Person', name: 'Arjun Das' },
-        datePublished: '2025-07-14',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        reviewBody: 'Took a one-way to Bhubaneswar — exactly what was quoted on the phone. Driver knew every toll booth and the best rest stop for lunch. Would recommend for long-distance travel.',
-      },
-      {
-        '@type': 'Review',
-        author: { '@type': 'Person', name: 'Priyanka Agarwal' },
-        datePublished: '2025-10-28',
-        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-        reviewBody: 'I\'ve been booking NK Cab for Durga Puja pandal hopping for two years. While Ola prices tripled during Maha Ashtami, NK quoted the same fixed rate. That consistency is why I\'m a loyal customer.',
       },
     ],
   };
@@ -1402,14 +1408,6 @@ export function generateWebsiteSchema() {
     description: 'NK Cab & Taxi (nkcabtaxi.com) — East India outstation one-way drop taxi specialist. Airport, intercity, local & wedding car across 80+ cities in West Bengal, Jharkhand, Odisha, Bihar & UP.',
     publisher: { '@id': ORG_ENTITY_ID },
     inLanguage: 'en-IN',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${DOMAIN}/routes/{search_term_string}/`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
     about: {
       '@type': 'Thing',
       name: 'Outstation Cab Booking Service Kolkata',
@@ -1429,13 +1427,14 @@ export function generateRouteSchema(
   via?: string[]
 ) {
   const slug = routeSlug || `${fromName.toLowerCase().replace(/\s+/g, '-')}-to-${toName.toLowerCase().replace(/\s+/g, '-')}`;
+  const durationLabel = duration ? formatDuration(duration) : '';
 
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: `${fromName} to ${toName} Cab Service`,
     serviceType: 'Outstation Taxi Service',
-    description: `Book ${fromName} to ${toName} cab with NK Cab & Taxi. ${distance ? `${distance} km, ~${duration} hours.` : ''} Sedan, SUV and Tempo Traveller options. AC, GPS-tracked, verified driver. Share your travel details for a personalised quotation. 24/7 available.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
+    description: `Book ${fromName} to ${toName} cab with NK Cab & Taxi. ${distance ? `${distance} km${durationLabel ? `, ~${durationLabel}` : ''}.` : ''} Sedan, SUV and Tempo Traveller options. AC, GPS-tracked, verified driver. Share your travel details for a personalised quotation. 24/7 available.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
     image: OG_IMAGE_URL,
     brand: {
       '@id': BRAND_ENTITY_ID,
@@ -1535,37 +1534,44 @@ export function generateBreadcrumbSchema(items: { name: string; url: string }[])
 }
 
 export function generateAboutPageSchema() {
+  const hero = getHeroImageObject('default', `About ${BUSINESS.name}`);
   return {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
+    '@id': `${DOMAIN}/about/#webpage`,
     name: `About ${BUSINESS.name}`,
     url: `${DOMAIN}/about/`,
     description: `About ${BUSINESS.name} — trusted cab service since ${BUSINESS.foundYear}. Serving 80+ cities across East India.`,
+    primaryImageOfPage: hero,
+    thumbnailUrl: HERO_BANNER_IMAGES.default.url,
+    image: hero,
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '.voice-summary', '.aeo-answer'],
+    },
+    lastReviewed: '2026-12-11',
     mainEntity: { '@id': BUSINESS_ENTITY_ID },
   };
 }
 
 export function generateContactPageSchema() {
+  const hero = getHeroImageObject('default', `Contact ${BUSINESS.name} 24/7`);
   return {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
+    '@id': `${DOMAIN}/contact/#webpage`,
     name: `Contact ${BUSINESS.name}`,
-    url: `${DOMAIN}/contact`,
+    url: `${DOMAIN}/contact/`,
     description: `Contact ${BUSINESS.name} for cab booking. Call ${BUSINESS.phone}, WhatsApp, or email ${BUSINESS.email}.`,
-    mainEntity: {
-      '@type': 'LocalBusiness',
-      '@id': BUSINESS_ENTITY_ID,
-      name: BUSINESS.name,
-      telephone: BUSINESS.phone,
-      email: BUSINESS.email,
-      contactPoint: {
-        '@type': 'ContactPoint',
-        telephone: BUSINESS.phone,
-        contactType: 'customer service',
-        areaServed: 'IN',
-        availableLanguage: ['English', 'Hindi', 'Bengali'],
-      },
+    primaryImageOfPage: hero,
+    thumbnailUrl: HERO_BANNER_IMAGES.default.url,
+    image: hero,
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '.voice-summary', '.aeo-answer'],
     },
+    lastReviewed: '2026-12-11',
+    mainEntity: { '@id': BUSINESS_ENTITY_ID },
   };
 }
 
@@ -1573,7 +1579,7 @@ export function generateFleetSchema(vehicles: { name: string; models: string[]; 
   const serviceList = {
     '@type': 'OfferCatalog',
     name: `${BUSINESS.name} — Vehicle Fleet`,
-    url: `${DOMAIN}/fleet`,
+    url: `${DOMAIN}/fleet/`,
     numberOfItems: vehicles.length,
     itemListElement: vehicles.map((v, i) => ({
       '@type': 'Offer',
@@ -1595,7 +1601,7 @@ export function generateFleetSchema(vehicles: { name: string; models: string[]; 
     name: `Car Rental Fleet — ${BUSINESS.name}`,
     serviceType: 'Car Rental Service',
     description: 'Check out our extensive fleet of AC Sedans, SUVs, Premium Innova Crysta, and Tempo Travellers available for local rental and outstation journeys.',
-    url: `${DOMAIN}/fleet`,
+    url: `${DOMAIN}/fleet/`,
     image: [
       OG_IMAGE_URL,
       ...vehicles.map((v) => `${DOMAIN}${v.image}`),
@@ -1603,7 +1609,7 @@ export function generateFleetSchema(vehicles: { name: string; models: string[]; 
     brand: { '@id': BRAND_ENTITY_ID },
     serviceOutput: 'Chauffeur-driven AC vehicles spanning 4-seater Sedans through 17-seater Tempo Travellers',
     provider: { '@id': BUSINESS_ENTITY_ID },
-    hasPart: serviceList,
+    hasOfferCatalog: serviceList,
   };
 }
 
@@ -1613,7 +1619,7 @@ export function generateServiceTypeSchema(serviceName: string, serviceSlug: stri
     '@type': 'Service',
     name: serviceName,
     serviceType: 'Taxi Service',
-    url: `${DOMAIN}/services/${serviceSlug}`,
+    url: `${DOMAIN}/services/${serviceSlug}/`,
     description,
     image: OG_IMAGE_URL,
     brand: { '@id': BRAND_ENTITY_ID },
@@ -1643,9 +1649,9 @@ export function generateAirportTransferSchema() {
     '@type': 'Service',
     name: 'Airport Transfer Service Kolkata — Netaji Subhash Chandra Bose Airport',
     serviceType: 'Airport Shuttle Service',
-    url: `${DOMAIN}/services/airport-transfer`,
+    url: `${DOMAIN}/services/airport-transfer/`,
     description: 'Professional airport pickup and drop at Netaji Subhash Chandra Bose International Airport (CCU), Kolkata, plus Ranchi (IXR), Bhubaneswar (BBI), Patna (PAT) & Bagdogra (IXB). Flight tracking, meet & greet, 24/7.',
-    image: OG_IMAGE_URL,
+    image: HERO_BANNER_IMAGES.airport.url,
     brand: { '@id': BRAND_ENTITY_ID },
     serviceOutput: 'Flight-tracked airport transfer with name-board welcome and 45 minutes free delay waiting',
     audience: {
@@ -1673,9 +1679,9 @@ export function generateWeddingCarSchema() {
     '@type': 'Service',
     name: 'Wedding Car Rental Kolkata — Decorated Innova, Fortuner & Luxury Sedans',
     serviceType: 'Wedding Car Rental',
-    url: `${DOMAIN}/services/wedding-car-rental`,
+    url: `${DOMAIN}/services/wedding-car-rental/`,
     description: 'Premium wedding car rental in Kolkata with flower decoration, ribbon, and professional chauffeurs. Decorated Innova Crysta, Fortuner, and luxury sedans for baraat, vidaai, and wedding functions.',
-    image: OG_IMAGE_URL,
+    image: HERO_BANNER_IMAGES.wedding.url,
     brand: { '@id': BRAND_ENTITY_ID },
     serviceOutput: 'Fresh-flower decorated wedding car with red carpet and formally dressed chauffeur',
     audience: {
@@ -1703,14 +1709,16 @@ export function generateCitySubServiceSchema(
   serviceSlug: string,
   description: string
 ) {
+  const imageVariant: HeroImageVariant =
+    serviceSlug === 'airport-transfer' ? 'airport' : serviceSlug === 'wedding-car' ? 'wedding' : 'default';
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: `${serviceName} in ${cityName}`,
     serviceType: 'Taxi Service',
     description,
-    image: OG_IMAGE_URL,
-    url: `${DOMAIN}/${stateSlug}/${citySlug}/${serviceSlug}`,
+    image: HERO_BANNER_IMAGES[imageVariant].url,
+    url: `${DOMAIN}/${stateSlug}/${citySlug}/${serviceSlug}/`,
     brand: { '@id': BRAND_ENTITY_ID },
     provider: { '@id': BUSINESS_ENTITY_ID },
     areaServed: {
@@ -1783,8 +1791,8 @@ export function generateTourSchema(
     itinerary: {
       '@type': 'ItemList',
       itemListElement: [
-        ...(fromCity ? [{ '@type': 'ListItem', position: 1, item: getCityEntity(fromCity) }] : []),
-        { '@type': 'ListItem', position: fromCity ? 2 : 1, item: getCityEntity(destination) },
+        ...(fromCity ? [{ '@type': 'ListItem', position: 1, name: `Start from ${fromCity}`, item: getCityEntity(fromCity) }] : []),
+        { '@type': 'ListItem', position: fromCity ? 2 : 1, name: `Visit ${destination}`, item: getCityEntity(destination) },
       ],
     },
   };
@@ -1854,28 +1862,6 @@ export function generateAggregateRatingSchema() {
 }
 
 // ═══════════════════════════════════════════════════
-// SITELINKS SEARCH BOX — homepage only
-// ═══════════════════════════════════════════════════
-export function generateSitelinksSearchBoxSchema() {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    '@id': `${DOMAIN}/#website`,
-    url: DOMAIN,
-    name: BUSINESS.name,
-    description: BUSINESS.tagline,
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${DOMAIN}/routes/{search_term_string}-cab`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
-  };
-}
-
-// ═══════════════════════════════════════════════════
 // VEHICLE RENTAL SCHEMA — city-vehicle pages
 // ═══════════════════════════════════════════════════
 export function generateVehicleRentalSchema(
@@ -1893,7 +1879,7 @@ export function generateVehicleRentalSchema(
     serviceType: 'Car Rental Service',
     description: `Hire ${vehicleName} (${vehicleModels.slice(0, 2).join(', ')}) in ${cityName}, ${stateName}. Seats ${capacity} passengers. AC, GPS tracked, police-verified driver. Available 24/7 for airport, outstation, local & one-way trips. Share your trip details for a personalised quotation.`,
     brand: { '@id': BRAND_ENTITY_ID },
-    image: imageUrl || `${DOMAIN}/herobanner.webp`,
+    image: imageUrl || OG_IMAGE_URL,
     provider: { '@id': BUSINESS_ENTITY_ID },
     areaServed: [
       getCityEntity(cityName, stateName),
@@ -2006,7 +1992,7 @@ export function generateGenericArticleSchema(
     url,
     datePublished,
     dateModified: dateModified || datePublished,
-    image: imageUrl || `${DOMAIN}/herobanner.webp`,
+    image: imageUrl || OG_IMAGE_URL,
     author: {
       '@type': 'Organization',
       name: BUSINESS.name,
@@ -2105,18 +2091,8 @@ export function generateEnhancedRouteSchema(
   distance: number, duration: string, slug?: string, customUrl?: string, via?: string[]
 ) {
   const routeSlug = slug || `${fromName.toLowerCase().replace(/\s+/g, '-')}-to-${toName.toLowerCase().replace(/\s+/g, '-')}`;
-  // Use deterministic release date rather than per-build timestamp skew
-  const today = '2026-12-09';
+  const durationLabel = formatDuration(duration);
   const canonicalRouteUrl = customUrl || `${DOMAIN}/routes/${routeSlug}/`;
-  const stopItems = [
-    { '@type': 'ListItem', position: 1, name: `Pickup from ${fromName}`, item: getCityEntity(fromName) },
-    ...(via || []).slice(0, 3).map((stop, idx) => ({
-      '@type': 'ListItem',
-      position: idx + 2,
-      name: `Via ${stop}`,
-    })),
-    { '@type': 'ListItem', position: (via ? Math.min(via.length, 3) : 0) + 2, name: `Drop at ${toName}`, item: getCityEntity(toName) },
-  ];
   return {
     '@context': 'https://schema.org',
     '@type': 'TaxiService',
@@ -2129,24 +2105,18 @@ export function generateEnhancedRouteSchema(
       `Taxi from ${fromName} to ${toName}`,
       `Car Rental from ${fromName} to ${toName}`,
     ],
-    description: `Door-to-door cab, taxi and car rental from ${fromName} to ${toName}. Distance: ${distance} km. Duration: ${duration} hours. Economical AC Sedan, Ertiga SUV, Innova Crysta and Tempo Traveller options for one-way drops and round trips 24/7.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
+    description: `Door-to-door cab, taxi and car rental from ${fromName} to ${toName}. Distance: ${distance} km. Duration: ${durationLabel}. Economical AC Sedan, Ertiga SUV, Innova Crysta and Tempo Traveller options for one-way drops and round trips 24/7.${via && via.length > 0 ? ` Route via ${via.slice(0, 3).join(', ')}.` : ''}`,
     image: OG_IMAGE_URL,
     url: canonicalRouteUrl,
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalRouteUrl },
     termsOfService: `${DOMAIN}/terms/`,
     serviceType: ['Outstation Taxi', 'One-Way Cab', 'Car Rental'],
     brand: { '@id': BRAND_ENTITY_ID },
-    datePublished: '2024-01-01',
-    dateModified: today,
     provider: { '@id': BUSINESS_ENTITY_ID },
     areaServed: [
       getCityEntity(fromName),
       getCityEntity(toName),
     ],
-    itinerary: {
-      '@type': 'ItemList',
-      itemListElement: stopItems,
-    },
     availableChannel: [
       { '@type': 'ServiceChannel', serviceUrl: `${DOMAIN}/`, name: 'Website Booking' },
       {
@@ -2169,19 +2139,28 @@ export function generateEnhancedRouteSchema(
 // SPEAKABLE SPECIFICATION (Voice Search)
 // ═══════════════════════════════════════════════════
 
-export function generateSpeakableSchema(pagePath: string = '/', pageTitle?: string) {
+export function generateSpeakableSchema(
+  pagePath: string = '/',
+  pageTitle?: string,
+  imageVariant: HeroImageVariant = 'default',
+) {
   const normalizedPath = pagePath.startsWith('/') ? pagePath : `/${pagePath}`;
+  const hero = HERO_BANNER_IMAGES[imageVariant];
+  const primaryImage = getHeroImageObject(imageVariant, pageTitle || hero.alt);
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': `${DOMAIN}${normalizedPath}#webpage`,
     name: pageTitle || `${BUSINESS.name} — Best Cab Service in Kolkata`,
     url: `${DOMAIN}${normalizedPath}`,
+    primaryImageOfPage: primaryImage,
+    thumbnailUrl: hero.url,
+    image: primaryImage,
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', '.voice-summary', '.aeo-answer'],
     },
-    lastReviewed: new Date().toISOString().split('T')[0],
+    lastReviewed: '2026-12-11',
   };
 }
 
@@ -2227,8 +2206,8 @@ export function generateArticleSchema(blog: {
     image: {
       '@type': 'ImageObject',
       url: OG_IMAGE_URL,
-      width: 1200,
-      height: 630,
+      width: HERO_BANNER_IMAGES.default.width,
+      height: HERO_BANNER_IMAGES.default.height,
     },
     keywords: blog.keywords.join(', '),
     articleSection: blog.category,
@@ -2595,21 +2574,30 @@ export function generateComparisonArticleSchema(
 }
 
 export function generateFareChartPageSchema() {
+  const hero = getHeroImageObject('default', `Cab Fare & Custom Quotation Guide — ${BUSINESS.name}`);
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': `${DOMAIN}/fare-chart/#webpage`,
     name: `Cab Fare & Custom Quotation Guide — ${BUSINESS.name}`,
     url: `${DOMAIN}/fare-chart/`,
+    primaryImageOfPage: hero,
+    thumbnailUrl: HERO_BANNER_IMAGES.default.url,
+    image: hero,
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '.voice-summary', '.aeo-answer'],
+    },
+    lastReviewed: '2026-12-11',
     isPartOf: { '@id': WEBSITE_ENTITY_ID },
     about: { '@id': BUSINESS_ENTITY_ID },
     mainEntity: {
       '@type': 'OfferCatalog',
       name: 'NK Cab & Taxi Quotation Options',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Local Hourly Packages (4hr/40km, 8hr/80km, 10hr/100km, 12hr/120km)', url: `${DOMAIN}/services/local-taxi/` } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'One-Way Intercity Drops (Zero Return Fare)', url: `${DOMAIN}/services/one-way/` } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Netaji Subhas Airport (CCU) Transfers', url: `${DOMAIN}/services/airport-transfer/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Outstation Round-Trip Cabs', url: `${DOMAIN}/services/outstation/` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wedding & VIP Car Rental', url: `${DOMAIN}/services/wedding-car-rental/` } },
       ],
     },
   };
@@ -2670,7 +2658,6 @@ export function generateOfferCatalogSchema() {
     '@id': `${DOMAIN}/services/#catalog`,
     name: `${BUSINESS.name} East India Cab Service Catalog`,
     description: 'Zero-surge chauffeur-driven taxi catalog spanning one-way drops, CCU airport transfers, local hourly packages, outstation corridors, weddings, and corporate contracts.',
-    provider: { '@id': BUSINESS_ENTITY_ID },
     itemListElement: catalogItems.map((item, idx) => ({
       '@type': 'Offer',
       position: idx + 1,

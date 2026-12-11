@@ -11,7 +11,7 @@ import AioKeyTakeaways from '@/components/AioKeyTakeaways';
 import { BUSINESS } from '@/lib/data';
 import { getGuidesForService } from '@/lib/topicalClusters';
 import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
-import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { Building, Phone, CheckCircle, FileText } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -29,13 +29,15 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/corporate-car-rental/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `B2B Car Rental Service Kolkata — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `B2B Car Rental Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Corporate Car Rental Kolkata | GST Invoice`,
     description: `Business cab service in Kolkata. GST invoices, monthly contracts, IT park coverage. Get a quote: ${BUSINESS.phone}`,
+    images: [HERO_BANNER_IMAGES.default.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 export default function CorporatePage() {
@@ -63,9 +65,9 @@ export default function CorporatePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateServiceTypeSchema('Corporate Car Rental Kolkata', 'corporate-car-rental', 'Corporate cab and car rental service in Kolkata with GST invoice, monthly packages, employee transport, and executive vehicle rental.')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
-        { name: 'Corporate Car Rental', url: `${BUSINESS.domain}/services/corporate-car-rental` }
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Services', url: `${BUSINESS.domain}/services/` },
+        { name: 'Corporate Car Rental', url: `${BUSINESS.domain}/services/corporate-car-rental/` }
       ])) }} />
 
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">

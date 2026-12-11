@@ -3,14 +3,14 @@ import { Phone, Mail, MapPin } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: `How ${BUSINESS.name} collects, protects, and uses passenger contact and booking details for cab reservations across Kolkata and East India.`,
-  robots: { index: true, follow: true },
+  robots: INDEXABLE_ROBOTS,
   openGraph: {
     title: `Privacy Policy | ${BUSINESS.name}`,
     description: `How ${BUSINESS.name} protects passenger booking details across Kolkata and East India.`,
@@ -18,17 +18,17 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/privacy-policy/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Privacy Policy — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Privacy Policy — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Privacy Policy | ${BUSINESS.name}`,
     description: `How ${BUSINESS.name} handles booking data safely.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/privacy-policy/` },
   other: {
-    thumbnail: `${BUSINESS.domain}/herobanner.webp`,
+    thumbnail: HERO_BANNER_IMAGES.default.url,
   },
 };
 
@@ -110,8 +110,8 @@ export default function PrivacyPolicyPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             generateBreadcrumbSchema([
-              { name: 'Home', url: BUSINESS.domain },
-              { name: 'Privacy Policy', url: `${BUSINESS.domain}/privacy-policy` },
+              { name: 'Home', url: `${BUSINESS.domain}/` },
+              { name: 'Privacy Policy', url: `${BUSINESS.domain}/privacy-policy/` },
             ])
           ),
         }}

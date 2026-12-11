@@ -7,7 +7,7 @@
   "url": "https://www.nkcabtaxi.com/facts.json",
   "mainEntityOfPage": "https://www.nkcabtaxi.com/about/#editorial-standards",
   "version": "2026.12",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-11",
   "inLanguage": "en-IN",
   "isAccessibleForFree": true,
   "creator": {
@@ -233,10 +233,10 @@
       "id": "luxury",
       "name": "Luxury Car",
       "models": [
-        "Toyota Innova Crysta",
-        "Toyota Fortuner",
+        "BMW 5 Series",
         "Mercedes-Benz E-Class",
-        "BMW 5 Series"
+        "Toyota Innova Crysta",
+        "Toyota Fortuner"
       ],
       "passengerCapacity": 4,
       "luggageBags": 3,
@@ -283,7 +283,7 @@
         "Nalban Food Park",
         "City Centre Mall"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/salt-lake/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#salt-lake"
     },
     {
       "name": "New Town (Rajarhat)",
@@ -296,7 +296,7 @@
         "Mother's Wax Museum",
         "Aquatica Water Park"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/new-town/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#new-town"
     },
     {
       "name": "Howrah",
@@ -309,7 +309,7 @@
         "Belur Math",
         "Howrah Maidan"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/howrah/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#howrah"
     },
     {
       "name": "Park Street",
@@ -322,7 +322,7 @@
         "Indian Museum",
         "Maidan"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/park-street/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#park-street"
     },
     {
       "name": "Dum Dum (Airport Area)",
@@ -335,7 +335,7 @@
         "Jessore Road",
         "South Dum Dum"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/dum-dum/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#dum-dum"
     },
     {
       "name": "Ballygunge",
@@ -348,7 +348,7 @@
         "Forum Mall",
         "Deshapriya Park"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/ballygunge/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#ballygunge"
     },
     {
       "name": "Tollygunge",
@@ -361,7 +361,7 @@
         "Tollywood Studios",
         "Nalban Park"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/tollygunge/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#tollygunge"
     },
     {
       "name": "Barasat",
@@ -373,7 +373,7 @@
         "Dakshineswar Temple (nearby)",
         "Jessore Road"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/barasat/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#barasat"
     },
     {
       "name": "Behala",
@@ -386,7 +386,7 @@
         "Joka Metro",
         "James Long Sarani"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/behala/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#behala"
     },
     {
       "name": "Esplanade (BBD Bagh)",
@@ -399,7 +399,7 @@
         "General Post Office",
         "BBD Bagh"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/esplanade/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#esplanade"
     },
     {
       "name": "Gariahat",
@@ -412,7 +412,7 @@
         "Dhakuria Lake",
         "Lake Mall"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/gariahat/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#gariahat"
     },
     {
       "name": "Jadavpur",
@@ -425,7 +425,7 @@
         "Sulekha More",
         "Baghajatin"
       ],
-      "url": "https://www.nkcabtaxi.com/kolkata/jadavpur/"
+      "url": "https://www.nkcabtaxi.com/kolkata/#jadavpur"
     }
   ],
   "flagshipCorridors": [
@@ -433,7 +433,7 @@
       "from": "Kolkata",
       "to": "Siliguri",
       "distanceKm": 560,
-      "duration": "10-11",
+      "duration": "10-11 hrs",
       "via": [
         "NH 12",
         "Malda"
@@ -444,7 +444,7 @@
       "from": "Siliguri",
       "to": "Kolkata",
       "distanceKm": 560,
-      "duration": "10-11",
+      "duration": "10-11 hrs",
       "via": [
         "Malda",
         "NH 12"
@@ -455,7 +455,7 @@
       "from": "Kolkata",
       "to": "Darjeeling",
       "distanceKm": 600,
-      "duration": "11-12",
+      "duration": "11-12 hrs",
       "via": [
         "NH 12",
         "Siliguri"
@@ -466,7 +466,7 @@
       "from": "Kolkata",
       "to": "Durgapur",
       "distanceKm": 170,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 19"
       ],
@@ -476,7 +476,7 @@
       "from": "Durgapur",
       "to": "Kolkata",
       "distanceKm": 170,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 19"
       ],
@@ -486,7 +486,7 @@
       "from": "Kolkata",
       "to": "Asansol",
       "distanceKm": 210,
-      "duration": "4-5",
+      "duration": "4-5 hrs",
       "via": [
         "NH 19",
         "Durgapur"
@@ -497,7 +497,7 @@
       "from": "Kolkata",
       "to": "Digha",
       "distanceKm": 185,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 116B",
         "Kolaghat"
@@ -508,7 +508,7 @@
       "from": "Kolkata",
       "to": "Mandarmani",
       "distanceKm": 170,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 116B",
         "Kolaghat",
@@ -520,7 +520,7 @@
       "from": "Kolkata",
       "to": "Gangasagar",
       "distanceKm": 130,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "Diamond Harbour Road",
         "Kakdwip",
@@ -532,7 +532,7 @@
       "from": "Kolkata",
       "to": "Mayapur",
       "distanceKm": 130,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 12",
         "Krishnanagar"
@@ -543,7 +543,7 @@
       "from": "Siliguri",
       "to": "Darjeeling",
       "distanceKm": 70,
-      "duration": "2-3",
+      "duration": "2-3 hrs",
       "via": [
         "Kurseong",
         "NH 55"
@@ -554,7 +554,7 @@
       "from": "Durgapur",
       "to": "Asansol",
       "distanceKm": 50,
-      "duration": "1-2",
+      "duration": "1-2 hrs",
       "via": [
         "NH 19"
       ],
@@ -564,7 +564,7 @@
       "from": "Siliguri",
       "to": "Durgapur",
       "distanceKm": 475,
-      "duration": "9-10",
+      "duration": "9-10 hrs",
       "via": [
         "Malda",
         "Asansol"
@@ -575,7 +575,7 @@
       "from": "Durgapur",
       "to": "Siliguri",
       "distanceKm": 475,
-      "duration": "9-10",
+      "duration": "9-10 hrs",
       "via": [
         "Asansol",
         "Malda"
@@ -586,7 +586,7 @@
       "from": "Siliguri",
       "to": "Asansol",
       "distanceKm": 470,
-      "duration": "9-10",
+      "duration": "9-10 hrs",
       "via": [
         "Malda",
         "Deoghar"
@@ -597,7 +597,7 @@
       "from": "Siliguri",
       "to": "Digha",
       "distanceKm": 700,
-      "duration": "13-14",
+      "duration": "13-14 hrs",
       "via": [
         "Malda",
         "Bardhaman"
@@ -608,7 +608,7 @@
       "from": "Siliguri",
       "to": "Mandarmani",
       "distanceKm": 690,
-      "duration": "13-14",
+      "duration": "13-14 hrs",
       "via": [
         "Malda",
         "Bardhaman"
@@ -619,7 +619,7 @@
       "from": "Siliguri",
       "to": "Gangasagar",
       "distanceKm": 690,
-      "duration": "13-14",
+      "duration": "13-14 hrs",
       "via": [
         "Malda",
         "Howrah"
@@ -630,7 +630,7 @@
       "from": "Siliguri",
       "to": "Mayapur",
       "distanceKm": 470,
-      "duration": "9-10",
+      "duration": "9-10 hrs",
       "via": [
         "Malda",
         "Bardhaman"
@@ -641,7 +641,7 @@
       "from": "Durgapur",
       "to": "Darjeeling",
       "distanceKm": 490,
-      "duration": "9-10",
+      "duration": "9-10 hrs",
       "via": [
         "Malda",
         "Siliguri"
@@ -652,7 +652,7 @@
       "from": "Durgapur",
       "to": "Digha",
       "distanceKm": 280,
-      "duration": "5-6",
+      "duration": "5-6 hrs",
       "via": [
         "Midnapore",
         "Kharagpur"
@@ -663,7 +663,7 @@
       "from": "Durgapur",
       "to": "Mandarmani",
       "distanceKm": 275,
-      "duration": "5-6",
+      "duration": "5-6 hrs",
       "via": [
         "Midnapore",
         "Kharagpur"
@@ -674,7 +674,7 @@
       "from": "Durgapur",
       "to": "Gangasagar",
       "distanceKm": 295,
-      "duration": "5-7",
+      "duration": "5-7 hrs",
       "via": [
         "Midnapore",
         "Bardhaman"
@@ -685,7 +685,7 @@
       "from": "Durgapur",
       "to": "Mayapur",
       "distanceKm": 150,
-      "duration": "2-4",
+      "duration": "2-4 hrs",
       "via": [
         "Bardhaman"
       ],
@@ -695,7 +695,7 @@
       "from": "Ranchi",
       "to": "Jamshedpur",
       "distanceKm": 140,
-      "duration": "2-3",
+      "duration": "2-3 hrs",
       "via": [
         "NH 33"
       ],
@@ -705,7 +705,7 @@
       "from": "Jamshedpur",
       "to": "Ranchi",
       "distanceKm": 140,
-      "duration": "2-3",
+      "duration": "2-3 hrs",
       "via": [
         "NH 33"
       ],
@@ -715,7 +715,7 @@
       "from": "Ranchi",
       "to": "Dhanbad",
       "distanceKm": 170,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 33"
       ],
@@ -725,7 +725,7 @@
       "from": "Ranchi",
       "to": "Bokaro",
       "distanceKm": 110,
-      "duration": "2-3",
+      "duration": "2-3 hrs",
       "via": [
         "NH 32"
       ],
@@ -735,7 +735,7 @@
       "from": "Ranchi",
       "to": "Deoghar",
       "distanceKm": 250,
-      "duration": "5-6",
+      "duration": "5-6 hrs",
       "via": [
         "Giridih"
       ],
@@ -745,7 +745,7 @@
       "from": "Jamshedpur",
       "to": "Dhanbad",
       "distanceKm": 170,
-      "duration": "3-4",
+      "duration": "3-4 hrs",
       "via": [
         "NH 33"
       ],
@@ -755,7 +755,7 @@
       "from": "Jamshedpur",
       "to": "Bokaro",
       "distanceKm": 130,
-      "duration": "2-3",
+      "duration": "2-3 hrs",
       "via": [
         "NH 33"
       ],
@@ -765,7 +765,7 @@
       "from": "Jamshedpur",
       "to": "Deoghar",
       "distanceKm": 230,
-      "duration": "4-5",
+      "duration": "4-5 hrs",
       "via": [
         "Dumka Road"
       ],
@@ -775,7 +775,7 @@
       "from": "Bhubaneswar",
       "to": "Puri",
       "distanceKm": 60,
-      "duration": "1-2",
+      "duration": "1-2 hrs",
       "via": [
         "NH 316"
       ],
@@ -785,7 +785,7 @@
       "from": "Bhubaneswar",
       "to": "Konark",
       "distanceKm": 65,
-      "duration": "1-2",
+      "duration": "1-2 hrs",
       "via": [
         "Marine Drive Road"
       ],
@@ -795,7 +795,7 @@
       "from": "Patna",
       "to": "Bodh Gaya",
       "distanceKm": 115,
-      "duration": "2-3",
+      "duration": "2-3 hrs",
       "via": [
         "Gaya"
       ],
@@ -805,7 +805,7 @@
       "from": "Kolkata",
       "to": "Bhubaneswar",
       "distanceKm": 440,
-      "duration": "7-8",
+      "duration": "7-8 hrs",
       "via": [
         "NH 16",
         "Kharagpur",
@@ -817,7 +817,7 @@
       "from": "Kolkata",
       "to": "Puri",
       "distanceKm": 500,
-      "duration": "8-9",
+      "duration": "8-9 hrs",
       "via": [
         "NH 16",
         "Bhubaneswar"
@@ -828,7 +828,7 @@
       "from": "Kolkata",
       "to": "Konark",
       "distanceKm": 494,
-      "duration": "9-11",
+      "duration": "9-11 hrs",
       "via": [],
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-konark/"
     },
@@ -836,7 +836,7 @@
       "from": "Kolkata",
       "to": "Ranchi",
       "distanceKm": 420,
-      "duration": "7-8",
+      "duration": "7-8 hrs",
       "via": [
         "NH 16",
         "Kharagpur",
@@ -848,7 +848,7 @@
       "from": "Kolkata",
       "to": "Jamshedpur",
       "distanceKm": 270,
-      "duration": "4-5",
+      "duration": "4-5 hrs",
       "via": [
         "NH 16",
         "Kharagpur"
@@ -859,7 +859,7 @@
       "from": "Kolkata",
       "to": "Dhanbad",
       "distanceKm": 290,
-      "duration": "5-6",
+      "duration": "5-6 hrs",
       "via": [
         "NH 19",
         "Asansol"
@@ -870,7 +870,7 @@
       "from": "Kolkata",
       "to": "Bokaro",
       "distanceKm": 334,
-      "duration": "6-8",
+      "duration": "6-8 hrs",
       "via": [],
       "url": "https://www.nkcabtaxi.com/routes/kolkata-to-bokaro/"
     },
@@ -878,7 +878,7 @@
       "from": "Kolkata",
       "to": "Deoghar",
       "distanceKm": 370,
-      "duration": "6-7",
+      "duration": "6-7 hrs",
       "via": [
         "NH 19",
         "Dhanbad"
@@ -889,7 +889,7 @@
       "from": "Siliguri",
       "to": "Ranchi",
       "distanceKm": 634,
-      "duration": "12-14",
+      "duration": "12-14 hrs",
       "via": [],
       "url": "https://www.nkcabtaxi.com/routes/siliguri-to-ranchi/"
     },
@@ -897,7 +897,7 @@
       "from": "Durgapur",
       "to": "Ranchi",
       "distanceKm": 267,
-      "duration": "5-7",
+      "duration": "5-7 hrs",
       "via": [],
       "url": "https://www.nkcabtaxi.com/routes/durgapur-to-ranchi/"
     },
@@ -905,7 +905,7 @@
       "from": "Siliguri",
       "to": "Bhubaneswar",
       "distanceKm": 990,
-      "duration": "19-21",
+      "duration": "19-21 hrs",
       "via": [],
       "url": "https://www.nkcabtaxi.com/routes/siliguri-to-bhubaneswar/"
     },
@@ -913,7 +913,7 @@
       "from": "Durgapur",
       "to": "Bhubaneswar",
       "distanceKm": 507,
-      "duration": "10-12",
+      "duration": "10-12 hrs",
       "via": [],
       "url": "https://www.nkcabtaxi.com/routes/durgapur-to-bhubaneswar/"
     },
@@ -921,7 +921,7 @@
       "from": "Kolkata",
       "to": "Bodh Gaya",
       "distanceKm": 500,
-      "duration": "9-11",
+      "duration": "9-11 hrs",
       "via": [
         "NH 19",
         "Dhanbad",
@@ -933,7 +933,7 @@
       "from": "Kolkata",
       "to": "Varanasi",
       "distanceKm": 680,
-      "duration": "12-14",
+      "duration": "12-14 hrs",
       "via": [
         "NH 19",
         "Dhanbad",
@@ -945,7 +945,7 @@
       "from": "Kolkata",
       "to": "Prayagraj",
       "distanceKm": 800,
-      "duration": "14-16",
+      "duration": "14-16 hrs",
       "via": [
         "NH 19",
         "Varanasi"

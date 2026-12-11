@@ -7,7 +7,7 @@ import QuickAnswerBox from '@/components/QuickAnswerBox';
 import LlmDecisionBlock from '@/components/LlmDecisionBlock';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import { BUSINESS } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, generateSpeakableSchema, generateWebPageSchema, generateOfferCatalogSchema } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateSpeakableSchema, generateOfferCatalogSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -20,19 +20,19 @@ export const metadata: Metadata = {
     description: `Practical answers to common questions — booking, fare quotations, payment, cancellations, airport runs, wedding cars. Call ${BUSINESS.phone}.`,
     type: 'website',
     siteName: 'NK Cab & Taxi',
-    url: `${BUSINESS.domain}/faq`,
+    url: `${BUSINESS.domain}/faq/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi questions and answers' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi questions and answers' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `NK Cab & Taxi Q&A | Booking and Fares`,
     description: `Quick answers to common questions. Fare quotations on request. Call ${BUSINESS.phone}.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/faq/` },
   other: {
-    thumbnail: `${BUSINESS.domain}/herobanner.webp`,
+    thumbnail: HERO_BANNER_IMAGES.default.url,
   },
 };
 
@@ -125,7 +125,6 @@ export default function FAQPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(allFaqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/faq/', 'NK Cab & Taxi — Frequently Asked Questions')) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWebPageSchema('NK Cab & Taxi Q&A | Booking, Fares & Routes', `Straight answers from ${BUSINESS.name} — booking, fare quotations, airport transfers, local packages & GST billing.`, `${BUSINESS.domain}/faq/`, 'FAQPage')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOfferCatalogSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
         { name: 'Home', url: `${BUSINESS.domain}/` },

@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { ArrowRight, Users, Luggage, Snowflake } from 'lucide-react';
 import FleetPrefillLink from '@/components/FleetPrefillLink';
 import { getVehicles } from '@/lib/data';
-import { isHubRoute } from '@/lib/routeData';
 
 interface FleetSectionProps {
   fromName?: string;
@@ -15,8 +14,6 @@ interface FleetSectionProps {
   distance?: number;
 }
 
-const HUB_CITY_SLUGS = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);
-
 const RAIL: Record<string, string> = {
   sedan: '#9f1239',
   suv: '#f59e0b',
@@ -27,8 +24,7 @@ const RAIL: Record<string, string> = {
 
 export default function FleetSection({
   fromName, toName, routeSlug,
-  cityName, citySlug, stateSlug,
-  distance,
+  cityName, distance,
 }: FleetSectionProps) {
   const vehicles = getVehicles().filter(v => v.id !== 'wedding');
   const isRoute = !!fromName && !!toName && !!routeSlug;
@@ -53,18 +49,8 @@ export default function FleetSection({
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
           {vehicles.map((vehicle) => {
-            const isHubOriginRoute = isRoute && !!routeSlug && isHubRoute(routeSlug);
-            const isHubCity = !isRoute && !!citySlug && !!stateSlug && HUB_CITY_SLUGS.has(citySlug);
-
-            const linkHref = isHubOriginRoute
-              ? `/routes/${routeSlug}/${vehicle.id}`
-              : isRoute
-                ? `/routes/${routeSlug}#booking-form`
-                : isHubCity
-                  ? `/${stateSlug}/${citySlug}/${vehicle.id}`
-                  : '#booking-form';
-
-            const btnLabel = (isHubOriginRoute || isHubCity) ? 'See Options' : 'Reserve Now';
+            const linkHref = '#booking-form';
+            const btnLabel = 'Reserve Now';
 
             return (
               <FleetPrefillLink

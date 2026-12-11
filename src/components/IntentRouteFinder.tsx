@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowRight, Clock, Route as RouteIcon, Search, X } from 'lucide-react';
 import type { BookingPrefillDetail } from '@/components/BookingForm';
 import { trackAiEvent } from '@/lib/aiAnalytics';
+import { formatDuration } from '@/lib/data';
 
 export interface RouteFinderItem {
   slug: string;
@@ -27,9 +28,17 @@ function getRouteHref(slug: string): string {
 }
 
 function parseMinutes(duration: string): number {
-  const hrs = duration.match(/(\d+)\s*hr/i);
+  const hrs = duration.match(/(\d+(?:\.\d+)?)\s*hr/i);
   const mins = duration.match(/(\d+)\s*min/i);
-  return (hrs ? parseInt(hrs[1], 10) * 60 : 0) + (mins ? parseInt(mins[1], 10) : 0);
+  if (hrs || mins) {
+    return (hrs ? parseFloat(hrs[1]) * 60 : 0) + (mins ? parseInt(mins[1], 10) : 0);
+  }
+  const rangeMatch = duration.match(/(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)/);
+  if (rangeMatch) {
+    return Math.round(((parseFloat(rangeMatch[1]) + parseFloat(rangeMatch[2])) / 2) * 60);
+  }
+  const singleNum = duration.match(/(\d+(?:\.\d+)?)/);
+  return singleNum ? parseFloat(singleNum[1]) * 60 : 0;
 }
 
 const ORIGIN_HUBS = ['All', 'Kolkata', 'Ranchi', 'Jamshedpur', 'Bhubaneswar', 'Patna'] as const;
@@ -172,7 +181,7 @@ export default function IntentRouteFinder({
                       <RouteIcon size={10} /> {route.distance} km
                     </span>
                     <span className="inline-flex items-center gap-1">
-                      <Clock size={10} /> {route.duration}
+                      <Clock size={10} /> {formatDuration(route.duration)}
                     </span>
                   </p>
                 </div>

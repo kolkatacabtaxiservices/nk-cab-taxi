@@ -8,8 +8,9 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
 import { getRoutesFrom } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
-import { isCityServiceIndexable } from '@/lib/seoIndexation';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateRoundTripServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
 
@@ -35,11 +36,11 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
     description: formatMetaDescription(
       `Hire a round-trip cab from ${city.name} with the same chauffeur for multi-day family tours and pilgrimages 24/7. Call ${BUSINESS.phone}.`
     ),
-    openGraph: { title: `Return-Trip Car from ${city.name} | ${BUSINESS.name}`, type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN', images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Return-trip car hire from ${city.name}` }] },
-    twitter: { card: 'summary_large_image', title: `Multi-Day Ride from ${city.name} | ${BUSINESS.name}`, images: [`${BUSINESS.domain}/herobanner.webp`] },
+    openGraph: { title: `Return-Trip Car from ${city.name} | ${BUSINESS.name}`, type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN', images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Return-trip car hire from ${city.name}` }] },
+    twitter: { card: 'summary_large_image', title: `Multi-Day Ride from ${city.name} | ${BUSINESS.name}`, images: [HERO_BANNER_IMAGES.default.url] },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
-    robots: isCityServiceIndexable(city, 'round-trip') ? undefined : { index: false, follow: true },
+    other: { thumbnail: HERO_BANNER_IMAGES.default.url },
+    robots: isCityServiceIndexable(city, 'round-trip') ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -47,7 +48,7 @@ export default async function RoundTripPage({ params }: { params: Promise<{ stat
   const { state: stateSlug, city: citySlug } = await params;
   const state = getState(stateSlug); const city = getCity(stateSlug, citySlug);
   if (!state || !city) notFound();
-  const routes = (await getRoutesFrom(citySlug)).slice(0, 8);
+  const routes = filterIndexableRoutes(await getRoutesFrom(citySlug)).slice(0, 8);
   const vehicles = getVehicles();
   const content = generateRoundTripServiceContent({ cityName: city.name, stateName: state.name, stateSlug: state.slug, citySlug: city.slug, landmarks: city.landmarks, airport: city.airport, railway: city.railway });
 
@@ -64,7 +65,7 @@ export default async function RoundTripPage({ params }: { params: Promise<{ stat
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCitySubServiceSchema(city.name, state.name, state.slug, city.slug, 'Return-Trip Taxi Service', 'round-trip', `Hire a return-trip car from ${city.name} and keep one chauffeur for the whole journey. Sedan, SUV and Tempo Traveller options for multi-day trips at any hour.`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/round-trip/`, `Round-Trip Cab from ${city.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}` }, { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` }, { name: 'Return Trip', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/round-trip` }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: `${BUSINESS.domain}/` }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` }, { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` }, { name: 'Return Trip', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/round-trip/` }])) }} />
 
       {/* Hero */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
@@ -231,7 +232,7 @@ export default async function RoundTripPage({ params }: { params: Promise<{ stat
             <p className="text-[#14202b]/60 text-sm mb-6">One chauffeur for the whole tour; pick one-way or return.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
               {routes.map((r) => (
-                <Link key={r.slug} href={`/routes/${r.slug}`} className="route-card group p-4">
+                <Link key={r.slug} href={getRouteCanonicalHref(r.slug)} className="route-card group p-4">
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
                     <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{r.fromName} → {r.toName}</p>
@@ -256,13 +257,13 @@ export default async function RoundTripPage({ params }: { params: Promise<{ stat
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {[
-              { name: 'City Taxi', slug: 'local' },
-              { name: 'Outstation Ride', slug: 'outstation' },
-              { name: 'One-Way Hire', slug: 'one-way' },
-              { name: 'Airport Pickup', slug: 'airport-transfer' },
-              { name: 'Wedding Vehicle', slug: 'wedding-car' },
+              { name: 'City Taxi', slug: 'local' as CityServiceType, hub: '/services/local-taxi' },
+              { name: 'Outstation Ride', slug: 'outstation' as CityServiceType, hub: '/services/outstation' },
+              { name: 'One-Way Hire', slug: 'one-way' as CityServiceType, hub: '/services/one-way' },
+              { name: 'Airport Pickup', slug: 'airport-transfer' as CityServiceType, hub: '/services/airport-transfer' },
+              { name: 'Wedding Vehicle', slug: 'wedding-car' as CityServiceType, hub: '/services/wedding-car-rental' },
             ].map((srv, i) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={isCityServiceIndexable(city, srv.slug) ? `/${stateSlug}/${citySlug}/${srv.slug}` : srv.hub} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors mt-1">{srv.name}</p>
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Quote →</span>

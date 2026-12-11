@@ -43,6 +43,13 @@ export function getAllStates(): StateData[] {
   return Object.values(states);
 }
 
+/** Ensures bare duration ranges like "3-4" render with units ("3-4 hrs"). */
+export function formatDuration(duration: string): string {
+  const clean = duration.trim();
+  if (!clean) return '';
+  return /(hr|hour|min)/i.test(clean) ? clean : `${clean} hrs`;
+}
+
 export function getState(slug: string): StateData | undefined {
   return states[slug];
 }

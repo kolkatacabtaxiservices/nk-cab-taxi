@@ -3,24 +3,33 @@
 import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 
-const bannerImages = [
-  { src: '/herobanner1.webp', alt: 'NK Cab & Taxi Outstation One-Way Drop — No return charges, personalised quotes across East India' },
-  { src: '/herobanner2.webp', alt: 'NK Cab & Taxi CCU Airport Transfer — Police-verified driver with name board, 24/7' },
-  { src: '/herobanner3.webp', alt: 'NK Cab & Taxi Wedding Car Rental Kolkata — Decorated luxury car with professional chauffeur' },
-];
+const BANNER_SLIDES = {
+  default: { src: '/herobanner1.webp', alt: 'NK Cab & Taxi Outstation One-Way Drop — Innova Crysta fleet on Kolkata highway with Howrah Bridge backdrop' },
+  airport: { src: '/herobanner2.webp', alt: 'NK Cab & Taxi CCU Airport Transfer — Police-verified driver with name board, 24/7' },
+  wedding: { src: '/herobanner3.webp', alt: 'NK Cab & Taxi Wedding Car Rental Kolkata — Decorated luxury car with professional chauffeur' },
+} as const;
+
+export type HeroBannerVariant = keyof typeof BANNER_SLIDES;
 
 interface HeroBannerProps {
   hideDots?: boolean;
+  variant?: HeroBannerVariant;
 }
 
-export default function HeroBanner({ hideDots }: HeroBannerProps) {
+export default function HeroBanner({ hideDots, variant = 'default' }: HeroBannerProps) {
   void hideDots;
+  const bannerImages = [
+    BANNER_SLIDES[variant],
+    ...Object.entries(BANNER_SLIDES)
+      .filter(([key]) => key !== variant)
+      .map(([, slide]) => slide),
+  ];
   const [current, setCurrent] = useState(0);
   const [mountSecondarySlides, setMountSecondarySlides] = useState(false);
 
   const goToNext = useCallback(() => {
     setCurrent((prev) => (prev + 1) % bannerImages.length);
-  }, []);
+  }, [bannerImages.length]);
 
   useEffect(() => {
     const reducedMotion =
@@ -58,8 +67,6 @@ export default function HeroBanner({ hideDots }: HeroBannerProps) {
           return (
             <div
               key={img.src}
-              role="img"
-              aria-label={img.alt}
               aria-hidden={index !== current}
               className="absolute inset-0 transition-opacity duration-700 ease-in-out"
               style={{

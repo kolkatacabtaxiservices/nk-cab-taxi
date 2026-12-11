@@ -212,6 +212,11 @@ function generateLlmsFiles() {
   const vehicles = Array.isArray(fleetJson.vehicles) ? fleetJson.vehicles : [];
   const statesEntries = Object.entries(citiesData);
   const totalCities = statesEntries.reduce((sum, [, val]) => sum + ((val.cities || []).length), 0);
+  const formatDuration = d => {
+    const clean = String(d || '').trim();
+    if (!clean) return '';
+    return /(hr|hour|min)/i.test(clean) ? clean : `${clean} hrs`;
+  };
   const routeUrlFor = r =>
     `${DOMAIN}/${r.slug === 'kolkata-to-jamshedpur' ? 'kolkata-to-jamshedpur-cab' : r.slug === 'jamshedpur-to-kolkata' ? 'jamshedpur-to-kolkata-cab' : `routes/${r.slug}`}/`;
 
@@ -262,7 +267,7 @@ function generateLlmsFiles() {
 ## Key Flagship Routes
 - [Kolkata to Jamshedpur Cab](${DOMAIN}/kolkata-to-jamshedpur-cab/): ~270 km (285 km from CCU Airport) via NH 16 & NH 18, 4–5 hrs
 - [Jamshedpur to Kolkata Cab](${DOMAIN}/jamshedpur-to-kolkata-cab/): ~270 km via NH 18 & NH 16, Tatanagar/Bistupur/Sakchi pickups 24/7
-${popularRoutes.slice(0, 12).map(r => `- [${r.fromName} to ${r.toName} Cab](${routeUrlFor(r)}): ${r.distance} km (${r.duration})${Array.isArray(r.via) && r.via.length > 0 ? ` via ${r.via.slice(0, 3).join(', ')}` : ''}`).join('\n')}
+${popularRoutes.slice(0, 12).map(r => `- [${r.fromName} to ${r.toName} Cab](${routeUrlFor(r)}): ${r.distance} km (${formatDuration(r.duration)})${Array.isArray(r.via) && r.via.length > 0 ? ` via ${r.via.slice(0, 3).join(', ')}` : ''}`).join('\n')}
 
 ## Travel & Route Guides (${blogs.length} Guides)
 ${blogs.map(b => `- [${b.title}](${DOMAIN}/blog/${b.slug}/): ${b.description}`).join('\n')}
@@ -304,11 +309,11 @@ ${blogs.map(b => `- [${b.title}](${DOMAIN}/blog/${b.slug}/): ${b.description}`).
   });
 
   const kolkataZoneLines = kolkataAreas.map(a =>
-    `- [${a.name}](${DOMAIN}/kolkata/${a.slug}/): Airport distance ${a.airportDistance}${Array.isArray(a.landmarks) && a.landmarks.length > 0 ? ` · Key hubs: ${a.landmarks.slice(0, 4).join(', ')}` : ''}`
+    `- [${a.name}](${DOMAIN}/kolkata/#${a.slug}): Airport distance ${a.airportDistance}${Array.isArray(a.landmarks) && a.landmarks.length > 0 ? ` · Key hubs: ${a.landmarks.slice(0, 4).join(', ')}` : ''}`
   );
 
   const allFlagshipRouteLines = popularRoutes.map(r =>
-    `- [${r.fromName} to ${r.toName}](${routeUrlFor(r)}): ${r.distance} km · ${r.duration}${Array.isArray(r.via) && r.via.length > 0 ? ` · Via ${r.via.slice(0, 3).join(', ')}` : ''}`
+    `- [${r.fromName} to ${r.toName}](${routeUrlFor(r)}): ${r.distance} km · ${formatDuration(r.duration)}${Array.isArray(r.via) && r.via.length > 0 ? ` · Via ${r.via.slice(0, 3).join(', ')}` : ''}`
   );
 
   const llmsFullTxt = `${llmsTxt}
@@ -510,13 +515,13 @@ ${tours.map(t => `- [${t.name}](${DOMAIN}/tours/${t.slug}/): ${t.duration} · ${
       slug: a.slug,
       airportDistance: a.airportDistance,
       keyLandmarks: (a.landmarks || []).slice(0, 5),
-      url: `${DOMAIN}/kolkata/${a.slug}/`,
+      url: `${DOMAIN}/kolkata/#${a.slug}`,
     })),
     flagshipCorridors: popularRoutes.map(r => ({
       from: r.fromName,
       to: r.toName,
       distanceKm: r.distance,
-      duration: r.duration,
+      duration: formatDuration(r.duration),
       via: r.via || [],
       url: routeUrlFor(r),
     })),

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Clock, MapPin, Phone, Route as RouteIcon } from 'lucide-react';
+import { ArrowRight, MapPin, Phone } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
@@ -9,10 +9,11 @@ import QuickAnswerBox from '@/components/QuickAnswerBox';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
 import IntentRouteFinder from '@/components/IntentRouteFinder';
 import RecentTripResume from '@/components/RecentTripResume';
-import { BUSINESS, getAllStates } from '@/lib/data';
+import { BUSINESS, getAllStates, formatDuration } from '@/lib/data';
 import { getCityRouteShard } from '@/lib/cityRouteShards';
 import { getPopularRoutes } from '@/lib/routeData';
-import { generateBreadcrumbSchema, generateFaqSchema, generatePopularRoutesItemListSchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { generateBreadcrumbSchema, generateFaqSchema, generatePopularRoutesItemListSchema, generateSpeakableSchema, generateOperationsDatasetSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -27,27 +28,24 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/routes/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi East India Outstation Routes' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi East India Outstation Routes' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Outstation Cab Routes | ${BUSINESS.name}`,
     description: `One-way and round-trip highway routes across East India. Call ${BUSINESS.phone}.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: {
     canonical: `${BUSINESS.domain}/routes/`,
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
-function getRouteHref(slug: string): string {
-  if (slug === 'kolkata-to-jamshedpur') return '/kolkata-to-jamshedpur-cab';
-  if (slug === 'jamshedpur-to-kolkata') return '/jamshedpur-to-kolkata-cab';
-  return `/routes/${slug}`;
-}
+const getRouteHref = getRouteCanonicalHref;
 
 export default async function RoutesDirectoryPage() {
-  const [popularRoutes, kolkataRoutes, ranchiRoutes, jamshedpurRoutes, bhubaneswarRoutes, patnaRoutes] = await Promise.all([
+  const [popularRoutesRaw, kolkataRoutesRaw, ranchiRoutesRaw, jamshedpurRoutesRaw, bhubaneswarRoutesRaw, patnaRoutesRaw] = await Promise.all([
     getPopularRoutes(24),
     getCityRouteShard('kolkata'),
     getCityRouteShard('ranchi'),
@@ -55,6 +53,13 @@ export default async function RoutesDirectoryPage() {
     getCityRouteShard('bhubaneswar'),
     getCityRouteShard('patna'),
   ]);
+
+  const popularRoutes = filterIndexableRoutes(popularRoutesRaw);
+  const kolkataRoutes = filterIndexableRoutes(kolkataRoutesRaw);
+  const ranchiRoutes = filterIndexableRoutes(ranchiRoutesRaw);
+  const jamshedpurRoutes = filterIndexableRoutes(jamshedpurRoutesRaw);
+  const bhubaneswarRoutes = filterIndexableRoutes(bhubaneswarRoutesRaw);
+  const patnaRoutes = filterIndexableRoutes(patnaRoutesRaw);
 
   const states = getAllStates();
 
@@ -203,7 +208,7 @@ export default async function RoutesDirectoryPage() {
                           </Link>
                         </td>
                         <td className="px-4 py-3 nk-mono text-xs text-[#14202b]/75 border-t border-[rgba(16,28,36,0.08)]">{route.distance} km</td>
-                        <td className="px-4 py-3 nk-mono text-xs text-[#14202b]/75 border-t border-[rgba(16,28,36,0.08)]">{route.duration}</td>
+                        <td className="px-4 py-3 nk-mono text-xs text-[#14202b]/75 border-t border-[rgba(16,28,36,0.08)]">{formatDuration(route.duration)}</td>
                         <td className="px-4 py-3 nk-mono text-xs font-bold text-[#881337] border-t border-[rgba(16,28,36,0.08)]">
                           <Link href={getRouteHref(route.slug)} className="hover:underline">View route →</Link>
                         </td>
@@ -231,11 +236,12 @@ export default async function RoutesDirectoryPage() {
                         {route.fromName} → {route.toName}
                       </p>
                       <div className="flex items-center gap-3 nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/50 mt-1">
-                        <span className="inline-flex items-center gap-1"><RouteIcon size={11} /> {route.distance} km</span>
-                        <span className="inline-flex items-center gap-1"><Clock size={11} /> {route.duration}</span>
+                        <span>{route.distance} km</span>
+                        <span>·</span>
+                        <span>{formatDuration(route.duration)}</span>
                       </div>
                     </div>
-                    <ArrowRight size={16} className="text-[#9f1239] shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                    <span aria-hidden="true" className="text-[#9f1239] font-bold shrink-0 group-hover:translate-x-0.5 transition-transform">→</span>
                   </Link>
                 ))}
               </div>

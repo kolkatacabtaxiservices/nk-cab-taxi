@@ -9,7 +9,7 @@ import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
 import areas from '@/data/kolkata-areas.json';
 import { BUSINESS } from '@/lib/data';
-import { generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateFaqSchema, generateSpeakableSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -24,23 +24,26 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/kolkata/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'NK Cab & Taxi Kolkata Pickup Zones' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi Kolkata Pickup Zones' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Kolkata Pickup Zones | ${BUSINESS.name}`,
     description: `Doorstep taxi pickups across Salt Lake, New Town, Dum Dum Airport & South Kolkata. Call ${BUSINESS.phone}.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: {
     canonical: `${BUSINESS.domain}/kolkata/`,
   },
   other: {
+    'thumbnail': HERO_BANNER_IMAGES.default.url,
     'geo.region': 'IN-WB',
     'geo.placename': 'Kolkata, West Bengal, India',
     'geo.position': '22.5726;88.3639',
     'ICBM': '22.5726, 88.3639',
   },
+  // Yield Kolkata neighbourhood/local pickup zone targeting to kolkatacabservice.com
+  robots: { index: false, follow: true },
 };
 
 export default function KolkataZonesPage() {
@@ -138,7 +141,7 @@ export default function KolkataZonesPage() {
 
             <div className="grid sm:grid-cols-2 gap-4">
               {areas.map((area) => (
-                <article key={area.slug} className="nk-ticket p-5 flex flex-col justify-between" style={{ borderTop: '3px solid #9f1239' }}>
+                <article key={area.slug} id={area.slug} className="nk-ticket p-5 flex flex-col justify-between scroll-mt-24" style={{ borderTop: '3px solid #9f1239' }}>
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-2">
                       <h3 className="nk-display text-xl text-[#101c24] flex items-center gap-1.5">

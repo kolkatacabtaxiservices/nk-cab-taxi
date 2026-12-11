@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { BookOpenCheck, FileJson2, ShieldCheck } from 'lucide-react';
+import { BookOpenCheck, ShieldCheck } from 'lucide-react';
 import { BUSINESS } from '@/lib/data';
 
 export interface CitationStat {
@@ -77,12 +77,9 @@ export default function GeoCitationBlock({
           <Link href="/about/#editorial-standards" className="text-[#881337] hover:underline">
             Verification Standards
           </Link>
-          <a
-            href="/facts.json"
-            className="text-[#14312c] hover:underline inline-flex items-center gap-1"
-          >
-            <FileJson2 size={12} /> facts.json
-          </a>
+          <Link href="/fare-chart" className="text-[#14312c] hover:underline inline-flex items-center gap-1">
+            Booking Quotes
+          </Link>
         </div>
       </div>
     </aside>

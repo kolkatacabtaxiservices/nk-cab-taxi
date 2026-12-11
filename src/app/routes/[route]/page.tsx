@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
@@ -18,12 +19,13 @@ import RelatedGuides from '@/components/RelatedGuides';
 import IntentCabMatcher from '@/components/IntentCabMatcher';
 import RouteBookmarkButton from '@/components/RouteBookmarkButton';
 import TransparentFareBreakdown from '@/components/TransparentFareBreakdown';
-import { getCity, getState, BUSINESS } from '@/lib/data';
+import { getCity, getState, formatDuration, BUSINESS } from '@/lib/data';
 import { getGuidesForRoute } from '@/lib/topicalClusters';
 import { getRoute, getRoutesFrom } from '@/lib/routeData';
-import { getAllRouteSlugs, isIndexableRouteSlug } from '@/lib/routeDataStatic';
+import { getAllRouteSlugs, getRouteCanonicalHref, isCrawlableRouteSlug, isIndexableRouteSlug } from '@/lib/routeDataStatic';
 import { generateRoutePageContent } from '@/lib/routeContent';
-import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
+import { getRouteEnrichment } from '@/lib/routeEnrichment';
+import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 import { parseParagraphsWithBold } from '@/lib/textHelper';
 
 export const dynamic = 'force-static';
@@ -37,14 +39,52 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ route: string }> }): Promise<Metadata> {
   const route = await getRoute((await params).route);
   if (!route) return {};
-  const title = fitTitle([
-    `${route.fromName} to ${route.toName} Cab & Taxi Service | NK Cab`,
-    `${route.fromName} to ${route.toName} Cab & Taxi | NK Cab`,
-    `${route.fromName} to ${route.toName} Cab | NK Cab`,
-  ]);
-  const description = formatMetaDescription(
-    `Book AC cab, taxi or car rental from ${route.fromName} to ${route.toName} (${route.distance} km, ${route.duration}). Budget Sedan, Innova & Tempo 24/7. Call ${BUSINESS.phone}.`
-  );
+  const fromCity = getCity(route.fromState, route.from);
+  const toCity = getCity(route.toState, route.to);
+  const durationLabel = formatDuration(route.duration);
+  const hash = (route.fromName + route.toName).split('').reduce((a, c) => a + c.charCodeAt(0), 0);
+  const tv = hash % 4;
+  const dv = hash % 4;
+  const viaHint = route.via.length > 0 ? ` via ${route.via.slice(0, 2).join(', ')}` : '';
+  const altWords = [
+    ...(fromCity?.alternateNames || []).slice(0, 1),
+    ...(toCity?.alternateNames || []).slice(0, 1),
+  ];
+  const altSuffix = altWords.length > 0 ? ` (${altWords.join(', ')})` : '';
+
+  const titleSets = [
+    [
+      `${route.fromName} to ${route.toName} Cab & One-Way Taxi | NK Cab`,
+      `${route.fromName} to ${route.toName} Cab & Taxi | NK Cab`,
+      `${route.fromName} to ${route.toName} Cab | NK Cab`,
+    ],
+    [
+      `${route.fromName} to ${route.toName} Taxi | One-Way & Return | NK Cab`,
+      `${route.fromName} to ${route.toName} One-Way Cab | NK Cab`,
+      `${route.fromName} to ${route.toName} Taxi | NK Cab`,
+    ],
+    [
+      `Book ${route.fromName} to ${route.toName} Cab (${route.distance} km) | NK Cab`,
+      `${route.fromName} to ${route.toName} Cab (${route.distance} km) | NK Cab`,
+      `${route.fromName} to ${route.toName} Cab | NK Cab`,
+    ],
+    [
+      `${route.fromName}–${route.toName} Cab Service | Sedan & Innova | NK Cab`,
+      `${route.fromName}–${route.toName} Cab & Taxi | NK Cab`,
+      `${route.fromName}–${route.toName} Cab | NK Cab`,
+    ],
+  ];
+  const title = fitTitle(titleSets[tv]);
+
+  const descVariants = [
+    `Book AC cab, taxi or car rental from ${route.fromName} to ${route.toName}${altSuffix} (${route.distance} km, ${durationLabel}${viaHint}). One-way & round trip 24/7. Call ${BUSINESS.phone}.`,
+    `${route.fromName} to ${route.toName} one-way drop & round-trip taxi (${route.distance} km, ~${durationLabel}${viaHint}). AC Dzire, Ertiga & Innova Crysta with zero surge. Call ${BUSINESS.phone}.`,
+    `Need a cab from ${route.fromName} to ${route.toName}? Private ${route.distance} km highway transfer in ${durationLabel}${viaHint}. Verified drivers, upfront quote. Call ${BUSINESS.phone}.`,
+    `24/7 intercity taxi from ${route.fromName} to ${route.toName}${altSuffix} — ${route.distance} km in ${durationLabel}. Sedan, SUV & Tempo Traveller for drops or tours. Call ${BUSINESS.phone}.`,
+  ];
+  const enrichment = getRouteEnrichment(route.slug);
+  const pageImage = enrichment?.routePhoto || HERO_BANNER_IMAGES.default;
+  const description = formatMetaDescription(descVariants[dv]);
   const canonicalUrl = `${BUSINESS.domain}/routes/${route.slug}/`;
   return {
     title,
@@ -56,17 +96,18 @@ export async function generateMetadata({ params }: { params: Promise<{ route: st
       siteName: BUSINESS.name,
       url: canonicalUrl,
       locale: 'en_IN',
-      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Cab, taxi and car rental from ${route.fromName} to ${route.toName} — ${BUSINESS.name}` }],
+      images: [{ url: pageImage.url, width: pageImage.width, height: pageImage.height, alt: enrichment?.routePhoto?.alt || `Cab, taxi and car rental from ${route.fromName} to ${route.toName} — ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${route.fromName} to ${route.toName} Cab, Taxi & Car Rental | ${BUSINESS.name}`,
       description,
-      images: [`${BUSINESS.domain}/herobanner.webp`],
+      images: [pageImage.url],
     },
     alternates: { canonical: canonicalUrl },
+    other: { thumbnail: pageImage.url },
     robots: isIndexableRouteSlug(route.slug)
-      ? undefined
+      ? INDEXABLE_ROBOTS
       : { index: false, follow: true },
   };
 }
@@ -100,21 +141,19 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
     toStateName: toState?.name,
   });
 
+  const durationLabel = formatDuration(route.duration);
+  const enrichment = getRouteEnrichment(route.slug);
   const popularSearches = content.popularKeywords.slice(0, 8);
-  const canonicalRouteOverrides: Record<string, string> = {
-    'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
-    'jamshedpur-to-kolkata': '/jamshedpur-to-kolkata-cab',
-  };
-  const getRouteHref = (slug: string) => canonicalRouteOverrides[slug] || `/routes/${slug}`;
+  const getRouteHref = getRouteCanonicalHref;
   const rawOnward = (await getRoutesFrom(route.to)).filter((r) => r.to !== route.from);
-  const preferredOnward = rawOnward.filter((r) => isIndexableRouteSlug(r.slug) || Boolean(canonicalRouteOverrides[r.slug]));
-  const onwardRoutes = (preferredOnward.length >= 4 ? preferredOnward : [...preferredOnward, ...rawOnward.filter((r) => !isIndexableRouteSlug(r.slug))]).slice(0, 6);
+  const onwardRoutes = rawOnward.filter((r) => isCrawlableRouteSlug(r.slug)).slice(0, 6);
+  const reverseIsIndexable = isCrawlableRouteSlug(content.reverseRouteSlug);
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(generateEnhancedRouteSchema(route.fromName, route.toName, route.distance, route.duration, route.slug, undefined, route.via)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(generateEnhancedRouteSchema(route.fromName, route.toName, route.distance, durationLabel, route.slug, undefined, route.via)) }}
       />
       <script
         type="application/ld+json"
@@ -141,13 +180,13 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
         <HeroBanner />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
-          <Breadcrumbs items={[{ name: `${route.fromName} to ${route.toName}`, href: `/routes/${route.slug}` }]} light />
+          <Breadcrumbs items={[{ name: 'Routes', href: '/routes' }, { name: `${route.fromName} to ${route.toName}`, href: `/routes/${route.slug}` }]} light />
           <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Outstation cab · Taxi · Car rental</span>
           <h1 className="nk-display text-4xl md:text-5xl lg:text-6xl mb-4 max-w-3xl">
             {route.fromName} <span className="italic text-gradient-light">to</span> {route.toName} Cab, Taxi &amp; Car Rental
           </h1>
           <p className="text-white/75 max-w-2xl mb-6">
-            Door-to-door AC cab, taxi and car rental from {route.fromName} to {route.toName} ({route.distance} km, {route.duration}). Book budget Sedan, Ertiga SUV, Innova Crysta or Tempo Traveller for one-way drops or round trips 24/7.
+            Door-to-door AC cab, taxi and car rental from {route.fromName} to {route.toName} ({route.distance} km, {durationLabel}). Book budget Sedan, Ertiga SUV, Innova Crysta or Tempo Traveller for one-way drops or round trips 24/7.
           </p>
 
           {/* Route line visual */}
@@ -166,7 +205,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
           <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
             {[
               { icon: <Route size={15} />, label: 'Distance', value: `${route.distance} km` },
-              { icon: <Clock size={15} />, label: 'Duration', value: route.duration },
+              { icon: <Clock size={15} />, label: 'Duration', value: durationLabel },
               { icon: <Car size={15} />, label: 'Vehicles', value: 'Sedan · SUV · Tempo' },
               { icon: <CalendarClock size={15} />, label: 'Availability', value: '24/7, 365 days' },
             ].map((s, i) => (
@@ -219,10 +258,10 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
             <QuickAnswerBox
               voiceQuery={`Say: "Book a cab or car rental from ${route.fromName} to ${route.toName}"`}
               question={`What is the distance, drive time, and cab or car rental option from ${route.fromName} to ${route.toName}?`}
-              answer={`The road distance from ${route.fromName} to ${route.toName} is approximately ${route.distance} km, taking ${route.duration} by AC cab${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''}. NK Cab & Taxi provides economical one-way drops, round-trip taxis, and outstation car rentals in Sedan, Ertiga SUV, Innova Crysta, and Tempo Traveller with verified drivers 24/7.`}
+              answer={`The road distance from ${route.fromName} to ${route.toName} is approximately ${route.distance} km, taking ${durationLabel} by AC cab${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''}. NK Cab & Taxi provides economical one-way drops, round-trip taxis, and outstation car rentals in Sedan, Ertiga SUV, Innova Crysta, and Tempo Traveller with verified drivers 24/7.`}
               facts={[
                 { label: 'Road Distance', value: `${route.distance} km` },
-                { label: 'Drive Time', value: route.duration },
+                { label: 'Drive Time', value: durationLabel },
                 { label: 'Trip Options', value: 'One-Way & Return' },
                 { label: 'Fleet', value: 'Budget Sedan · Innova' },
               ]}
@@ -232,7 +271,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
           <AioKeyTakeaways
             title={`${route.fromName} to ${route.toName} cab summary`}
             items={[
-              { label: 'Distance & duration', value: `${route.distance} km road journey averaging ${route.duration}${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''}.` },
+              { label: 'Distance & duration', value: `${route.distance} km road journey averaging ${durationLabel}${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''}.` },
               { label: 'Booking flexibility', value: '24/7 pickup from home, hotel, airport, or railway station with zero midnight surcharge.' },
               { label: 'Fare transparency', value: 'Upfront directional quote via WhatsApp; highway tolls and parking billed strictly at actuals.' },
             ]}
@@ -261,11 +300,11 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
               sourcePath={`/routes/${route.slug}/`}
               stats={[
                 { label: 'Road Distance', value: `${route.distance} km` },
-                { label: 'Est. Drive Time', value: route.duration },
+                { label: 'Est. Drive Time', value: durationLabel },
                 { label: 'Trip Format', value: 'One-Way / Return' },
                 { label: 'Surge Policy', value: 'Zero' },
               ]}
-              methodology={`Distance (${route.distance} km) and average drive duration (${route.duration}) from ${route.fromName} to ${route.toName}${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''} reflect active chauffeur dispatch records with pre-confirmed directional quotes.`}
+              methodology={`Distance (${route.distance} km) and average drive duration (${durationLabel}) from ${route.fromName} to ${route.toName}${route.via.length > 0 ? ` via ${route.via.slice(0, 3).join(', ')}` : ''} reflect active chauffeur dispatch records with pre-confirmed directional quotes.`}
             />
           </article>
 
@@ -291,6 +330,80 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
               </ul>
             </div>
           </div>
+
+          {/* Corridor-specific dispatch, tolls & checkpoints */}
+          {enrichment && (
+            <div className="nk-ticket p-6 mb-10 bg-white" style={{ borderTop: '3px solid #14312c' }}>
+              <span className="nk-eyebrow mb-2">Verified Highway Corridor</span>
+              <h3 className="nk-display text-xl text-[#101c24] mb-2">
+                {route.fromName} to {route.toName} highway corridor &amp; toll breakdown
+              </h3>
+              <p className="text-[#14202b]/80 text-sm leading-relaxed mb-4">{enrichment.corridorBrief}</p>
+
+              {enrichment.routePhoto && (
+                <figure className="mb-4 overflow-hidden rounded-lg border border-[rgba(16,28,36,0.12)]">
+                  <Image
+                    src={enrichment.routePhoto.url.replace(BUSINESS.domain, '')}
+                    alt={enrichment.routePhoto.alt}
+                    width={enrichment.routePhoto.width}
+                    height={enrichment.routePhoto.height}
+                    className="w-full h-auto object-cover"
+                  />
+                  {enrichment.routePhoto.caption && (
+                    <figcaption className="px-3 py-2 text-xs text-[#14202b]/65 bg-[#fbf8f1]">
+                      {enrichment.routePhoto.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
+
+              {enrichment.checkpoints.length > 0 && (
+                <div className="mb-4">
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/65 font-semibold mb-2">
+                    Key highway junctions along this route
+                  </p>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {enrichment.checkpoints.map((cp, idx) => (
+                      <span key={cp} className="nk-mono text-xs px-2.5 py-1 rounded bg-[#fbf8f1] border border-[rgba(16,28,36,0.12)] text-[#101c24]">
+                        {idx > 0 ? '→ ' : ''}{cp}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              <div className="p-3.5 rounded-lg bg-[#fbf8f1] border border-[rgba(16,28,36,0.1)] text-xs text-[#14202b]/75 leading-relaxed">
+                <strong className="text-[#101c24]">FASTag Tolls &amp; State Permits:</strong> {enrichment.tollAndPermitNote}
+              </div>
+
+              {enrichment.tolls && enrichment.tolls.length > 0 && (
+                <ul className="mt-3 space-y-1 text-xs text-[#14202b]/75">
+                  {enrichment.tolls.map((t) => (
+                    <li key={t.plaza}>• <strong>{t.plaza}</strong>{t.note ? ` — ${t.note}` : ''}</li>
+                  ))}
+                </ul>
+              )}
+
+              {enrichment.leadDriver && (
+                <div className="mt-4 pt-3 border-t border-dashed border-[rgba(16,28,36,0.14)] text-xs text-[#14202b]/80">
+                  <strong className="text-[#101c24]">Route Chauffeur Specialist:</strong> {enrichment.leadDriver.name} ({enrichment.leadDriver.experienceYears}+ yrs experience — {enrichment.leadDriver.corridorSpecialty})
+                </div>
+              )}
+
+              {enrichment.customerReviews && enrichment.customerReviews.length > 0 && (
+                <div className="mt-4 pt-3 border-t border-dashed border-[rgba(16,28,36,0.14)] space-y-2">
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/65 font-semibold">
+                    Verified Passenger Feedback
+                  </p>
+                  {enrichment.customerReviews.map((rev, i) => (
+                    <blockquote key={i} className="text-xs text-[#14202b]/80 bg-[#fbf8f1] p-3 rounded border border-[rgba(16,28,36,0.08)]">
+                      &ldquo;{rev.comment}&rdquo; — <strong className="text-[#101c24]">{rev.author}</strong> ({rev.vehicle}, {rev.date})
+                    </blockquote>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
 
           {/* Deep guide */}
           <div className="mb-10">
@@ -436,19 +549,21 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
           </div>
 
           {/* Reverse route */}
-          <div className="nk-ticket p-5 mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-            <div>
-              <span className="nk-eyebrow mb-1">Travelling the other way?</span>
-              <p className="text-[#14202b]/70 text-sm">Looking for a cab on the return leg instead?</p>
+          {reverseIsIndexable && (
+            <div className="nk-ticket p-5 mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div>
+                <span className="nk-eyebrow mb-1">Travelling the other way?</span>
+                <p className="text-[#14202b]/70 text-sm">Looking for a cab on the return leg instead?</p>
+              </div>
+              <Link
+                href={getRouteHref(content.reverseRouteSlug)}
+                prefetch={false}
+                className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-dark text-[11px] uppercase tracking-wider shrink-0"
+              >
+                <ArrowLeft size={14} /> {content.reverseRouteLabel}
+              </Link>
             </div>
-            <Link
-              href={getRouteHref(content.reverseRouteSlug)}
-              prefetch={false}
-              className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-dark text-[11px] uppercase tracking-wider shrink-0"
-            >
-              <ArrowLeft size={14} /> {content.reverseRouteLabel}
-            </Link>
-          </div>
+          )}
 
           {/* Onward Corridors from Destination */}
           {onwardRoutes.length > 0 && (
@@ -469,7 +584,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
                       {onward.fromName} → {onward.toName}
                     </span>
                     <span className="nk-mono text-[10px] text-[#14202b]/55 shrink-0">
-                      {onward.distance} km · {onward.duration}
+                      {onward.distance} km · {formatDuration(onward.duration)}
                     </span>
                   </Link>
                 ))}
@@ -549,7 +664,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
             defaultFrom={route.fromName}
             defaultTo={route.toName}
             heading={`Configure your ${route.fromName} to ${route.toName} ride`}
-            subheading={`Choose one-way or round trip plus passenger count for the ${route.distance} km highway run (${route.duration}).`}
+            subheading={`Choose one-way or round trip plus passenger count for the ${route.distance} km highway run (${durationLabel}).`}
           />
         </div>
       </section>
@@ -563,7 +678,7 @@ export default async function RoutePage({ params }: { params: Promise<{ route: s
         toLat={toCity?.lat}
         toLng={toCity?.lng}
         title={`${route.fromName} to ${route.toName} driving route map`}
-        subtitle={`Live highway route from ${route.fromName} to ${route.toName} (${route.distance} km, approx. ${route.duration}).${route.via.length > 0 ? ` Route via ${route.via.join(', ')}.` : ''}`}
+        subtitle={`Live highway route from ${route.fromName} to ${route.toName} (${route.distance} km, approx. ${durationLabel}).${route.via.length > 0 ? ` Route via ${route.via.join(', ')}.` : ''}`}
       />
 
       {/* ── FAQ ── */}

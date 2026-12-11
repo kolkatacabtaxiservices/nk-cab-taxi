@@ -1,0 +1,117 @@
+{
+  "kolkata-to-digha": {
+    "corridorBrief": "Travels south-west via Kona Expressway onto NH 16 past Kolaghat, then branches at Nandakumar onto NH 116B through Contai into Old & New Digha.",
+    "tollAndPermitNote": "FASTag tolls apply at highway plazas along NH 16 and the Nandakumar–Contai approach. All tolls are itemized in your advance WhatsApp quote with zero surprise additions; intra-state West Bengal permit is standard.",
+    "checkpoints": ["Vidyasagar Setu / Kona Expressway", "Kolaghat River Bridge", "Nandakumar Junction (NH 116B)", "Contai", "New Digha / Old Digha"]
+  },
+  "digha-to-kolkata": {
+    "corridorBrief": "Follows NH 116B north through Contai and Nandakumar before merging onto NH 16 at Kolaghat toward Vidyasagar Setu and central/south Kolkata drop zones.",
+    "tollAndPermitNote": "Single-state West Bengal return route with FASTag plaza charges disclosed upfront before dispatch.",
+    "checkpoints": ["Digha Sea Beach Sector", "Contai", "Nandakumar", "Kolaghat", "Kolkata / Howrah"]
+  },
+  "kolkata-to-mandarmani": {
+    "corridorBrief": "Runs along NH 16 via Kolaghat, turns onto NH 116B past Nandakumar toward Chaulkhola / Contai feeder roads leading directly to Mandarmani beachfront resorts.",
+    "tollAndPermitNote": "Intra-state West Bengal highway route; FASTag toll plazas along NH 16/NH 116B are billed transparently at actuals.",
+    "checkpoints": ["Kona Expressway", "Kolaghat", "Nandakumar", "Chaulkhola", "Mandarmani Beachfront"]
+  },
+  "kolkata-to-siliguri": {
+    "corridorBrief": "Long north-bound corridor via NH 12 connecting Krishnanagar, Baharampur, Farakka Barrage, Malda, and Raiganj into Siliguri and NJP.",
+    "tollAndPermitNote": "All NH 12 FASTag tolls across central & north Bengal plazas are flagged clearly in your confirmed dispatch quote; early 4:30–5:30 AM exits clear Kolkata outskirts cleanly.",
+    "checkpoints": ["Krishnanagar", "Baharampur", "Farakka Barrage", "Malda", "Siliguri / NJP"]
+  },
+  "kolkata-to-darjeeling": {
+    "corridorBrief": "Follows the North Bengal NH 12 plains corridor past Malda to Siliguri, then climbs hill gradients via Kurseong and NH 55 / Rohini Road into Darjeeling town.",
+    "tollAndPermitNote": "Includes plains NH 12 FASTag stretches plus hill-route clearance; drivers assigned to this route hold experience with steep mountain hairpins.",
+    "checkpoints": ["Malda", "Siliguri", "Kurseong (NH 55)", "Darjeeling Town"]
+  },
+  "siliguri-to-darjeeling": {
+    "corridorBrief": "Compact 70 km mountain ascent climbing out of Siliguri through Kurseong along NH 55 / Rohini Hill Road into Darjeeling.",
+    "tollAndPermitNote": "Single-state Bengal hill transfer; hill-certified SUVs (Ertiga / Innova Crysta) or Sedans carry luggage and climb gradients safely without AC-stall delays.",
+    "checkpoints": ["Siliguri / NJP / Bagdogra", "Sukna / Rohini", "Kurseong (NH 55)", "Ghum", "Darjeeling"]
+  },
+  "kolkata-to-durgapur": {
+    "corridorBrief": "Runs west along the four-lane NH 19 (Durgapur Expressway) past Dankuni, Palsit, and Bardhaman bypass directly into Durgapur City Centre.",
+    "tollAndPermitNote": "Expressway FASTag tolls (Dankuni / Palsit / Panagarh stretch) are billed transparently per quote or actual plaza receipts.",
+    "checkpoints": ["Dankuni", "Palsit / Bardhaman Bypass (NH 19)", "Panagarh", "Durgapur"]
+  },
+  "durgapur-to-kolkata": {
+    "corridorBrief": "Direct eastbound expressway leg on NH 19 bypassing Panagarh and Bardhaman toward Dankuni, Howrah, and Kolkata terminals.",
+    "tollAndPermitNote": "Intra-state NH 19 expressway route with FASTag plaza clearance and pre-confirmed drop timing.",
+    "checkpoints": ["Durgapur City Centre", "Panagarh", "Bardhaman (NH 19)", "Dankuni", "Kolkata"]
+  },
+  "durgapur-to-asansol": {
+    "corridorBrief": "Short 50 km industrial-belt drive west along NH 19 through Andal and Raniganj directly into Asansol.",
+    "tollAndPermitNote": "Fast 1–2 hrs expressway connection inside Paschim Bardhaman with minimal highway plaza friction.",
+    "checkpoints": ["Durgapur", "Andal", "Raniganj (NH 19)", "Asansol"]
+  },
+  "kolkata-to-asansol": {
+    "corridorBrief": "Follows NH 19 across Bardhaman and Durgapur directly into Asansol, Burnpur, and Chittaranjan approach roads.",
+    "tollAndPermitNote": "NH 19 FASTag plazas are itemized clearly upfront in your dispatch quote.",
+    "checkpoints": ["Dankuni", "Bardhaman", "Durgapur (NH 19)", "Asansol"]
+  },
+  "kolkata-to-gangasagar": {
+    "corridorBrief": "Drives south via Diamond Harbour Road to Kakdwip Lot No. 8 jetty where passengers cross via vessel ferry to Kachuberia Ghat toward Sagar Island.",
+    "tollAndPermitNote": "Covers road cab legs via Diamond Harbour Road; ferry tickets or Lot 8 jetty waiting timings are coordinated clearly upfront with dispatch.",
+    "checkpoints": ["Diamond Harbour Road", "Kakdwip (Lot No. 8 Jetty)", "Kachuberia Ghat", "Gangasagar"]
+  },
+  "kolkata-to-mayapur": {
+    "corridorBrief": "Heads north on NH 12 via Barasat and Ranaghat to Krishnanagar, continuing across the Jalangi river bridge into ISKCON Mayapur.",
+    "tollAndPermitNote": "Single-state Bengal route with clean morning arrival before temple noon darshan windows.",
+    "checkpoints": ["Barasat", "Ranaghat", "Krishnanagar (NH 12)", "Mayapur"]
+  },
+  "kolkata-to-bhubaneswar": {
+    "corridorBrief": "Inter-state coastal highway run along NH 16 passing Kolaghat, Kharagpur, Balasore, Bhadrak, and Cuttack into Bhubaneswar.",
+    "tollAndPermitNote": "Crosses West Bengal–Odisha border: both NH 16 FASTag tolls and Odisha inter-state commercial tax/permit are stated upfront before pickup.",
+    "checkpoints": ["Kolaghat", "Kharagpur (NH 16)", "Balasore", "Cuttack", "Bhubaneswar"]
+  },
+  "kolkata-to-puri": {
+    "corridorBrief": "Follows NH 16 south past Kharagpur, Balasore, and Bhubaneswar, then branches onto NH 316 directly into Puri Jagannath Dham.",
+    "tollAndPermitNote": "Inter-state WB→Odisha trip with NH 16/NH 316 FASTag tolls and state border entry permit clarified prior to departure.",
+    "checkpoints": ["Kharagpur (NH 16)", "Balasore", "Bhubaneswar", "Puri"]
+  },
+  "bhubaneswar-to-puri": {
+    "corridorBrief": "Short 60 km four-lane pilgrim corridor along NH 316 via Pipili directly to Puri town and Swargadwar beachfront.",
+    "tollAndPermitNote": "Intra-state Odisha highway with quick 1–2 hrs transfer; airport pickups from BBI connect straight onto NH 316.",
+    "checkpoints": ["Bhubaneswar / BBI Airport", "Pipili (NH 316)", "Puri"]
+  },
+  "bhubaneswar-to-konark": {
+    "corridorBrief": "Runs toward Pipili/Puri connector and along scenic coastal Marine Drive Road to the Konark Sun Temple precinct.",
+    "tollAndPermitNote": "Intra-state Odisha sightseeing transfer; same-day round-trip packages cover both Puri and Konark cleanly.",
+    "checkpoints": ["Bhubaneswar", "Pipili", "Marine Drive Road", "Konark Sun Temple"]
+  },
+  "kolkata-to-ranchi": {
+    "corridorBrief": "Follows NH 16 to Kharagpur and turns northwest via Jamshedpur into Jharkhand along plateau highways toward Ranchi.",
+    "tollAndPermitNote": "Crosses West Bengal–Jharkhand border: highway FASTag tolls and Jharkhand inter-state commercial permit are disclosed upfront.",
+    "checkpoints": ["Kharagpur (NH 16)", "Jamshedpur", "Ranchi"]
+  },
+  "kolkata-to-dhanbad": {
+    "corridorBrief": "Runs along NH 19 via Bardhaman, Durgapur, and Asansol before entering Jharkhand across the Barakar river toward Dhanbad.",
+    "tollAndPermitNote": "WB→Jharkhand inter-state NH 19 leg; FASTag tolls and border permit costs are itemized upfront in your confirmation message.",
+    "checkpoints": ["Durgapur", "Asansol (NH 19)", "Barakar", "Dhanbad"]
+  },
+  "ranchi-to-jamshedpur": {
+    "corridorBrief": "Direct 140 km plateau expressway along NH 33 through Tamar and Chandil directly into Jamshedpur.",
+    "tollAndPermitNote": "Single-state Jharkhand NH 33 four-lane corridor (~2–3 hrs) with FASTag plaza transparency.",
+    "checkpoints": ["Ranchi", "Tamar (NH 33)", "Chandil", "Jamshedpur"]
+  },
+  "jamshedpur-to-ranchi": {
+    "corridorBrief": "Fast northbound return via NH 33 past Chandil and Bundu into Ranchi city and Birsa Munda Airport (IXR).",
+    "tollAndPermitNote": "Intra-state Jharkhand expressway transfer; airport drops build flight check-in buffer.",
+    "checkpoints": ["Jamshedpur", "Chandil (NH 33)", "Tamar", "Ranchi / IXR Airport"]
+  },
+  "ranchi-to-patna": {
+    "corridorBrief": "Inter-state Jharkhand–Bihar highway route northbound through Hazaribagh plateau and Nawada / Gaya approach into Patna.",
+    "tollAndPermitNote": "Crosses Jharkhand–Bihar state border; FASTag highway plazas and Bihar commercial entry tax are shared upfront before booking.",
+    "checkpoints": ["Ranchi", "Hazaribagh", "Koderma / Nawada", "Patna"]
+  },
+  "patna-to-bodh-gaya": {
+    "corridorBrief": "Runs south across Bihar via Gaya directly to Bodh Gaya Mahabodhi temple circuit.",
+    "tollAndPermitNote": "Intra-state Bihar route with same-day round trip or one-way drop support for PAT airport flyers.",
+    "checkpoints": ["Patna / PAT Airport", "Jehanabad", "Gaya", "Bodh Gaya"]
+  },
+  "kolkata-to-varanasi": {
+    "corridorBrief": "Long interstate Grand Trunk / NH 19 corridor traversing Durgapur, Asansol, Dhanbad, Gaya, and Sasaram into Varanasi.",
+    "tollAndPermitNote": "Multi-state WB→JH→BR→UP corridor; FASTag highway tolls across NH 19 and state border permits are detailed cleanly upfront.",
+    "checkpoints": ["Asansol (NH 19)", "Dhanbad", "Gaya", "Sasaram", "Varanasi"]
+  }
+}

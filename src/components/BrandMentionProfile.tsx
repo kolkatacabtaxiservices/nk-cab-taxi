@@ -103,12 +103,12 @@ export default function BrandMentionProfile({
               <Link href="/about/#editorial-standards" className="inline-flex items-center gap-1 text-[#101c24] hover:underline">
                 <Globe size={11} /> Verification Standards
               </Link>
-              <a href="/llms.txt" className="text-[#14312c] hover:underline">
-                llms.txt
-              </a>
-              <a href="/facts.json" className="text-[#14312c] hover:underline">
-                facts.json
-              </a>
+              <Link href="/routes" className="text-[#14312c] hover:underline">
+                Outstation Routes
+              </Link>
+              <Link href="/faq" className="text-[#14312c] hover:underline">
+                Trip FAQs
+              </Link>
             </div>
           </div>
         </div>

@@ -13,6 +13,19 @@ const DOMAIN = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.nkcabtaxi.com';
 const LAST_MODIFIED = new Date().toISOString().split('T')[0] + 'T00:00:00.000Z';
 const publicDir = path.join(__dirname, '../public');
 const sitemapDir = path.join(publicDir, 'sitemap');
+const lastmodManifestPath = path.join(__dirname, 'sitemap-lastmod.json');
+let storedLastmodMap = {};
+if (fs.existsSync(lastmodManifestPath)) {
+  try {
+    storedLastmodMap = JSON.parse(fs.readFileSync(lastmodManifestPath, 'utf8'));
+  } catch {
+    storedLastmodMap = {};
+  }
+}
+function getStoredLastmod(url) {
+  const norm = normalizeUrl(url);
+  return (storedLastmodMap[norm] && storedLastmodMap[norm].lastmod) || LAST_MODIFIED;
+}
 
 // Ensure directory exists and is clean — stale chunks from previous builds
 // (e.g. old 13,808-route era files) would otherwise linger and get listed in
@@ -164,16 +177,71 @@ function normalizeUrl(url) {
   return url.endsWith('/') ? url : `${url}/`;
 }
 
+function escapeXml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+const HERO_BANNERS = {
+  default: {
+    loc: `${DOMAIN}/herobanner1.webp`,
+    title: 'NK Cab & Taxi — Outstation & City Cab Service Across East India',
+    caption: '24/7 AC Sedan, Ertiga SUV, Innova Crysta & Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar & 80+ cities.',
+  },
+  airport: {
+    loc: `${DOMAIN}/herobanner2.webp`,
+    title: 'NK Cab & Taxi — 24/7 Airport Pickup & Drop Taxi Service',
+    caption: 'On-time flight-tracked airport cabs at Kolkata CCU, Ranchi IXR, Bhubaneswar BBI & Patna PAT airports.',
+  },
+  wedding: {
+    loc: `${DOMAIN}/herobanner3.webp`,
+    title: 'NK Cab & Taxi — Decorated Wedding & Luxury Car Rental',
+    caption: 'Chauffeur-driven decorated Innova Crysta, Fortuner & luxury sedans for weddings, baraat & VIP travel.',
+  },
+};
+
+function getUrlImages(item) {
+  if (Array.isArray(item.images) && item.images.length > 0) return item.images;
+  const u = String(item.url || '');
+  if (u === DOMAIN || u === `${DOMAIN}/`) {
+    return [HERO_BANNERS.default, HERO_BANNERS.airport, HERO_BANNERS.wedding];
+  }
+  const base = u.includes('airport-transfer')
+    ? HERO_BANNERS.airport
+    : u.includes('wedding-car')
+      ? HERO_BANNERS.wedding
+      : HERO_BANNERS.default;
+  return [{
+    loc: base.loc,
+    title: item.imageTitle || base.title,
+    caption: item.imageCaption || base.caption,
+  }];
+}
+
 // ─── 4. XML Sitemap Builder ───
 function buildSitemapXml(urls) {
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
+  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n`;
+  xml += `        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
   for (const item of urls) {
+    const loc = normalizeUrl(item.url);
+    const lastmod = getStoredLastmod(loc);
     xml += `  <url>\n`;
-    xml += `    <loc>${normalizeUrl(item.url)}</loc>\n`;
-    xml += `    <lastmod>${item.lastModified}</lastmod>\n`;
+    xml += `    <loc>${loc}</loc>\n`;
+    xml += `    <lastmod>${lastmod}</lastmod>\n`;
     xml += `    <changefreq>${item.changeFrequency}</changefreq>\n`;
     xml += `    <priority>${item.priority.toFixed(2)}</priority>\n`;
+    for (const img of getUrlImages(item)) {
+      xml += `    <image:image>\n`;
+      xml += `      <image:loc>${escapeXml(img.loc)}</image:loc>\n`;
+      xml += `      <image:title>${escapeXml(img.title)}</image:title>\n`;
+      xml += `      <image:caption>${escapeXml(img.caption)}</image:caption>\n`;
+      xml += `    </image:image>\n`;
+    }
     xml += `  </url>\n`;
   }
   xml += `</urlset>`;
@@ -182,21 +250,18 @@ function buildSitemapXml(urls) {
 
 // ─── 5. Generate Sitemaps 0-6 ───
 
-// --- Sitemap 0: Core pages ---
+// --- Sitemap 0: Core pages (Kolkata local/airport pages delegated to kolkatacabservice.com are excluded) ---
 const sitemap0Urls = [
   { url: DOMAIN, lastModified: LAST_MODIFIED, changeFrequency: 'daily', priority: 1.0 },
   { url: `${DOMAIN}/about`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.7 },
   { url: `${DOMAIN}/contact`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
   { url: `${DOMAIN}/fleet`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
   { url: `${DOMAIN}/routes`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.9 },
-  { url: `${DOMAIN}/kolkata`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.85 },
   { url: `${DOMAIN}/tours`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.85 },
   { url: `${DOMAIN}/services`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.9 },
-  { url: `${DOMAIN}/services/local-taxi`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
   { url: `${DOMAIN}/services/outstation`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
   { url: `${DOMAIN}/services/one-way`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.90 },
   { url: `${DOMAIN}/services/round-trip`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
-  { url: `${DOMAIN}/services/airport-transfer`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.92 },
   { url: `${DOMAIN}/services/wedding-car-rental`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
   { url: `${DOMAIN}/services/corporate-car-rental`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.85 },
   { url: `${DOMAIN}/kolkata-to-jamshedpur-cab`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.9 },
@@ -204,35 +269,39 @@ const sitemap0Urls = [
   { url: `${DOMAIN}/faq`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.8 },
   { url: `${DOMAIN}/fare-chart`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.88 },
   { url: `${DOMAIN}/blog`, lastModified: LAST_MODIFIED, changeFrequency: 'weekly', priority: 0.8 },
-  { url: `${DOMAIN}/kolkata-cab-vs-ola-uber`, lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 0.88 },
   { url: `${DOMAIN}/privacy-policy`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 },
   { url: `${DOMAIN}/terms`, lastModified: LAST_MODIFIED, changeFrequency: 'yearly', priority: 0.3 }
 ];
 fs.writeFileSync(path.join(sitemapDir, '0.xml'), buildSitemapXml(sitemap0Urls));
 console.log('✓ Generated public/sitemap/0.xml');
 
-// --- Sitemap 1: States + Cities ---
+// --- Sitemap 1: States + Cities (excludes 301-redirected and Kolkata-local delegated slugs) ---
 const REDIRECTED_CITIES = ['salt-lake-kolkata', 'new-town-kolkata'];
+const DELEGATED_CITIES = new Set(['kolkata-airport', 'dum-dum']);
+const KOLKATA_LOCAL_DELEGATED = new Set(['kolkata', 'howrah', 'kolkata-airport', 'dum-dum', 'barasat']);
 const statePages = stateSlugs.map(slug => ({
   url: `${DOMAIN}/${slug}`,
   lastModified: LAST_MODIFIED,
   changeFrequency: 'weekly',
-  priority: 0.9
+  priority: 0.9,
+  imageTitle: `Cab Service in ${citiesData[slug]?.name || slug} — NK Cab & Taxi`,
 }));
 const cityPages = cities
-  .filter(city => !REDIRECTED_CITIES.includes(city.slug))
+  .filter(city => !REDIRECTED_CITIES.includes(city.slug) && !DELEGATED_CITIES.has(city.slug))
   .map(city => ({
     url: `${DOMAIN}/${city.state}/${city.slug}`,
     lastModified: LAST_MODIFIED,
     changeFrequency: 'monthly',
-    priority: TOP_PRIORITY_CITIES.includes(city.slug) ? 0.90 : 0.72
+    priority: TOP_PRIORITY_CITIES.includes(city.slug) ? 0.90 : 0.72,
+    imageTitle: city.slug === 'kolkata'
+      ? `Outstation Cab from Kolkata | East India Intercity — NK Cab & Taxi`
+      : `Cab & Taxi Service in ${city.name}, ${city.stateName} — NK Cab & Taxi`,
   }));
 fs.writeFileSync(path.join(sitemapDir, '1.xml'), buildSitemapXml([...statePages, ...cityPages]));
 console.log('✓ Generated public/sitemap/1.xml');
 
-// --- Sitemap 2+: Routes — priority-ordered, synced with src/lib/routeDataStatic.ts ---
-// Synced MAX_INDEXABLE_ROUTES=800 so top commercial & tourist corridors across all 5 states stay indexable.
-const MAX_SITEMAP_ROUTES = 800;
+// --- Sitemap 2+: Routes — strict high-demand top 150 corridors synced with src/lib/routeDataStatic.ts ---
+const MAX_SITEMAP_ROUTES = 150;
 const popularRoutesData = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/popular-routes.json'), 'utf8'));
 const redirectedCitySet = new Set(REDIRECTED_CITIES);
 const coreHubsSet = new Set([
@@ -324,12 +393,19 @@ for (const pr of popularRoutesData) {
   .sort((a, b) => a.distance - b.distance)
   .forEach(r => addRoute(r, 0.65));
 
-const sitemap2Urls = priorityRoutes.slice(0, MAX_SITEMAP_ROUTES).map(({ route, priority }) => ({
-  url: `${DOMAIN}/routes/${route.slug}`,
-  lastModified: LAST_MODIFIED,
-  changeFrequency: 'monthly',
-  priority
-}));
+const cityNameMap = new Map(cities.map(c => [c.slug, c.name]));
+const sitemap2Urls = priorityRoutes.slice(0, MAX_SITEMAP_ROUTES).map(({ route, priority }) => {
+  const fromName = cityNameMap.get(route.from) || route.from;
+  const toName = cityNameMap.get(route.to) || route.to;
+  return {
+    url: `${DOMAIN}/routes/${route.slug}`,
+    lastModified: LAST_MODIFIED,
+    changeFrequency: 'monthly',
+    priority,
+    imageTitle: `${fromName} to ${toName} Cab Service (${route.distance} km) — NK Cab & Taxi`,
+    imageCaption: `One-way & round-trip AC cab from ${fromName} to ${toName} with verified driver by NK Cab & Taxi.`,
+  };
+});
 console.log(`✓ Selected ${sitemap2Urls.length} priority routes for sitemap (from ${routes.length} total)`);
 
 const ROUTE_CHUNK_SIZE = 800;
@@ -349,17 +425,19 @@ console.log(`✓ Routes split into ${routeChunks.length} sitemap chunks`);
 
 
 // --- Sitemap 3: Tours + Blogs (indexable editorial pages; noindex /kolkata/[area] excluded) ---
-const tourPages = tourSlugs.map(slug => ({
-  url: `${DOMAIN}/tours/${slug}`,
+const tourPages = toursData.map(tour => ({
+  url: `${DOMAIN}/tours/${tour.slug}`,
   lastModified: LAST_MODIFIED,
   changeFrequency: 'monthly',
-  priority: 0.8
+  priority: 0.8,
+  imageTitle: `${tour.name || tour.slug} Tour Cab Package — NK Cab & Taxi`,
 }));
 const blogPages = blogsData.map(blog => ({
   url: `${DOMAIN}/blog/${blog.slug}`,
   lastModified: LAST_MODIFIED,
   changeFrequency: 'monthly',
-  priority: 0.75
+  priority: 0.75,
+  imageTitle: `${blog.title || blog.slug} — NK Cab & Taxi`,
 }));
 fs.writeFileSync(path.join(sitemapDir, '3.xml'), buildSitemapXml([...tourPages, ...blogPages]));
 console.log('✓ Generated public/sitemap/3.xml');
@@ -387,13 +465,16 @@ const AIRPORT_CATCHMENT_SET = new Set([
 ]);
 const sitemap4Urls = [];
 for (const city of cities) {
-  if (REDIRECTED_CITIES.includes(city.slug)) continue;
+  if (REDIRECTED_CITIES.includes(city.slug) || DELEGATED_CITIES.has(city.slug)) continue;
   const isTopCity = TOP_PRIORITY_CITIES.includes(city.slug);
   const isHubCity = HUB_CITY_SLUGS.includes(city.slug);
   const isPriorityServiceCity = city.type === 'hub' || PRIORITY_SERVICE_CITY_SET.has(city.slug);
   const isAirportCity = Boolean(city.airport) || AIRPORT_CATCHMENT_SET.has(city.slug);
 
   for (const serviceType of CITY_SERVICE_TYPES) {
+    if ((serviceType === 'local' || serviceType === 'airport-transfer') && KOLKATA_LOCAL_DELEGATED.has(city.slug)) {
+      continue;
+    }
     const indexable = serviceType === 'airport-transfer' ? isAirportCity : isPriorityServiceCity;
     if (!indexable) continue;
     sitemap4Urls.push({
@@ -401,6 +482,7 @@ for (const city of cities) {
       lastModified: LAST_MODIFIED,
       changeFrequency: 'monthly',
       priority: isHubCity ? 0.82 : isTopCity ? 0.75 : 0.68,
+      imageTitle: `${city.name} ${serviceType.replace(/-/g, ' ')} cab — NK Cab & Taxi`,
     });
   }
 }

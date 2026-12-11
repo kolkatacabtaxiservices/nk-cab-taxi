@@ -11,7 +11,7 @@ import AioKeyTakeaways from '@/components/AioKeyTakeaways';
 import { BUSINESS } from '@/lib/data';
 import { getGuidesForService } from '@/lib/topicalClusters';
 import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
-import { generateFaqSchema, generateBreadcrumbSchema, generateWeddingCarSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateWeddingCarSchema, generateSpeakableSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { Heart, Phone, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -29,13 +29,15 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/wedding-car-rental/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Marriage Car Hire Service Kolkata — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.wedding.url, width: HERO_BANNER_IMAGES.wedding.width, height: HERO_BANNER_IMAGES.wedding.height, alt: `Marriage Car Hire Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Wedding Car Rental Kolkata | Decorated Cars`,
     description: `Premium wedding cars in Kolkata. Innova, Fortuner with flower decoration. Baraat & vidaai service. Personalised quotation on WhatsApp. Call ${BUSINESS.phone}`,
+    images: [HERO_BANNER_IMAGES.wedding.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.wedding.url },
 };
 
 export default function WeddingCarPage() {
@@ -57,17 +59,17 @@ export default function WeddingCarPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/services/wedding-car-rental/', 'Wedding Car Rental Kolkata')) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/services/wedding-car-rental/', 'Wedding Car Rental Kolkata', 'wedding')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWeddingCarSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
-        { name: 'Wedding Car Rental', url: `${BUSINESS.domain}/services/wedding-car-rental` }
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Services', url: `${BUSINESS.domain}/services/` },
+        { name: 'Wedding Car Rental', url: `${BUSINESS.domain}/services/wedding-car-rental/` }
       ])) }} />
 
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
-        <HeroBanner />
+        <HeroBanner variant="wedding" />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
           <Breadcrumbs items={[{ name: 'Services', href: '/services' }, { name: 'Wedding Car Rental', href: '/services/wedding-car-rental' }]} light />
           <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Baraat · Vidaai · Reception</span>

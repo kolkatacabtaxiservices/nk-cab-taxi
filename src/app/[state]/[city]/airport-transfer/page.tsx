@@ -8,8 +8,8 @@ import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
 import { getState, getCity, getAllCities, getVehicles, BUSINESS } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
-import { isCityServiceIndexable } from '@/lib/seoIndexation';
+import { generateFaqSchema, generateBreadcrumbSchema, getCityGeoMeta, generateCitySubServiceSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
+import { isCityServiceIndexable, type CityServiceType } from '@/lib/seoIndexation';
 import { generateAirportServiceContent } from '@/lib/serviceContent';
 import { formatBoldText } from '@/lib/textHelper';
 
@@ -37,11 +37,11 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
     description: formatMetaDescription(
       `Airport cab in ${city.name} for ${airportName} pickups and drops. AC Sedan, SUV & Tempo Traveller with flight tracking 24/7. Call ${BUSINESS.phone}.`
     ),
-    openGraph: { title: `Airport Taxi ${city.name} | ${BUSINESS.name}`, type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN', images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Airport taxi in ${city.name}` }] },
-    twitter: { card: 'summary_large_image', title: `Airport Cab ${city.name} | ${BUSINESS.name}`, images: [`${BUSINESS.domain}/herobanner.webp`] },
+    openGraph: { title: `Airport Taxi ${city.name} | ${BUSINESS.name}`, type: 'website', siteName: BUSINESS.name, url: canonicalUrl, locale: 'en_IN', images: [{ url: HERO_BANNER_IMAGES.airport.url, width: HERO_BANNER_IMAGES.airport.width, height: HERO_BANNER_IMAGES.airport.height, alt: `Airport taxi in ${city.name}` }] },
+    twitter: { card: 'summary_large_image', title: `Airport Cab ${city.name} | ${BUSINESS.name}`, images: [HERO_BANNER_IMAGES.airport.url] },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
-    robots: isCityServiceIndexable(city, 'airport-transfer') ? undefined : { index: false, follow: true },
+    other: { thumbnail: HERO_BANNER_IMAGES.airport.url },
+    robots: isCityServiceIndexable(city, 'airport-transfer') ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -64,13 +64,13 @@ export default async function AirportTransferPage({ params }: { params: Promise<
     <>
       {(() => { const geo = getCityGeoMeta(city.name, state.slug, city.lat, city.lng); return (<><meta name="geo.region" content={geo['geo.region']} /><meta name="geo.placename" content={geo['geo.placename']} /><meta name="geo.position" content={geo['geo.position']} /><meta name="ICBM" content={geo['ICBM']} /></>); })()}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateCitySubServiceSchema(city.name, state.name, state.slug, city.slug, 'Airport Taxi Service', 'airport-transfer', `Reliable airport transfer service to and from ${airportName}, ${city.name} with live flight tracking, terminal reception and round-the-clock operation.`)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/airport-transfer/`, `Airport Taxi in ${city.name}`)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema(`/${stateSlug}/${citySlug}/airport-transfer/`, `Airport Taxi in ${city.name}`, 'airport')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(content.faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}` }, { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}` }, { name: 'Airport Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/airport-transfer` }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: `${BUSINESS.domain}/` }, { name: state.name, url: `${BUSINESS.domain}/${state.slug}/` }, { name: city.name, url: `${BUSINESS.domain}/${state.slug}/${city.slug}/` }, { name: 'Airport Taxi', url: `${BUSINESS.domain}/${stateSlug}/${citySlug}/airport-transfer/` }])) }} />
 
       {/* Hero */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
-        <HeroBanner hideDots />
+        <HeroBanner hideDots variant="airport" />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
           <Breadcrumbs items={[{ name: state.name, href: `/${state.slug}` }, { name: city.name, href: `/${state.slug}/${city.slug}` }, { name: 'Airport Taxi', href: `/${state.slug}/${city.slug}/airport-transfer` }]} light />
           <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">Airport transfers</span>
@@ -239,13 +239,13 @@ export default async function AirportTransferPage({ params }: { params: Promise<
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {[
-              { name: 'City Taxi', slug: 'local' },
-              { name: 'Outstation Ride', slug: 'outstation' },
-              { name: 'One-Way Hire', slug: 'one-way' },
-              { name: 'Return Tour', slug: 'round-trip' },
-              { name: 'Wedding Vehicle', slug: 'wedding-car' },
+              { name: 'City Taxi', slug: 'local' as CityServiceType, hub: '/services/local-taxi' },
+              { name: 'Outstation Ride', slug: 'outstation' as CityServiceType, hub: '/services/outstation' },
+              { name: 'One-Way Hire', slug: 'one-way' as CityServiceType, hub: '/services/one-way' },
+              { name: 'Return Tour', slug: 'round-trip' as CityServiceType, hub: '/services/round-trip' },
+              { name: 'Wedding Vehicle', slug: 'wedding-car' as CityServiceType, hub: '/services/wedding-car-rental' },
             ].map((srv, i) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={isCityServiceIndexable(city, srv.slug) ? `/${stateSlug}/${citySlug}/${srv.slug}` : srv.hub} className="nk-ticket group p-4 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/35">{String(i + 1).padStart(2, '0')}</span>
                 <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors mt-1">{srv.name}</p>
                 <span className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] font-bold">Quote →</span>

@@ -13,7 +13,7 @@ import { BUSINESS, getAllStates } from '@/lib/data';
 import { getGuidesForService } from '@/lib/topicalClusters';
 import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 import { getPopularRoutes } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { Phone, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -31,13 +31,15 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/outstation/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Outstation Taxi Service Kolkata — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Outstation Taxi Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Outstation Taxi Kolkata | 500+ Routes | ${BUSINESS.name}`,
     description: `Intercity taxi from Kolkata. Darjeeling, Puri, Ranchi, Bhubaneswar & more. Get a quote: ${BUSINESS.phone}`,
+    images: [HERO_BANNER_IMAGES.default.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 export default async function OutstationPage() {
@@ -67,9 +69,9 @@ export default async function OutstationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateServiceTypeSchema('Outstation Cab Service Kolkata', 'outstation', 'Intercity taxi service from Kolkata spanning 500+ routes, available as one-way or round trips.')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify(generateBreadcrumbSchema([
-          { name: 'Home', url: BUSINESS.domain },
-          { name: 'Services', url: `${BUSINESS.domain}/services` },
-          { name: 'Outstation Cab', url: `${BUSINESS.domain}/services/outstation` }
+          { name: 'Home', url: `${BUSINESS.domain}/` },
+          { name: 'Services', url: `${BUSINESS.domain}/services/` },
+          { name: 'Outstation Cab', url: `${BUSINESS.domain}/services/outstation/` }
         ]))
       }} />
 

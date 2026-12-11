@@ -1,8 +1,9 @@
-import { Shield, Users, Phone, Heart, Building, CheckCircle, TrendingUp, MapPin, Globe, Rss, Star } from 'lucide-react';
+import { Shield, Users, Phone, Heart, Building, CheckCircle, TrendingUp, MapPin, Globe, Star } from 'lucide-react';
+import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HeroBanner from '@/components/HeroBanner';
 import { BUSINESS } from '@/lib/data';
-import { generateAboutMetadata, generateAboutPageSchema, generateBreadcrumbSchema, generateFaqSchema, generateWebPageSchema, generateAboutPersonSchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
+import { generateAboutMetadata, generateAboutPageSchema, generateBreadcrumbSchema, generateFaqSchema, generateAboutPersonSchema, generateOperationsDatasetSchema } from '@/lib/seo';
 import FAQSection from '@/components/FAQSection';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import GeoCitationBlock from '@/components/GeoCitationBlock';
@@ -36,16 +37,7 @@ export default function AboutPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateAboutPageSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: `${BUSINESS.domain}/` }, { name: 'About Us', url: `${BUSINESS.domain}/about/` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqItems)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify(generateWebPageSchema(
-          'About NK Cab & Taxi',
-          'Who we are at NK Cab & Taxi — dependable cab operator across West Bengal, Jharkhand & Odisha, in business since 2019.',
-          `${BUSINESS.domain}/about/`,
-          'AboutPage'
-        ))
-      }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateAboutPersonSchema()) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/about/', `About ${BUSINESS.name}`)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateOperationsDatasetSchema()) }} />
 
       {/* Hero */}
@@ -234,9 +226,9 @@ export default function AboutPage() {
                   <a href={`${BUSINESS.domain}/`} className="inline-flex items-center gap-1 text-xs font-semibold text-[#101c24] hover:underline">
                     <Globe size={12} /> Official Website
                   </a>
-                  <a href="/feed.xml" className="inline-flex items-center gap-1 text-xs font-semibold text-[#101c24] hover:underline">
-                    <Rss size={12} /> RSS Feed
-                  </a>
+                  <Link href="/blog" className="inline-flex items-center gap-1 text-xs font-semibold text-[#101c24] hover:underline">
+                    Travel Blog
+                  </Link>
                 </dd>
               </div>
             </dl>

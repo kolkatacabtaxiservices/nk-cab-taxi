@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Phone, Mail, MapPin, Clock, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, ArrowUpRight } from 'lucide-react';
 import { BUSINESS } from '@/lib/data';
 import { getPopularRoutes } from '@/lib/routeData';
 
@@ -30,18 +30,18 @@ export default async function Footer() {
   ];
 
   const kolkataAreas = [
-    { name: 'Salt Lake Cab', href: '/kolkata/salt-lake' },
-    { name: 'New Town Cab', href: '/kolkata/new-town' },
+    { name: 'Salt Lake Cab', href: '/kolkata/#salt-lake' },
+    { name: 'New Town Cab', href: '/kolkata/#new-town' },
     { name: 'Howrah Cab', href: '/west-bengal/howrah' },
-    { name: 'Dum Dum Airport Cab', href: '/kolkata/dum-dum' },
-    { name: 'Park Street Cab', href: '/kolkata/park-street' },
-    { name: 'Ballygunge Cab', href: '/kolkata/ballygunge' },
-    { name: 'Esplanade Cab', href: '/kolkata/esplanade' },
-    { name: 'Gariahat Cab', href: '/kolkata/gariahat' },
+    { name: 'Dum Dum Airport Cab', href: '/west-bengal/dum-dum' },
+    { name: 'Park Street Cab', href: '/kolkata/#park-street' },
+    { name: 'Ballygunge Cab', href: '/kolkata/#ballygunge' },
+    { name: 'Esplanade Cab', href: '/kolkata/#esplanade' },
+    { name: 'Gariahat Cab', href: '/kolkata/#gariahat' },
     { name: 'Barasat Cab', href: '/west-bengal/barasat' },
-    { name: 'Tollygunge Cab', href: '/kolkata/tollygunge' },
-    { name: 'Jadavpur Cab', href: '/kolkata/jadavpur' },
-    { name: 'Behala Cab', href: '/kolkata/behala' },
+    { name: 'Tollygunge Cab', href: '/kolkata/#tollygunge' },
+    { name: 'Jadavpur Cab', href: '/kolkata/#jadavpur' },
+    { name: 'Behala Cab', href: '/kolkata/#behala' },
   ];
 
   const otherStateCities = [
@@ -139,7 +139,7 @@ export default async function Footer() {
                 <span className="w-8 h-8 bg-[#9f1239]/20 rounded flex items-center justify-center shrink-0"><Clock size={13} className="text-[#fb7185]" /></span>
                 24/7, 365 Days a Year
               </div>
-              <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer"
+              <a href={BUSINESS.gbpReviewLink} target="_blank" rel="noopener noreferrer nofollow"
                 className="inline-flex items-center gap-2 mt-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 text-white rounded text-xs font-semibold transition-all group">
                 <span className="nk-mono text-[#f59e0b] font-bold">★ 4.8</span>
                 <span>Review us on Google</span>
@@ -166,13 +166,13 @@ export default async function Footer() {
             <div className="grid grid-cols-2 gap-x-3">
               {wbCities.map((city) => (
                 <Link key={city.href} href={city.href} className={footerLink} prefetch={false}>
-                  <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
+                  <span aria-hidden="true" className="text-[#fb7185]/70">›</span>
                   {city.name}
                 </Link>
               ))}
             </div>
             <Link href="/west-bengal" prefetch={false} className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mt-4 hover:gap-2 transition-all">
-              View all WB cities <ArrowRight size={12} />
+              View all WB cities →
             </Link>
           </div>
 
@@ -185,13 +185,13 @@ export default async function Footer() {
             <div className="space-y-0.5 mb-3">
               {kolkataAreas.slice(0, 6).map((area) => (
                 <Link key={area.href} href={area.href} className={footerLink} prefetch={false}>
-                  <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
+                  <span aria-hidden="true" className="text-[#fb7185]/70">›</span>
                   {area.name}
                 </Link>
               ))}
             </div>
             <Link href="/kolkata" prefetch={false} className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mb-6 hover:gap-2 transition-all">
-              All 12 Kolkata zones <ArrowRight size={12} />
+              All 12 Kolkata zones →
             </Link>
             <h3 className={footerColTitle}>
               <span className="w-4 h-[2px] bg-[#f59e0b] inline-block" />
@@ -200,7 +200,7 @@ export default async function Footer() {
             <div className="grid grid-cols-2 gap-x-3">
               {otherStateCities.map((city) => (
                 <Link key={city.href} href={city.href} className={footerLink} prefetch={false}>
-                  <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
+                  <span aria-hidden="true" className="text-[#fb7185]/70">›</span>
                   {city.name}
                 </Link>
               ))}
@@ -222,14 +222,14 @@ export default async function Footer() {
                     : `/routes/${r.slug}`;
                 return (
                   <Link key={r.slug} href={href} className={footerLink} prefetch={false}>
-                    <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
+                    <span aria-hidden="true" className="text-[#fb7185]/70">›</span>
                     {r.fromName} → {r.toName}
                   </Link>
                 );
               })}
             </div>
             <Link href="/routes" prefetch={false} className="inline-flex items-center gap-1 text-[#fcd34d] text-xs font-semibold mb-6 hover:gap-2 transition-all">
-              Browse all outstation routes <ArrowRight size={12} />
+              Browse all outstation routes →
             </Link>
             <h3 className={footerColTitle}>
               <span className="w-4 h-[2px] bg-[#f59e0b] inline-block" />
@@ -250,7 +250,7 @@ export default async function Footer() {
                 ['Contact', '/contact'],
               ].map(([name, href]) => (
                 <Link key={href} href={href} className={footerLink} prefetch={false}>
-                  <ArrowRight size={10} className="shrink-0 text-[#fb7185]/70" />
+                  <span aria-hidden="true" className="text-[#fb7185]/70">›</span>
                   {name}
                 </Link>
               ))}
@@ -268,14 +268,11 @@ export default async function Footer() {
             </p>
             <div className="nk-mono flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] uppercase tracking-wider text-white/75">
               <Link href="/about/#brand-profile" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Brand Profile</Link>
-              <a href="/llms.txt" className="hover:text-[#fcd34d] transition-colors">llms.txt</a>
-              <a href="/facts.json" className="hover:text-[#fcd34d] transition-colors">facts.json</a>
+              <Link href="/routes" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Routes</Link>
+              <Link href="/faq" prefetch={false} className="hover:text-[#fcd34d] transition-colors">FAQs</Link>
               <Link href="/privacy-policy" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Privacy</Link>
               <Link href="/terms" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Terms</Link>
-              <Link href="/sitemap.xml" prefetch={false} className="hover:text-[#fcd34d] transition-colors">Sitemap</Link>
-              <a href="https://www.basant.me" target="_blank" rel="noopener noreferrer" className="hover:text-[#fcd34d] transition-colors">
-                Crafted by Basant Kumar
-              </a>
+              <span>Crafted by Basant Kumar</span>
             </div>
           </div>
         </div>

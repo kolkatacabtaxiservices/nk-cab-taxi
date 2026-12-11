@@ -9,8 +9,10 @@ import AioKeyTakeaways from '@/components/AioKeyTakeaways';
 import QuestionAnswersBlock from '@/components/QuestionAnswersBlock';
 import BookingForm from '@/components/BookingForm';
 import FAQSection from '@/components/FAQSection';
-import { getState, getAllStateSlugs, BUSINESS, type Route } from '@/lib/data';
+import { getState, getAllStateSlugs, formatDuration, BUSINESS, type Route } from '@/lib/data';
 import { getRoutesFrom, getPopularLocalRoutes } from '@/lib/routeData';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { isCityServiceIndexable } from '@/lib/seoIndexation';
 import { generateStateMetadata, generateFaqSchema, generateBreadcrumbSchema, generateStateEntitySchema, generateSpeakableSchema, generateOperationsDatasetSchema } from '@/lib/seo';
 
 // Only pre-built state pages served; unknown state slugs → 404 (no on-demand ISR)
@@ -40,15 +42,17 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
   const state = getState(stateSlug);
   if (!state) notFound();
 
-  const hubCity = state.cities.find(c => c.type === 'hub') || state.cities[0];
-  const hubRoutes = (await getRoutesFrom(hubCity.slug)).slice(0, 12);
-  const touristCities = state.cities.filter(c => c.tourist);
+  const REDIRECTED_CITY_SLUGS = new Set(['salt-lake-kolkata', 'new-town-kolkata']);
+  const visibleCities = state.cities.filter(c => !REDIRECTED_CITY_SLUGS.has(c.slug));
+  const hubCity = visibleCities.find(c => c.type === 'hub') || visibleCities[0];
+  const hubRoutes = filterIndexableRoutes(await getRoutesFrom(hubCity.slug)).slice(0, 12);
+  const touristCities = visibleCities.filter(c => c.tourist);
 
   // Gather local routes for all cities in this state to show popular intra-state routes
   const intraStateRoutes: Route[] = [];
   const seenSlugs = new Set<string>();
-  for (const city of state.cities) {
-    const localRoutes = await getPopularLocalRoutes(city.slug, 4);
+  for (const city of visibleCities) {
+    const localRoutes = filterIndexableRoutes(await getPopularLocalRoutes(city.slug, 6));
     for (const r of localRoutes) {
       if (!seenSlugs.has(r.slug) && r.toState === state.slug) {
         intraStateRoutes.push(r);
@@ -61,7 +65,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
   // supplement with cross-state routes from Kolkata to state cities — gives Google real, crawlable content.
   let crossStateRoutes: Route[] = [];
   if (intraStateRoutes.length < 4) {
-    const kolkataRoutes = await getRoutesFrom('kolkata');
+    const kolkataRoutes = filterIndexableRoutes(await getRoutesFrom('kolkata'));
     crossStateRoutes = kolkataRoutes
       .filter(r => r.toState === stateSlug && !seenSlugs.has(r.slug))
       .slice(0, 8);
@@ -194,7 +198,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
           </h2>
           <p className="text-[#14202b]/60 text-sm mb-8">Every major city and town in the state — one-way and round-trip available.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {state.cities.map((city) => (
+            {visibleCities.map((city) => (
               <Link key={city.slug} href={`/${state.slug}/${city.slug}`} className="nk-ticket group p-5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all" style={{ borderTop: '3px solid #9f1239' }}>
                 <div className="flex items-start gap-3">
                   <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center shrink-0 group-hover:bg-[#9f1239] transition-colors">
@@ -225,14 +229,14 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
             </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {hubRoutes.map((route) => (
-                <Link key={route.slug} href={`/routes/${route.slug}`} className="route-card group p-4">
+                <Link key={route.slug} href={getRouteCanonicalHref(route.slug)} className="route-card group p-4">
                   <div className="flex items-center gap-2.5 mb-2">
                     <span className="nk-mono shrink-0 w-8 h-8 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors"><ArrowRight size={14} /></span>
                     <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{route.fromName} → {route.toName}</p>
                   </div>
                   <div className="flex items-center justify-between nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 pl-[2.6rem]">
                     <span className="flex items-center gap-1"><MapPin size={10} /> {route.distance} km</span>
-                    <span>{route.duration}</span>
+                    <span>{formatDuration(route.duration)}</span>
                     <span className="text-[#881337] font-bold">Quote</span>
                   </div>
                 </Link>
@@ -253,10 +257,10 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
             <p className="text-[#14202b]/60 text-sm mb-6">Get a quote on WhatsApp for the most-used routes across {state.name}.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
               {localRoutesSample.map((route) => (
-                <Link key={route.slug} href={`/routes/${route.slug}`} className="route-card group p-4">
+                <Link key={route.slug} href={getRouteCanonicalHref(route.slug)} className="route-card group p-4">
                   <p className="nk-mono font-semibold text-[#101c24] text-sm group-hover:text-[#881337] transition-colors truncate">{route.fromName} → {route.toName}</p>
                   <div className="flex items-center justify-between mt-2 nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45">
-                    <span>{route.distance} km · {route.duration}</span>
+                    <span>{route.distance} km · {formatDuration(route.duration)}</span>
                     <span className="text-[#881337] font-bold">Quote</span>
                   </div>
                 </Link>
@@ -375,18 +379,21 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
         <div className="max-w-7xl mx-auto px-4">
           <h3 className="nk-mono text-[11px] uppercase tracking-wider text-[#14202b]/40 mb-3">Popular searches in {state.name}</h3>
           <div className="flex flex-wrap gap-2">
-            {state.cities.slice(0, 12).flatMap(c => {
+            {visibleCities.slice(0, 12).flatMap(c => {
               const routeSlug = `${c.slug}-to-${hubCity.slug}`;
               // Use pre-built Set instead of async getRoute() called synchronously.
               // getRoute() is async — calling without await returns a Promise (always truthy),
               // causing every city to link to /routes/... even when that route doesn't exist.
               const hasRoute = knownRouteSlugs.has(routeSlug);
+              const outstationFallback = isCityServiceIndexable(c, 'outstation')
+                ? `/${state.slug}/${c.slug}/outstation`
+                : `/${state.slug}/${c.slug}`;
               return [
                 { label: `${c.name} cab service`, href: `/${state.slug}/${c.slug}` },
                 { label: `taxi in ${c.name}`, href: `/${state.slug}/${c.slug}` },
-                { 
-                  label: `${c.name} to ${hubCity.name} cab`, 
-                  href: hasRoute ? `/routes/${routeSlug}` : `/${state.slug}/${c.slug}/outstation` 
+                {
+                  label: `${c.name} to ${hubCity.name} cab`,
+                  href: hasRoute ? getRouteCanonicalHref(routeSlug) : outstationFallback,
                 },
               ];
             }).map((item, i) => (

@@ -1,141 +1,223 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.nkcabtaxi.com/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner2.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — 24/7 Airport Pickup &amp; Drop Taxi Service</image:title>
+      <image:caption>On-time flight-tracked airport cabs at Kolkata CCU, Ranchi IXR, Bhubaneswar BBI &amp; Patna PAT airports.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner3.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Decorated Wedding &amp; Luxury Car Rental</image:title>
+      <image:caption>Chauffeur-driven decorated Innova Crysta, Fortuner &amp; luxury sedans for weddings, baraat &amp; VIP travel.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/about/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/contact/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/fleet/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/routes/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://www.nkcabtaxi.com/kolkata/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/tours/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://www.nkcabtaxi.com/services/local-taxi/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/outstation/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/one-way/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/round-trip/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.nkcabtaxi.com/services/airport-transfer/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/wedding-car-rental/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner3.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Decorated Wedding &amp; Luxury Car Rental</image:title>
+      <image:caption>Chauffeur-driven decorated Innova Crysta, Fortuner &amp; luxury sedans for weddings, baraat &amp; VIP travel.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/services/corporate-car-rental/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/kolkata-to-jamshedpur-cab/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/jamshedpur-to-kolkata-cab/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/faq/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/fare-chart/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/blog/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://www.nkcabtaxi.com/kolkata-cab-vs-ola-uber/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/privacy-policy/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.nkcabtaxi.com/terms/</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
+    <image:image>
+      <image:loc>https://www.nkcabtaxi.com/herobanner1.webp</image:loc>
+      <image:title>NK Cab &amp; Taxi — Outstation &amp; City Cab Service Across East India</image:title>
+      <image:caption>24/7 AC Sedan, Ertiga SUV, Innova Crysta &amp; Tempo Traveller cabs in Kolkata, Ranchi, Jamshedpur, Bhubaneswar &amp; 80+ cities.</image:caption>
+    </image:image>
   </url>
 </urlset>

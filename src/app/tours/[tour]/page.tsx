@@ -9,7 +9,7 @@ import HeroBanner from '@/components/HeroBanner';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import AioKeyTakeaways from '@/components/AioKeyTakeaways';
 import { BUSINESS, getTour, getTourSlugs } from '@/lib/data';
-import { generateBreadcrumbSchema, generateFaqSchema, generateTourSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
+import { generateBreadcrumbSchema, generateFaqSchema, generateTourSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -37,15 +37,16 @@ export async function generateMetadata({ params }: { params: Promise<{ tour: str
       siteName: BUSINESS.name,
       url: canonicalUrl,
       locale: 'en_IN',
-      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `${tour.name} — ${BUSINESS.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `${tour.name} — ${BUSINESS.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${tour.name} | ${tour.duration}`,
       description,
-      images: [`${BUSINESS.domain}/herobanner.webp`],
+      images: [HERO_BANNER_IMAGES.default.url],
     },
     alternates: { canonical: canonicalUrl },
+    other: { thumbnail: HERO_BANNER_IMAGES.default.url },
   };
 }
 

@@ -13,10 +13,11 @@ import QuickAnswerBox from '@/components/QuickAnswerBox';
 import RelatedGuides from '@/components/RelatedGuides';
 import IntentCabMatcher from '@/components/IntentCabMatcher';
 import FleetPrefillLink from '@/components/FleetPrefillLink';
-import { getState, getCity, getAllCities, getVehicles, BUSINESS, type Route as RouteData } from '@/lib/data';
+import { getState, getCity, getAllCities, getVehicles, formatDuration, BUSINESS, type Route as RouteData } from '@/lib/data';
 import { getRoutesFrom, getRoutesTo, getPopularLocalRoutes } from '@/lib/routeData';
-import { getIndexableRouteSlugSet } from '@/lib/routeDataStatic';
-import { generateFaqSchema, generateBreadcrumbSchema, generateCityServiceSchema, getCityGeoMeta, generateCityGeoCircleSchema, generateSpeakableSchema, formatMetaDescription, fitTitle } from '@/lib/seo';
+import { filterIndexableRoutes, getRouteCanonicalHref } from '@/lib/routeDataStatic';
+import { isCityServiceIndexable, isCityPageIndexable, type CityServiceType } from '@/lib/seoIndexation';
+import { generateFaqSchema, generateBreadcrumbSchema, generateCityServiceSchema, getCityGeoMeta, generateCityGeoCircleSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES, INDEXABLE_ROBOTS } from '@/lib/seo';
 import { generateCityPageContent } from '@/lib/cityContent';
 import { getGuidesForCity } from '@/lib/topicalClusters';
 import { formatBoldText } from '@/lib/textHelper';
@@ -39,35 +40,49 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const city = getCity(stateSlug, citySlug);
   if (!state || !city) return {};
   const canonicalUrl = `${BUSINESS.domain}/${state.slug}/${city.slug}/`;
-  const title = fitTitle([
-    `Cab Service in ${city.name} | Outstation & Local | NK Cab`,
-    `Cab Service in ${city.name} | Taxi & Rental | NK Cab`,
-    `${city.name} Cab & Taxi Service | NK Cab`,
-    `${city.name} Cab Service | NK Cab`,
-  ]);
-  const description = formatMetaDescription(
-    `Book AC cab, taxi & car rental in & from ${city.name} — budget Sedan, Innova, local, one-way, outstation & wedding cars 24/7. Call ${BUSINESS.phone}.`
-  );
+  const isKolkata = city.slug === 'kolkata';
+  const title = isKolkata
+    ? fitTitle([
+        `Outstation Cab from Kolkata | Intercity & One-Way | NK Cab`,
+        `Kolkata Outstation Cab & One-Way Taxi | NK Cab`,
+        `Outstation Taxi Kolkata | NK Cab`,
+      ])
+    : fitTitle([
+        `Cab Service in ${city.name} | Outstation & One-Way | NK Cab`,
+        `Cab Service in ${city.name} | Taxi & Rental | NK Cab`,
+        `${city.name} Cab & Taxi Service | NK Cab`,
+        `${city.name} Cab Service | NK Cab`,
+      ]);
+  const description = isKolkata
+    ? formatMetaDescription(
+        `Book outstation & one-way AC cabs from Kolkata to Digha, Siliguri, Puri, Ranchi & 80+ East India cities 24/7 — Sedan, Ertiga & Innova. Call ${BUSINESS.phone}.`
+      )
+    : formatMetaDescription(
+        `Book AC cab, taxi & car rental in & from ${city.name} — budget Sedan, Innova, one-way, outstation & wedding cars 24/7. Call ${BUSINESS.phone}.`
+      );
   return {
     title,
     description,
     openGraph: {
-      title: `Cab Service in ${city.name}, ${state.name} | ${BUSINESS.name}`,
+      title: isKolkata
+        ? `Outstation Cab from Kolkata | ${BUSINESS.name}`
+        : `Cab Service in ${city.name}, ${state.name} | ${BUSINESS.name}`,
       description,
       type: 'website',
       siteName: BUSINESS.name,
       url: canonicalUrl,
       locale: 'en_IN',
-      images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Cab, taxi and car rental in ${city.name}` }],
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Cab, taxi and car rental in ${city.name}` }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `Cab Service in ${city.name} | ${BUSINESS.name}`,
+      title: isKolkata ? `Outstation Cab from Kolkata | ${BUSINESS.name}` : `Cab Service in ${city.name} | ${BUSINESS.name}`,
       description,
-      images: [`${BUSINESS.domain}/herobanner.webp`],
+      images: [HERO_BANNER_IMAGES.default.url],
     },
     alternates: { canonical: canonicalUrl },
-    other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
+    other: { thumbnail: HERO_BANNER_IMAGES.default.url },
+    robots: isCityPageIndexable(city.slug) ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -78,33 +93,19 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
   if (!state || !city) notFound();
 
   const REDIRECTED_CITY_SLUGS = new Set(['salt-lake-kolkata', 'new-town-kolkata']);
-  const VEHICLE_PAGE_HUB_CITIES = new Set(['kolkata', 'ranchi', 'bhubaneswar', 'jamshedpur', 'patna']);
   const notRedirectedRoute = (r: RouteData) => !REDIRECTED_CITY_SLUGS.has(r.from) && !REDIRECTED_CITY_SLUGS.has(r.to);
 
   const routesFromAll = (await getRoutesFrom(citySlug)).filter(notRedirectedRoute);
   const routesToAll = (await getRoutesTo(citySlug)).filter(notRedirectedRoute);
   const localRoutesAll = (await getPopularLocalRoutes(citySlug, 24)).filter(notRedirectedRoute);
-  const indexableSlugs = getIndexableRouteSlugSet();
-  const canonicalRouteOverrides: Record<string, string> = {
-    'kolkata-to-jamshedpur': '/kolkata-to-jamshedpur-cab',
-    'jamshedpur-to-kolkata': '/jamshedpur-to-kolkata-cab',
-  };
-  const isPreferredRoute = (r: RouteData) => indexableSlugs.has(r.slug) || Boolean(canonicalRouteOverrides[r.slug]);
-  const getRouteHref = (slug: string) => canonicalRouteOverrides[slug] || `/routes/${slug}`;
+  const getRouteHref = getRouteCanonicalHref;
 
-  // Prioritize indexable corridors so Googlebot isn't funneled into thousands of noindex pages.
-  // Secondary towns with fewer indexable corridors gracefully fall back to up to 8 nearest hub links.
-  const pickCrawlingFriendlyRoutes = (list: RouteData[], maxItems: number) => {
-    const preferred = list.filter(isPreferredRoute);
-    if (preferred.length >= 4) return preferred.slice(0, maxItems);
-    const seen = new Set(preferred.map(r => r.slug));
-    const fallback = list.filter(r => !seen.has(r.slug)).slice(0, Math.max(0, 8 - preferred.length));
-    return [...preferred, ...fallback];
-  };
+  const getCityServiceHref = (service: CityServiceType, fallbackHubHref: string) =>
+    isCityServiceIndexable(city, service) ? `/${stateSlug}/${citySlug}/${service}` : fallbackHubHref;
 
-  const routesFrom = pickCrawlingFriendlyRoutes(routesFromAll, 24);
-  const routesTo = pickCrawlingFriendlyRoutes(routesToAll, 24);
-  const localRoutes = pickCrawlingFriendlyRoutes(localRoutesAll, 16);
+  const routesFrom = filterIndexableRoutes(routesFromAll).slice(0, 24);
+  const routesTo = filterIndexableRoutes(routesToAll).slice(0, 24);
+  const localRoutes = filterIndexableRoutes(localRoutesAll).slice(0, 16);
 
   const vehicles = getVehicles();
 
@@ -117,13 +118,13 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
     routesTo: routesToAll.slice(0, 30),
   });
 
-  const serviceTypes = [
-    { name: 'Local Taxi & Hourly', slug: 'local', icon: <MapPin size={20} />, desc: `4h/8h/10h local cab & car rental within ${city.name}`, price: 'Request a Quote' },
-    { name: 'Outstation Cab', slug: 'outstation', icon: <Route size={20} />, desc: `Intercity taxi & car rental from ${city.name}`, price: 'Request a Quote' },
-    { name: 'One-Way Drop', slug: 'one-way', icon: <ArrowRight size={20} />, desc: `Economical single-side cab from ${city.name} — no return fare`, price: 'Request a Quote' },
-    { name: 'Round Trip Rental', slug: 'round-trip', icon: <RotateCcw size={20} />, desc: `Multi-day car rental from ${city.name} with dedicated driver`, price: 'Request a Quote' },
-    { name: 'Airport Taxi', slug: 'airport-transfer', icon: <Plane size={20} />, desc: `24/7 flight-tracked airport pickup & drop in ${city.name}`, price: 'Request a Quote' },
-    { name: 'Wedding Car Rental', slug: 'wedding-car', icon: <Heart size={20} />, desc: `Decorated wedding cab, baraat & Innova guest fleet in ${city.name}`, price: 'Request a Quote' },
+  const serviceTypes: Array<{ name: string; slug: CityServiceType; hubHref: string; icon: React.ReactNode; desc: string; price: string }> = [
+    { name: 'Local Taxi & Hourly', slug: 'local', hubHref: '/services/local-taxi', icon: <MapPin size={20} />, desc: `4h/8h/10h local cab & car rental within ${city.name}`, price: 'Request a Quote' },
+    { name: 'Outstation Cab', slug: 'outstation', hubHref: '/services/outstation', icon: <Route size={20} />, desc: `Intercity taxi & car rental from ${city.name}`, price: 'Request a Quote' },
+    { name: 'One-Way Drop', slug: 'one-way', hubHref: '/services/one-way', icon: <ArrowRight size={20} />, desc: `Economical single-side cab from ${city.name} — no return fare`, price: 'Request a Quote' },
+    { name: 'Round Trip Rental', slug: 'round-trip', hubHref: '/services/round-trip', icon: <RotateCcw size={20} />, desc: `Multi-day car rental from ${city.name} with dedicated driver`, price: 'Request a Quote' },
+    { name: 'Airport Taxi', slug: 'airport-transfer', hubHref: '/services/airport-transfer', icon: <Plane size={20} />, desc: `24/7 flight-tracked airport pickup & drop in ${city.name}`, price: 'Request a Quote' },
+    { name: 'Wedding Car Rental', slug: 'wedding-car', hubHref: '/services/wedding-car-rental', icon: <Heart size={20} />, desc: `Decorated wedding cab, baraat & Innova guest fleet in ${city.name}`, price: 'Request a Quote' },
   ];
 
   // OfferCatalog schema for routes (avoids Google Carousel ItemList validation errors)
@@ -204,7 +205,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
             <a href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(`Hi! I need a cab in ${city.name}.`)}`} className="nk-mono inline-flex items-center gap-2 px-6 py-3.5 bg-[#15803d] hover:bg-[#166534] text-white font-bold rounded-lg text-sm uppercase tracking-wider">
               WhatsApp
             </a>
-            <Link href={`/${stateSlug}/${citySlug}/local`} prefetch={false} className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-white/5 hover:bg-white/15 text-[#fcd34d] border border-[#f59e0b]/40 rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
+            <Link href={getCityServiceHref('local', '/services/local-taxi')} prefetch={false} className="nk-mono inline-flex items-center gap-2 px-5 py-3.5 bg-white/5 hover:bg-white/15 text-[#fcd34d] border border-[#f59e0b]/40 rounded-lg text-xs sm:text-sm uppercase tracking-wider transition-colors">
               8h / 80km Local Plan →
             </Link>
           </div>
@@ -272,7 +273,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
           <p className="text-[#14202b]/60 text-sm mb-6">Local hourly, one-way drop, outstation, Innova &amp; wedding car rental in and from {city.name} with zero-surge transparent quotes</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {serviceTypes.map((srv, idx) => (
-              <Link key={srv.slug} href={`/${stateSlug}/${citySlug}/${srv.slug}`} prefetch={false} className="nk-ticket group p-5 flex flex-col hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
+              <Link key={srv.slug} href={getCityServiceHref(srv.slug, srv.hubHref)} prefetch={false} className="nk-ticket group p-5 flex flex-col hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all">
                 <div className="flex items-start justify-between mb-3">
                   <span className="w-10 h-10 bg-[#101c24] text-white rounded grid place-items-center group-hover:bg-[#9f1239] transition-colors">{srv.icon}</span>
                   <span className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/75">{String(idx + 1).padStart(2, '0')}</span>
@@ -325,7 +326,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
                 </p>
               </div>
               <Link
-                href={`/${stateSlug}/${citySlug}/local`}
+                href={getCityServiceHref('local', '/services/local-taxi')}
                 className="nk-mono inline-flex items-center gap-2 px-4 py-2.5 btn-dark text-xs uppercase tracking-wider shrink-0 self-start md:self-auto"
               >
                 {city.name} local taxi plans <ArrowRight size={13} />
@@ -403,7 +404,7 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
                   </div>
                   <div className="flex items-center justify-between nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 pl-[2.6rem]">
                     <span className="flex items-center gap-1"><MapPin size={10} /> {route.distance} km</span>
-                    <span className="flex items-center gap-1"><Clock size={10} /> {route.duration}</span>
+                    <span className="flex items-center gap-1"><Clock size={10} /> {formatDuration(route.duration)}</span>
                     <span className="text-[#881337] font-bold">Quote</span>
                   </div>
                 </Link>
@@ -564,16 +565,16 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
               </Link>
             ))}
             {[
-              { label: `${city.name} cab & taxi`, href: `/${stateSlug}/${citySlug}/local` },
-              { label: `${city.name} car rental`, href: `/${stateSlug}/${citySlug}/outstation` },
-              { label: `cab from ${city.name}`, href: `/${stateSlug}/${citySlug}/outstation` },
-              { label: `one way cab ${city.name}`, href: `/${stateSlug}/${citySlug}/one-way` },
-              { label: `local taxi ${city.name}`, href: `/${stateSlug}/${citySlug}/local` },
-              { label: `${city.name} innova cab`, href: `/${stateSlug}/${citySlug}/outstation` },
-              { label: `wedding car rental ${city.name}`, href: `/${stateSlug}/${citySlug}/wedding-car` },
-              { label: `${city.name} airport taxi`, href: `/${stateSlug}/${citySlug}/airport-transfer` },
-              { label: `round trip cab ${city.name}`, href: `/${stateSlug}/${citySlug}/round-trip` },
-              { label: `budget sedan cab ${city.name}`, href: `/${stateSlug}/${citySlug}/one-way` },
+              { label: `${city.name} cab & taxi`, href: getCityServiceHref('local', '/services/local-taxi') },
+              { label: `${city.name} car rental`, href: getCityServiceHref('outstation', '/services/outstation') },
+              { label: `cab from ${city.name}`, href: getCityServiceHref('outstation', '/services/outstation') },
+              { label: `one way cab ${city.name}`, href: getCityServiceHref('one-way', '/services/one-way') },
+              { label: `local taxi ${city.name}`, href: getCityServiceHref('local', '/services/local-taxi') },
+              { label: `${city.name} innova cab`, href: getCityServiceHref('outstation', '/services/outstation') },
+              { label: `wedding car rental ${city.name}`, href: getCityServiceHref('wedding-car', '/services/wedding-car-rental') },
+              { label: `${city.name} airport taxi`, href: getCityServiceHref('airport-transfer', '/services/airport-transfer') },
+              { label: `round trip cab ${city.name}`, href: getCityServiceHref('round-trip', '/services/round-trip') },
+              { label: `budget sedan cab ${city.name}`, href: getCityServiceHref('one-way', '/services/one-way') },
             ].map((item) => (
               <Link
                 key={item.label}
@@ -606,16 +607,14 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { label: 'Budget Sedan Cab', slug: 'sedan', icon: <Car size={20} />, price: 'Lowest Quote', desc: 'Economical Dzire / Amaze' },
-              { label: 'Innova & SUV Rental', slug: 'suv', icon: <Users size={20} />, price: 'Quote', desc: 'Ertiga / Innova Crysta' },
-              { label: 'Tempo Traveller', slug: 'tempo', icon: <Bus size={20} />, price: 'Quote', desc: '12-Seater AC Group Van' },
-              { label: 'Wedding & Luxury Car', slug: 'luxury', icon: <Star size={20} />, price: 'Quote', desc: 'Fortuner / BMW / Crysta' },
-            ].map((v, i) => {
-              const hasVehiclePage = VEHICLE_PAGE_HUB_CITIES.has(city.slug);
-              return (
+              { label: 'Budget Sedan Cab', slug: 'sedan', icon: <Car size={20} />, desc: 'Economical Dzire / Amaze' },
+              { label: 'Innova & SUV Rental', slug: 'suv', icon: <Users size={20} />, desc: 'Ertiga / Innova Crysta' },
+              { label: 'Tempo Traveller', slug: 'tempo', icon: <Bus size={20} />, desc: '12-Seater AC Group Van' },
+              { label: 'Wedding & Luxury Car', slug: 'luxury', icon: <Star size={20} />, desc: 'Fortuner / BMW / Crysta' },
+            ].map((v, i) => (
                 <FleetPrefillLink
                   key={v.slug}
-                  href={hasVehiclePage ? `/${state.slug}/${city.slug}/${v.slug}` : '#booking-form'}
+                  href="#booking-form"
                   vehicleId={v.slug}
                   contextLabel={`in ${city.name}`}
                   className="nk-ticket group p-5 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.12)] transition-all"
@@ -628,23 +627,13 @@ export default async function CityPage({ params }: { params: Promise<{ state: st
                   <h3 className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{v.label}</h3>
                   <p className="text-[#14202b]/75 text-xs mt-1">{v.desc}</p>
                   <span className="nk-mono inline-flex items-center gap-1.5 text-[#881337] text-[10px] uppercase tracking-wider font-bold mt-3 pt-3 border-t border-dashed border-[rgba(16,28,36,0.18)]">
-                    {hasVehiclePage ? v.price : 'Reserve Now'} <ArrowRight size={12} />
+                    Reserve Now <ArrowRight size={12} />
                   </span>
                 </FleetPrefillLink>
-              );
-            })}
+            ))}
           </div>
         </div>
       </section>
-
-      {/* City Coverage Map */}
-      <GoogleMapEmbed
-        cityName={city.name}
-        cityLat={city.lat}
-        cityLng={city.lng}
-        title={`Cab pickup zones in ${city.name}, ${state.name}`}
-        subtitle={`Doorstep pickup and drop-off coverage across ${city.name}, railway stations, and nearby highways.`}
-      />
 
       {/* CTA */}
       <RelatedGuides guides={getGuidesForCity(city.slug, state.slug)} heading={`Travel guides for ${city.name} & ${state.name}`} />

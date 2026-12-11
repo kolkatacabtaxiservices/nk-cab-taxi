@@ -1,0 +1,2274 @@
+{
+  "https://www.nkcabtaxi.com/": {
+    "hash": "033e7c1e01fc0f3969fe02ceceda0e7b5d0d434a94bd59091a6d75d5564dc806",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/about/": {
+    "hash": "05c24526830195c3930d41a69df1e9ecb918b9867463070e12e014b4853bd070",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/": {
+    "hash": "094390f25f8717117343ae98972e93614624d8e5646623624e4265ccba67555c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/": {
+    "hash": "4adc04602a343a88c05d29bbc45befa1456a5be0fdb8c3fb06a518518a257d74",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/airport-transfer/": {
+    "hash": "080cc425aa94cbe591e7631f008ac66d4f67c4109c4144dfcd5110f84e6e7943",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/local/": {
+    "hash": "ac7a798523a7950de9f97e63dc5fa43673848c48065de9d94e4d2332371e9039",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/one-way/": {
+    "hash": "e6efbed46e51c982f3268d8291a6eca078d75ddbef1368e5b1c2da52405b21cb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/outstation/": {
+    "hash": "da08db8f2118621b325f038f92e409dc50f967b84ad0bf825ba2d7ac8574668a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/round-trip/": {
+    "hash": "0caaa3896a9456fc95acff3ed6784d193342784fa2e5f3b69ce3c4cf78736f75",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/bodh-gaya/wedding-car/": {
+    "hash": "8a0343a961b4a54bef161ca90326af301d1de7d28556e1bee1e319c8a14a3ae2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/": {
+    "hash": "d5bc0b301712ff7c5e88ca310147cb603ba630cb08d3aa809690a78f990ebdf9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/airport-transfer/": {
+    "hash": "992d6ea2e1ea63d8d8066b17d15519b721c5b688402628bdf8f3c0da8e4a233d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/local/": {
+    "hash": "4e92043df2fc634844696c8a4f1e5cfd2346ef5df656adca283f6eaf5f72de55",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/one-way/": {
+    "hash": "69ea0b0c194dd441ca03a27521b71bcb6920696fae5dddba16e6331871b27170",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/outstation/": {
+    "hash": "ad96c79fd7f9ff88ad28834c5d6b62710d45e6f2eaa6177d9da06aaa8df76a4f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/round-trip/": {
+    "hash": "c74978ca188425f026a4dae667633d4fc03ebec6561224ddda6910f127b72ea7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/gaya/wedding-car/": {
+    "hash": "bbb11b07fa5503c61bd094ea0c25adde22c2e8973ba05c9d0ee8bdbc6ced1332",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/": {
+    "hash": "d8190aceb44719f158014d16492959ddd9c45ddfee8fca51ed2ddd1957299547",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/airport-transfer/": {
+    "hash": "9985897ef261604de9754496be614456f42f27d63ae494bebd8833c16242cec4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/local/": {
+    "hash": "916325e62641c4419f1a01a92c9b94eb2c330e9fca35089338220596fbf449a5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/one-way/": {
+    "hash": "f3a7fbfc6dcdb69c8ce19cfcd9c2aa7e5ad302035189b2658d7bb8bc1f68360e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/outstation/": {
+    "hash": "0b81f6dc85e85ec771be72bfda5480ec69b2de0c9540e42d47b6145c006abd66",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/round-trip/": {
+    "hash": "79e2c7716894b6eb6baf5f125c012769bf548cd1ba9a02f863cf766f085472ad",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/muzaffarpur/wedding-car/": {
+    "hash": "1d8f41e658d1d5e31638746ae64c35ec7fff64f8bf39a7b123a483ba71778fa9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/nalanda/": {
+    "hash": "b3aab700049e086f2ba77ec69cd6d54aaffeac9941ec18e3c1474e2ee35481ce",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/": {
+    "hash": "274973b75874f580bfffd09bb2067f2a75c87dda385c3327e0df6137a5fa1fc6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/airport-transfer/": {
+    "hash": "29491db9143d13432fecab6c3f6b5ec92197c7b4d30920eda5a3b556a4a3dda3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/local/": {
+    "hash": "c8cb4e917c4de1bec45253c242b0e3d3e695abc742c7235c8b8098b136a18db3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/one-way/": {
+    "hash": "17abf632368339a6c440e9e836d7138a49055d1e628f12ffd0cb6de9a6a3174c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/outstation/": {
+    "hash": "ad53dd390bf249fd59bfa5dedd20847b0bde6cb078d780a81ea5dadd0d5c8c7c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/round-trip/": {
+    "hash": "5ca7a76817f0fcc594e279a6c297c0d781684ff0615a7f59e7f00efb281b32c7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/patna/wedding-car/": {
+    "hash": "7406a557bacc66d7badad759bf2ae497422b4a1fd5c5c1bada85ebc88da1c2f0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/rajgir/": {
+    "hash": "c86bc60efbc89006628d3c34a2795b44ffb260881d9d33da4f1c967d24f6d246",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/rajgir/local/": {
+    "hash": "408be4c136622c3b12d4de202d66cb212520ae164c8d2731bf3b72a8fd0a917e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/rajgir/one-way/": {
+    "hash": "8ce1a4709eb508412193992aec470206e5afbc73873da15d36b6b43e48294fa8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/rajgir/outstation/": {
+    "hash": "c7b6b4e0813c7ba895b08f83a5051c7011e2919e8038ee5c6551fc729f97b22e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/rajgir/round-trip/": {
+    "hash": "75f40a7cf874543495ff35290fe284f79539cb22bf89120c9fcde8498d332bbb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/bihar/rajgir/wedding-car/": {
+    "hash": "c4d6e4091c8975609e19c662a362ff9e4274850075eb701d138851860936ba0e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/": {
+    "hash": "16249de71ed1722edd566e8c5a7210c2d6576c2779afbf435efdfaeff3763f97",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/best-weekend-trips-from-kolkata/": {
+    "hash": "9be988049e527fe271ef7c0a9ab88261989b31b1072f48903b20b6fc80f323d0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/bhubaneswar-puri-konark-golden-triangle-cab-guide/": {
+    "hash": "36a5751b512bf021db64ab59ddc3967ce0cc2e441b2d281ef98252d893a480da",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/complete-guide-cab-service-kolkata/": {
+    "hash": "4d6112d7d9ef18bab8dd9ae94d826ef90b352c25f599506d026ff089975dcd0f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/how-one-way-drop-taxi-works-east-india/": {
+    "hash": "0dcc690b7d77c31a59c8f95cc0d2a7a187126a2cba69885bb9c544c5641e6805",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/howrah-sealdah-railway-station-pickup-cab-guide/": {
+    "hash": "68528d718298760debdbb9496244e01f01f03357b59f523fdb8334b3ff963af5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-airport-cab-service-guide/": {
+    "hash": "a675a3498679b1118999061d5e33ac6b242bfdad82bfa4703166dba6b713eb95",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-corporate-car-rental/": {
+    "hash": "3f0415216cc3eb97fc444140b879973f48a2c62d30027617c489187ff3ff2455",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-local-taxi-fare-chart/": {
+    "hash": "05969fd7e5a8210319844b7188624f4d7cefc1a124097a7d4173942a2cbc233d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-to-darjeeling-road-trip-guide/": {
+    "hash": "a43b237749a491394449cc62dd7b17263e7eadda4cbde39f92bad355be9c300e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-to-digha-road-trip/": {
+    "hash": "912e962808db99f00ecf73db8bf18ca3ad090a7d0771520f899e193442c07a08",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-to-jamshedpur-nh16-highway-guide/": {
+    "hash": "4341e51638edabab566310308e0be42fce176b337d6ca6dbb115125058e0116f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-to-puri-cab-jagannath-temple/": {
+    "hash": "1a511f9283e65822190025b7705595dd149af08010b13b68bf58e151f6e0800f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-to-siliguri-cab-nh12/": {
+    "hash": "0f5958660f80b1a0a8137ef6b6167e454ea684cdbc9c724e9407065dd0a6476f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/kolkata-wedding-car-rental-guide/": {
+    "hash": "689eccf24b5a95a23fa7d71ec88f78058bfec1096a6184ddfef6afc2e2a1c85e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/monsoon-road-trip-east-india-tips/": {
+    "hash": "9d235537ee86b532a407caa3de7e3b5fbf1bd68aea1893d9d191ca4c2ed1fb89",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/nk-cab-vs-ola-uber-kolkata/": {
+    "hash": "84e19dae2309918a704185fdf58f2af1dffe922fee908794c975a625e686c882",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/patna-bodh-gaya-rajgir-nalanda-cab-guide/": {
+    "hash": "e649da5f12b5ed4013dabd6bbc8a5a32e30242ea8d9db1af3734f63e94291705",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/blog/ranchi-to-east-india-cab-guide/": {
+    "hash": "438fc3cebeb20ec9818d5c8ceb9dd46cf1df342b700da86e54b663acc4c862fc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/contact/": {
+    "hash": "6095c8a33c74856644017d28bd4a68366049c7e5f784957baaa79b96edcfc10e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/faq/": {
+    "hash": "b78957c1755e808db7da8fddbce8e8847e80faded28bccf47127c3e43e3190e1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/fare-chart/": {
+    "hash": "87306ec37281d9949163bb5e411a429172385aafdeb7491530297410bf4c1831",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/fleet/": {
+    "hash": "13a46c1446f5353c44008d2e27ec68dc887800ee511f176317da10b3363556db",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jamshedpur-to-kolkata-cab/": {
+    "hash": "049cd5d6296b449ad7aa57170ea35d4f32c91f5f84df0bb87289dcad45f76127",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/": {
+    "hash": "25479168ac09ede05d124495f95f3dc87174c8e28e6554e1bfba5339757fbf1a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/adityapur/": {
+    "hash": "40d9ff167dff817f2b3f2190659d03cecda2405ec5890c7685d14f8c36890074",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/betla/": {
+    "hash": "85266521ccf017939a68cf2a57cadd8f20e8e45aecd874a6a63497b8241ee1ea",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/bokaro/": {
+    "hash": "418e853060528e13e9e1476db60f956f8691c5c939a1a0780f5a61391f198d01",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/bokaro/local/": {
+    "hash": "b216f670d9eb1fe70b52d1062295737480df95a8a6cc713728b7b65d0fcaeb20",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/bokaro/one-way/": {
+    "hash": "ddad12985e2b46972183b9d137d74ec1e68b708c7165ebf0177dc7b9aa2b3261",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/bokaro/outstation/": {
+    "hash": "bde5203944f0f9530e461dd152eb41e83c69a456e72f8dbbfc177c9808404028",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/bokaro/round-trip/": {
+    "hash": "ec73636c0f09a082c4c8614dd277f0a153e26c9e4a93935efef3f5e0e58b767a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/bokaro/wedding-car/": {
+    "hash": "b452cb0f022871538ea3db35e67209dd06a9403a31fe0475f0d6876c763a3b72",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/chaibasa/": {
+    "hash": "a9648e31023907a0a3ebd15808d05a34c9f2367c08adae5660faf889b7d73aa4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/chatra/": {
+    "hash": "e5338017c3564ce255536f1fc77183e78e8cf7fcec632a87aedcf50e9587775f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/": {
+    "hash": "d13364cee28d22d0e1202b9d862c0996c7fc4baab959f3c7fae6417bd1d29d7c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/airport-transfer/": {
+    "hash": "e64f664b572c086195e4e3f6f7f9aab192293ad6df152fcf7179880d44d3e2de",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/local/": {
+    "hash": "7bf8287b4148f367e1122362e4141927afce7db4ed24a64198e1f4d13cee75d8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/one-way/": {
+    "hash": "a5b59b91183599bba86ec9b46f123ef5e4712a63dc5a2494281260f5093ccec1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/outstation/": {
+    "hash": "08fc1a44a70f442b9fa6108f785d7e0caee057de2c635a418e945a5a47ccb10c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/round-trip/": {
+    "hash": "a727cdad35cea31c3ab239bd448a213a1b0c8e9056ef2bbeb35cf7269ee2c016",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/deoghar/wedding-car/": {
+    "hash": "0574797a0900808c713cd7d4c4f559b46819adabcfdfb993444961dca78515ab",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dhanbad/": {
+    "hash": "52e0db572bdddc62351cd75edaef0fc77d3031d84fd28d3a776f0952fcec09ae",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dhanbad/local/": {
+    "hash": "f6714f323e4a0e3008db7be764a9569b76978dfbe1e6e4d6a7d24d3d4bf80c6d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dhanbad/one-way/": {
+    "hash": "2a8ca2e42eb572bbdb4731b2d72d1fa1074fd35295e2a608be50c1d1435c4fb0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dhanbad/outstation/": {
+    "hash": "8712d18d17bc8296bc1b8b15eed8433af3691393d2a36d3d91b7f869053ca13a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dhanbad/round-trip/": {
+    "hash": "7fd3c3f0a29182b6a05fce42c6d37bb6dc4fa47991b2993605aaa5d50898ff88",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dhanbad/wedding-car/": {
+    "hash": "7ccedeaffe637ea22ffc671ab09f794dcad70cb2cc93c5ea48f51c3692b448ff",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/dumka/": {
+    "hash": "386a835f3af1bfea4ad3854970f1b43a5cae2e7a69e540a748a38c2a199b8b02",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/giridih/": {
+    "hash": "487a62ed67c427424fc7bf10da859f8a32c00a6268b8fe2254feffb1e9514bbb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/godda/": {
+    "hash": "77a67dc64e6c56ba12bffafb0660b9d35a14e54c8c31dcf6506fd6eacdf865b7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/gumla/": {
+    "hash": "145defff2fb12c4ccfe9b5b4c742663a9868d4bccea732dc553722a69d55cfc7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/hazaribagh/": {
+    "hash": "ad7947df07adc3f3122786a8df3a2f49263e3e8dd7a12374fe914e377d5a96a6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/hazaribagh/local/": {
+    "hash": "4625f9089a07cde0e34c5d2cb361fc1b94d189fefae6fb4084e22a559d7feeed",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/hazaribagh/one-way/": {
+    "hash": "dd08df5641dcdbf739e1745585b8d5169ef955b38b06547c4840c380f82ea7f7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/hazaribagh/outstation/": {
+    "hash": "23eb19f266f871f87f9037992e9ea7e83a6c715b7c4e2e700960ca6af89ab571",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/hazaribagh/round-trip/": {
+    "hash": "3a78102e080a38764072181e12b366fddb2356211b12813e6a8f621ce649edf1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/hazaribagh/wedding-car/": {
+    "hash": "83baf42aa457b6e86dc15f737576198b9c390e9305bedc1ca155213001fc4091",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/": {
+    "hash": "2f6422dc2537b4ceebb26721a5f44d33be7851d8191aee357d5561f6cfd6ebe9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/airport-transfer/": {
+    "hash": "2e7ee49c2df2daf62d46b502e841983c8d1565a203a7dd6c3859717d56f128ca",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/local/": {
+    "hash": "9bbf79afbc82d83aca267b329bb01faf9b00bcf02500205ba60ec3fbab8cf6b9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/one-way/": {
+    "hash": "1ac8ff173f3b1b248ad6dcb5cebcc7a0a3a1c872163515a34d20b5e968fcd285",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/outstation/": {
+    "hash": "6a8634963bc6043153f36b8f88772bea87a5ccbb73f113c2269103d880a0cc16",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/round-trip/": {
+    "hash": "e98194f46833e581265b6e9586d143041b3c6558934aa5b186781286ca3e7b93",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamshedpur/wedding-car/": {
+    "hash": "bd01a4ab7b24672a0bda8bd1b104c20f4c6832eae0c31db5329d31a9da04ac35",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/jamtara/": {
+    "hash": "0f3ba1d96cbb77521ba584191338a658aac812062b7f17b87fe43607e4cadfa9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/khunti/": {
+    "hash": "81d7149e01fccbd7d8bfc846ccd4f5a48ffcb685bc0044b697150e48f5ed72b3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/koderma/": {
+    "hash": "6f6e4a93b2b4d65205d4e4cca17e8a55df5da2fb0b9314dbe0a1ec18c1518169",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/latehar/": {
+    "hash": "8b51a075ff8c667ea720c3549de3333b275ccf393a1cb62c8ced55ca44c331fa",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/lohardaga/": {
+    "hash": "0486a16c0a782e4f5c5e9c75b6002ad8d54579c462ff80641c6be68a781bd9c3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/netarhat/": {
+    "hash": "f792960c498d95b9db99246a8aa27e0c48a8bbdac62c5891483d1de84d5f867c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/pakur/": {
+    "hash": "00de00ded34b20882aeb8e3bb1b42722f09faedbbc8740de7e313151f397950d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/palamu/": {
+    "hash": "f79bde5c21f2abeacdb3df66f3ca5a1e166aeddc45dd9f037f15ba88e109d2d4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ramgarh/": {
+    "hash": "72c7f7c0247b81ad07448b7406f30b4c1b9973fc73a82c51d3a3c7498ea19370",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/": {
+    "hash": "30a9cf0d92d6b299d70f744452e8974751e970f275255ed86ecceec1eb02877c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/airport-transfer/": {
+    "hash": "16edd90aab953cfb24763eed53f48bf251a891ed74645487ae82e83c31226f65",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/local/": {
+    "hash": "685f1a01a7ba4b53d411af5f9b1c4f3924c084b64b2b67faf8b533456813f26a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/one-way/": {
+    "hash": "01904232e8ff9d3026df4737d109fa9914dbbf6f0a44dd0ba573e7740e80c024",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/outstation/": {
+    "hash": "78de0a7f49d65245718a9c1a90ab6cc795e1e6dcc5f89aa214f51d9e9c691d5c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/round-trip/": {
+    "hash": "92d5042b4c9195fae8697dc5377857870827cd1e17bd40a2521b54c3909064c5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/ranchi/wedding-car/": {
+    "hash": "126991f8f5ca612c474d0ac2dff14668c3be716738ded6502d7090a696b9420d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/sahebganj/": {
+    "hash": "c57984828936da664efe7df26537ce0f029eac6c699a885a48908ab39ec00989",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/seraikela/": {
+    "hash": "9c369b81c885892747447d7b3fa4b734ed42ee9b77e3a1fa843216fe94ce2989",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/simdega/": {
+    "hash": "3e88d37f8bce8afef3cf2c79a2d4b178a90b2292b787de6cd4a9c9aa793e9dce",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/tatanagar/": {
+    "hash": "413571ec60c4d3fc26f8c0fece406f0c7cfa2503efa1b73645b1d306318c2f3d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/tatanagar/local/": {
+    "hash": "401e19fb67a772ae96f0330a87fd9c78347e94d809d7f7fd2d883b7170f0cbe3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/tatanagar/one-way/": {
+    "hash": "8797cf5610b93690156993def5e520638b9a50650490e9f80edb42e92f4a4c78",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/tatanagar/outstation/": {
+    "hash": "c895c786ed9e6969be86603892246d88d1453baafbe691d9336c1828489a21fc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/tatanagar/round-trip/": {
+    "hash": "453626938631828a3046e45866587228cf24540ea9c7366658a705c947b54580",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/jharkhand/tatanagar/wedding-car/": {
+    "hash": "f9a0eaa270e244b56c560f4f2d273a81c39322076fd2b280f1b6381659f7d94a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/kolkata-to-jamshedpur-cab/": {
+    "hash": "1d982c8f31f72d07063f1c7d3f329bb59d4d04feba88d580aa87b21f78edb515",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/": {
+    "hash": "d9a2a5596bea8577c5374589db0288d9d52d1f31150030a7e8fdf15fe688b46f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/angul/": {
+    "hash": "c781e184e2fcb71bc31ed87b326105cb245d12565690d66f92209b9d29ce20d1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/balasore/": {
+    "hash": "7dafbcc3608f93b44fa5d6a2a591de85f6533cadb87e4993efe1ba5f5dc8c62f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/baripada/": {
+    "hash": "b71cda273ccd937ff98562f58300313166c1e4d6e3a3f1eae1f734d919ba3d41",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/berhampur/": {
+    "hash": "1c4a0a631db899c1a51c037e1e5b5edd7847a2304ad8026855d0f843aa1ca0a6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/berhampur/local/": {
+    "hash": "a780aeb328fb067dc0d9664da9df2be66f9278a4de4677c7c1578207fc1db1a8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/berhampur/one-way/": {
+    "hash": "ea1eeecf9acb36d8ff2fbad3a5689d46398f00551d620d43a6024f3725bdbbd6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/berhampur/outstation/": {
+    "hash": "c1c8d014e358e38ff8bdc13ed3fd50755caf39ebd8145e9475caacce73adabb6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/berhampur/round-trip/": {
+    "hash": "0d60306a8cce2c78a6922abb6eb631246dfe7fd28dfd88797a17338870981dde",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/berhampur/wedding-car/": {
+    "hash": "6791a5dccf1dc1a62434107ede4cf8f0497df51994c0981d6c1b5530903e82b5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhadrak/": {
+    "hash": "5790377ede26a3fcc36eedd524bb1fd4dadbedabfd065fe5a4d804cf21b4bf2b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/": {
+    "hash": "6fb201a2277502905de87e16c52a2b799a7c49b21ebae0cb9cb106a3b0457c7f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/airport-transfer/": {
+    "hash": "bd43890750d26792cb8ead128dacfa7c7481fdd7ebab2a8df06c778956e5b285",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/local/": {
+    "hash": "5a405a91259029a1cdc9ad809a37d1272d29ebc2592bfb98896aa55aacb743bd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/one-way/": {
+    "hash": "a128fab05875b41ba4df5f736325ff8df1aa30690bc78d1bcf819b6b33c8bcdf",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/outstation/": {
+    "hash": "dce8fa96389b7261784a9e4466d7197483fe40e8ead6040eb796b00c4e7157ce",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/round-trip/": {
+    "hash": "3d225ae74a638fba8adce9a245f70f47780dbe62e0d20ce037e9ff213c08c218",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/bhubaneswar/wedding-car/": {
+    "hash": "364947f81e0084fad39858efc7780c9cbb53a50f5ed7d690fcf3b1f1c4fc1f56",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/chilika/": {
+    "hash": "851259ca24858e909226890e2a8eb21466ee22e26e5fdbd6861d4ed0a65d7190",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/": {
+    "hash": "9328fa1cb71d04ef241e3f53a78b9f6724c11d745a03ff55eb1651e88a4a25ab",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/airport-transfer/": {
+    "hash": "42c282dac2a7815e162892d4a6c4298b55312270845dbcea02aed65b32bbaea0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/local/": {
+    "hash": "b72f9696f2724c57518693391693c92540e91227b15701416f18125054e47816",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/one-way/": {
+    "hash": "e17fbd475328260c82dcb4d824bca12d1f47bd924e36c5c834b7fad929bef453",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/outstation/": {
+    "hash": "7a2c6bb80c140711d491b68fd463cb20d1d407dbb2c57ae6a0724849564e3531",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/round-trip/": {
+    "hash": "641eb522ee469eeb05416f3f9a88a0f23bf8d5e5f1ae726b3379b78f3ce2e371",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/cuttack/wedding-car/": {
+    "hash": "b2b74531111f0851284e2799d83cd8b730b331e093062ace190b1652237c0222",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/dhenkanal/": {
+    "hash": "67895c52ea30b9d1c455046a2b23fa19b23038a262200e16dfa9d4894123770f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/gopalpur/": {
+    "hash": "d31313a85e7aaaed4631bdacbe752106269395897180353de4a7feca9b19a1f5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/jeypore/": {
+    "hash": "f4d08f9d49b82e66a138213280363ffb558fbecf0b8eeb43a5b4a47d76406acd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/jharsuguda/": {
+    "hash": "7dc25f37e5f2d4f9d76414abd82b339beca58f6ca75e2cff9008e72de834a795",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/jharsuguda/airport-transfer/": {
+    "hash": "a9a35d875f14ed7aeca11ce78f9b385dd6a85fcfdcdf632869be46bb01c7f148",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/konark/": {
+    "hash": "f1636c8b8ba741753603fcc84c44789436857a05e09fa2adc9a314f50f8cec6a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/konark/local/": {
+    "hash": "7982499281f0c46a732a04ec33b316c58c0c3a3273702886a56de04f4bcc1a55",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/konark/one-way/": {
+    "hash": "4f7cb50d7ab59ae77149a12583327aa75789d3f14d4b29d5b2a81d7917c251ee",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/konark/outstation/": {
+    "hash": "e88ae807b2d179985e1f96cfdb54f5c3066c9e5547b54896aab215b38780f956",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/konark/round-trip/": {
+    "hash": "a5c709cce520c9549e68fd4746bf1b6df142cc7babfe4c7ec4760da0eff49809",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/konark/wedding-car/": {
+    "hash": "a8f9e54a92e5fd4dc95dde59af61749ef82583035802cf1cffa3dfd3aa2d6ca8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/koraput/": {
+    "hash": "c865567b38a7d93656dededea80140662eb72532a32e77e708d19fc88c45388f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/": {
+    "hash": "ab4d9e73fd4650ebd9cce7b883ca5657ad09b50f88573bb78c61c5a12a7217dd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/airport-transfer/": {
+    "hash": "0e7630509892d1f9455af195347bbf9ecb13a7059cc9d81a9bb0d5be3831b120",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/local/": {
+    "hash": "2e86e0ba80f6150a7641ad5e42624d2cda2f2c7fac92d64d6332ce627c229c8c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/one-way/": {
+    "hash": "a709a75ce648335a1829c25cfaafaaef71e65e9c34b4832bcf6442a0a32ab4e2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/outstation/": {
+    "hash": "bd88bf749a1c308339fdc519d75a6bf6f10960bb6b44112664ac6ab095b6a964",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/round-trip/": {
+    "hash": "f03dc83b13400ffbd5fb296f6798d4f0bf43326ed089e3a85c2ba6a4d7f398b5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/puri/wedding-car/": {
+    "hash": "9d79b850069363ae846ed871f5a130e95d8db1ead551979705cd54c285fe3958",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rayagada/": {
+    "hash": "98e092245bb75d29cf936f4705c0c521bc85db3abdbe55f9adb91bdd92d36b60",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/": {
+    "hash": "ed74425b362aba3b98e781f1ed780cd5e48e3d3de2a44da8d4d6ae369a518ee3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/airport-transfer/": {
+    "hash": "72a80af96c3e3b79d2abebc17e718d3e2548abe633042d08769db1b2e4a14a17",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/local/": {
+    "hash": "ab6a7d17ebc3785092df5e7dd15404f9d2e21524f2daf89101f096d1c5f9377a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/one-way/": {
+    "hash": "ba13798089456ccc9c455cdf020111f3c7f943c626062b9250531336749d9188",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/outstation/": {
+    "hash": "8fcd77932d7ef061cb65f52111a1d94e7a98248a5cdc1f4ea9c4cc2d007e5fea",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/round-trip/": {
+    "hash": "645c83a0314845a4a261f4f38ee5465285cede9d32df196c13ed0f069a9c2998",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/rourkela/wedding-car/": {
+    "hash": "f7bf82446b316ec5ed106757c2e3347a45d51f9e288ec2a4b5ea86863f31c214",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/sambalpur/": {
+    "hash": "0a39ca7e47cf91ea11b9f0858e73c7d95faaef2b007be7617576af801544fb99",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/sambalpur/local/": {
+    "hash": "2aae8628bd0c54ce67df3207107612a7b9f68bd50557fe0bf2d8d79af5d260d2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/sambalpur/one-way/": {
+    "hash": "257100a3ed34c380d15524b482413451b60f1678913567ca6ac55c98f459c8ac",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/sambalpur/outstation/": {
+    "hash": "04af93eaa45b55e488bfbf81fc2c1dc6ee49b398bfc605182eb02d3e3b642b6c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/sambalpur/round-trip/": {
+    "hash": "4b79325fa78bfb22d5c551af54b16cc4b1719bd6fb4e2847503978ba9f3012d1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/odisha/sambalpur/wedding-car/": {
+    "hash": "d04552ea5b9c822726b532bf94f4ada0ce7046b4bd3b31383c37a441a3d47bde",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/privacy-policy/": {
+    "hash": "5e40f81cb899c5cba3282ea8c6dd0bd052a08910dd0e53df0945a69d9ae2d786",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/": {
+    "hash": "2c0b29fdc0d2f8183e03958439f9d7ee92eaeb00fc1aa019640f7a64b16ceca0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-bokaro/": {
+    "hash": "9cbadf53743b795605d6acaa68d3a4f6d71dbe9a1150aa9f962e361aa657b0fa",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-deoghar/": {
+    "hash": "a0419d2687dd8722588ffcd0710cbcd7d60446868ac63cb2dc11cfb48b630914",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-dhanbad/": {
+    "hash": "5dd31dd6ab3edb00c5b3cae95e7acca599f3393e566f8abea8a3ea42576565c1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-durgapur/": {
+    "hash": "cb6f0d0fee9f637f9bdbd68456ce7967fbd8d49ab481d19cca35ded88ce9a1b8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-gaya/": {
+    "hash": "2916c16737595d280d3a70162a85aa8325ece1eb28fb4913310f60a80a4a0f20",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-jamshedpur/": {
+    "hash": "ceedaa3dc05b6ee99f7a09ae5fc16ef81202b77443bfe7594ac894277023c16b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-kolkata/": {
+    "hash": "fcda55811e27650b799877c32fcbb91beb61e9626435295d4a8fbdf1d9b872b6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-ranchi/": {
+    "hash": "ee2532b9ada572c98c7fe2bc44c866aad6ce3b936ecfdd85d84087e8b362b068",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/asansol-to-siliguri/": {
+    "hash": "690ee3b9bfd5c4f066a954d7542b659c3336857f0f237521ffac55e058f157c5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bhubaneswar-to-cuttack/": {
+    "hash": "72318ca49841a0f51153c1e78a5b2a8f8a00927cd70adc155f79766eb13326df",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bhubaneswar-to-durgapur/": {
+    "hash": "0628ec74b0ded9fbe2835edef2cfac1e3a0f2b9877ada1440f69747667d05121",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bhubaneswar-to-kolkata/": {
+    "hash": "7b5ddcd44e789ed69d8339c1b6c9c0c46fee46c610cba0a3b28d20889bc25fe0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bhubaneswar-to-konark/": {
+    "hash": "f7aecef00e21fe041869a89a377086e447970805c93ec809556f7acebf145943",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bhubaneswar-to-puri/": {
+    "hash": "017cd3fcb435e4c51f06f56573fd34e89fca58fe2e1a0a4e02c8806957913a76",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bhubaneswar-to-siliguri/": {
+    "hash": "93ed10bd1e57355e3c7e4a3b9812f7582e169dabd24ace249492cba73bdd4532",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bodh-gaya-to-kolkata/": {
+    "hash": "5d22203ca6faa230b318babfc4f403deaaecf96bcc7294fa4b6d5ed74bbc44c8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bodh-gaya-to-patna/": {
+    "hash": "3601896b260bd85b3f47b391aded19af0159e58612e3dc428cfc2fa3e79d4929",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-asansol/": {
+    "hash": "90638c8f1609c3e73b402e5287f8241b774c4537b1ca533d708b462428965455",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-deoghar/": {
+    "hash": "c2b9d977de7f4edcd988088496494efe360735288db321f17289e7f86a4e7f8b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-dhanbad/": {
+    "hash": "b750a34b844657f35396fe0d3807a00f476d9328593a1525d6afb8838efbcca0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-durgapur/": {
+    "hash": "7461d55cfbebe8697a2890b46502d7071c719a56d7b14e00f673b17d0bcb3320",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-gaya/": {
+    "hash": "4be9a914b191c390b7bcf48ee47a6be69f2be5bb7a1e78c3f1cb50eb04b7b006",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-jamshedpur/": {
+    "hash": "b661cd6e4d7ee08df608626c8780760a16498a06d69b828ef91f8bca3903e6d8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-kolkata/": {
+    "hash": "2c63b859515fff750bb014349f19d652a678f5fa08fefe3385a0d6684868e1a6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-patna/": {
+    "hash": "6f27f2575144b7cb1dc28aff4e0a26833273d303f64d28311595acd452154658",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/bokaro-to-ranchi/": {
+    "hash": "cd04394dcfb0e7e0202c0d7fc5fbb47d17bf16defdb442e53778591a31083336",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/cuttack-to-bhubaneswar/": {
+    "hash": "1834ece65224298e55ec394d16e2561ed9a79ca0a0443deca68e978cf0a4fce3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/cuttack-to-puri/": {
+    "hash": "657d70ac34d09b9b3188af2b54c90340aa1210f82ee528d14905bb3b7c48c536",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/darjeeling-to-durgapur/": {
+    "hash": "dabcc9d3ca3903624e5834523044514263772b495cbbea09289bc3a16be85a1d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/darjeeling-to-kolkata/": {
+    "hash": "77a0612a1903a8fd1991f11f7ab1e6642904590ea8df34027337f1cbcd842e09",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/darjeeling-to-siliguri/": {
+    "hash": "e80a2b01a31609a42579f0a808c5c560a502ee96f9af6c3f6c0a165f45b40246",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-asansol/": {
+    "hash": "ed1f7d5f4e724f589a93ba9c43f1ad32e4907e3796400d9e68d8309e30e167b3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-bokaro/": {
+    "hash": "f685e4b8b67c3c8b18f107761c6ed7652f56a7bce83bfd8eeb7f60a3eba4a0ad",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-dhanbad/": {
+    "hash": "c20a1cb90d8081f80e7ebf190e4cb3670cf09b62b6249137da47739511d9f355",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-durgapur/": {
+    "hash": "04c816e60549a9f247a5b26b8985e23516b91eb50b3667656a2f0698c75ac771",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-gaya/": {
+    "hash": "4013151bd877856bcacf11fc7a22bb132ec44cd96b1fab8e921b72823a0384df",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-jamshedpur/": {
+    "hash": "6c627d0b0961f370556edd4c9786b0f288996bb07bd0fbbd142dc4e634ddaf89",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-kolkata/": {
+    "hash": "7125d48f412bc39abe3760db36d6586c1e1c4330512abddf4e08acdcf4d9a244",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-patna/": {
+    "hash": "3e7452daf70b204234fee2e64e1769631be64097a589baa0b35cf53c8d78d1a5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/deoghar-to-ranchi/": {
+    "hash": "ac739838b3fe389d36978f9be419708d67def92fdfd91053191b994be250de56",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-asansol/": {
+    "hash": "5676a3b12b99a23750bf0c2f7ce8cec6bf141446d33cd3a678ac62a516fc23f6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-bokaro/": {
+    "hash": "96a36383eee7b27f23de9ddf1d27ae6803ecd0f364720a61ee5e47e7e4f07c6a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-deoghar/": {
+    "hash": "47e1445e946f5eb63d825c310d94df1cf9c4bce1e6df48aa5ec3c192e7f18d05",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-durgapur/": {
+    "hash": "7678a9e713c6c57b8443843248fa2fdc0fafc316e43e20783dd592fd6a20dfdb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-gaya/": {
+    "hash": "ef62a159a0ddaef098b6540506c3d85ec30a74371911bcf50d2b2130664022a7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-jamshedpur/": {
+    "hash": "bdac906007429fd84692975a149215132f3f1a7ef09ee9b4237df9c61406518a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-kolkata/": {
+    "hash": "7ddd290b6f4c8ee10734f134952337ee343b816d0cddc6d990fcbb6136bdef61",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-patna/": {
+    "hash": "0b4984ed213acb9c1ac8f0f43b0ea6c897579405df93695f3f2dd71ad89d86ab",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/dhanbad-to-ranchi/": {
+    "hash": "c7982b3a34b49ca04c5cc7180794300d1b86983bd546c7edaf26b53115aae837",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/digha-to-durgapur/": {
+    "hash": "4ff5619a67f9cd9bc0e73c624060a2fc2fdcc3c9a4928f453a4babc6574a5ad3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/digha-to-kolkata/": {
+    "hash": "4a9d833b2333a8252f320892c09c0a2f9200a162b98d1f22ac1bf5f5119b4c7b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/digha-to-siliguri/": {
+    "hash": "7fade2e9ad59e6fc9a89a38920db9f8c2b7257e2360e3333a98b0c1da6bd0c98",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-asansol/": {
+    "hash": "28581e1d4ce52186ca9ae38a98cf057d19a99fe169dd67acbf2bae39fec869fa",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-bhubaneswar/": {
+    "hash": "0944bd0289b10bb4ec14ef9d7b4c955975d7ce0d61badd9ceb024842c7650e0e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-bokaro/": {
+    "hash": "d1d100822d21b1dd91883dff0eb97eca161fd00a8a666ca65fb353c4cc9d078f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-darjeeling/": {
+    "hash": "d8f18740021e0efed1e632bc7a74ed9069ef88183a7891011f2088be87578b01",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-deoghar/": {
+    "hash": "f39ec9ab6e6d4726af1e20bf82784b5d3a6bed1af248f496ea18f2ff70ac511c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-dhanbad/": {
+    "hash": "632e8d515256072bc440cc53b04d5725e570f40a665fb8e660b95ee33b952612",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-digha/": {
+    "hash": "813a6edce3c2326ac7ad4f6c30167ecf2f11b0cbae164eeb05dfef27421809ce",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-gangasagar/": {
+    "hash": "07ee4bd8722643d19a163a7817d1710d133bbd02dddbe1f69191dd8418652af7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-jamshedpur/": {
+    "hash": "6b1bb82ac9b5d785e325e260abf5513d28efa3f9f9dd2e4379595ce67e6c60b8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-kolkata/": {
+    "hash": "ab37c2a390edfa8b204f646152403bafd0a231982a4821a369eff277becd4e42",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-mandarmani/": {
+    "hash": "f7c8cb45b0b3b1d7e10199f7e8291f92ed8d0a6e54ab15fb5a16647cb0a8330f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-mayapur/": {
+    "hash": "a4a72c3a90d9d36ce914594079349a17c155c59246489ccf1ea0d2647e69e24b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-ranchi/": {
+    "hash": "d14ad12aea20ee67496da932f65aadce570b37fab041cb2de39bd946fc877aed",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/durgapur-to-siliguri/": {
+    "hash": "34f4f140184493de906308996a729dc1c18e032ddb2544c67a1bb287e6d9c787",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gangasagar-to-durgapur/": {
+    "hash": "cd1a14879ce059ce3d4ff763e33856ea9aa2bf6df3af2f794f88b1a657dca290",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gangasagar-to-kolkata/": {
+    "hash": "43b2eddfc26beabb28b808a3632631127a3c4171802f86ea348632ea994a1b68",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gangasagar-to-siliguri/": {
+    "hash": "aa738eac3c5ea5414ddb18e86d500dd97c59790cc3e9a21b5848ffe19b09f339",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-asansol/": {
+    "hash": "ab61d91e45eb7dabaa89cc082eeee1a4363e4c7a821aa159ee28d32871d2581a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-bokaro/": {
+    "hash": "103f147ab7869f41f2f6dc2f270d94b602e155c48ef321b3d32e3f27d46a3e5b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-deoghar/": {
+    "hash": "02cbc397999ca3eecc3cb37860fc5aa6d4426d2ee309a8f0ac1f81fe902f0331",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-dhanbad/": {
+    "hash": "513d5c3fe490a0179619e06cffc7c5cabcfe20b6db61ef13012208cf3e604fc6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-jamshedpur/": {
+    "hash": "adfd27623eb78264b18121759c939daaa35d537adfd0a51de7b6c51a3cf134a6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-patna/": {
+    "hash": "909e0f49b0012018c9758d87db7aca7949074350fd41c6ba08d9eb77b8e3c75d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-prayagraj/": {
+    "hash": "99524941698e1932705e5d15895ef2996e007aba536344d93976a80c187b7a75",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-ranchi/": {
+    "hash": "2886b99aad107f7e5a8cb077700029e70cfd3d96c8836c87b2b684b17dc794ba",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/gaya-to-varanasi/": {
+    "hash": "c34afaa759c900dacf33dd708ca748317d632e37e3b96494b8f08b87ef104462",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-asansol/": {
+    "hash": "bcf393ea32a8703c66679bd675e2de376d9f7dc6968acb7e5421b6005c188341",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-bokaro/": {
+    "hash": "b61eba763c31793a4ba526ff5d2b07f9305a76175dc5091c93436cb91e7398cd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-deoghar/": {
+    "hash": "dc42af6d50129a6dd3c4a9dce75b83410f4250bc0b2329f7e2c5051d1098cd4f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-dhanbad/": {
+    "hash": "1ff70ac72fb86d26a6f8b6805618e48114807cfe816769dd1e28ad2940b75b0a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-durgapur/": {
+    "hash": "d53197ff36da8b29dea143db8f78abc2eb78b8f831a40620df6055cf88c987e8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-gaya/": {
+    "hash": "e646d69a1a743f6411ac5db2463ddca12a21adb7972c71a18e090aaeb27f359e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/jamshedpur-to-ranchi/": {
+    "hash": "bf361fe6047ebb23d34a107f9f474ea8d6e8b5a9a243da087a8f08b28feb8730",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-asansol/": {
+    "hash": "7548cd108e47e3e9408f3ea952817a6d8400b280f01ee941d6f172726db351b2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-bhubaneswar/": {
+    "hash": "5904ae8be1e724537cc236a9d1b6caf23fe485d2841e4deb956dce77ad728d6e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-bodh-gaya/": {
+    "hash": "a3e68bd58aea845b795673014577f5bf99cd29705672f571cf2c51e331c6e134",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-bokaro/": {
+    "hash": "dd9362a47787bb4f03a76e50fd71ee696b6b7073e0a0b63b18267d3fdbc533dc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-darjeeling/": {
+    "hash": "abdd07e3209da8f7d4095f2f1c3bf5f79ee182dbd9c8ed273874946957a8f50e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-deoghar/": {
+    "hash": "8e193b994023f7fb17ae4e53f0d63df63ccc9d161ea1e8cf8131878cb9b26b4c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-dhanbad/": {
+    "hash": "e6247f00427a4fcbb6080fa760befbd01e1f83bb72808028f7da6fa92ce8b65c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-digha/": {
+    "hash": "6ec12cd42f5950a5f6d4b19089e896693feadd04724f275df612d7e6bf36328a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-durgapur/": {
+    "hash": "fa6b58f00d69d57a5709a8e97a616bf413e07a8eec474d436e0f953784cf8b40",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-gangasagar/": {
+    "hash": "a49d9f0d99b21daab5e29dc8b5820704cc8250f8ec09e7e25b1d33157514abb3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-konark/": {
+    "hash": "1893568150917cd411fb60fcf7ed3e96a9dc8f29766eb22def8bd76332855bb3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-mandarmani/": {
+    "hash": "25248c1ef7799ed39b975eeab47509d6361adf0a92c1c73f92f3b1fc44db17cc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-mayapur/": {
+    "hash": "53c357ac4453973149aca7dfe8753d9ec05a5c282a959010e75887f05faaa964",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-prayagraj/": {
+    "hash": "69d68719367796f177a83a72576b710afe8f3d63a25e7ffbbd2b6f67e62b2dbd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-puri/": {
+    "hash": "9789eb95fb99553bfd973f3557ae38393cf0a1ff3860f6878b176f05898a7da4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-ranchi/": {
+    "hash": "9d784321a1c20f3ef2c3a3587970cba8f5cc315160e921428df6f84ae3792b4c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-siliguri/": {
+    "hash": "9569d818b2550afcc470c4ab23f234c0a56f356995185fa70637bef3f69ba35d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/kolkata-to-varanasi/": {
+    "hash": "f55fca5113bb433d8812210cece09f2dfc2d49987d9a9a06715236a116ada634",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/konark-to-bhubaneswar/": {
+    "hash": "a4d928f8c6f1f1fe269f57ecd140c45272e750c9009dda716952515db231c127",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/konark-to-kolkata/": {
+    "hash": "cb00583d1788739a6a34d53ca25216d60467b9008c035ee9d499c29bc59bf9e3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/mandarmani-to-durgapur/": {
+    "hash": "7f09051e3d52f862dd8574b7fde81dbe93f1aa128c5f0c6f902a19a55625c9b4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/mandarmani-to-kolkata/": {
+    "hash": "b6424d992be2a7a0ac7b51403cfd863f31b90a2911e2ae0740d415da8e36f224",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/mandarmani-to-siliguri/": {
+    "hash": "4ce7ec564c76c0aab4dddb5cb09fe22a39db5dc356e07e2594e50d344805698a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/mayapur-to-durgapur/": {
+    "hash": "8fee4bd4bb2b2bdde1e03cf641ecea1168406933b3c3932bc0886972312e4fb2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/mayapur-to-kolkata/": {
+    "hash": "91d4a693ace338a71c8e9e55cd0f3ce213a4550b79d98c55fefa16113bcf416d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/mayapur-to-siliguri/": {
+    "hash": "2933963c520e59d618d82669000c440ec59151aa1e9c9833e528a05bfb27595f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-bodh-gaya/": {
+    "hash": "4a653ecff0fcccdff97679b618ec1e8648e6f75e9c9eb67df0974c59a275afeb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-bokaro/": {
+    "hash": "7c23f513d5fde887715ddaa8920c0bc65ff992c49a7ab85dafd2c73e7a78a88c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-deoghar/": {
+    "hash": "5f7decf46a04162c579e631adbd23e873b1a614235cca18e27d63edb043d0d38",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-dhanbad/": {
+    "hash": "56bf7220438eddd655aed1cf2386db93b6092ab7ce3086dfc412b1ec115dc388",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-gaya/": {
+    "hash": "0906752ba8b6d1710e63315fca7348fb6b9250555b327f83c723292729f202ec",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-prayagraj/": {
+    "hash": "f9a0ab08551fa389d648ce2ad10dc53cb7738ebc9cf5bf0a35b47c0082ae324b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-ranchi/": {
+    "hash": "2d92cc43224e503c37968ebcd726e58812ac7612e0c8c6cce3bfea70fd2ccb18",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/patna-to-varanasi/": {
+    "hash": "dd0bf318e5e481e392a6b3cf3b8ccf5891a494f38578707a7394fd853dba5a47",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/prayagraj-to-gaya/": {
+    "hash": "4d0c57427109eec7ea699cc1fb0d3fe5bb89cf523a4d46aa4f583fb8ed5dd78e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/prayagraj-to-kolkata/": {
+    "hash": "6bcbfe225e79141fb0477ab0afd26334f15d52710d46f3c12544cd9edd48850e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/prayagraj-to-patna/": {
+    "hash": "565702626d59eadd2981f545c8efe82f70d7d8daa90e69ccb85864d4bf4a9db5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/prayagraj-to-varanasi/": {
+    "hash": "973b5a70c8c14c9ed5d7dd993a85edb196d591ac0624edb2af7041377226e020",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/puri-to-bhubaneswar/": {
+    "hash": "6737fcbc84079a21a88a963f05115a054ef47ef02ddd0d0bce9fe83fd9142b32",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/puri-to-cuttack/": {
+    "hash": "679a1716d518035041888964a985c16a8a9c79df2d842f50b408b6d369524e50",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/puri-to-kolkata/": {
+    "hash": "c79fb3826061b5c352c99f787916a8463a3ad8293a2d838407cc989efec19b0c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-asansol/": {
+    "hash": "0f64ab41244d485dab9e91bc945281623fa7f9d6517296b991a56659140f0a01",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-bokaro/": {
+    "hash": "743d03d9fb030e1fcbed17ea543bd848f4b1cfc55996b81864cc1edac6183b0a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-deoghar/": {
+    "hash": "7ee87f7c4063200af4681152e56b962ac9f450aa265e310009cd98af283e85e6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-dhanbad/": {
+    "hash": "165e87aad6a084badf0cbd6cb33c6e2a3676827505401aab121edd698353339a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-durgapur/": {
+    "hash": "b3e0ac8792564f39309637ca1490ba8fc7d78ab60f83b9be213cecbe60e05f2b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-gaya/": {
+    "hash": "469ea655a3e0835eeed1d2ef161b44ab4467d3e09e6450b26ca2376c5cb8b4b7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-jamshedpur/": {
+    "hash": "2b46ad1f066271b2cbf205f2ad1ec1a9defcfd0c4953de53596a17b9cd345132",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-kolkata/": {
+    "hash": "e541a2dcd88a2548869fffb7c4cc0e35c020f4bff07c8f9630d7a3f3bd69eaa2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-patna/": {
+    "hash": "0bc2b331d644cc61bb383212bb4bf4b3dafa2e92475a7e860ea9023f564330bc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/ranchi-to-siliguri/": {
+    "hash": "98dade943e5a95d46dc4c42b015004a07f6daef54f6680cc7fd27afe624b5583",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-asansol/": {
+    "hash": "047b1917466d2f5c2ec991550f7fb53b47f1021005596fea493080af7cc25925",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-bhubaneswar/": {
+    "hash": "6bc79515c95ae131ab7fcc5788fbcad2b254b8ff9ef5a08504222a52ded821f0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-darjeeling/": {
+    "hash": "401d2df508e9f949276987fb470ebd2fdd928d7c9c776f7e0095e6fb5d5162d1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-digha/": {
+    "hash": "00462ded736bf4b3a025a79103bdf247fda80189f12107af2a9be2a2db7ba4a1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-durgapur/": {
+    "hash": "1a8626867a724571ed589c2b5ad4ae9f6340d2eddc8e117cec38a4cb1b2415d3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-gangasagar/": {
+    "hash": "09af011efa6f84389c64d72fe4bd0b55f6964478a749c3172accfc2cae138535",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-kolkata/": {
+    "hash": "bb78b2924d0534f5369b1f94c0dc5f5ba70add8c5491382cd80c5218029d3cf9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-mandarmani/": {
+    "hash": "0fe6b5acf7b5d2249ded289f58ba6c3ad6fb3d600516950f8b05b3e6782311b7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-mayapur/": {
+    "hash": "72e27044cc0eefc5ba94ac627a31effbb2f97e6c2898534ab4b548fed2870807",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/siliguri-to-ranchi/": {
+    "hash": "cdc456256d868fa4526899eb2d1b3b9f65f672570e554b70b3bacad1b7265c4c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/varanasi-to-gaya/": {
+    "hash": "52e2acbca1fdbf6f7b7d0fa2c9f197c2b4eab7c33669f3a42fde966367e9031e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/varanasi-to-kolkata/": {
+    "hash": "cb3c819b869ad35e53719a880bd72aaa4b3802322feed14a8981c438422d880f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/varanasi-to-patna/": {
+    "hash": "dbfced1034a5977c66339878447cc288a64f69b9d4cdfe195bdf3541314d0181",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/routes/varanasi-to-prayagraj/": {
+    "hash": "8be77c25a66820679bc7ff80a86ddfc1b3beb1e2a2fec7ae72f7fbe36c77f592",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/services/": {
+    "hash": "d293f85d3b7b7d16f4210a865c37acf385fbb503372de5d55051396c13b7e14b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/services/corporate-car-rental/": {
+    "hash": "fa713d43977062c3bcbba0a8b0787a81c09524aaec36637d9d762013c77cf913",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/services/one-way/": {
+    "hash": "168fee9d6e36fd338f1ff8cd0036d92b3cacca090948113b1dc28ee6875ead4d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/services/outstation/": {
+    "hash": "ea241d59b382d4823132e370d67cbdb2c0ab44917b7ae91b375565550f6c6ac8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/services/round-trip/": {
+    "hash": "950be1f4bb47eeb595cb234a1ee002c41ac7d93c78468064995da099d3d95b3a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/services/wedding-car-rental/": {
+    "hash": "513e8649c72252de03bd47d18611c8e6d61e21a1fbecd21b26e1008420a67c9f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/terms/": {
+    "hash": "c181170a8cd143ce91e1effda80eef3a6cd441d4520f2532263fad7cf7f50b20",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/": {
+    "hash": "da216669ad5dc1e6e71a01f69e8cede5ccb4202c9203b090655d9c90b00a0163",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/agra-taj-mahal-tour/": {
+    "hash": "5728190451c41a953fa944ed52342cb1969b1170b976fdd75c2cbf3cb51338f2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/bhopal-sanchi-pachmarhi-tour/": {
+    "hash": "a2e0fffb0bbc44f39810723ecc9dc77d8f2d69ecb21379298c9b8c8b17e0e87a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/bodh-gaya-rajgir-tour/": {
+    "hash": "04488dc058d6d642512fab779d4cca329c6873e5251749f9af0361748d65910a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/darjeeling-tour/": {
+    "hash": "dafaa0059468bd5340aa714cf87d26d618a57697a19a75f856a836d9ded0bab5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/dehradun-mussoorie-tour/": {
+    "hash": "7f8dfa819428a53e5e37d2fd5295c0efede0cf21c334f6bd8286830ae2cf09c5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/deoghar-baidyanath-tour/": {
+    "hash": "c57c3c09001080256453c59c2ee3d31ac7f600a9d76537d804f0fcd48db436a7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/golden-triangle-tour/": {
+    "hash": "94ff331dc7fd6dc2a897a1fe658f1ba24abbb88aee80b700ca7f27426dcb0eb6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/haridwar-rishikesh-tour/": {
+    "hash": "6d138d0dccf5bc4ec310ff8c23f6dae01a3662df0bd524b6144d31fe9289ab47",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/jim-corbett-safari-tour/": {
+    "hash": "90bfa5c7a3b44e41f7ecff397bda4b0d92dd4eb25ba055dbc04b5fe593896660",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/khajuraho-temple-tour/": {
+    "hash": "18e919a7d9c49eeed4b4b8796a227038d9586063dabdca17791fe9668b5246f6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/kolkata-beach-tour/": {
+    "hash": "a3a41cc6eadfa672ab655a6bbc7b73955c085c41226e6de445afd9fd0908d62a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/kolkata-city-tour/": {
+    "hash": "e625c492ee5d7f36cd02032894261c9b1a653a0aeb42597526041d60eb00c5d5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/nainital-lake-tour/": {
+    "hash": "c1c73a2d3959216702746ca864947ec04e5b3da0b365f0bb4c46ee0480f5129b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/north-bengal-tour/": {
+    "hash": "7e69df8347934b0de9f1500833dd21a0c3fc6da2b8c6ec4e17b7e9127670d2ca",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/patna-rajgir-nalanda-tour/": {
+    "hash": "423855256239f01a4781b5180f144c13118f0b79a7592bd44bca4056704d91ab",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/puri-konark-tour/": {
+    "hash": "f5affc7e3cacedf647901df9c694553a2a4715b16a89a119065e7e57fe06df70",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/ranchi-netarhat-tour/": {
+    "hash": "9a263b1b4c12908798bbd9ee9867e1b849d96e3a868e9f139ce0e2df7334b935",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/sundarbans-tour/": {
+    "hash": "d6f1c8ba641a17fd7a904c3a476297a202de27336cad8a7b865cee429ef08359",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/varanasi-ayodhya-pilgrimage/": {
+    "hash": "a3201638c27526267165e4de6ed5e196dcbc3f2190c21adce305e4fc284f3d6d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/tours/varanasi-ayodhya-tour/": {
+    "hash": "ce205c0414fa9063daada1f81d8514cea7e36d4ee3a4cb8f962dbcbdbc1dcbcf",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/": {
+    "hash": "eb5d9044b0453a499c1215f21c4afbffbf0c7cb2ba38fdae88d7a6c0f1e6f435",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/": {
+    "hash": "aa5c6c06e1858115f73426aed8cd9a899d63992379b3324211dc76a1eddc073d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/airport-transfer/": {
+    "hash": "86e78b143b418943778d6edb61fcd9ba9144722d9041ef68836148881571be93",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/local/": {
+    "hash": "c67d842630457773f79d3b0b9c54cb329659b988ca8c8ba53c1494f4133064f6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/one-way/": {
+    "hash": "5a519160b9ce3f35ba8c60536c1fe16bd5b616e6856047d3f09bf97ad3e2f10c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/outstation/": {
+    "hash": "34a84dbe29330cbe26e9d1d0e55e6a2f5296c4c4b939ba3c80cf148f64c10704",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/round-trip/": {
+    "hash": "59f3f756e252bfcfc2231d5486fd206a5474b0e30f6eedb84a618221084318e7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/prayagraj/wedding-car/": {
+    "hash": "a18945cabab20a0a10ba35f73405a76bec46debc5808839706b3428f7673547e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/": {
+    "hash": "5bfbb532f2de83154c332df5a716041133128e37e605fc79e0845feb3c072381",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/airport-transfer/": {
+    "hash": "dbeea99d86d2ad67a50a098ba07ca6d0b93089d5f99c35f9d28298a1e96c1bb2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/local/": {
+    "hash": "e9cae1a7f58e2df08e8986fd8a12df41ae9902fb239492c8bdf95c87dfc59f74",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/one-way/": {
+    "hash": "79f922b750fde1de46e0eaf3a556bee408fcb100c28a387e8fdf2cb5aaceeeeb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/outstation/": {
+    "hash": "369a5c86d2cc263acec6cb846956f2d0bffb6a944c329fb6e71fb1b02a0fe9c0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/round-trip/": {
+    "hash": "7fe02b3bded43d1cdaea0e3cc371bc69569e1209afb6d39eba8688300b111aa2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/uttar-pradesh/varanasi/wedding-car/": {
+    "hash": "5df3a823ce9f3506e584527e40337c37f6f6834e2b98a624ee63411b9dfa4798",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/": {
+    "hash": "7d0ce0d72cf87eb4a0b1c5744977547fd7f29f98be7c657b5b10bd253802be89",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/alipurduar/": {
+    "hash": "e95c11ed9dd87bc72b70342966df9a8c08ac9b5806a61e44483def8ad2a9235e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/alipurduar/airport-transfer/": {
+    "hash": "f4ae9b1968aea5ccef04964727413d45699f63e181b926b7f0817a22cd51502e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/arambagh/": {
+    "hash": "28849fc5d0e00d3a5a93b1c3087fc21ad9fd33fca482a0c4937f742909339d4a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/": {
+    "hash": "4585119a1a64579a7b8fccde6ef44518ebb7895154c505c8d5098c53bc53e797",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/airport-transfer/": {
+    "hash": "ca32e57c36482ff4c0bf4ee2dd7919470956053b26f02add6fc47fdb3f4b31ea",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/local/": {
+    "hash": "2b6a88f7e91e1f49272b55acf039e1646b373d0340aa217c0f6066ed79d3f860",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/one-way/": {
+    "hash": "eef63352a72b6c9dcb09c12d990d04219039e35e9e45541a50f9efb97cd2f482",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/outstation/": {
+    "hash": "1a59c0eedfaf8f7a02a53f5e9e615cb187c7ea1245aac5c51bf6660a5e596522",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/round-trip/": {
+    "hash": "d80ecae24cb77ead12bf2096b1be9dbd6e78565d6d0dc1f8c38816a9468bcbdc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/asansol/wedding-car/": {
+    "hash": "43e25bf1cafbb3caecec82452de713c8e5f41ebef9c8cd9100ad1394a01c427a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bagnan/": {
+    "hash": "a7ed401ece18881512a5e74b1c4c6aa6f858034e86825ddc07e3639e7bfd6f3d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/baharampur/": {
+    "hash": "fd866333df61a66668c0a620db8bbb5baa7696739fa275ff22fd21588b8c6572",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bakkhali/": {
+    "hash": "5bb0f7f58a978ae28b5569cb0ad01bcb7f8fc1a13a434effdff374ad5783adfc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/balurghat/": {
+    "hash": "3209c0b9b5cc872acc0b235aefa755602a3f9209e71263d1b99ce72a006e937c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bankura/": {
+    "hash": "4edb865ab49dd07926a30df838cbc4e01d68b028a44bc9e8de09b37f469e1c55",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bankura/local/": {
+    "hash": "f0d5c8b541a9e48db444855bb29dfaa5700a925a5301685d67d81e26884ffd89",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bankura/one-way/": {
+    "hash": "34e4b948b500ddfefe61753d4242dac637e66924a2150cdae19004e8fa041e63",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bankura/outstation/": {
+    "hash": "f3f9c3b91c88d41fe5f3176c3577c1636f15f8798d4f714035a00c7498b99192",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bankura/round-trip/": {
+    "hash": "ecfb6d12248fae4651567197463d94947ee242365631e9cd7cb2426184cf0f0f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bankura/wedding-car/": {
+    "hash": "e8dbb8d6ef0e65d601c3719ececf8c3e56a1e88aa8f889526c9efd2942524233",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/barasat/": {
+    "hash": "60b33fe83506dd4d93278296ad3e639cb2db7709cf3ef87cce9aa07e24c88ee8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/barasat/one-way/": {
+    "hash": "b20f8970ffd82901bf18fd8809608cd723a558f0b23834cb6f757a7a585660e0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/barasat/outstation/": {
+    "hash": "6a31bd73cfaf96fde003da97229a3b8c8139082778827bf42156056d9180b5c7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/barasat/round-trip/": {
+    "hash": "9c0805831b225f75cbd5dc82fbe6c75a476d5d993def2ae3b772454a439b7437",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/barasat/wedding-car/": {
+    "hash": "9fae8fd2528f4b50f52f163bb543f5c4f16d68a178dc31501c6d500300f4fa35",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bardhaman/": {
+    "hash": "adc6d463c72a6c91779ceaa312e16f5c7bf47cbd5b2affb0141e4f2a8fb71c5e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bardhaman/local/": {
+    "hash": "cd6527999825d3a2bfc3684550156f48a82ed9130b4329a3d49ec64492472203",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bardhaman/one-way/": {
+    "hash": "c97be7a7c3c658ca976d9db99595ddace086e05e9bdf3e459e0abcc1c05ab014",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bardhaman/outstation/": {
+    "hash": "a10b269808ee689e612ca3c1822fa100d816c099ce2d85b8e3c6436024ff6897",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bardhaman/round-trip/": {
+    "hash": "163f0b68c8d0988680caa063ddc4c9388166f748b9ceef9ae96b51be1711cbae",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bardhaman/wedding-car/": {
+    "hash": "d34058bd1d107f01e024eb992ca6ee2cb8c240068113efeb8faa3c5700c42665",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/barrackpore/": {
+    "hash": "0928fa909f1ea86573f4787c31b68f9e9cef338eba37e1064db913e894593ebd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/basirhat/": {
+    "hash": "f1feef76590330e681be91114f7d6608ecb8f62ce0ebf906cb213897df264eec",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/beldanga/": {
+    "hash": "8a87bbe89f9d029d5841c87fafc1cfe52e0567d662fac4d9e4c87436944f67ba",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bishnupur/": {
+    "hash": "c99f3fa2037cd753b4792ad30a50d4560313dc529730f6a5e535416d102e0335",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bolpur-shantiniketan/": {
+    "hash": "26203737a8199e683c57d5dc70286083086386a8704231a1e78188456ce231bd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bolpur-shantiniketan/local/": {
+    "hash": "5cc5c0d194f73608ac40ba4ee7881dbd2991af3a294d614b432a4803d9da19cc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bolpur-shantiniketan/one-way/": {
+    "hash": "c198fa267fd3f905f5b8bbc99bde43db286cdb192f4bb7b66b374c22d72463d9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bolpur-shantiniketan/outstation/": {
+    "hash": "0487517f2db5bc68712c8c238c94b653030e150ef90b132d07c2392c92ce1a06",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bolpur-shantiniketan/round-trip/": {
+    "hash": "a71ecb5860445a6734723ea080a04c0d0ba02547527062db773567bfb40ff9b2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bolpur-shantiniketan/wedding-car/": {
+    "hash": "192378b7a738f79216230f2bc3e49cbf6d96018955501f926156efa28f7b990e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/bongaon/": {
+    "hash": "54a5a3e50c67c687191531ae80a619b45af2e3b98750a2578b3dbfa5b6d0473b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/chakdah/": {
+    "hash": "128b45a2af4a33c5462b3be7d84d37d107bbf065c773252f1cf506fbea09c315",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/chandannagar/": {
+    "hash": "08e704091db8dbaecb996f070a1b4836acf9925746a772a398ea0fe0665dc7e2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/contai/": {
+    "hash": "5ed281afb682ad46858ba544c17af853bed7547b027351348c6472966db92d04",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/cooch-behar/": {
+    "hash": "3390b850292227dc1706488d3a5e954e7b9fc6f77b70317d62c579ca0549c7af",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/cooch-behar/local/": {
+    "hash": "98f1174383b604d6f20d43e7710c284baed42dc8dac1ffaaf097854f6f6aae84",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/cooch-behar/one-way/": {
+    "hash": "c94f0a2b9321f796429bdcbb0cd7a32733389beecbdba0036352ca7e891e745a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/cooch-behar/outstation/": {
+    "hash": "c452833122a171585114f60fb0495394056c906334dece0f9fe9231be8bc7244",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/cooch-behar/round-trip/": {
+    "hash": "a99b84e069ca931deb49633ed29183b54cf3a94e0d69c055f72f3cc8ae27b655",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/cooch-behar/wedding-car/": {
+    "hash": "72dfb68dc635f405ca379ec888934e534c5cdbdea8b292d87ba2202f01cfcdd8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/dalkhola/": {
+    "hash": "34769eaf330aca143a6c64a83329fec2da55929e120c89172d3d0ee905943e16",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/": {
+    "hash": "906560b099239aaf0403c08e22900a43a2dbd284e7628c6c735bdb8276622a70",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/airport-transfer/": {
+    "hash": "9c49238beb44a1c5e0cb47bba0b337d9c6c881d0e35e5da7777eeaa9be9e626b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/local/": {
+    "hash": "a46a13acd36f628737e6e7fbb2484a52921c35f0d4caec5aaaac76dd2687db66",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/one-way/": {
+    "hash": "f1571ca189253383fc7292e7d96cc6229a4ef5313be2867ff83ca15a3ce551b2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/outstation/": {
+    "hash": "30cb74792d0f77f4823ab5a38b6a0d85eed4e4b27773f1b40274103235232db9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/round-trip/": {
+    "hash": "d25820be7939d6267effb8f94ceb5ed29c8abd47f2b188fdb8ec7ff6098e7747",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/darjeeling/wedding-car/": {
+    "hash": "dd075ff1322114f3c9b63d494dd1fb9db2755fb480ae592d64921ee01d7cf19e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/diamond-harbour/": {
+    "hash": "933d683669149c01134fb3d5ec945827079cc5dbd8071bc9e19d64634574e74b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/digha/": {
+    "hash": "e96423e87116e2598faab3f59f96cdd69b47d16478b82c616e6fdaa3e640adf9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/digha/local/": {
+    "hash": "2dae4a614265c0620cab2d0f5561fe0a234d613bd2c2ef281ad89297d3d1eca8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/digha/one-way/": {
+    "hash": "718fbe8e555c5ba128af030f59d7c3368f31c57ce4bb38ed132f4eb2cc4be913",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/digha/outstation/": {
+    "hash": "c0e905b94c6f63b00bf833269b39f2eccb804d1412419829ad49067ce8e82c13",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/digha/round-trip/": {
+    "hash": "2e7bf23a5f0a54c3cfe685011c01dc2a8aea46c30a239dd24f58377589259319",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/digha/wedding-car/": {
+    "hash": "def1b6a32b01ce4cb5a3f7505d162d317181827dc6b6e21cd752b0a05447ebe4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/dooars/": {
+    "hash": "864f8e8c545ac80a0b8186bfcbf1c9bcf29b3889a75363727e9152711e45534e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/": {
+    "hash": "43c955ef992e3855f96e331d50a677d0cfc36a30d7e2f7eb7e9de6916deb7843",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/airport-transfer/": {
+    "hash": "086321f6bac0e1bb893526693e6f7e0bc1e97937cbe34d6ba1f2d76300dfd36c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/local/": {
+    "hash": "1fd9d1d71c06a84459aa8a764c1a47cf252a6001bd5d3fefd0d8dd2a7914ada5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/one-way/": {
+    "hash": "d74832f434fcda3cf4723245bc6038f2f87bdb3546a47b20994eaf83bc0f59c7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/outstation/": {
+    "hash": "8ba7b290d4a8721219bcdaf12ec0c36e178b282bf9e915f7f5ec97b0006d875d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/round-trip/": {
+    "hash": "6cea9d40ef6370f761a83fd37317f482c72dbca92ddbfcfc63f6a8b1dea86378",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/durgapur/wedding-car/": {
+    "hash": "4f6468dd3183c1ebbb26b5c29193fde298565c1bdc445eeed2b28357dde73452",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/gangasagar/": {
+    "hash": "aa72ebabef04a85adf559e0767892a428c9a150d536fd44318fbda9fd38c9020",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/gangasagar/local/": {
+    "hash": "d3d6a15928d4bd37d39c9ab15475ad3d64cf52847183fb225a66ea121312ac78",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/gangasagar/one-way/": {
+    "hash": "7915b64ba6ce9ec2ef333371b38f45e01ffa9c4a386dd927ade412cd1380680e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/gangasagar/outstation/": {
+    "hash": "32b15611100d87bcb5ff313258da3c137674265825b06a616555aa19994a0f03",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/gangasagar/round-trip/": {
+    "hash": "fa2cddda3cf5651f576abca160cda112a7b074f803be32928b585c33530b1203",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/gangasagar/wedding-car/": {
+    "hash": "75f0dc81eeb9074c94165419037039b1983a45274271512d908b07de9152ace1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/habra/": {
+    "hash": "866243c841ce6895863f7bec5725e43f4d68f6868d54c6cc65d020de9e11b532",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/haldia/": {
+    "hash": "e589c11e8e8af896c46f3aac92ea466649f93f0507427ebecc46f286ddf5670d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/haldia/local/": {
+    "hash": "90df5930b5a3178a2e89e09d412221fdd88588740093b6019d97e1ec30ec808d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/haldia/one-way/": {
+    "hash": "c910e2cc985a8885ebd6310c0ba9950a8336f1d843850e8bda8e1a6fca4e47e4",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/haldia/outstation/": {
+    "hash": "5081160780ea4ac7d1545ffed67dbc867fae2f89b9f348a4446042066ab47af6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/haldia/round-trip/": {
+    "hash": "4f07329c7d5344c6aecd40b99ab44db3acb14c8ac5c0aba9f4bf24ed07784de0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/haldia/wedding-car/": {
+    "hash": "758d7b682eb428437882601978dc6f069bb8fac5f511e8af7e0f06bdd74739be",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/hooghly/": {
+    "hash": "74fa4badcd8c8b6d4dce93602698d36e924b6c676e57c6e53258271d01ead67e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/howrah/": {
+    "hash": "f20d96a485a976a432e785d98373269427d8f13a0f47d1c9f679ffaf8b443e44",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/howrah/one-way/": {
+    "hash": "413f44333b052583be83f08fdbe9716d39e40ff3fe65f58f2db510231cb7a20b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/howrah/outstation/": {
+    "hash": "8faf05625cb660f89b744f6fbe5c2dd512576a5a12a71314d07ec23eb2c1777e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/howrah/round-trip/": {
+    "hash": "cafd7aae243e772bb3de171dd783b4b8bead5d2b2fffdfd1f7c36a6f04f87c38",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/howrah/wedding-car/": {
+    "hash": "4b18cb0e481c8af035dc0af68cdb555f05636800c82420824f1a44db7e4ee790",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/islampur/": {
+    "hash": "ff1fe1a5fe10ec544a56ed3cb5f103f54107f4ea8a9ee6ade4b3f1db6c97aff9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jalpaiguri/": {
+    "hash": "7bfc1bd9052f2e8f0aaec60438b511ce14ea0af856e329b7be54be8e9322450f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jalpaiguri/local/": {
+    "hash": "3769ee9c851090eea58a90462a468b7166e9c6d6f5850122cd9d5a8733cc412f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jalpaiguri/one-way/": {
+    "hash": "96c93dfe1946e5bc513ea02a6e06e5f2940c775e7e9dcbba04a7d4d96b0b5078",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jalpaiguri/outstation/": {
+    "hash": "bf6d48cc350830682d00b176f8ae3b5e4ba5383d2c80676cee6d1dd1ff9ea739",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jalpaiguri/round-trip/": {
+    "hash": "2f41cc95731d86ca40814301b876d0d24b74e8311a0da1401dd166a8dcb7b876",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jalpaiguri/wedding-car/": {
+    "hash": "ed57449daf554d1ad4986468f27b47c63f9cf6edcb5f8e3da9047e7df29fc102",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/jhargram/": {
+    "hash": "f3ebaad589d416eceeb5d7136ab21f300bd7bc746c5025399a7280084f59afe6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kakdwip/": {
+    "hash": "ac9e241b230340b522adc5cbb91a0464ad699e59bc9cc88fc9af28e343aa787d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalna/": {
+    "hash": "368e6bf2dfffaf3a6917de9ac00304689e7d3a438b9ff9dff66c0d8b349c7c2d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalyani/": {
+    "hash": "3dd079075bda23106d898f3b3a54fa545fb29f5c8583273c82fe75c40f108c0a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalyani/local/": {
+    "hash": "277804392a5de234cbc39fae83916da4f6bc6e20adeee742bfac9b24a5c5e9e8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalyani/one-way/": {
+    "hash": "06899c2124512234c3717045d23e11939abc75f3f7e62a3ef88790ef83286b47",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalyani/outstation/": {
+    "hash": "8b5caf860e0121d5be6834303debb0bd11f0317ee42165e71f35b6ee3ce0b08d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalyani/round-trip/": {
+    "hash": "c99f0299173ed55edb77b3bbb882578b913e5563f0fbeeff49cb05ed22e7c7e5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kalyani/wedding-car/": {
+    "hash": "1386024425e6acec28a4701d2cc85d4ffbf23c7a7ff0cbe2edc1d44d80aa33b8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/karimpur/": {
+    "hash": "9826df289e84928635421bdee6bd20a13c76dde5b55d262c2ac3ab928d25bb00",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/katwa/": {
+    "hash": "5c858471a97e1c7a7779ff1c78bda4705d00128013caa549163e54918989465f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kharagpur/": {
+    "hash": "10aeeff806f7fbafe99281a911950e0600da1a486b0cda6a5ad52f7f1c7ab311",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kharagpur/local/": {
+    "hash": "02e92aacc69e1e54bdb360c4a2e0a90221e59260978201cc0f50a7e151896291",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kharagpur/one-way/": {
+    "hash": "5fa32333518ec513a8ccb4d7c63bb1280e3fdab65e1cbc1a87a8fde3b16a9785",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kharagpur/outstation/": {
+    "hash": "5e6f4549e841496869f239c7dcc9b29fe84da6156b1a17ceddec5d13c7365c32",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kharagpur/round-trip/": {
+    "hash": "c828da3d224d2dc55b58cce067f3b9eeed9a2a3b4fa5f58c1cd2358625ec0fef",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kharagpur/wedding-car/": {
+    "hash": "646d27116f7dbe165e2446f2cdc801df2b907a47f3d3e49dff34ab1f3e70f63e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kolaghat/": {
+    "hash": "45c0f157df5d32b8a3889700143dfb8c8dbeead5e0ef1854c1c2952440e2e713",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kolkata/": {
+    "hash": "ef6102d5bde932d4b55f9c0e2c6ffc3a4b2c17e4b820c4a2195ff2ada9a036e7",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kolkata/one-way/": {
+    "hash": "6bce24cf62b97851e4fcedd1f34751f31656c40a6b92fcf70d97261209b53f06",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kolkata/outstation/": {
+    "hash": "bf36aa2bdadcd997b4fddb6e159c7c6e9b3890d86183723409ac587593ba64d9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kolkata/round-trip/": {
+    "hash": "97b188936cbf46ad795fde753bbbecb275cd5153236b72b8aae41315de407472",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/kolkata/wedding-car/": {
+    "hash": "5e664d47f0088247e8017197b931da818a8d0038164ecb7f578383118be3f029",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/krishnanagar/": {
+    "hash": "45e86f62980cad7ae5117d10b02cb735ae7e5874f7caf1b9013046a93e199eed",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/krishnanagar/local/": {
+    "hash": "4a677ccdf6aec37eeff8c47d26406b1829d591c248713af1738ef98018cf10b1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/krishnanagar/one-way/": {
+    "hash": "57b474e1ca0cd6214ec0bd3f4f953715b5cc955b8fcab36aab069fe4510c132f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/krishnanagar/outstation/": {
+    "hash": "9cf0473c302db003b190c213721afc29076a1e0ae2e65d36759f030cdd9ee8b9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/krishnanagar/round-trip/": {
+    "hash": "1adc35c2ee9e41b3173b9bd780f4c897860f489605b8ea6721a15d159eb91d86",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/krishnanagar/wedding-car/": {
+    "hash": "4cd7c3712fd10c23b0dea5af94a55791105e56bfcb672b631556c2b83a770747",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/lalbagh/": {
+    "hash": "873774d4be6152f778e0397a167517f8d50b46524b65eb6beb060b259f826aa5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/malda/": {
+    "hash": "4637e1045197bb0dc42de4f869599b9fca4cc5d5b54cfa746dd178dd58e7f77c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/malda/local/": {
+    "hash": "e19c3ba67bddbfd16bf6aaf1fc0a0529bc63cf909c38f03db83a113b70895214",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/malda/one-way/": {
+    "hash": "db917b24e399c7d699a78adac2ca4020088ac089416aab6b306aca8fd4ea4ad1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/malda/outstation/": {
+    "hash": "51adc1e99502267966b55768369265266db6efc5a103457c020ab69aa092c2e0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/malda/round-trip/": {
+    "hash": "b51020fed30147732c97213eed12c43b3806173e83ac33e986b1f5283cc0f006",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/malda/wedding-car/": {
+    "hash": "38500b956449370a9b5b5495f69ba8a151fad5723e81ef1ee3db2d2b99fcb266",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mandarmani/": {
+    "hash": "c637c58b8de3157d9f32e449097cb96c0df24df4d4f2a88aca6476a41b4847aa",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mandarmani/local/": {
+    "hash": "77e88820f23c301f3824ebdfb7da56f610d06a70960a8826c2d48d6d9ed3e8fa",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mandarmani/one-way/": {
+    "hash": "39db394d2e132aa20fcfabdff9d050b5131afe545296f673dcf90b227f6e3776",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mandarmani/outstation/": {
+    "hash": "0a0ddc8e2abfb0339bd58e3a5ed1a60ab8616c4e9b93bcec7e7fa235df680d75",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mandarmani/round-trip/": {
+    "hash": "ee5af66635b173f2a1cf0cb3cc141c29a21a38dbcf9385c556fde1b0ddf6433d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mandarmani/wedding-car/": {
+    "hash": "f0956f45472a6623d7c521a9b2d44f0a0fbc9b07b07b66c3cbf0a0efe875bfd2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mayapur/": {
+    "hash": "ffc158e22fe7149125d56d023bc9842076208186e3035a1c3dd4d12f8df9a51c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mayapur/local/": {
+    "hash": "cddd563d461f7dc28694b51a3d53bf77ed08f205fe71b32023fc7ab655be856e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mayapur/one-way/": {
+    "hash": "139f1a9113e40b69d10a988a01c1b2db7b2646ed0823f558c0d4fdb4ab692746",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mayapur/outstation/": {
+    "hash": "703e22996ad9e04f726c0ebea9d9e06589d852da0c04a73449a18e114bc74c5a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mayapur/round-trip/": {
+    "hash": "d2468422ed46477e0a2057a4e794fcbbdaaa6fb6d59f8e39c49a914dd36a5e0a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/mayapur/wedding-car/": {
+    "hash": "0364efb844beaef73a8fb248a934ac6ee0c363e3ea4db7398a5ad602edb90ec1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/midnapore/": {
+    "hash": "c32ee74501f115ad1acb644ca0ad1a37d14b0372f075697d944e6964ed64a9f2",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/midnapore/local/": {
+    "hash": "09a43a091238175c1065ccf86998e8cfabae8a7807e9c12637128a1431f7d137",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/midnapore/one-way/": {
+    "hash": "9fd1514b5340e3d0ea5eb1168a467a8acdc996ad1fc7d65a3916c5e9bc546d8e",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/midnapore/outstation/": {
+    "hash": "c151564fd4e7b93a2fba10eb1d70e6f2089256e09c7983d4d525128a226f2197",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/midnapore/round-trip/": {
+    "hash": "cb6684639d65a45d177d72cb0659f1640b8e59584489ac9d47ad9b85df4251bc",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/midnapore/wedding-car/": {
+    "hash": "6178b57fc93c0aaace7de3664ef09da23385b6b761399e6a509fafbc4e6f34c9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/murshidabad/": {
+    "hash": "005c995b487c32583282748e7ce60e15a78801d128b3b1fe25d59c990a28624a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/murshidabad/local/": {
+    "hash": "003a4730123c618f56f0f99dc4c9e1d8d230bb2075edee97d9ee483bcac15bc9",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/murshidabad/one-way/": {
+    "hash": "4055c0e25922e56da59d27f57d2ed33f3e4069aeaa5c77e4d8206c68a9f76380",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/murshidabad/outstation/": {
+    "hash": "4c5c9534a0463a0fcc7984346e4a638d352a40ce976e1415468070fb4de02f61",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/murshidabad/round-trip/": {
+    "hash": "5e11f068c903bfdffd4f11d3f7032695265a26bed7d990a5f69884934d4a9fef",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/murshidabad/wedding-car/": {
+    "hash": "6b8100be24345db1aa26c9f75fd003d110f71fedc5ed568b09c2ae556929a7cd",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/nabadwip/": {
+    "hash": "fa3ac3ca7bb1d247f8eb5e2c6a428a12785902f5b5fefdc3e307dbd7196b288a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/naihati/": {
+    "hash": "967c218bf173fb88bf252e5545068fa520c6ad1f89ef88ef1f06bd4264f4f45c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/purulia/": {
+    "hash": "657a51507190fdfc2c67e5fb667d13fb690c6bb236bf012523f39dcdcc040965",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/purulia/local/": {
+    "hash": "b7de86ce8eca9d55f4c3184cbc185d780cc7b7a09020688b107b482f0792aba0",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/purulia/one-way/": {
+    "hash": "fb7750da9ca9a78889829c861442ca277bc16638be66bdd6e7b4dfe5ce726a1f",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/purulia/outstation/": {
+    "hash": "075dcbb39f592650665dc31d37dc7cefa6a659ab3fa3813a5bd5f1c74361a05b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/purulia/round-trip/": {
+    "hash": "937789f8a52f6e3a11bea97ca9732213952a3b1ac88e8182962a281f86b2bdf5",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/purulia/wedding-car/": {
+    "hash": "6ae21591841c219aa362389b1052eb2e31e8dbd9a3ebdf3c1931d7b153d165f8",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/raiganj/": {
+    "hash": "6a58c0ea997b24424e28cdff52c7adfdbfa20a917d9e1e7e2c9a2f2869566b68",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/ranaghat/": {
+    "hash": "f07fae2f8c1dc0c55052412c7eaf0879b19b71c3ac5536ba4251fe90a74a1df1",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/raniganj/": {
+    "hash": "0cd59516035d3d9a8d26b59806cdd11508a0674d73333d2bebcf27cd1914105b",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/satragachhi/": {
+    "hash": "afd4a2dc75e09f412d29e3403ebe6f6a88e95b12762ad17c40d892b6a1b5ad27",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/serampore/": {
+    "hash": "73b13ae0d83233da576fc42fc11e85fafe80b3c85dffefd48fa89f4fb7b705d6",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/": {
+    "hash": "f258ad4ae2084ff058781d859729fef18cb21bce88ee0eb1257199e7eda09f9d",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/airport-transfer/": {
+    "hash": "6ac93ff6160369995efbd120496c528c38b828060547a4d32fd569e706ec8260",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/local/": {
+    "hash": "7a034b82e82c2607c600067c7b0bc2dfc4939f3b1b141e4746999a0ab14a0d6c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/one-way/": {
+    "hash": "37de70debf7f47cb597c0cd8e8553c9608da7389be1cf120b19bbc6ebd90cf77",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/outstation/": {
+    "hash": "df3317b79e4cf674f1c5cdee2126d3e216570091434741748f8d9c8b9a0fa33c",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/round-trip/": {
+    "hash": "312f7943c02eddc43f3e505c2bf8495256c863405b8f925c00b9a1ef3461528a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/siliguri/wedding-car/": {
+    "hash": "acae07ab1862e3759e2331dbf0ce9944b700b09af2d7bb6e29cecd39d50343fb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/sundarbans/": {
+    "hash": "14132b2bed0b3c038f48b3743d82221234e5f205d3788c53069cc1ffef295ef3",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/tamluk/": {
+    "hash": "21626d43e25e97d942e912e7d3c4296dbd8b1c57c71787a2ae081b11da5e888a",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/tarkeshwar/": {
+    "hash": "34b05abaa5560837c55eb6b60bd6148106b1b280097b9c2fb6112af298873943",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  },
+  "https://www.nkcabtaxi.com/west-bengal/uluberia/": {
+    "hash": "e1c89f54b63b70c1892a1c56aea64a58fe267ea245ace1e164b655a9381848eb",
+    "lastmod": "2026-12-11T00:00:00.000Z"
+  }
+}

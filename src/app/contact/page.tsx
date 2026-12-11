@@ -8,7 +8,7 @@ import BrandMentionProfile from '@/components/BrandMentionProfile';
 import FAQSection from '@/components/FAQSection';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import { BUSINESS } from '@/lib/data';
-import { generateContactPageSchema, generateBreadcrumbSchema, generateFaqSchema, generateWebPageSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateContactPageSchema, generateBreadcrumbSchema, generateFaqSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -20,18 +20,18 @@ export const metadata = {
     description: `Ring or WhatsApp ${BUSINESS.phone}. No app. Booking confirmed in 2 minutes across 80+ cities.`,
     type: 'website',
     siteName: 'NK Cab & Taxi',
-    url: `${BUSINESS.domain}/contact`,
+    url: `${BUSINESS.domain}/contact/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'Reach out to NK Cab & Taxi' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'Reach out to NK Cab & Taxi' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Get a Ride — ${BUSINESS.phone} | ${BUSINESS.name}`,
     description: `Call or WhatsApp ${BUSINESS.phone}. No app needed. Confirmed in 2 minutes.`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: { canonical: `${BUSINESS.domain}/contact/` },
-  other: { thumbnail: `${BUSINESS.domain}/herobanner.webp` },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 const contactFaqs = [
@@ -55,17 +55,8 @@ export default function ContactPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateContactPageSchema()) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: BUSINESS.domain }, { name: 'Contact Us', url: `${BUSINESS.domain}/contact` }])) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/contact/', 'Contact NK Cab & Taxi 24/7')) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([{ name: 'Home', url: `${BUSINESS.domain}/` }, { name: 'Contact Us', url: `${BUSINESS.domain}/contact/` }])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(contactFaqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify(generateWebPageSchema(
-          'Reach NK Cab & Taxi',
-          `Get in touch with ${BUSINESS.name} to book a cab. Call ${BUSINESS.phone} — open 24/7.`,
-          `${BUSINESS.domain}/contact`,
-          'ContactPage'
-        ))
-      }} />
 
       <meta name="geo.region" content="IN-WB" />
       <meta name="geo.placename" content="Kolkata" />

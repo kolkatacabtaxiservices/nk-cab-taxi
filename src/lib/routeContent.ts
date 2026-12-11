@@ -1,4 +1,4 @@
-import { BUSINESS, type Route, type City } from './data';
+import { BUSINESS, formatDuration, type Route, type City } from './data';
 
 // ═══════════════════════════════════════════════════════════════
 // ROUTE CONTENT GENERATION ENGINE v3
@@ -477,8 +477,9 @@ function getRouteLocalTips(route: Route, profile: CorridorProfile, hash: number)
 }
 
 export function getRouteExtendedFAQs(input: RouteContentInput): { question: string; answer: string }[] {
-  const { route, fromCity, toCity } = input;
-  const profile = buildCorridorProfile(input);
+  const route = { ...input.route, duration: formatDuration(input.route.duration) };
+  const { fromCity, toCity } = input;
+  const profile = buildCorridorProfile({ ...input, route });
   const hash = getSlugHash(route.slug);
   const v = hash % 4;
 
@@ -545,7 +546,7 @@ export function getRouteExtendedFAQs(input: RouteContentInput): { question: stri
 }
 
 export function getRouteHindiFAQs(input: RouteContentInput): { question: string; answer: string; lang: string }[] {
-  const { route } = input;
+  const route = { ...input.route, duration: formatDuration(input.route.duration) };
   const hash = getSlugHash(route.slug);
   const v = hash % 3;
 
@@ -588,16 +589,17 @@ function getSeasonalContent(route: Route, profile: CorridorProfile): string | nu
 }
 
 export function generateRoutePageContent(input: RouteContentInput) {
-  const { route } = input;
-  const profile = buildCorridorProfile(input);
+  const route = { ...input.route, duration: formatDuration(input.route.duration) };
+  const normalizedInput = { ...input, route };
+  const profile = buildCorridorProfile(normalizedInput);
   const hash = getSlugHash(route.slug);
 
   return {
-    aboutContent: getRouteAboutContent(input, profile, hash),
+    aboutContent: getRouteAboutContent(normalizedInput, profile, hash),
     travelTips: getTravelTips(route, profile, hash),
     roadDescription: getRoadDescription(route, profile, hash),
     bookingSteps: getBookingSteps(route.fromName, route.toName, hash),
-    faqs: [...getRouteExtendedFAQs(input), ...getRouteHindiFAQs(input)],
+    faqs: [...getRouteExtendedFAQs(normalizedInput), ...getRouteHindiFAQs(normalizedInput)],
     reverseRouteSlug: `${route.to}-to-${route.from}`,
     reverseRouteLabel: `${route.toName} to ${route.fromName}`,
     seasonalContent: getSeasonalContent(route, profile),
@@ -621,11 +623,11 @@ export function generateRoutePageContent(input: RouteContentInput) {
       { name: 'Innova Crysta', models: 'Toyota Innova Crysta', seats: '7 passengers', bags: '4 large bags', bestFor: 'Captain-seat long-haul highway comfort' },
       { name: 'Tempo Traveller', models: 'Force Tempo Traveller', seats: '12–17 passengers', bags: 'Group carrier', bestFor: 'Group tours, weddings & corporate offsites' },
     ],
-    whyBook: getRouteWhyBook(input, profile, hash),
+    whyBook: getRouteWhyBook(normalizedInput, profile, hash),
     safety: getRouteSafety(route, profile, hash),
     bestTime: getRouteBestTime(route, profile, hash),
     tripTypes: getRouteTripTypes(route, profile, hash),
-    deepGuide: getRouteDeepGuide(input, profile, hash),
+    deepGuide: getRouteDeepGuide(normalizedInput, profile, hash),
     localTips: getRouteLocalTips(route, profile, hash),
     keyHighlights: [
       { label: 'Distance', value: `${route.distance} km` },
@@ -643,7 +645,7 @@ export function generateRoutePageContent(input: RouteContentInput) {
       `${route.fromName} to ${route.toName} round trip cab`,
       `${route.toName} to ${route.fromName} return taxi`,
       ...(profile.highway ? [`${route.fromName} to ${route.toName} via ${profile.highway}`] : []),
-      ...(fromCityNameKeyword(input)),
+      ...(fromCityNameKeyword(normalizedInput)),
     ],
   };
 }

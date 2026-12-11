@@ -12,7 +12,7 @@ import { BUSINESS } from '@/lib/data';
 import { getGuidesForService } from '@/lib/topicalClusters';
 import { SERVICE_AEO_QUESTIONS } from '@/lib/aeoQuestions';
 import { getPopularRoutes } from '@/lib/routeData';
-import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { Phone, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -30,13 +30,15 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/round-trip/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Round Trip Taxi Service Kolkata — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Round Trip Taxi Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Round Trip Cab Kolkata | Driver Stays With You | ${BUSINESS.name}`,
     description: `Multi-day tour cabs from Kolkata. Driver stays all days. Darjeeling, Puri, Varanasi. Personalised quotation on WhatsApp. Call ${BUSINESS.phone}`,
+    images: [HERO_BANNER_IMAGES.default.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
 };
 
 export default async function RoundTripPage() {
@@ -66,9 +68,9 @@ export default async function RoundTripPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateServiceTypeSchema('Round Trip Cab Service Kolkata', 'round-trip', 'Multi-day round trip cab service from Kolkata. Driver stays with you for the full tour. 500+ routes available.')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
-        { name: 'Round Trip', url: `${BUSINESS.domain}/services/round-trip` }
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Services', url: `${BUSINESS.domain}/services/` },
+        { name: 'Round Trip', url: `${BUSINESS.domain}/services/round-trip/` }
       ])) }} />
 
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">

@@ -9,7 +9,7 @@ import RelatedGuides from '@/components/RelatedGuides';
 import LlmDecisionBlock from '@/components/LlmDecisionBlock';
 import { BUSINESS } from '@/lib/data';
 import { getGuidesForService } from '@/lib/topicalClusters';
-import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateServiceTypeSchema, generateSpeakableSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { MapPin, Phone, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 
@@ -27,13 +27,17 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/local-taxi/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: `Hourly Local Taxi Service Kolkata — ${BUSINESS.name}` }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: `Hourly Local Taxi Service Kolkata — ${BUSINESS.name}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Local Taxi Kolkata | Hourly Cab | ${BUSINESS.name}`,
     description: `Hourly local cab in Kolkata. All areas covered. Round the clock. Get a quote: ${BUSINESS.phone}`,
+    images: [HERO_BANNER_IMAGES.default.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.default.url },
+  // Yield Kolkata local taxi SERP targeting to kolkatacabservice.com
+  robots: { index: false, follow: true },
 };
 
 export default function LocalTaxiPage() {
@@ -70,9 +74,9 @@ export default function LocalTaxiPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateServiceTypeSchema('Local Taxi Service Kolkata', 'local-taxi', 'Hourly local cab rental in Kolkata for city runs, hospital visits, sightseeing, and events. Sedan, SUV, Innova available.')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
-        { name: 'Local Taxi', url: `${BUSINESS.domain}/services/local-taxi` }
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Services', url: `${BUSINESS.domain}/services/` },
+        { name: 'Local Taxi', url: `${BUSINESS.domain}/services/local-taxi/` }
       ])) }} />
 
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">

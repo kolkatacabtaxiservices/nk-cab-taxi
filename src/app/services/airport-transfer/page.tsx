@@ -11,7 +11,7 @@ import RelatedGuides from '@/components/RelatedGuides';
 import LuggageCapacityEstimator from '@/components/LuggageCapacityEstimator';
 import { BUSINESS } from '@/lib/data';
 import { getGuidesForService } from '@/lib/topicalClusters';
-import { generateFaqSchema, generateBreadcrumbSchema, generateAirportTransferSchema, generateSpeakableSchema, formatMetaDescription } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateAirportTransferSchema, generateSpeakableSchema, formatMetaDescription, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { Plane, Clock, Shield, CheckCircle, Phone, Star } from 'lucide-react';
 
 export const dynamic = 'force-static';
@@ -28,13 +28,17 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/services/airport-transfer/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'Kolkata CCU Airport Transfer Cab Service' }],
+    images: [{ url: HERO_BANNER_IMAGES.airport.url, width: HERO_BANNER_IMAGES.airport.width, height: HERO_BANNER_IMAGES.airport.height, alt: 'Kolkata CCU Airport Transfer Cab Service' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Airport Taxi Kolkata | CCU Cab 24/7',
     description: `Airport cab in Kolkata with competitive rates day and night. Get a quote: ${BUSINESS.phone}`,
+    images: [HERO_BANNER_IMAGES.airport.url],
   },
+  other: { thumbnail: HERO_BANNER_IMAGES.airport.url },
+  // Yield Kolkata CCU airport taxi SERP targeting to kolkatacabservice.com
+  robots: { index: false, follow: true },
 };
 
 export default function AirportTransferPage() {
@@ -63,18 +67,18 @@ const fareTable = [
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/services/airport-transfer/', 'Kolkata Airport Taxi CCU')) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSpeakableSchema('/services/airport-transfer/', 'Kolkata Airport Taxi CCU', 'airport')) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFaqSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateAirportTransferSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: 'Home', url: BUSINESS.domain },
-        { name: 'Services', url: `${BUSINESS.domain}/services` },
-        { name: 'Airport Transfer', url: `${BUSINESS.domain}/services/airport-transfer` }
+        { name: 'Home', url: `${BUSINESS.domain}/` },
+        { name: 'Services', url: `${BUSINESS.domain}/services/` },
+        { name: 'Airport Transfer', url: `${BUSINESS.domain}/services/airport-transfer/` }
       ])) }} />
 
       {/* Hero */}
       <section className="relative text-white py-12 lg:py-16 overflow-hidden">
-        <HeroBanner />
+        <HeroBanner variant="airport" />
         <div className="relative z-10 max-w-7xl mx-auto px-4">
           <Breadcrumbs items={[{ name: 'Services', href: '/services' }, { name: 'Airport Transfer', href: '/services/airport-transfer' }]} light />
           <span className="nk-eyebrow nk-eyebrow-light mt-4 mb-3">CCU Airport · 24/7</span>

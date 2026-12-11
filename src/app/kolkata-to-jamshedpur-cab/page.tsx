@@ -11,7 +11,7 @@ import FAQSection from '@/components/FAQSection';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import RelatedGuides from '@/components/RelatedGuides';
 import { BUSINESS, getVehicles } from '@/lib/data';
-import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema } from '@/lib/seo';
+import { generateFaqSchema, generateBreadcrumbSchema, generateEnhancedRouteSchema, generateSpeakableSchema, HERO_BANNER_IMAGES } from '@/lib/seo';
 import { getGuidesForRoute } from '@/lib/topicalClusters';
 
 const DISTANCE = 270;
@@ -31,19 +31,19 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     url: `${BUSINESS.domain}/kolkata-to-jamshedpur-cab/`,
     locale: 'en_IN',
-    images: [{ url: `${BUSINESS.domain}/herobanner.webp`, width: 1200, height: 630, alt: 'Kolkata to Jamshedpur Cab Service' }],
+    images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'Kolkata to Jamshedpur Cab Service' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `Kolkata to Jamshedpur Cab`,
     description: `Kolkata to Jamshedpur cab, ${DISTANCE} km highway run in an AC car. Call ${BUSINESS.phone}`,
-    images: [`${BUSINESS.domain}/herobanner.webp`],
+    images: [HERO_BANNER_IMAGES.default.url],
   },
   alternates: {
     canonical: `${BUSINESS.domain}/kolkata-to-jamshedpur-cab/`,
   },
   other: {
-    thumbnail: `${BUSINESS.domain}/herobanner.webp`,
+    thumbnail: HERO_BANNER_IMAGES.default.url,
   },
 };
 
