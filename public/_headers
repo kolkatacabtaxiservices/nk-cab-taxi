@@ -49,48 +49,46 @@
 /*.woff2
   Cache-Control: public, max-age=31536000, immutable
 
-# ── Route pages — 7 days CDN (was 30 days — faster re-crawl for Google) ──────
-# Reduced from s-maxage=2592000 (30 days) → 604800 (7 days) so Google can
-# re-crawl updated route pages faster, improving freshness ranking signals.
+# ── Route pages — 5 min CDN cache so deployments never serve stale JS chunk HTML ──
 /routes/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
-# ── State/city pages — 7 days CDN cache ──────────────────────────────────────
+# ── State/city pages — 5 min CDN cache ───────────────────────────────────────
 /west-bengal/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /jharkhand/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /odisha/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /bihar/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /kolkata/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /uttar-pradesh/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /services/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
 /tours/*
-  Cache-Control: public, s-maxage=604800, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, s-maxage=300, max-age=0, must-revalidate
 
-# ── Sitemaps — 7 day cache ────────────────────────────────────────────────────
+# ── Sitemaps — 5 min CDN cache so GSC/Bing see updates immediately after deploy ──
 /sitemap.xml
-  Cache-Control: public, max-age=604800, s-maxage=604800, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, s-maxage=300, must-revalidate
   Content-Type: application/xml
 
 /sitemap_index.xml
-  Cache-Control: public, max-age=604800, s-maxage=604800, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, s-maxage=300, must-revalidate
   Content-Type: application/xml
 
 /sitemap/*.xml
-  Cache-Control: public, max-age=604800, s-maxage=604800, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, s-maxage=300, must-revalidate
   Content-Type: application/xml
 
 # ── robots.txt & llms.txt — 1 hour cache ─────────────────────────────────────
