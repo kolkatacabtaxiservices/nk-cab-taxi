@@ -128,10 +128,15 @@ export const BUSINESS = {
   foundYear: 2019,
   gbpLink: 'https://g.page/r/CVj0IXiBoX-NEBM/review',
   gbpReviewLink: 'https://g.page/r/CVj0IXiBoX-NEBM/review',
-  externalSameAs: (process.env.NEXT_PUBLIC_SOCIAL_PROFILES || '')
-    .split(',')
-    .map(url => url.trim())
-    .filter(url => /^https?:\/\//i.test(url)),
+  externalSameAs: Array.from(
+    new Set([
+      ...(process.env.NEXT_PUBLIC_SOCIAL_PROFILES || '')
+        .split(',')
+        .map(url => url.trim())
+        .filter(url => /^https?:\/\//i.test(url)),
+      'https://www.safarcabby.com/kolkata/nk-cab-taxi-kolkata-west-bengal',
+    ]),
+  ),
   states: ['West Bengal', 'Jharkhand', 'Odisha', 'Bihar', 'Uttar Pradesh'],
   hubs: ['Kolkata', 'Ranchi', 'Bhubaneswar', 'Jamshedpur', 'Patna'],
 };

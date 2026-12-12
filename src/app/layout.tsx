@@ -107,6 +107,7 @@ export const metadata: Metadata = {
   category: 'Travel & Transportation',
   other: {
     'format-detection': 'telephone=yes',
+    'trustpilot-one-time-domain-verification-id': 'b9b10322-5502-43ca-9a89-72d1a87391dc',
   },
 };
 
