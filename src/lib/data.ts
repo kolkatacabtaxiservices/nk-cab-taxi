@@ -135,6 +135,9 @@ export const BUSINESS = {
         .map(url => url.trim())
         .filter(url => /^https?:\/\//i.test(url)),
       'https://www.safarcabby.com/kolkata/nk-cab-taxi-kolkata-west-bengal',
+      'https://www.trustpilot.com/review/nkcabtaxi.com',
+      'https://www.hotfrog.in/company/AaJpLsc6cnW0h5rW-r701g/nk-cab-taxi/kolkata/taxi-services',
+      'https://in.enrollbusiness.com/BusinessProfile/8079357/NK-Cab-Taxi-Kolkata-700091-West-Bengal',
     ]),
   ),
   states: ['West Bengal', 'Jharkhand', 'Odisha', 'Bihar', 'Uttar Pradesh'],
