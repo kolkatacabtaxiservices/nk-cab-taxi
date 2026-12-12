@@ -148,6 +148,7 @@ export const BUSINESS = {
       'https://in.pinterest.com/nkcabtaxi/',
       'https://www.quora.com/profile/Neha-Khatun-299',
       'https://www.crunchbase.com/organization/nk-cab-taxi',
+      'https://www.youtube.com/@nkcabtaxi',
     ]),
   ),
   states: ['West Bengal', 'Jharkhand', 'Odisha', 'Bihar', 'Uttar Pradesh'],
