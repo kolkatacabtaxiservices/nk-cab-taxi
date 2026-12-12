@@ -146,6 +146,7 @@ export const BUSINESS = {
       'https://gravatar.com/nkcabtaxi',
       'https://www.tripoto.com/profile/nehakhatun78684113',
       'https://in.pinterest.com/nkcabtaxi/',
+      'https://www.quora.com/profile/Neha-Khatun-299',
     ]),
   ),
   states: ['West Bengal', 'Jharkhand', 'Odisha', 'Bihar', 'Uttar Pradesh'],
