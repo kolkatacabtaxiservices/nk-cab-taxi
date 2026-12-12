@@ -150,6 +150,46 @@ export function getBlogAeoQuestions(slug: string, title: string): QAItem[] {
         answer: 'Over 500 intercity corridors support one-way drops — including Kolkata to Digha, Jamshedpur, Ranchi, Durgapur, Asansol, Siliguri, Darjeeling, Puri, and Bhubaneswar.',
       },
     ],
+    'kolkata-to-west-bengal-cities-cab-guide': [
+      {
+        question: 'Which highway connects Kolkata to Durgapur, Asansol, and Shantiniketan by cab?',
+        answer: 'Cabs take the 4-to-6 lane NH19 (Durgapur Expressway via Dankuni and Palsit) for Bardhaman, Durgapur (~170 km), Asansol (~215 km), and turn off past Shaktigarh on SH7 for Bolpur–Shantiniketan (~165 km).',
+      },
+      {
+        question: 'How long does an outstation cab take from Kolkata to Malda or Murshidabad?',
+        answer: 'Via NH12, Murshidabad (Hazarduari/Berhampore) is roughly 210 km in 4.5–5.5 hours and Malda is around 335 km in 7.5–8.5 hours; early 5:00 AM departures beat town-market traffic.',
+      },
+    ],
+    'kolkata-to-jharkhand-cities-cab-guide': [
+      {
+        question: 'Which highway is faster from Kolkata to Jamshedpur and Ranchi — NH16 or NH19?',
+        answer: 'For Jamshedpur (~275 km), NH16 to Kharagpur and NH18 via Baharagora–Ghatsila is the fastest route (5–5.5 hrs). For Ranchi (~400 km), daytime cabs run either NH16–NH18–NH43 via Tamar or NH19 via Dhanbad–Ramgarh.',
+      },
+      {
+        question: 'Can we book a one-way cab from Kolkata to Dhanbad, Bokaro, or Deoghar?',
+        answer: `Yes. One-way single-direction drops and multi-day round trips run 24/7 from Kolkata and CCU Airport to Jamshedpur, Ranchi, Dhanbad, Bokaro, and Baba Baidyanath Dham in Deoghar. Call ${BUSINESS.phone}.`,
+      },
+    ],
+    'kolkata-to-odisha-cities-cab-guide': [
+      {
+        question: 'How far are Balasore, Cuttack, and Bhubaneswar from Kolkata by cab on NH16?',
+        answer: 'Following NH16 past Kharagpur and Jaleswar, Balasore (Chandipur) is ~235 km (4.5–5 hrs), Cuttack ~415 km (7.5–8.5 hrs), Bhubaneswar ~440 km (8–9 hrs), and Puri ~500 km (9–10.5 hrs).',
+      },
+      {
+        question: 'Are Odisha state entry permits and highway tolls explained before the trip?',
+        answer: 'Yes. Interstate border permit charges and FASTag NH16 toll plazas are detailed clearly inside your upfront surge-free WhatsApp quotation.',
+      },
+    ],
+    'kolkata-to-uttar-pradesh-cab-guide': [
+      {
+        question: 'Can one cab cover Kolkata, Varanasi, Prayagraj, and Ayodhya in a single trip?',
+        answer: 'Yes. Dedicated 7-seater Innova Crystas and 12/17-seater Tempo Travellers run custom 4-to-7 day family circuits along NH19 (Kolkata → Varanasi ~680 km → Prayagraj ~125 km → Ayodhya ~165 km).',
+      },
+      {
+        question: 'How is driver rest managed on the 680 km Kolkata to Varanasi drive?',
+        answer: 'Departures leave early (4:30–5:00 AM) or schedule a planned overnight rest halt around Bodh Gaya or Sasaram so the chauffeur always drives well-rested and safely.',
+      },
+    ],
   };
 
   if (specific[slug]) return specific[slug];

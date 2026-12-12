@@ -44,6 +44,9 @@ export const TOPICAL_PILLARS: TopicalPillar[] = [
       'kolkata-to-puri-cab-jagannath-temple',
       'kolkata-to-digha-road-trip',
       'ranchi-to-east-india-cab-guide',
+      'kolkata-to-west-bengal-cities-cab-guide',
+      'kolkata-to-jharkhand-cities-cab-guide',
+      'kolkata-to-odisha-cities-cab-guide',
     ],
     hubLinks: [
       { label: 'One-Way Drop Cabs', href: '/services/one-way', tag: 'Service' },
@@ -100,6 +103,7 @@ export const TOPICAL_PILLARS: TopicalPillar[] = [
       'best-weekend-trips-from-kolkata',
       'monsoon-road-trip-east-india-tips',
       'kolkata-to-puri-cab-jagannath-temple',
+      'kolkata-to-uttar-pradesh-cab-guide',
     ],
     hubLinks: [
       { label: 'Round-Trip Tour Cabs', href: '/services/round-trip', tag: 'Service' },
@@ -235,6 +239,30 @@ const ARTICLE_SPECIFIC_LINKS: Record<string, ClusterLink[]> = {
     { label: 'Transparent Fare Policy', href: '/fare-chart', tag: 'Pricing' },
     { label: 'Kolkata One-Way Drops', href: '/west-bengal/kolkata/one-way', tag: 'City Page' },
   ],
+  'kolkata-to-west-bengal-cities-cab-guide': [
+    { label: 'Kolkata to Durgapur Cab', href: '/routes/kolkata-to-durgapur', tag: 'Route' },
+    { label: 'Kolkata to Asansol Cab', href: '/routes/kolkata-to-asansol', tag: 'Route' },
+    { label: 'Kolkata to Malda Cab', href: '/routes/kolkata-to-malda', tag: 'Route' },
+    { label: 'All West Bengal Cab Cities', href: '/west-bengal', tag: 'State Hub' },
+  ],
+  'kolkata-to-jharkhand-cities-cab-guide': [
+    { label: 'Kolkata to Ranchi Cab', href: '/routes/kolkata-to-ranchi', tag: 'Route' },
+    { label: 'Kolkata to Jamshedpur Cab', href: '/kolkata-to-jamshedpur-cab', tag: 'Flagship' },
+    { label: 'Kolkata to Deoghar Cab', href: '/routes/kolkata-to-deoghar', tag: 'Route' },
+    { label: 'All Jharkhand Cab Cities', href: '/jharkhand', tag: 'State Hub' },
+  ],
+  'kolkata-to-odisha-cities-cab-guide': [
+    { label: 'Kolkata to Bhubaneswar Cab', href: '/routes/kolkata-to-bhubaneswar', tag: 'Route' },
+    { label: 'Kolkata to Balasore Cab', href: '/routes/kolkata-to-balasore', tag: 'Route' },
+    { label: 'Kolkata to Cuttack Cab', href: '/routes/kolkata-to-cuttack', tag: 'Route' },
+    { label: 'All Odisha Cab Cities', href: '/odisha', tag: 'State Hub' },
+  ],
+  'kolkata-to-uttar-pradesh-cab-guide': [
+    { label: 'Kolkata to Varanasi Cab', href: '/routes/kolkata-to-varanasi', tag: 'Route' },
+    { label: 'Kolkata to Prayagraj Cab', href: '/routes/kolkata-to-prayagraj', tag: 'Route' },
+    { label: 'Varanasi & Ayodhya Cab Tour', href: '/tours/varanasi-ayodhya-tour', tag: 'Tour' },
+    { label: 'All UP Cab Cities', href: '/uttar-pradesh', tag: 'State Hub' },
+  ],
 };
 
 export function getRelatedBlogsForArticle(slug: string, limit = 3): BlogEntry[] {
@@ -289,13 +317,19 @@ export function getGuidesForCity(citySlug: string, stateSlug: string): BlogEntry
     return pickBlogs(['kolkata-to-darjeeling-road-trip-guide', 'kolkata-to-siliguri-cab-nh12', 'monsoon-road-trip-east-india-tips']);
   }
   if (citySlug === 'digha' || citySlug === 'mandarmani') {
-    return pickBlogs(['kolkata-to-digha-road-trip', 'best-weekend-trips-from-kolkata', 'how-one-way-drop-taxi-works-east-india']);
+    return pickBlogs(['kolkata-to-digha-road-trip', 'kolkata-to-west-bengal-cities-cab-guide', 'best-weekend-trips-from-kolkata']);
+  }
+  if (stateSlug === 'west-bengal') {
+    return pickBlogs(['kolkata-to-west-bengal-cities-cab-guide', 'complete-guide-cab-service-kolkata', 'how-one-way-drop-taxi-works-east-india']);
   }
   if (stateSlug === 'jharkhand') {
-    return pickBlogs(['ranchi-to-east-india-cab-guide', 'kolkata-to-jamshedpur-nh16-highway-guide', 'how-one-way-drop-taxi-works-east-india']);
+    return pickBlogs(['kolkata-to-jharkhand-cities-cab-guide', 'ranchi-to-east-india-cab-guide', 'kolkata-to-jamshedpur-nh16-highway-guide']);
   }
   if (stateSlug === 'odisha') {
-    return pickBlogs(['bhubaneswar-puri-konark-golden-triangle-cab-guide', 'kolkata-to-puri-cab-jagannath-temple', 'how-one-way-drop-taxi-works-east-india']);
+    return pickBlogs(['kolkata-to-odisha-cities-cab-guide', 'bhubaneswar-puri-konark-golden-triangle-cab-guide', 'kolkata-to-puri-cab-jagannath-temple']);
+  }
+  if (stateSlug === 'uttar-pradesh') {
+    return pickBlogs(['kolkata-to-uttar-pradesh-cab-guide', 'how-one-way-drop-taxi-works-east-india', 'monsoon-road-trip-east-india-tips']);
   }
   if (stateSlug === 'bihar') {
     return pickBlogs(['patna-bodh-gaya-rajgir-nalanda-cab-guide', 'ranchi-to-east-india-cab-guide', 'how-one-way-drop-taxi-works-east-india']);
@@ -310,11 +344,22 @@ export function getGuidesForRoute(fromSlug: string, toSlug: string): BlogEntry[]
   if (endpoints.has('darjeeling')) picks.push('kolkata-to-darjeeling-road-trip-guide');
   if (endpoints.has('siliguri')) picks.push('kolkata-to-siliguri-cab-nh12');
   if (endpoints.has('puri') || endpoints.has('konark') || endpoints.has('bhubaneswar')) {
-    picks.push('kolkata-to-puri-cab-jagannath-temple', 'bhubaneswar-puri-konark-golden-triangle-cab-guide');
+    picks.push('kolkata-to-odisha-cities-cab-guide', 'kolkata-to-puri-cab-jagannath-temple', 'bhubaneswar-puri-konark-golden-triangle-cab-guide');
+  }
+  if (endpoints.has('balasore') || endpoints.has('cuttack') || endpoints.has('rourkela') || endpoints.has('sambalpur') || endpoints.has('bhadrak')) {
+    picks.push('kolkata-to-odisha-cities-cab-guide');
   }
   if (endpoints.has('digha') || endpoints.has('mandarmani')) picks.push('kolkata-to-digha-road-trip');
+  if (endpoints.has('durgapur') || endpoints.has('asansol') || endpoints.has('bardhaman') || endpoints.has('malda') || endpoints.has('murshidabad') || endpoints.has('bolpur-shantiniketan')) {
+    picks.push('kolkata-to-west-bengal-cities-cab-guide');
+  }
   if (endpoints.has('jamshedpur') || endpoints.has('kharagpur')) picks.push('kolkata-to-jamshedpur-nh16-highway-guide');
-  if (endpoints.has('ranchi') || endpoints.has('dhanbad') || endpoints.has('deoghar')) picks.push('ranchi-to-east-india-cab-guide');
+  if (endpoints.has('ranchi') || endpoints.has('dhanbad') || endpoints.has('bokaro') || endpoints.has('deoghar') || endpoints.has('hazaribagh')) {
+    picks.push('kolkata-to-jharkhand-cities-cab-guide', 'ranchi-to-east-india-cab-guide');
+  }
+  if (endpoints.has('varanasi') || endpoints.has('prayagraj') || endpoints.has('ayodhya')) {
+    picks.push('kolkata-to-uttar-pradesh-cab-guide');
+  }
   if (endpoints.has('patna') || endpoints.has('gaya') || endpoints.has('bodh-gaya') || endpoints.has('rajgir')) {
     picks.push('patna-bodh-gaya-rajgir-nalanda-cab-guide');
   }

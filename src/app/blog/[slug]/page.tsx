@@ -185,6 +185,10 @@ const BLOG_SEO_TITLES: Record<string, string> = {
   'patna-bodh-gaya-rajgir-nalanda-cab-guide': 'Patna, Bodh Gaya, Rajgir & Nalanda Cab Guide | NK Cab',
   'howrah-sealdah-railway-station-pickup-cab-guide': 'Howrah & Sealdah Station Cab Pickup Guide | NK Cab',
   'how-one-way-drop-taxi-works-east-india': 'How One-Way Drop Cabs Work in East India | NK Cab',
+  'kolkata-to-west-bengal-cities-cab-guide': 'Kolkata to West Bengal Cities Cab Guide | NK Cab',
+  'kolkata-to-jharkhand-cities-cab-guide': 'Kolkata to Jharkhand Cab Route Guide 2026 | NK Cab',
+  'kolkata-to-odisha-cities-cab-guide': 'Kolkata to Odisha Cities Cab Guide 2026 | NK Cab',
+  'kolkata-to-uttar-pradesh-cab-guide': 'Kolkata to Varanasi & Prayagraj Cab Guide | NK Cab',
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
