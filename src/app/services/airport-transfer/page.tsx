@@ -252,15 +252,21 @@ const fareTable = [
           <p className="text-[#14202b]/70 text-sm sm:text-base mb-6 max-w-3xl">
             Apart from Kolkata Airport (CCU), {BUSINESS.name} runs airport transfers at <strong>Birsa Munda Airport, Ranchi</strong> and <strong>Biju Patnaik Airport, Bhubaneswar</strong> — the same dependable service with live flight tracking, arrivals meet-and-greet, round-the-clock availability and competitive rates.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { airport: 'Birsa Munda Airport (IXR)', city: 'Ranchi', href: '/jharkhand/ranchi' },
-              { airport: 'Biju Patnaik Airport (BBI)', city: 'Bhubaneswar', href: '/odisha/bhubaneswar' },
-              { airport: 'Bagdogra Airport (IXB)', city: 'Siliguri', href: '/west-bengal/siliguri' },
+              { airport: 'Netaji Subhash Airport (CCU)', city: 'Kolkata Airport Hub', href: '/west-bengal/kolkata-airport' },
+              { airport: 'CCU Terminal Gate (Dum Dum)', city: 'Dum Dum Airport', href: '/west-bengal/dum-dum/airport-transfer' },
+              { airport: 'Birsa Munda Airport (IXR)', city: 'Ranchi Airport', href: '/jharkhand/ranchi/airport-transfer' },
+              { airport: 'Biju Patnaik Airport (BBI)', city: 'Bhubaneswar Airport', href: '/odisha/bhubaneswar/airport-transfer' },
+              { airport: 'Bagdogra Airport (IXB)', city: 'Siliguri & Hills', href: '/west-bengal/siliguri/airport-transfer' },
+              { airport: 'Veer Surendra Sai (JRG)', city: 'Jharsuguda Airport', href: '/odisha/jharsuguda/airport-transfer' },
+              { airport: 'Dooars & Hasimara Corridor', city: 'Alipurduar Airport Transfer', href: '/west-bengal/alipurduar/airport-transfer' },
+              { airport: 'Salt Lake IT & Hotels', city: 'Salt Lake Pickup', href: '/kolkata/salt-lake' },
+              { airport: 'New Town & Rajarhat', city: 'New Town Pickup', href: '/kolkata/new-town' },
             ].map((a) => (
-              <Link key={a.city} href={a.href} className="nk-ticket group p-5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.1)] transition-all">
+              <Link key={a.href} href={a.href} className="nk-ticket group p-5 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_rgba(16,28,36,0.1)] transition-all">
                 <p className="nk-mono text-[10px] uppercase tracking-wider text-[#14202b]/45 mb-1">{a.airport}</p>
-                <p className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{a.city} Airport Cab</p>
+                <p className="nk-display text-lg text-[#101c24] group-hover:text-[#881337] transition-colors">{a.city} Cab</p>
                 <p className="nk-mono text-[#881337] font-bold text-xs uppercase tracking-wider mt-3">Get a Quote →</p>
               </Link>
             ))}

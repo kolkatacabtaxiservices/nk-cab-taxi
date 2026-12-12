@@ -30,18 +30,18 @@ export default async function Footer() {
   ];
 
   const kolkataAreas = [
-    { name: 'Salt Lake Cab', href: '/kolkata/#salt-lake' },
-    { name: 'New Town Cab', href: '/kolkata/#new-town' },
+    { name: 'Salt Lake Cab', href: '/kolkata/salt-lake' },
+    { name: 'New Town Cab', href: '/kolkata/new-town' },
     { name: 'Howrah Cab', href: '/west-bengal/howrah' },
     { name: 'Dum Dum Airport Cab', href: '/west-bengal/dum-dum' },
-    { name: 'Park Street Cab', href: '/kolkata/#park-street' },
-    { name: 'Ballygunge Cab', href: '/kolkata/#ballygunge' },
-    { name: 'Esplanade Cab', href: '/kolkata/#esplanade' },
-    { name: 'Gariahat Cab', href: '/kolkata/#gariahat' },
+    { name: 'Park Street Cab', href: '/kolkata/park-street' },
+    { name: 'Ballygunge Cab', href: '/kolkata/ballygunge' },
+    { name: 'Esplanade Cab', href: '/kolkata/esplanade' },
+    { name: 'Gariahat Cab', href: '/kolkata/gariahat' },
     { name: 'Barasat Cab', href: '/west-bengal/barasat' },
-    { name: 'Tollygunge Cab', href: '/kolkata/#tollygunge' },
-    { name: 'Jadavpur Cab', href: '/kolkata/#jadavpur' },
-    { name: 'Behala Cab', href: '/kolkata/#behala' },
+    { name: 'Tollygunge Cab', href: '/kolkata/tollygunge' },
+    { name: 'Jadavpur Cab', href: '/kolkata/jadavpur' },
+    { name: 'Behala Cab', href: '/kolkata/behala' },
   ];
 
   const otherStateCities = [

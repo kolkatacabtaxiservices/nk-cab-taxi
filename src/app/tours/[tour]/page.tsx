@@ -8,7 +8,7 @@ import FAQSection from '@/components/FAQSection';
 import HeroBanner from '@/components/HeroBanner';
 import QuickAnswerBox from '@/components/QuickAnswerBox';
 import AioKeyTakeaways from '@/components/AioKeyTakeaways';
-import { BUSINESS, getTour, getTourSlugs } from '@/lib/data';
+import { BUSINESS, getTour, getTours, getTourSlugs } from '@/lib/data';
 import { generateBreadcrumbSchema, generateFaqSchema, generateTourSchema, generateSpeakableSchema, formatMetaDescription, fitTitle, HERO_BANNER_IMAGES } from '@/lib/seo';
 
 export const dynamic = 'force-static';
@@ -53,6 +53,11 @@ export async function generateMetadata({ params }: { params: Promise<{ tour: str
 export default async function TourDetailPage({ params }: { params: Promise<{ tour: string }> }) {
   const tour = getTour((await params).tour);
   if (!tour) notFound();
+  const allTours = getTours();
+  const currentIdx = allTours.findIndex((t) => t.slug === tour.slug);
+  const relatedTours = Array.from({ length: Math.min(4, Math.max(0, allTours.length - 1)) }, (_, offset) =>
+    allTours[(currentIdx + offset + 1) % allTours.length],
+  );
 
   const facts = [
     { icon: <Clock size={16} />, label: 'Duration', value: tour.duration },
@@ -240,6 +245,25 @@ export default async function TourDetailPage({ params }: { params: Promise<{ tou
           </a>
         </aside>
       </section>
+
+      {/* Related tours */}
+      {relatedTours.length > 0 && (
+        <section className="py-12 bg-white border-t border-[rgba(16,28,36,0.08)]">
+          <div className="max-w-7xl mx-auto px-4">
+            <span className="nk-eyebrow mb-2">More Itineraries</span>
+            <h2 className="nk-display text-2xl md:text-3xl text-[#101c24] mb-6">Explore Other East India Cab Tours</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {relatedTours.map((item) => (
+                <Link key={item.slug} href={`/tours/${item.slug}`} className="nk-ticket p-4 hover:-translate-y-0.5 transition-all group">
+                  <p className="nk-mono text-[10px] uppercase tracking-wider text-[#881337] mb-1">{item.duration}</p>
+                  <p className="nk-display text-base text-[#101c24] group-hover:text-[#881337] transition-colors">{item.name}</p>
+                  <p className="text-xs text-[#14202b]/60 mt-1">{item.destination} · {item.distance} km</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* FAQ */}
       <section className="bg-[#f4efe6] border-t border-[rgba(16,28,36,0.08)]">
