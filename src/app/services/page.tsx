@@ -14,7 +14,7 @@ import { generateFaqSchema, generateBreadcrumbSchema, generateSpeakableSchema, g
 export const dynamic = 'force-static';
 export const revalidate = false;
 export const metadata: Metadata = {
-  title: { absolute: `Cab & Taxi Services in Kolkata | Local & Outstation | NK Cab` },
+  title: { absolute: `Cab & Taxi Services Kolkata | Outstation & Local | NK Cab` },
   description: formatMetaDescription(`Book local hourly taxis, outstation cabs, one-way drops, airport transfers, wedding cars & corporate fleets with ${BUSINESS.name} 24/7. Call ${BUSINESS.phone}.`),
   openGraph: {
     title: `Taxi & Cab Services in Kolkata | ${BUSINESS.name}`,

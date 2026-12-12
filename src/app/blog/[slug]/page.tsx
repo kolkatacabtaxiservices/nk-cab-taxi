@@ -166,12 +166,34 @@ export async function generateStaticParams() {
   return blogs.map(b => ({ slug: b.slug }));
 }
 
+const BLOG_SEO_TITLES: Record<string, string> = {
+  'complete-guide-cab-service-kolkata': 'Kolkata Cab Service Guide 2026: Booking & Tips | NK Cab',
+  'kolkata-to-darjeeling-road-trip-guide': 'Kolkata to Darjeeling Cab Guide 2026 | NK Cab',
+  'kolkata-airport-cab-service-guide': 'Kolkata Airport (CCU) Cab Pickup Guide 2026 | NK Cab',
+  'best-weekend-trips-from-kolkata': '10 Best Weekend Trips from Kolkata by Cab | NK Cab',
+  'kolkata-to-puri-cab-jagannath-temple': 'Kolkata to Puri Cab Route & Jagannath Guide | NK Cab',
+  'kolkata-wedding-car-rental-guide': 'Wedding Car Rental Guide Kolkata (2026) | NK Cab',
+  'kolkata-to-digha-road-trip': 'Kolkata to Digha Cab Road & Timing Guide | NK Cab',
+  'kolkata-corporate-car-rental': 'Corporate Cab Service Guide Kolkata | NK Cab',
+  'kolkata-to-siliguri-cab-nh12': 'Kolkata to Siliguri Cab NH12 Route Guide | NK Cab',
+  'kolkata-local-taxi-fare-chart': 'Kolkata Cab Rates & Quotes Guide 2026 | NK Cab',
+  'nk-cab-vs-ola-uber-kolkata': 'NK Cab vs Ola & Uber in Kolkata (2026 Guide) | NK Cab',
+  'ranchi-to-east-india-cab-guide': 'Ranchi Outstation Cab Route Guide 2026 | NK Cab',
+  'monsoon-road-trip-east-india-tips': 'Monsoon Road Trips in East India by Cab | NK Cab',
+  'kolkata-to-jamshedpur-nh16-highway-guide': 'Kolkata to Jamshedpur NH16 Cab Guide | NK Cab',
+  'bhubaneswar-puri-konark-golden-triangle-cab-guide': 'Bhubaneswar Puri Konark Golden Triangle Cab | NK Cab',
+  'patna-bodh-gaya-rajgir-nalanda-cab-guide': 'Patna, Bodh Gaya, Rajgir & Nalanda Cab Guide | NK Cab',
+  'howrah-sealdah-railway-station-pickup-cab-guide': 'Howrah & Sealdah Station Cab Pickup Guide | NK Cab',
+  'how-one-way-drop-taxi-works-east-india': 'How One-Way Drop Cabs Work in East India | NK Cab',
+};
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const blog = blogs.find(b => b.slug === slug);
   if (!blog) return {};
+  const seoTitle = BLOG_SEO_TITLES[blog.slug];
   return {
-    title: fitTitle([`${blog.title} | NK Cab`, blog.title]),
+    title: fitTitle([seoTitle, `${blog.title} | NK Cab`, blog.title].filter(Boolean) as string[]),
     description: formatMetaDescription(blog.description),
     keywords: blog.keywords,
     openGraph: {

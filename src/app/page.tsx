@@ -159,7 +159,7 @@ export default async function HomePage() {
               </div>
 
               <h1 className="nk-display text-4xl sm:text-5xl lg:text-[4.1rem] leading-[1.04] mb-5">
-                Outstation &amp; one-way cab service across <span className="italic text-gradient-light">East India</span>.
+                Kolkata outstation &amp; one-way cab service across <span className="italic text-gradient-light">East India</span>.
               </h1>
 
               <p className="text-white/75 text-base sm:text-lg leading-relaxed mb-7 max-w-xl">

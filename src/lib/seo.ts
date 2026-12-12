@@ -187,8 +187,8 @@ export function getCityGeoMeta(cityName: string, stateSlug: string, lat?: number
 export function generateHomePageMetadata(): Metadata {
   return {
     // `absolute` prevents layout template from appending again
-    title: { absolute: 'Outstation Cab & One-Way Taxi East India | NK Cab' },
-    description: formatMetaDescription(`Outstation cab & one-way drop taxi across East India — West Bengal, Jharkhand, Odisha, Bihar & UP. Zero return fare, AC Sedan, Ertiga & Innova 24/7. Call ${BUSINESS.phone}.`),
+    title: { absolute: 'Kolkata Outstation & One-Way Cab | East India | NK Cab' },
+    description: formatMetaDescription(`Kolkata outstation cab & one-way drop taxi across East India — West Bengal, Jharkhand, Odisha, Bihar & UP. Zero return fare, AC Sedan, Ertiga & Innova 24/7. Call ${BUSINESS.phone}.`),
     alternates: {
       canonical: `${DOMAIN}/`,
       languages: {
@@ -200,14 +200,14 @@ export function generateHomePageMetadata(): Metadata {
       type: 'website',
       locale: 'en_IN',
       siteName: 'NK Cab & Taxi',
-      title: 'NK Cab & Taxi | East India Outstation & One-Way Drop Specialist Since 2019',
-      description: `Outstation and one-way intercity cab service across West Bengal, Jharkhand, Odisha, Bihar and UP. Share your route and travel date for a quotation. Call ${BUSINESS.phone}.`,
-      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi — East India Outstation & Intercity Cab Service' }],
+      title: 'Kolkata Outstation & One-Way Drop Cab | NK Cab & Taxi',
+      description: `Outstation and one-way intercity cab service from Kolkata across West Bengal, Jharkhand, Odisha, Bihar and UP. Share your route and travel date for a quotation. Call ${BUSINESS.phone}.`,
+      images: [{ url: HERO_BANNER_IMAGES.default.url, width: HERO_BANNER_IMAGES.default.width, height: HERO_BANNER_IMAGES.default.height, alt: 'NK Cab & Taxi — Kolkata & East India Outstation Cab Service' }],
       url: `${DOMAIN}/`,
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'NK Cab & Taxi | East India Outstation & One-Way Specialist',
+      title: 'Kolkata Outstation & One-Way Drop Cab | NK Cab & Taxi',
       description: `One-way and round-trip outstation cab service across East India with AC Sedan, SUV and Innova options. Call ${BUSINESS.phone}.`,
       images: [HERO_BANNER_IMAGES.default.url],
     },
